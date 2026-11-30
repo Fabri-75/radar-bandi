@@ -3,10 +3,10 @@
   "sigla": "CR",
   "nome": "Cremona"
  },
- "aggiornato": "2026-11-25T21:22:50.278360+00:00",
+ "aggiornato": "2026-11-30T05:49:51.879056+00:00",
  "giorni": 60,
- "durata_minuti": 15,
- "richieste": 1662,
+ "durata_minuti": 13,
+ "richieste": 1591,
  "righe": [
   {
    "ente": "Comune di Castelleone",
@@ -149,6 +149,35 @@
    "nuovo": false
   },
   {
+   "ente": "Comune di Rivolta D'Adda",
+   "tipo": "Comune",
+   "titolo": "AFFIDAMENTO LUCI DI NATALE 2026",
+   "pubblicazione": "2026-11-27",
+   "scadenza": "2026-11-30",
+   "importo": "€ 9.750,00",
+   "partecipanti": null,
+   "motivi": [
+    "natale",
+    "affidamento",
+    "CPV 92300000-4"
+   ],
+   "temi": [
+    "Natale"
+   ],
+   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227208385",
+   "fonti": [
+    {
+     "nome": "Sintel",
+     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227208385"
+    }
+   ],
+   "esito": false,
+   "cig": "XXXXXXXXXX",
+   "cf": "00125130195",
+   "id": "a80479431548",
+   "nuovo": true
+  },
+  {
    "ente": "IC CASALMAGGIORE \"DIOTTI\"",
    "tipo": "Scuola",
    "titolo": "Determina semplificata di affidamento per acquisto materiale per laboratorio didattico arte inserito progetto Piano Estate -Modulo Manipolare la creatività 26/27",
@@ -179,31 +208,59 @@
    "nuovo": false
   },
   {
-   "ente": "IC PIADENA \"G.M. SACCHI\" (Piadena Drizzona)",
+   "ente": "\"J. TORRIANI\" (Cremona)",
    "tipo": "Scuola",
-   "titolo": "Decreto individuazione e conferimento dell'incarico dirigenziale di \"Esperto Formatore - laboratorio di Didattica Teatrale nell'ambito del progetto \"Didattica e creatività\"",
-   "pubblicazione": "2026-09-26",
-   "scadenza": null,
-   "importo": null,
+   "titolo": "Decreto dirigenziale d'urgenza per l'avvio del Progetto \"Eppure non doveva affondare\" -",
+   "pubblicazione": "2026-11-19",
+   "scadenza": "2026-12-04",
+   "importo": "€ 134,49",
    "partecipanti": null,
    "motivi": [
-    "teatr"
+    "esperto esterno",
+    "esperti esterni"
    ],
    "temi": [
-    "Teatro e spettacoli"
+    "Laboratori nelle scuole"
    ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/8135/documento/CRIC81400L",
+   "link": "https://www.iistorriani.it/albo-pretorio/decreto-dirigenziale-durgenza-lavvio-del-progetto-eppure-non-doveva-affondare",
    "fonti": [
     {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/8135/documento/CRIC81400L"
+     "nome": "sito iistorriani.it",
+     "link": "https://www.iistorriani.it/albo-pretorio/decreto-dirigenziale-durgenza-lavvio-del-progetto-eppure-non-doveva-affondare"
     }
    ],
    "esito": false,
    "cig": null,
-   "cf": "90005300190",
-   "id": "a818bd632535",
-   "nuovo": false
+   "cf": "80003100197",
+   "id": "5e230a6ca6b8",
+   "nuovo": true
+  },
+  {
+   "ente": "IC CASALMAGGIORE \"DIOTTI\"",
+   "tipo": "Scuola",
+   "titolo": "Decisione a contrarre per servizio prenotazione per lo spettacolo “Il Baviere di Siviglia e la Rosa Incantata” al Tetro Regio di Parma per il 11/3/27 alunni sc. prim. Vicomoscano 26/27",
+   "pubblicazione": "2026-11-26",
+   "scadenza": "2026-12-11",
+   "importo": "€ 140.000,00",
+   "partecipanti": null,
+   "motivi": [
+    "spettacol"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://www.icdiotti.edu.it/albo-pretorio/decisione-contrarre-servizio-prenotazione-lo-spettacolo-il-baviere-di-siviglia-e-la",
+   "fonti": [
+    {
+     "nome": "sito icdiotti.edu.it",
+     "link": "https://www.icdiotti.edu.it/albo-pretorio/decisione-contrarre-servizio-prenotazione-lo-spettacolo-il-baviere-di-siviglia-e-la"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "81002190197",
+   "id": "4a68486116da",
+   "nuovo": true
   },
   {
    "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
@@ -315,6 +372,33 @@
    "nuovo": false
   },
   {
+   "ente": "\"G. ROMANI\" (Casalmaggiore)",
+   "tipo": "Scuola",
+   "titolo": "PIANO SCUOLA ESTATE 2026/27 - Verbale di valutazione candidature pervenute",
+   "pubblicazione": "2026-11-03",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "motivi": [
+    "estate"
+   ],
+   "temi": [
+    "Estate e musica"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/7221/documento/CRIS00100P/1",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/7221/documento/CRIS00100P/1"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "81002570190",
+   "id": "b1260819f8e0",
+   "nuovo": false
+  },
+  {
    "ente": "\"P.SRAFFA\" (Crema)",
    "tipo": "Scuola",
    "titolo": "AVVISO SELEZIONE PERSONALE DOCENTE INTERNO ESPERTO 1 MODULO TEATRO DI STRADI 2026-27 PN 21 27 Laboratorio Stradivari 2026-27 - Codice progetto ESO4.6.A4.A-FSEPNLO- 2026-1305 CUP C14D26002130007",
@@ -341,33 +425,6 @@
    "cig": null,
    "cf": "",
    "id": "06772e27d41e",
-   "nuovo": false
-  },
-  {
-   "ente": "\"G. ROMANI\" (Casalmaggiore)",
-   "tipo": "Scuola",
-   "titolo": "PIANO SCUOLA ESTATE 2026/27 - Verbale di valutazione candidature pervenute",
-   "pubblicazione": "2026-11-03",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "estate"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/7221/documento/CRIS00100P/1",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/7221/documento/CRIS00100P/1"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "81002570190",
-   "id": "b1260819f8e0",
    "nuovo": false
   },
   {
@@ -458,33 +515,6 @@
    "nuovo": false
   },
   {
-   "ente": "Comune di Vaiano Cremasco",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.236 DEL 10/11/2026 - SETTORE AMMINISTRATIVO: ACCERTAMENTO D'ENTRATA PER TRASFERIMENTI DA REGIONE LOMBARDIA, PER LO SVOLGIMENTO DEI SERVIZI A SUPPORTO DELL'INCLUSIONE SCOLASTICA DEGLI STUDENTI CON DISABILITA' SCUOLA SECONDARIA DI SECONDO GRADO - ACCONTO A.S. 2026-2027 E PRESUNTO SALDO A.S",
-   "pubblicazione": "2026-11-10",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "inclusione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvaianocremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvaianocremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00122230196",
-   "id": "e27a54fb6e81",
-   "nuovo": false
-  },
-  {
    "ente": "IC CASTELVERDE \"U.FERRARI\" (Casalbuttano Ed Uniti)",
    "tipo": "Scuola",
    "titolo": "DETERMINA N. 30 ACQUISTO BIGLIETTI TEATRO BELLINI - VIA PAL - CLASSI 3^ 4^ 5^ PRIMARIA DI MCASALBUTTANO DELO 17 MARZO 2027",
@@ -539,34 +569,6 @@
    "nuovo": false
   },
   {
-   "ente": "\"LUIGI CHIESA\" (Dovera)",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA DI AFFIDAMENTO PER ACQUISTO ARREDO \"CASA MAGICA\" PER SCUOLA DELL'INFANZIA DI SPINO D'ADDA",
-   "pubblicazione": "2026-11-10",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "scuola dell'infanzia",
-    "affidamento"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://www.icspinodadda.edu.it/albo-pretorio/determina-di-affidamento-acquisto-arredo-casa-magica-scuola-dellinfanzia-di-spino",
-   "fonti": [
-    {
-     "nome": "sito icspinodadda.edu.it",
-     "link": "https://www.icspinodadda.edu.it/albo-pretorio/determina-di-affidamento-acquisto-arredo-casa-magica-scuola-dellinfanzia-di-spino"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "",
-   "id": "c0b50d145f63",
-   "nuovo": false
-  },
-  {
    "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
    "tipo": "Scuola",
    "titolo": "Avviso di selezione per il reclutamento di una compagnia teatrale per la realizzazione del progetto ” Teatro a Scuola” in occasione del S. Natale a.s. 2026/27 scuola dell'infanzia di Chieve e di Vaiano Cremasco",
@@ -601,6 +603,61 @@
    "cig": null,
    "cf": "91037340196",
    "id": "8ba6e61238f8",
+   "nuovo": false
+  },
+  {
+   "ente": "Comune di Vaiano Cremasco",
+   "tipo": "Comune",
+   "titolo": "DETERMINA N.236 DEL 10/11/2026 - SETTORE AMMINISTRATIVO: ACCERTAMENTO D'ENTRATA PER TRASFERIMENTI DA REGIONE LOMBARDIA, PER LO SVOLGIMENTO DEI SERVIZI A SUPPORTO DELL'INCLUSIONE SCOLASTICA DEGLI STUDENTI CON DISABILITA' SCUOLA SECONDARIA DI SECONDO GRADO - ACCONTO A.S. 2026-2027 E PRESUNTO SALDO A.S",
+   "pubblicazione": "2026-11-10",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "motivi": [
+    "inclusione"
+   ],
+   "temi": [
+    "Laboratori nelle scuole"
+   ],
+   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvaianocremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+   "fonti": [
+    {
+     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
+     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvaianocremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "00122230196",
+   "id": "e27a54fb6e81",
+   "nuovo": false
+  },
+  {
+   "ente": "\"LUIGI CHIESA\" (Dovera)",
+   "tipo": "Scuola",
+   "titolo": "DETERMINA DI AFFIDAMENTO PER ACQUISTO ARREDO \"CASA MAGICA\" PER SCUOLA DELL'INFANZIA DI SPINO D'ADDA",
+   "pubblicazione": "2026-11-10",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "motivi": [
+    "scuola dell'infanzia",
+    "affidamento"
+   ],
+   "temi": [
+    "Infanzia e famiglie"
+   ],
+   "link": "https://www.icspinodadda.edu.it/albo-pretorio/determina-di-affidamento-acquisto-arredo-casa-magica-scuola-dellinfanzia-di-spino",
+   "fonti": [
+    {
+     "nome": "sito icspinodadda.edu.it",
+     "link": "https://www.icspinodadda.edu.it/albo-pretorio/determina-di-affidamento-acquisto-arredo-casa-magica-scuola-dellinfanzia-di-spino"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "",
+   "id": "c0b50d145f63",
    "nuovo": false
   },
   {
@@ -1080,10 +1137,37 @@
      "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmontecremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
     }
    ],
-   "esito": false,
+   "esito": true,
    "cig": null,
    "cf": "00122220197",
    "id": "4c760a6e4b27",
+   "nuovo": false
+  },
+  {
+   "ente": "ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTELLEONE)",
+   "tipo": "Scuola",
+   "titolo": "DECISIONE A CONTRARRE PROGETTO TEATRO A.S. 2026/2027 DOC EDUCATIONAL",
+   "pubblicazione": "2026-11-23",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "motivi": [
+    "teatr"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/6806/documento/CRIC804002",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/6806/documento/CRIC804002"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "92006670191",
+   "id": "4af3a87a1aa7",
    "nuovo": false
   },
   {
@@ -1112,33 +1196,6 @@
    "cig": null,
    "cf": "91037340196",
    "id": "e1ecd2bf0f96",
-   "nuovo": false
-  },
-  {
-   "ente": "ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTELLEONE)",
-   "tipo": "Scuola",
-   "titolo": "DECISIONE A CONTRARRE PROGETTO TEATRO A.S. 2026/2027 DOC EDUCATIONAL",
-   "pubblicazione": "2026-11-23",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/6806/documento/CRIC804002",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/6806/documento/CRIC804002"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "92006670191",
-   "id": "4af3a87a1aa7",
    "nuovo": false
   },
   {
@@ -1253,6 +1310,182 @@
    "cf": "91037340196",
    "id": "63c9836b7523",
    "nuovo": false
+  },
+  {
+   "ente": "Comune di Bonemerse",
+   "tipo": "Comune",
+   "titolo": "DETERMINA N.58 DEL 26/11/2026 - AREA AMMINISTRATIVA: BANDO LOMBARDIA STYLE - ID PROGETTO 7245793 CUP B29I25001450006: AFFIDAMENTO SPETTACOLO DI CLOWN E GIOCOLERIA PER MERCATINO DI NATALE ALLA DITTA SMART SOCIETA' COOPERATIVA - IMPRESA SOCIALE: IMPEGNO DI SPESA - CIG BE00A4E6A4",
+   "pubblicazione": "2026-11-26",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "motivi": [
+    "spettacol",
+    "natale",
+    "affidamento"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Natale"
+   ],
+   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbonemerse/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+   "fonti": [
+    {
+     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
+     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbonemerse/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+    }
+   ],
+   "esito": true,
+   "cig": "BE00A4E6A4",
+   "cf": "00308090190",
+   "id": "95bc774d6dbf",
+   "nuovo": true
+  },
+  {
+   "ente": "ISTITUTO COMPRENSIVO - 'PROF.E.CALVI'",
+   "tipo": "Scuola",
+   "titolo": "DETERMINA A CONTRARRE PER TRATTATIVA SU MEPA PROCEDURA D’ACQUISTO N. 6925452 – ACQUISTO STRUMENTI MUSICALI A.S. 2026/27 _ AI SENSI DELL’ART. 50 COMMA 1, LETTERA B DEL D.LGS.36/2023",
+   "pubblicazione": "2026-11-26",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "motivi": [
+    "musical"
+   ],
+   "temi": [
+    "Estate e musica"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/4764/documento/CRIC81800X/1",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/4764/documento/CRIC81800X/1"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "91036360195",
+   "id": "439df7a829bd",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Casale Cremasco-vidolasco",
+   "tipo": "Biblioteca",
+   "titolo": "DETERMINA N.193 DEL 27/11/2026 - AREA AMMINISTRATIVA: ACQUISTO DI MATERIALE DI PRIMO CONSUMO PER LA BIBLIOTECA - ANNO 2026. CIG: BD898D6559. INTEGRAZIONE DETERMINA N. 172/2026.",
+   "pubblicazione": "2026-11-27",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "motivi": [
+    "bibliotec"
+   ],
+   "temi": [
+    "Lettura e biblioteche"
+   ],
+   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasalecremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+   "fonti": [
+    {
+     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
+     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasalecremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+    }
+   ],
+   "esito": false,
+   "cig": "BD898D6559",
+   "cf": "00301440194",
+   "id": "f42cec618476",
+   "nuovo": true
+  },
+  {
+   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
+   "tipo": "Scuola",
+   "titolo": "Verbale commissione e graduatoria provvisoria relativi all'Avviso pubblico prot.n. 9070 del 11.11.2026 relativo all'individuazione di esperto per il progetto \"Teatro in lingua francese\".",
+   "pubblicazione": "2026-11-27",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "motivi": [
+    "teatr",
+    "avviso pubblico",
+    "natale"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Natale"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/2841/documento/CRIC82800E",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/2841/documento/CRIC82800E"
+    },
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/2839/documento/CRIC82800E"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "91037340196",
+   "id": "6c4efda7c7a9",
+   "nuovo": true
+  },
+  {
+   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
+   "tipo": "Scuola",
+   "titolo": "Avviso di selezione per il reclutamento di esperti interni all'Amm. o di altra Amm. e in subordine a personale esterno per la realizzazione del progetto “Educazione all’Affettività” nelle classi terze delle scuole secondarie di primo grado dell’istituto",
+   "pubblicazione": "2026-11-27",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "motivi": [
+    "affettivita",
+    "selezione",
+    "reclutamento"
+   ],
+   "temi": [
+    "Legalita e temi civici"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/2834/documento/CRIC82800E",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/2834/documento/CRIC82800E"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "91037340196",
+   "id": "4e355df0a078",
+   "nuovo": true
+  },
+  {
+   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
+   "tipo": "Scuola",
+   "titolo": "Determina dirigenziale di avvio procedura per la selezione di un esperto interno all’Amm. o di altra Amm. e in subordine a personale esterno per il reclutamento Progetto “Educazione all’Affettività “scuole secondarie di primo grado di bagnolo e Vaiano Cr.",
+   "pubblicazione": "2026-11-27",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "motivi": [
+    "affettivita",
+    "selezione",
+    "reclutamento"
+   ],
+   "temi": [
+    "Legalita e temi civici"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/2833/documento/CRIC82800E",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/2833/documento/CRIC82800E"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "91037340196",
+   "id": "4c252667fd09",
+   "nuovo": true
   }
  ],
  "copertura": {
@@ -1295,7 +1528,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "Unione di Comuni Lombarda Terra di Cascine",
@@ -1335,7 +1568,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 4
    },
    {
     "nome": "Comune di Cicognolo",
@@ -1368,7 +1601,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "Comune di Izano",
@@ -1588,7 +1821,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 17
    },
    {
     "nome": "Consorzio Casalasco Servizi Sociali",
@@ -1610,9 +1843,9 @@
       "url": "https://concass.it/category/news/"
      }
     ],
-    "voci": 22,
+    "voci": 23,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 17
    },
    {
     "nome": "Unione Dei Comuni Centuriati di Bonemerse e Malagnino",
@@ -1630,7 +1863,7 @@
       "url": "https://www.unionecenturiati.cr.it/it/news"
      }
     ],
-    "voci": 11,
+    "voci": 5,
     "trovati": 0,
     "secondi": 31
    },
@@ -1646,29 +1879,17 @@
       "url": "https://unionelombardadeifontanili.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
      },
      {
-      "nome": "Albo",
-      "url": "https://unionelombardadeifontanili.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25742"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://unionelombardadeifontanili.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25741"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://unionelombardadeifontanili.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25742"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://unionelombardadeifontanili.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25741"
-     },
-     {
       "nome": "Notizie",
       "url": "https://unionedeicomunilombardadeifontanili.cr.it/notizie"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://unionedeicomunilombardadeifontanili.cr.it/menu-amm-trasparente/amministrazione-trasparente"
      }
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 6
    },
    {
     "nome": "Unione Dei Comuni Lombarda Terrae Fluminis",
@@ -1708,7 +1929,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 12
    },
    {
     "nome": "Unione Lombarda dei Comuni Oglio - Ciria",
@@ -1726,17 +1947,13 @@
       "url": "https://unionedeicomuniogliociria.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=22898"
      },
      {
-      "nome": "Albo",
-      "url": "https://unionedeicomuniogliociria.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=22898"
-     },
-     {
       "nome": "Notizie",
       "url": "https://www.unionedeicomuni.cr.it/it/news"
      }
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "Unione Municipia",
@@ -1764,7 +1981,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "Unione di Comuni Lombarda Casalbuttano ed Uniti e Corte De' Cortesi con Cignone",
@@ -1778,18 +1995,6 @@
       "url": "https://unionecacobo.trasparenza-valutazione-merito.it:443/web/trasparenza/menu-albo-pretorio"
      },
      {
-      "nome": "Albo",
-      "url": "https://unionecacobo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=33841"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://unionecacobo.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://unionecacobo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=33841"
-     },
-     {
       "nome": "Notizie",
       "url": "https://www.unionecacobo.it/it/news"
      },
@@ -1798,9 +2003,9 @@
       "url": "https://unionecacobo.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
      }
     ],
-    "voci": 5,
+    "voci": 2,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 7
    },
    {
     "nome": "Unione di Comuni Lombarda Foedus",
@@ -1835,7 +2040,7 @@
     "pagine": [
      {
       "nome": "Home",
-      "url": "https://guardaflix.study/"
+      "url": "https://guardaflix.today/"
      }
     ],
     "voci": 0,
@@ -1907,12 +2112,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsacquanegracr/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=80"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsacquanegracr/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=80"
      }
     ],
-    "voci": 94,
+    "voci": 90,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 54
    },
    {
     "nome": "Comune di Agnadello",
@@ -1936,7 +2141,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 32
    },
    {
     "nome": "Comune di Annicco",
@@ -1960,7 +2165,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 27
    },
    {
     "nome": "Comune di Azzanello",
@@ -1986,9 +2191,9 @@
       "url": "https://www.comune.azzanello.cr.it/pagine/amministrazione-trasparente"
      }
     ],
-    "voci": 43,
+    "voci": 37,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 23
    },
    {
     "nome": "Comune di Bagnolo Cremasco",
@@ -2022,9 +2227,9 @@
       "url": "https://comune.bagnolocremasco.cr.it/amministrazione-trasparente/sezioni/2565246-bandi-gara-contratti"
      }
     ],
-    "voci": 65,
+    "voci": 66,
     "trovati": 1,
-    "secondi": 18
+    "secondi": 20
    },
    {
     "nome": "Comune di Bonemerse",
@@ -2058,9 +2263,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbonemerse/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 42,
-    "trovati": 0,
-    "secondi": 17
+    "voci": 46,
+    "trovati": 1,
+    "secondi": 12
    },
    {
     "nome": "Comune di Bordolano",
@@ -2078,9 +2283,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbordolano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
      }
     ],
-    "voci": 28,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 50
    },
    {
     "nome": "Comune di Calvatone",
@@ -2104,7 +2309,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "Comune di Camisano",
@@ -2128,7 +2333,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 29
    },
    {
     "nome": "Comune di Campagnola Cremasca",
@@ -2160,7 +2365,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 25
    },
    {
     "nome": "Comune di Capergnanica",
@@ -2194,7 +2399,7 @@
       "url": "https://comune.capergnanica.cr.it/amministrazione-trasparente/sezioni/2557372-bandi-gara-contratti"
      }
     ],
-    "voci": 33,
+    "voci": 17,
     "trovati": 0,
     "secondi": 13
    },
@@ -2224,7 +2429,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 20
    },
    {
     "nome": "Comune di Cappella De' Picenardi",
@@ -2244,7 +2449,7 @@
     ],
     "voci": 24,
     "trovati": 1,
-    "secondi": 34
+    "secondi": 36
    },
    {
     "nome": "Comune di Capralba",
@@ -2259,28 +2464,28 @@
      },
      {
       "nome": "Albo",
-      "url": "https://capralba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=49388"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://capralba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=49387"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://capralba.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://capralba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=49387"
-     },
-     {
-      "nome": "Albo",
       "url": "https://capralba.trasparenza-valutazione-merito.it:443/web/trasparenza/albo-pretorio"
+     },
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.comune.capralba.cr.it/it/news?type=3"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.capralba.cr.it/it/menu/news"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.capralba.cr.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://capralba.trasparenza-valutazione-merito.it:443/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 7,
-    "trovati": 1,
-    "secondi": 15
+    "voci": 87,
+    "trovati": 0,
+    "secondi": 35
    },
    {
     "nome": "Comune di Casalbuttano Ed Uniti",
@@ -2316,7 +2521,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 31
    },
    {
     "nome": "Comune di Casale Cremasco-vidolasco",
@@ -2350,9 +2555,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasalecremasco/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 181,
-    "trovati": 0,
-    "secondi": 74
+    "voci": 77,
+    "trovati": 1,
+    "secondi": 41
    },
    {
     "nome": "Comune di Casaletto Ceredano",
@@ -2388,7 +2593,7 @@
     ],
     "voci": 39,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Casaletto Vaprio",
@@ -2410,7 +2615,7 @@
       "url": "https://comune.casalettovaprio.cr.it/novita/1-news"
      }
     ],
-    "voci": 10,
+    "voci": 7,
     "trovati": 0,
     "secondi": 17
    },
@@ -2422,17 +2627,33 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Notizie",
-      "url": "https://www.comune.casalettodisopra.cr.it/notizie"
+      "nome": "Albo",
+      "url": "https://casalettodisopra.trasparenza-valutazione-merito.it:443/web/trasparenza/albo-pretorio"
      },
      {
-      "nome": "Trasparenza",
-      "url": "https://casalettodisopra.trasparenza-valutazione-merito.it:443/web/trasparenza/"
+      "nome": "Albo",
+      "url": "https://casalettodisopra.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25642"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://casalettodisopra.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25641"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://casalettodisopra.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25642"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://casalettodisopra.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://casalettodisopra.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25641"
      }
     ],
-    "voci": 29,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 13
    },
    {
     "nome": "Comune di Casalmaggiore",
@@ -2502,9 +2723,9 @@
       "url": "https://www.comune.casalmorano.cr.it/it/news?type=1"
      }
     ],
-    "voci": 29,
+    "voci": 31,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 21
    },
    {
     "nome": "Comune di Castel Gabbiano",
@@ -2536,7 +2757,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 23
    },
    {
     "nome": "Comune di Casteldidone",
@@ -2572,7 +2793,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Castelleone",
@@ -2594,9 +2815,9 @@
       "url": "https://comune.castelleone.cr.it/tipi_notizia/news/"
      }
     ],
-    "voci": 661,
-    "trovati": 1,
-    "secondi": 42
+    "voci": 663,
+    "trovati": 0,
+    "secondi": 58
    },
    {
     "nome": "Comune di Castelverde",
@@ -2652,7 +2873,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "Comune di Chieve",
@@ -2686,9 +2907,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmschieve/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=80"
      }
     ],
-    "voci": 59,
+    "voci": 58,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 11
    },
    {
     "nome": "Comune di Cingia De' Botti",
@@ -2724,7 +2945,7 @@
     ],
     "voci": 153,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 26
    },
    {
     "nome": "Comune di Corte de' Cortesi con Cignone",
@@ -2816,7 +3037,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 19
    },
    {
     "nome": "Comune di Crema",
@@ -2835,7 +3056,7 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.crema.cr.it/it/news?type=2"
+      "url": "https://www.comune.crema.cr.it/it/news?type=1"
      },
      {
       "nome": "Trasparenza",
@@ -2844,7 +3065,7 @@
     ],
     "voci": 114,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 38
    },
    {
     "nome": "Comune di Cremona",
@@ -2878,9 +3099,9 @@
       "url": "https://www.comune.cremona.it/novita/notizie"
      }
     ],
-    "voci": 212,
-    "trovati": 1,
-    "secondi": 86
+    "voci": 214,
+    "trovati": 0,
+    "secondi": 88
    },
    {
     "nome": "Comune di Cremosano",
@@ -2914,7 +3135,7 @@
       "url": "https://comune.cremosano.cr.it/amministrazione-trasparente/sezioni/3537745-bandi-gara-contratti/contenuti/2595186-bandi-gara-contratti"
      }
     ],
-    "voci": 16,
+    "voci": 14,
     "trovati": 0,
     "secondi": 19
    },
@@ -2998,9 +3219,9 @@
       "url": "https://cloudpa.golemnet.it/dovera/at-pa/public/"
      }
     ],
-    "voci": 44,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 24
    },
    {
     "nome": "Comune di Fiesco",
@@ -3018,9 +3239,9 @@
       "url": "https://www.comune.fiesco.cr.it/it-it/novita"
      }
     ],
-    "voci": 41,
+    "voci": 38,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 8
    },
    {
     "nome": "Comune di Formigara",
@@ -3052,7 +3273,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Gabbioneta Binanuova",
@@ -3082,9 +3303,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgabbioneta/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=80"
      }
     ],
-    "voci": 34,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 35
    },
    {
     "nome": "Comune di Gadesco Pieve Delmona",
@@ -3120,7 +3341,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "Comune di Genivolta",
@@ -3146,9 +3367,9 @@
       "url": "https://trasparenza.comune.genivolta.cr.it/"
      }
     ],
-    "voci": 4,
+    "voci": 2,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 20
    },
    {
     "nome": "Comune di Gerre de' Caprioli",
@@ -3182,9 +3403,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgerredecaprioli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 68,
+    "voci": 57,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Gombito",
@@ -3202,9 +3423,9 @@
       "url": "https://comune.gombito.cr.it/novita/1-news"
      }
     ],
-    "voci": 15,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 29
    },
    {
     "nome": "Comune di Grontardo",
@@ -3322,7 +3543,7 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmalagnino/portale/trasparenza/trasparenzaamministrativa.aspx"
      }
     ],
-    "voci": 71,
+    "voci": 80,
     "trovati": 0,
     "secondi": 25
    },
@@ -3360,7 +3581,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Monte Cremasco",
@@ -3394,9 +3615,9 @@
       "url": "https://comune.montecremasco.cr.it/amministrazione-trasparente"
      }
     ],
-    "voci": 44,
-    "trovati": 2,
-    "secondi": 45
+    "voci": 47,
+    "trovati": 1,
+    "secondi": 44
    },
    {
     "nome": "Comune di Montodine",
@@ -3420,7 +3641,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 21
    },
    {
     "nome": "Comune di Moscazzano",
@@ -3452,7 +3673,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 20
    },
    {
     "nome": "Comune di Motta Baluffi",
@@ -3486,7 +3707,7 @@
       "url": "https://www.unionemunicipia.it/trasparenza/bandi-di-gara-e-contratti/"
      }
     ],
-    "voci": 27,
+    "voci": 28,
     "trovati": 0,
     "secondi": 11
    },
@@ -3524,7 +3745,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 19
    },
    {
     "nome": "Comune di Olmeneta",
@@ -3564,15 +3785,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.ostiano.cr.it/novita/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.ostiano.cr.it/novita/?categoria=431"
      }
     ],
-    "voci": 18,
-    "trovati": 1,
-    "secondi": 30
+    "voci": 10,
+    "trovati": 0,
+    "secondi": 20
    },
    {
     "nome": "Comune di Paderno Ponchielli",
@@ -3608,7 +3825,7 @@
     ],
     "voci": 16,
     "trovati": 1,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Pandino",
@@ -3644,7 +3861,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Pescarolo Ed Uniti",
@@ -3670,9 +3887,9 @@
       "url": "https://comune.pescaroloeduniti.cr.it/documenti/3316702/amministrazione-trasparente"
      }
     ],
-    "voci": 7,
+    "voci": 9,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 19
    },
    {
     "nome": "Comune di Pessina Cremonese",
@@ -3744,7 +3961,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 21
    },
    {
     "nome": "Comune di Pieranica",
@@ -3778,9 +3995,9 @@
       "url": "https://comune.pieranica.cr.it/amministrazione-trasparente"
      }
     ],
-    "voci": 16,
+    "voci": 34,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "Comune di Pieve D'Olmi",
@@ -3816,7 +4033,7 @@
     ],
     "voci": 144,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 34
    },
    {
     "nome": "Comune di Pieve San Giacomo",
@@ -3914,9 +4131,9 @@
       "url": "https://comune.quintano.cr.it/amministrazione-trasparente/sezioni/3020021-bandi-gara-contratti-fino-31-12-2024"
      }
     ],
-    "voci": 35,
+    "voci": 30,
     "trovati": 0,
-    "secondi": 49
+    "secondi": 57
    },
    {
     "nome": "Comune di Ricengo",
@@ -3952,7 +4169,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Ripalta Cremasca",
@@ -3986,9 +4203,9 @@
       "url": "https://comune.ripaltacremasca.cr.it/amministrazione-trasparente/sezioni/2491493-bandi-gara-contratti"
      }
     ],
-    "voci": 60,
+    "voci": 38,
     "trovati": 1,
-    "secondi": 20
+    "secondi": 16
    },
    {
     "nome": "Comune di Ripalta Guerina",
@@ -4024,7 +4241,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 20
    },
    {
     "nome": "Comune di Rivarolo del Re Ed Uniti",
@@ -4083,7 +4300,7 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.rivoltadadda.cr.it/it/news?type=2"
+      "url": "https://www.comune.rivoltadadda.cr.it/it/news?type=1"
      },
      {
       "nome": "Trasparenza",
@@ -4094,7 +4311,7 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsrivoltadadda/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 36,
+    "voci": 39,
     "trovati": 0,
     "secondi": 10
    },
@@ -4160,7 +4377,7 @@
     ],
     "voci": 40,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 33
    },
    {
     "nome": "Comune di San Daniele Po",
@@ -4190,7 +4407,7 @@
       "url": "https://sandanielepo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 37,
+    "voci": 35,
     "trovati": 0,
     "secondi": 8
    },
@@ -4244,7 +4461,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Scandolara Ripa D'Oglio",
@@ -4270,9 +4487,9 @@
       "url": "https://www.comune.scandolararipadoglio.cr.it/it/news"
      }
     ],
-    "voci": 7,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 15
    },
    {
     "nome": "Comune di Sergnano",
@@ -4308,7 +4525,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 22
    },
    {
     "nome": "Comune di Sesto Ed Uniti",
@@ -4326,25 +4543,25 @@
       "url": "https://sestoeduniti.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
      },
      {
-      "nome": "Albo",
-      "url": "https://sestoeduniti.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24248"
+      "nome": "Bandi/avvisi",
+      "url": "https://www.comune.sestoeduniti.cr.it/it/news?type=3"
      },
      {
-      "nome": "Albo",
-      "url": "https://sestoeduniti.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24247"
+      "nome": "Notizie",
+      "url": "https://www.comune.sestoeduniti.cr.it/it/menu/news"
      },
      {
-      "nome": "Albo",
-      "url": "https://sestoeduniti.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24248"
+      "nome": "Notizie",
+      "url": "https://www.comune.sestoeduniti.cr.it/it/news?type=1"
      },
      {
-      "nome": "Albo",
-      "url": "https://sestoeduniti.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24247"
+      "nome": "Trasparenza",
+      "url": "https://sestoeduniti.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 9,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 9
    },
    {
     "nome": "Comune di Solarolo Rainerio",
@@ -4354,6 +4571,10 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=slrlrnr1728"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.solarolorainerio.cr.it/bandi/"
      },
@@ -4362,9 +4583,9 @@
       "url": "https://www.comune.solarolorainerio.cr.it/notizie/"
      }
     ],
-    "voci": 33,
+    "voci": 49,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 13
    },
    {
     "nome": "Comune di Soncino",
@@ -4398,7 +4619,7 @@
       "url": "https://www.comune.soncino.cr.it/it/news?type=1"
      }
     ],
-    "voci": 38,
+    "voci": 39,
     "trovati": 0,
     "secondi": 11
    },
@@ -4460,7 +4681,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Spinadesco",
@@ -4469,6 +4690,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://spinadesco.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.spinadesco.cr.it/it/news?type=3"
@@ -4490,9 +4715,9 @@
       "url": "https://spinadesco.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
      }
     ],
-    "voci": 168,
+    "voci": 165,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 64
    },
    {
     "nome": "Comune di Spineda",
@@ -4528,7 +4753,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "Comune di Spino d'Adda",
@@ -4552,7 +4777,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 22
    },
    {
     "nome": "Comune di Stagno Lombardo",
@@ -4590,18 +4815,6 @@
       "url": "https://ticengo.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
      },
      {
-      "nome": "Albo",
-      "url": "https://ticengo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25541"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://ticengo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25541"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://ticengo.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
-     },
-     {
       "nome": "Notizie",
       "url": "https://www.comune.ticengo.cr.it/it/novita/"
      },
@@ -4610,9 +4823,9 @@
       "url": "https://ticengo.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
      }
     ],
-    "voci": 5,
+    "voci": 2,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 6
    },
    {
     "nome": "Comune di Torlino Vimercati",
@@ -4636,7 +4849,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 31
    },
    {
     "nome": "Comune di Tornata",
@@ -4660,7 +4873,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Torre De' Picenardi",
@@ -4684,7 +4897,7 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "Comune di Torricella del Pizzo",
@@ -4738,9 +4951,9 @@
       "url": "https://www.comune.trescorecremasco.cr.it/pagine/amministrazione-trasparente"
      }
     ],
-    "voci": 52,
+    "voci": 49,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 20
    },
    {
     "nome": "Comune di Trigolo",
@@ -4772,7 +4985,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 26
    },
    {
     "nome": "Comune di Vaiano Cremasco",
@@ -4802,9 +5015,9 @@
       "url": "https://comune.vaianocremasco.cr.it/amministrazione-trasparente"
      }
     ],
-    "voci": 39,
-    "trovati": 1,
-    "secondi": 42
+    "voci": 37,
+    "trovati": 0,
+    "secondi": 44
    },
    {
     "nome": "Comune di Vailate",
@@ -4838,9 +5051,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvailate/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700"
      }
     ],
-    "voci": 55,
+    "voci": 49,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 44
    },
    {
     "nome": "Comune di Volongo",
@@ -4874,9 +5087,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvolongo/portale/trasparenza/trasparenzaamministrativa.aspx"
      }
     ],
-    "voci": 65,
+    "voci": 66,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 20
    },
    {
     "nome": "Comune di Voltido",
@@ -4890,9 +5103,9 @@
       "url": "https://comune.voltido.cr.it/bandi/"
      }
     ],
-    "voci": 69,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 14
    },
    {
     "nome": "\"A. GHISLERI - BELTRAMI\" (Cremona)",
@@ -4914,7 +5127,7 @@
       "url": "https://iisghisleri.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 6,
+    "voci": 4,
     "trovati": 0,
     "secondi": 17
    },
@@ -4946,9 +5159,9 @@
       "url": "https://www.iismunari.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 13,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 19
    },
    {
     "nome": "\"DANIELE MANIN\" (Cremona)",
@@ -4972,7 +5185,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 25
    },
    {
     "nome": "\"G. ASELLI\" (Cremona)",
@@ -4998,9 +5211,9 @@
       "url": "https://liceoaselli.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 45,
-    "trovati": 2,
-    "secondi": 157
+    "voci": 30,
+    "trovati": 1,
+    "secondi": 39
    },
    {
     "nome": "\"G. ROMANI\" (Casalmaggiore)",
@@ -5026,9 +5239,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIS00100P/3"
      }
     ],
-    "voci": 147,
+    "voci": 139,
     "trovati": 1,
-    "secondi": 99
+    "secondi": 122
    },
    {
     "nome": "\"J. TORRIANI\" (Cremona)",
@@ -5046,7 +5259,7 @@
       "url": "https://www.iistorriani.it/albo-pretorio"
      }
     ],
-    "voci": 92,
+    "voci": 71,
     "trovati": 1,
     "secondi": 45
    },
@@ -5066,9 +5279,9 @@
       "url": "https://www.icspinodadda.edu.it/albo-pretorio"
      }
     ],
-    "voci": 259,
-    "trovati": 2,
-    "secondi": 63
+    "voci": 151,
+    "trovati": 0,
+    "secondi": 54
    },
    {
     "nome": "\"P.SRAFFA\" (Crema)",
@@ -5083,8 +5296,8 @@
      }
     ],
     "voci": 10,
-    "trovati": 2,
-    "secondi": 14
+    "trovati": 1,
+    "secondi": 8
    },
    {
     "nome": "\"STANGA\" (Cremona)",
@@ -5098,9 +5311,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIS00200E/1/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 50,
+    "voci": 47,
     "trovati": 0,
-    "secondi": 182
+    "secondi": 157
    },
    {
     "nome": "CPIA 1 CREMONA",
@@ -5120,7 +5333,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 6
    },
    {
     "nome": "I.I.S LUCA PACIOLI (Crema)",
@@ -5136,7 +5349,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 30
    },
    {
     "nome": "I.I.S. \"G. GALILEI (Crema)",
@@ -5154,9 +5367,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIS009009/1/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 53,
+    "voci": 43,
     "trovati": 1,
-    "secondi": 201
+    "secondi": 142
    },
    {
     "nome": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
@@ -5170,9 +5383,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC82800E/1/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 82,
-    "trovati": 9,
-    "secondi": 281
+    "voci": 85,
+    "trovati": 13,
+    "secondi": 257
    },
    {
     "nome": "IC CASALMAGGIORE \"DIOTTI\"",
@@ -5190,9 +5403,9 @@
       "url": "https://www.icdiotti.edu.it/albo-pretorio"
      }
     ],
-    "voci": 55,
+    "voci": 52,
     "trovati": 4,
-    "secondi": 42
+    "secondi": 44
    },
    {
     "nome": "IC CASALMAGGIORE \"G.MARCONI\"",
@@ -5216,7 +5429,7 @@
     ],
     "voci": 57,
     "trovati": 1,
-    "secondi": 34
+    "secondi": 33
    },
    {
     "nome": "IC CASTELVERDE \"U.FERRARI\" (Casalbuttano Ed Uniti)",
@@ -5240,7 +5453,7 @@
     ],
     "voci": 209,
     "trovati": 2,
-    "secondi": 190
+    "secondi": 196
    },
    {
     "nome": "IC CREMA TRE - NELSON MANDELA",
@@ -5282,9 +5495,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC82700P/4"
      }
     ],
-    "voci": 57,
+    "voci": 56,
     "trovati": 0,
-    "secondi": 85
+    "secondi": 83
    },
    {
     "nome": "IC CREMONA DUE",
@@ -5308,7 +5521,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 65
+    "secondi": 48
    },
    {
     "nome": "IC CREMONA QUATTRO",
@@ -5336,7 +5549,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 21
    },
    {
     "nome": "IC CREMONA TRE",
@@ -5362,9 +5575,9 @@
       "url": "https://iccremonatre.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 57,
+    "voci": 51,
     "trovati": 0,
-    "secondi": 160
+    "secondi": 130
    },
    {
     "nome": "IC CREMONA UNO",
@@ -5386,9 +5599,9 @@
       "url": "https://iccremonauno.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 29,
+    "voci": 25,
     "trovati": 2,
-    "secondi": 114
+    "secondi": 111
    },
    {
     "nome": "IC FALCONE BORSELLINO-OFFANENGO (Casaletto Di Sopra)",
@@ -5434,9 +5647,9 @@
       "url": "https://icpiadena.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 22,
-    "trovati": 1,
-    "secondi": 28
+    "voci": 18,
+    "trovati": 0,
+    "secondi": 22
    },
    {
     "nome": "IC PIZZIGHETTONE SAN BASSANO",
@@ -5462,9 +5675,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC808009/3/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 25,
+    "voci": 23,
     "trovati": 0,
-    "secondi": 69
+    "secondi": 50
    },
    {
     "nome": "IC SERGNANO \"PRIMO LEVI\" (Camisano)",
@@ -5488,7 +5701,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "IC SONCINO \"GIOVANNI XXIII\" (Genivolta)",
@@ -5516,7 +5729,7 @@
     ],
     "voci": 54,
     "trovati": 0,
-    "secondi": 134
+    "secondi": 184
    },
    {
     "nome": "IC SORESINA \"G. BERTESI\"",
@@ -5534,9 +5747,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC80000P/4"
      }
     ],
-    "voci": 114,
+    "voci": 112,
     "trovati": 1,
-    "secondi": 64
+    "secondi": 54
    },
    {
     "nome": "IC SOSPIRO \"G.B.PUERARI\"",
@@ -5558,9 +5771,9 @@
       "url": "https://icsospiro.edu.it/novita/amministrazione-trasparente-3/"
      }
     ],
-    "voci": 22,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 110
+    "secondi": 44
    },
    {
     "nome": "IC TRESCORE CREMASCO (Vailate)",
@@ -5576,7 +5789,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 4
    },
    {
     "nome": "IC VESCOVATO \"U.FOSCOLO\" (Gadesco-Pieve Delmona)",
@@ -5604,7 +5817,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 44
+    "secondi": 26
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - 'PROF.E.CALVI'",
@@ -5631,8 +5844,8 @@
      }
     ],
     "voci": 96,
-    "trovati": 0,
-    "secondi": 240
+    "trovati": 1,
+    "secondi": 199
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. VISCONTEO DI PANDINO",
@@ -5654,9 +5867,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC81900Q/7"
      }
     ],
-    "voci": 69,
+    "voci": 78,
     "trovati": 0,
-    "secondi": 208
+    "secondi": 193
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C.'DEDALO 2000' (GUSSOLA)",
@@ -5678,9 +5891,9 @@
       "url": "https://dedalo2000.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 88,
+    "voci": 86,
     "trovati": 1,
-    "secondi": 183
+    "secondi": 96
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC 'E.FERMI' (MONTODINE)",
@@ -5700,7 +5913,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTELLEONE)",
@@ -5726,9 +5939,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC804002/7/IN_PUBBLICAZIONE/a197165c-02b9-4d53-945e-99015b242acd/show"
      }
     ],
-    "voci": 42,
+    "voci": 30,
     "trovati": 2,
-    "secondi": 238
+    "secondi": 142
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'ANTONIO STRADIVARI'",
@@ -5743,8 +5956,8 @@
      }
     ],
     "voci": 10,
-    "trovati": 2,
-    "secondi": 10
+    "trovati": 1,
+    "secondi": 5
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'G. GALILEI'",
@@ -5762,9 +5975,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIS009009/1/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 53,
+    "voci": 43,
     "trovati": 1,
-    "secondi": 133
+    "secondi": 99
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'L.EINAUDI'",
@@ -5782,9 +5995,9 @@
       "url": "https://www.einaudicremona.edu.it/albo-pretorio"
      }
     ],
-    "voci": 58,
-    "trovati": 2,
-    "secondi": 43
+    "voci": 50,
+    "trovati": 0,
+    "secondi": 44
    },
    {
     "nome": "Istituto Comprensivo Crema Due",
@@ -5806,9 +6019,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC825003/7"
      }
     ],
-    "voci": 162,
+    "voci": 160,
     "trovati": 0,
-    "secondi": 113
+    "secondi": 93
    },
    {
     "nome": "Istituto di Istruzione Superiore P. Sraffa",
@@ -5824,7 +6037,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 16
    },
    {
     "nome": "L.SC.UMANE\"S. ANGUISSOLA\" (Cremona)",
@@ -5846,9 +6059,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRPM02000E/3"
      }
     ],
-    "voci": 121,
+    "voci": 119,
     "trovati": 1,
-    "secondi": 91
+    "secondi": 89
    },
    {
     "nome": "RACCHETTI - DA VINCI (Crema)",
@@ -5877,8 +6090,8 @@
    {
     "nome": "Sintel Lombardia",
     "ok": true,
-    "trovati": 0,
-    "letti": 16
+    "trovati": 1,
+    "letti": 17
    }
   ],
   "note": [
