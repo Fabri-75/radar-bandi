@@ -195,7 +195,8 @@ VOCI_SINTESI = [
 ]
 _RX_VOCI = [(n, re.compile(rx)) for n, rx in VOCI_SINTESI]
 # premesse giuridiche delle determine: non dicono cosa si chiede
-_RX_PREMESSA = re.compile(r"^(?:vist[oaie]|richiamat|considerat|dato atto|preso atto|atteso|rilevat|ritenut|accertat|premesso|in esecuzione|ai sensi|il dirigente|la dirigente|il responsabile|determina|decreta)\b")
+_RX_PREMESSA = re.compile(r"^(?:\d+[.)]\s*)?(?:vist[oaie]|richiamat|considerat|dato atto|preso atto|atteso|rilevat|ritenut|accertat|premess|in esecuzione|ai sensi"
+                          r"|il dirigente|la dirigente|il responsabile|determina|decreta|di (?:stabilire|imputare|approvare|dare atto|nominare|individuare|pubblicare|trasmettere|procedere|impegnare|avviare))\w*")
 _RX_ABBR = re.compile(r"(?:\b(?:n|nn|art|artt|co|comma|lett|pag|prot|d|lgs|dlgs|l|dm|dpr|sig|dott|prof|ecc|es|ss|rif|tel)\.|\b[A-Z]\.)$", re.I)
 _RX_FRASI = re.compile(r"(?<=[.;!?])\s+(?=[A-ZÀ-Ý0-9«\"(])")
 
@@ -232,6 +233,14 @@ def _taglia(f, pos, n=260):
     return pezzo
 
 
+def frase_buona(f):
+    """Scarta premesse giuridiche, righe di elenchi (molte date, "Terminato") e pezzi di tabelle dei PDF."""
+    s = semplice(f.lstrip("…"))
+    if _RX_PREMESSA.match(s) or len(re.findall(r"\d", s)) > len(s) / 4 or len(trova_date(f)) >= 2:
+        return False
+    return not re.search(r"[\uf000-\uf8ff\ufffd]|\bterminat[oa]\b", f, re.I)
+
+
 def sintesi(*testi):
     """Fino a una frase per voce, copiata dal documento. Ritorna [{'voce':..,'testo':..}]."""
     out, usate = [], set()
@@ -239,7 +248,7 @@ def sintesi(*testi):
     for nome, rx in _RX_VOCI:
         for f in frasi:
             s = semplice(f)
-            if f in usate or _RX_PREMESSA.match(s) or len(re.findall(r"\d", s)) > len(s) / 4:
+            if f in usate or len(f) > 450 or not frase_buona(f):
                 continue
             m = rx.search(s)
             if m:

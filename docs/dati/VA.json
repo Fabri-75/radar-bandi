@@ -73,35 +73,6 @@
    "nuovo": false
   },
   {
-   "ente": "Comune di Barasso",
-   "tipo": "Comune",
-   "titolo": "AFFIDAMENTO SERVIZIO EDUCATIVO LINGUA STRANIERA",
-   "pubblicazione": "2026-11-20",
-   "scadenza": "2026-11-23",
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "affidamento",
-    "CPV 80580000-3"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=226880042",
-   "fonti": [
-    {
-     "nome": "Sintel",
-     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=226880042"
-    }
-   ],
-   "esito": false,
-   "cig": "BDEF0D6028",
-   "cf": "00459960126",
-   "id": "b72bb8f67d20",
-   "nuovo": false
-  },
-  {
    "ente": "Comune di Marnate",
    "tipo": "Comune",
    "titolo": "Indagine di mercato finalizzata all’affidamento diretto dell’organizzazione di attività di promozione della lettura per le classi della Scuola Primaria Gabelli di Marnate 2026-27",
@@ -135,37 +106,6 @@
    "cf": "00263510125",
    "id": "540d2e386173",
    "nuovo": false
-  },
-  {
-   "ente": "Comune di Lavena Ponte Tresa",
-   "tipo": "Comune",
-   "titolo": "Avviso pubblico per l'acquisizione di manifestazioni di interesse ai fini della nomina del componente esterno del nucleo di valutazione per il triennio 2027/2029",
-   "pubblicazione": "2026-12-03",
-   "scadenza": "2026-12-18",
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "social network",
-    "social media",
-    "manifestazioni di interesse",
-    "avviso pubblico"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://comune.lavenapontetresa.va.it/informativa-cookie",
-   "fonti": [
-    {
-     "nome": "sito comune.lavenapontetresa.va.it",
-     "link": "https://comune.lavenapontetresa.va.it/informativa-cookie"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00405070129",
-   "id": "ea6e8cfb82f4",
-   "nuovo": true
   },
   {
    "ente": "I.C.GAZZADA \"DON CAGNOLA\" (Gazzada Schianno)",
@@ -256,7 +196,8 @@
    "cig": "BD74A25327",
    "cf": "94011750125",
    "id": "08a5fc6dd83c",
-   "nuovo": false
+   "nuovo": false,
+   "sintesi": []
   },
   {
    "ente": "Comune di Busto Arsizio",

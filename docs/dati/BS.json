@@ -9,34 +9,6 @@
  "richieste": 3431,
  "righe": [
   {
-   "ente": "Comune di Orzinuovi",
-   "tipo": "Comune",
-   "titolo": "MANIFESTAZIONE INTERESSE INSTALLAZIONE E GESTIONE PISTA PATTINAGGIO",
-   "pubblicazione": "2026-11-09",
-   "scadenza": "2026-11-15",
-   "importo": "€ 0,10",
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "CPV 92330000-3"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=226373848",
-   "fonti": [
-    {
-     "nome": "Sintel",
-     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=226373848"
-    }
-   ],
-   "esito": false,
-   "cig": "XXXXXXXXXX",
-   "cf": "00850450172",
-   "id": "5d4026790dea",
-   "nuovo": true
-  },
-  {
    "ente": "Comune di Lonato del Garda",
    "tipo": "Comune",
    "titolo": "OPERE DI RIQUALIFICAZIONE ARCHITETTONICA E FUNZIONALE SAGRATO E PIAZZA ANTISTANTE ESENTA DI LONATO –  AREA RICOMPRESA NEL CENTRO STORICO DELLA FRAZIONE",
@@ -67,7 +39,8 @@
    "cig": "XXXXXXXXXX",
    "cf": "00832210173",
    "id": "2661a5f3ed4d",
-   "nuovo": false
+   "nuovo": false,
+   "sintesi": []
   },
   {
    "ente": "IC GUSSAGO",
@@ -77,28 +50,7 @@
    "scadenza": "2026-12-17",
    "importo": "€ 2.500,00",
    "partecipanti": "Personale interno / altre scuole",
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "OGGETTO: determina a contrarre per avviare un procedimento di selezione di n. 1 esperto interno e/o esterno (psicologo), per la realizzazione del Progetto Affettività per l'a.s. 2026/2027 rivolto agli alunni di n. 5 classi quinte delle Scuole Primarie…"
-    },
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "RILEVATA la necessità di procedere con la stipula di un contratto di prestazione d’opera intellettuale per la realizzazione delle attività per le finalità di tutelare al meglio il benessere emotivo - affettivo degli alunni delle scuole primarie;"
-    },
-    {
-     "voce": "Quando",
-     "testo": "…mediante avviso pubblico, di n.1 esperto interno e/o esterno (psicologo), per la realizzazione del Progetto Affettività rivolto agli alunni di n. 5 classi quinte delle Scuole Primarie dell’Istituto Comprensivo di Gussago per l’anno scolastico 2026/2027;"
-    },
-    {
-     "voce": "Requisiti",
-     "testo": "2. di stabilire che i requisiti necessari per partecipare alla selezione siano, come specificato nell’emanando Avviso;"
-    },
-    {
-     "voce": "Compenso",
-     "testo": "6. di imputare la relativa spesa, per una somma massima di euro 2.500,00 all’aggregato P2.4. delle uscite del Programma annuale per l’anno finanziario 2026;"
-    }
-   ],
+   "sintesi": [],
    "motivi": [
     "affettivita",
     "selezione"
@@ -174,46 +126,6 @@
    "nuovo": true
   },
   {
-   "ente": "Comune di Corzano",
-   "tipo": "Comune",
-   "titolo": "AVVISO PUBBLICO PER LA SELEZIONE DEI COMPONENTI DELLA COMMISSIONE PAESAGGIO",
-   "pubblicazione": "2026-10-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Attività",
-     "testo": "…news Novità SABATO 12 DICEMBRE ORE 17.00 - RACCONTADINI SPETTACOLO PER GRANDI E PICCINI - TEATRO LABORATORIO SABATO 12 DICEMBRE ORE 17.00 - RACCONTADINI SPETTACOLO PER GRANDI E PICCINI PRESSO ASILO DEI CREATIVI Vai alla pagina Novità AVVISO PUBBLICO PER…"
-    },
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "…CONTRIBUTI (VOUCHER) A RIMBORSO DEL COSTO SOSTENUTO DALLE FAMIGLIE PER IL TRASPORTO DEGLI ALUNNI CON DISABILITÀ RESIDENTI NEL COMUNE DI CORZANO E FREQUENTANTI LA SCUOLA D’INFANZIA, LA SCUOLA PRIMARIA E LA SCUOLA SECON Vai alla pagina Novità Avviso di…"
-    }
-   ],
-   "motivi": [
-    "teatr",
-    "spettacol",
-    "avviso pubblico",
-    "selezione"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://www.comune.corzano.bs.it/tipi_notizia/avvisi/",
-   "fonti": [
-    {
-     "nome": "sito comune.corzano.bs.it",
-     "link": "https://www.comune.corzano.bs.it/tipi_notizia/avvisi/"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00855670170",
-   "id": "c203551162fc",
-   "nuovo": true
-  },
-  {
    "ente": "ISTITUTO COMPRENSIVO - IC D.ALIGHIERI CALCINATO",
    "tipo": "Scuola",
    "titolo": "Avvio procedura per esperto e tutor Bando Cinema e teatro - Piano Estate",
@@ -242,7 +154,8 @@
    "cig": null,
    "cf": "85001470179",
    "id": "03ce14ab5ea6",
-   "nuovo": false
+   "nuovo": false,
+   "sintesi": []
   },
   {
    "ente": "ISTITUTO COMPRENSIVO - IC D.ALIGHIERI CALCINATO",
@@ -274,45 +187,8 @@
    "cig": null,
    "cf": "85001470179",
    "id": "22d1568b773c",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Esine",
-   "tipo": "Comune",
-   "titolo": "Bando a sostegno di bande musicali, fanfare, cori e gruppi folk della Lombardia (ai sensi dell’art. 5 della l.r. n. 5 /2025) – anno 2026",
-   "pubblicazione": "2026-11-03",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…nel solco degli obiettivi previsti dalla L.R. 5/2025, è finalizzato alla valorizzazione, promozione e sostegno alla diffusione della cultura musicale amatoriale di tipo bandistico, corale, folkloristico, strumentale e dei complessi bandistici, cori gruppi…"
-    },
-    {
-     "voce": "Compenso",
-     "testo": "…alle attività : Nell’ambito di questa linea è concesso un contributo di importo fisso, fino a esaurimento delle risorse disponibili ai complessi bandistici, cori e gruppi folk amatoriali, sodalizi e enti e associazioni che svolgono con continuità attività…"
-    }
-   ],
-   "motivi": [
-    "musical",
-    "musica dal vivo"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://comune.esine.bs.it/notizia/bando-a-sostegno-di-bande-musicali-fanfare-cori-e-gruppi-folk-della-lombardia-ai-sensi-dell-art-5-della-l-r-n-5-2025-anno-2026",
-   "fonti": [
-    {
-     "nome": "sito comune.esine.bs.it",
-     "link": "https://comune.esine.bs.it/notizia/bando-a-sostegno-di-bande-musicali-fanfare-cori-e-gruppi-folk-della-lombardia-ai-sensi-dell-art-5-della-l-r-n-5-2025-anno-2026"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "81002230175",
-   "id": "742cecda0e3c",
-   "nuovo": false
+   "nuovo": false,
+   "sintesi": []
   },
   {
    "ente": "ISTITUTO COMPRENSIVO - IC D.ALIGHIERI CALCINATO",
@@ -343,7 +219,8 @@
    "cig": null,
    "cf": "85001470179",
    "id": "4f8f0c002550",
-   "nuovo": false
+   "nuovo": false,
+   "sintesi": []
   },
   {
    "ente": "ISTITUTO COMPRENSIVO - IC D.ALIGHIERI CALCINATO",
@@ -374,7 +251,8 @@
    "cig": null,
    "cf": "85001470179",
    "id": "c96daa150a8f",
-   "nuovo": false
+   "nuovo": false,
+   "sintesi": []
   },
   {
    "ente": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO DI ESINE",
@@ -401,7 +279,8 @@
    "cig": null,
    "cf": "81003130176",
    "id": "92e4b3bae414",
-   "nuovo": false
+   "nuovo": false,
+   "sintesi": []
   },
   {
    "ente": "ISTITUTO COMPRENSIVO - I.C. CIVIDATE CAMUNO",
@@ -432,7 +311,8 @@
    "cig": null,
    "cf": "90009580177",
    "id": "56b8635f04a0",
-   "nuovo": false
+   "nuovo": false,
+   "sintesi": []
   },
   {
    "ente": "\"ANDREA MANTEGNA\" - BRESCIA",
@@ -442,12 +322,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Attività",
-     "testo": "…e avviso di selezione di un esperto per il progetto laboratorio teatrale Torna indietro Data pubblicazione 26/11/2026 Data archiviazione 11/12/2026 Titolario VII.6 - Obiettivi, incarichi, valutazione e disciplina Ufficio responsabile Nessun ufficio…"
-    }
-   ],
+   "sintesi": [],
    "motivi": [
     "teatr",
     "laboratorio teatrale",
@@ -472,152 +347,6 @@
    "cig": null,
    "cf": "98092990179",
    "id": "703bd186a951",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Palazzolo Sull'Oglio",
-   "tipo": "Comune",
-   "titolo": "DUC, l’Amministrazione Cossandi vince il Bando 2026 per i Distretti…",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Attività",
-     "testo": "…a Palazzolo con «La storia di Nadine» Sabato 21 novembre spettacolo gratuito per famiglie al Teatro Sociale Argomenti: Tempo libero LEGGI DI PIÙ 03 Novembre 2026 Via libera al progetto esecutivo per Piazzale Dante Alighieri Riqualificazione dei gradoni…"
-    },
-    {
-     "voce": "Compenso",
-     "testo": "…di eccellenza «Oglio al Centro» Palazzolo ottiene 470 mila euro per la promenade e le risorse per il commercio Argomenti: Commercio al minuto LEGGI DI PIÙ 26 Novembre 2026 Rotatoria tra via San Pancrazio e via Malogno L’Amministrazione Cossandi dà il via ai…"
-    }
-   ],
-   "motivi": [
-    "teatr",
-    "spettacol",
-    "eventi culturali"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://www.comune.palazzolosulloglio.bs.it/novita/comunicati-stampa",
-   "fonti": [
-    {
-     "nome": "sito comune.palazzolosulloglio.bs.it",
-     "link": "https://www.comune.palazzolosulloglio.bs.it/novita/comunicati-stampa"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00400530176",
-   "id": "43e2a32e2070",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Palazzolo Sull'Oglio",
-   "tipo": "Comune",
-   "titolo": "DUC, l’Amministrazione Cossandi vince il Bando 2026 per i Distretti del Commercio",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Attività",
-     "testo": "…a Palazzolo con «La storia di Nadine» Sabato 21 novembre spettacolo gratuito per famiglie al Teatro Sociale Argomenti: Tempo libero LEGGI DI PIÙ 03 Novembre 2026 Via libera al progetto esecutivo per Piazzale Dante Alighieri Riqualificazione dei gradoni…"
-    },
-    {
-     "voce": "Compenso",
-     "testo": "…di eccellenza «Oglio al Centro» Palazzolo ottiene 470 mila euro per la promenade e le risorse per il commercio Argomenti: Commercio al minuto LEGGI DI PIÙ 26 Novembre 2026 Rotatoria tra via San Pancrazio e via Malogno L’Amministrazione Cossandi dà il via ai…"
-    }
-   ],
-   "motivi": [
-    "teatr",
-    "spettacol",
-    "eventi culturali"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://www.comune.palazzolosulloglio.bs.it/novita/comunicati-stampa",
-   "fonti": [
-    {
-     "nome": "sito comune.palazzolosulloglio.bs.it",
-     "link": "https://www.comune.palazzolosulloglio.bs.it/novita/comunicati-stampa"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00400530176",
-   "id": "3673a0a99c83",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Sellero",
-   "tipo": "Comune",
-   "titolo": "Avviso pubblico per la concessione di contributi economici a favore di soggetti terzi per attività e iniziative svolte nell’anno 2026",
-   "pubblicazione": "2026-12-01",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Come partecipare",
-     "testo": "…se persona fisica, con una delle seguenti modalità: − consegna all’Ufficio Protocollo del Comune di Sellero, Piazza Donatori di Sangue n. 1, negli orari di apertura al pubblico; − invio tramite PEC all’indirizzo protocollo@pec.comune.sellero.bs.it"
-    }
-   ],
-   "motivi": [
-    "artisti",
-    "disagio giovanile",
-    "avviso pubblico",
-    "contributi"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://www.comune.sellero.bs.it/avviso/avviso-pubblico-per-la-concessione-di-contributi-economici-a-favore-di-soggetti-terzi-per-attivita-e-iniziative-svolte-nell-anno-2026",
-   "fonti": [
-    {
-     "nome": "sito comune.sellero.bs.it",
-     "link": "https://www.comune.sellero.bs.it/avviso/avviso-pubblico-per-la-concessione-di-contributi-economici-a-favore-di-soggetti-terzi-per-attivita-e-iniziative-svolte-nell-anno-2026"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00734610173",
-   "id": "56c5d3057a48",
-   "nuovo": true
-  },
-  {
-   "ente": "G.BERTOLOTTI - GAVARDO",
-   "tipo": "Scuola",
-   "titolo": "Bando di selezione pubblica per il reclutamento di un esperto per il laboratorio teatrale per le classi prime della scuola secondaria di primo grado di Gavardo - a.s. 2026/27 – Annulla e sostituisce il precedente prot. n. 13568 del 26/11/2026 a seguito di Determina dirigenziale Prot. n. 13875 del 01",
-   "pubblicazione": "2026-12-01",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr",
-    "laboratorio teatrale",
-    "selezione",
-    "reclutamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/BSME0070/uhb1agu6tm",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/BSME0070/uhb1agu6tm"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "96030340176",
-   "id": "78f4db70a44b",
    "nuovo": false
   },
   {
@@ -650,35 +379,6 @@
    "cig": null,
    "cf": "96030340176",
    "id": "7b31ebb68e67",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Gargnano",
-   "tipo": "Comune",
-   "titolo": "Link ai documenti del bando di gara per la concessione d'uso del BAR",
-   "pubblicazione": "2026-12-14",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "social network",
-    "social media"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://comune.gargnano.bs.it/informativa-cookie",
-   "fonti": [
-    {
-     "nome": "sito comune.gargnano.bs.it",
-     "link": "https://comune.gargnano.bs.it/informativa-cookie"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00553860172",
-   "id": "de424919c171",
    "nuovo": true
   }
  ],

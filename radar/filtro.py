@@ -17,7 +17,12 @@ RE_OPP = re.compile(r"avvis|bando|bandi\b|selezion|reclutament|manifestazion\w* 
                     r"albo (?:dei |degli )?(?:fornitori|esperti|operatori)|esperti? (?:estern|interno|per)|cercasi|si cercano|gara|\brdo\b|trattativa")
 # Determine e delibere: scartate, tranne quando il titolo dice che contengono un avviso
 RE_ATTO_INTERNO = re.compile(r"\b(?:determin[ae]|determinazion\w*|delibera|deliberazion\w*)\b")
-RE_ATTO_CON_AVVISO = re.compile(r"avviso|bando|manifestazion\w* (?:di )?interess|indagine di mercato")
+RE_ATTO_CON_AVVISO = re.compile(r"\be avviso|avviso (?:pubblico )?(?:di |per (?:la |il |l.)?)?(?:selezion|reclutament|individuazion|reperimento|manifestazion|indagine)"
+                                r"|manifestazion\w* (?:di )?interess|indagine di mercato|proroga dei termini")
+# Titoli vaghi per cui vale la pena cercare il mestiere nel testo: selezioni di esperti, progetti, laboratori, proposte
+RE_TITOLO_ESPERTI = re.compile(r"espert|tutor|incaric|selezion|reclutament|reperimento|individuazion|progett|laborator|modul|percors|"
+                               r"proposte|manifestazion\w* (?:di )?interess|indagine di mercato|ptof|piano estate|diritto allo studio|"
+                               r"agenda (?:nord|sud)|\bpn\b|pnrr|dm ?\d|co-?progettazion|attivita (?:culturali|educative|extrascolastiche)")
 
 
 class Filtro:
@@ -59,6 +64,9 @@ class Filtro:
         spec = self._trova(self.mest_spec, s)
         tutte = list(dict.fromkeys(spec + self._trova(self.mest, s)))
         return tutte if spec or len(tutte) >= 2 else []
+
+    def titolo_esperti(self, titolo):
+        return bool(RE_TITOLO_ESPERTI.search(semplice(titolo)))
 
     def opportunita(self, titolo):
         return bool(RE_OPP.search(semplice(titolo)))

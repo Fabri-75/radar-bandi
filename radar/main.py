@@ -19,6 +19,7 @@ from .filtro import Filtro
 from .lettori import leggi_ente
 from .fonti_nazionali import anac, sintel
 from .rete import Rete
+from .ripulisci import tieni
 from .testo import semplice, sintesi, testo_pdf, trova_cig, trova_date, trova_destinatari, trova_importo, trova_scadenza
 
 DATI = "docs/dati"
@@ -84,9 +85,11 @@ def valuta(v, flt, oggi, limite):
     # Deve esserci il MESTIERE (teatro, spettacolo, letture, concerto, legalità...):
     # nel titolo, oppure nel testo dell'atto se il titolo è vago ("Avviso selezione esperti")
     mest_tit = flt.mestiere(tit)
-    mest_txt = [] if mest_tit else (flt.mestiere_testo(corpo) if flt.generico(tit) else [])
-    if not (mest_tit or mest_txt or cpv_ok):
-        return None
+    mest_txt = [] if mest_tit else (flt.mestiere_testo(corpo) if flt.titolo_esperti(tit) else [])
+    if not (mest_tit or mest_txt):
+        # il codice CPV (spettacoli, formazione) da solo non basta: serve anche un tema nel titolo
+        if not (cpv_ok and flt.argomenti(tit)):
+            return None
     arg_tit = flt.argomenti(tit)
     arg_txt = mest_txt
     pub = v.get("pubblicazione")
@@ -107,7 +110,8 @@ def valuta(v, flt, oggi, limite):
         "scadenza": scad.isoformat() if scad else None,
         "importo": v.get("importo") or trova_importo(testo),
         "partecipanti": trova_destinatari(testo),
-        "sintesi": sintesi(v.get("testo_pdf"), v.get("testo_dettaglio")),
+        # una pagina di dettaglio piena di date è un elenco di atti, non l'avviso: per il riassunto uso solo il PDF
+        "sintesi": sintesi(v.get("testo_pdf"), v.get("testo_dettaglio") if len(trova_date(v.get("testo_dettaglio") or "")) < 12 else None),
         "motivi": motivi[:8],
         "temi": flt.temi(tit + " " + " ".join(arg_txt)) or (["Teatro e spettacoli"] if cpv_ok else []),
         "link": v["link"],
@@ -257,9 +261,7 @@ def main(sigla):
             if r["id"] in ora:
                 continue
             # le regole possono essere cambiate: ricontrollo anche gli avvisi vecchi
-            dal_sito = (r.get("fonti") or [{}])[0].get("nome", "sito").startswith("sito")
-            mest = flt.mestiere(r["titolo"]) or [m for m in r.get("motivi") or [] if m.startswith("CPV") or flt.mestiere_testo(m)]
-            if flt.scartato(r["titolo"]) or not mest or (dal_sito and not flt.opportunita(r["titolo"])):
+            if not tieni(flt, r):
                 continue
             if (r.get("scadenza") and r["scadenza"] >= oggi.isoformat()) or (r.get("pubblicazione") and r["pubblicazione"] >= limite.isoformat()):
                 r["nuovo"] = False
