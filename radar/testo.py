@@ -14,7 +14,8 @@ def semplice(t):
     """Minuscolo, senza accenti, spazi compattati."""
     t = unicodedata.normalize("NFKD", t or "")
     t = "".join(c for c in t if not unicodedata.combining(c))
-    return re.sub(r"\s+", " ", t.lower()).strip()
+    t = re.sub(r"(?<=[a-z])['’](?![a-z])", "", t.lower())   # MOBILITA' -> mobilita (apostrofo usato come accento)
+    return re.sub(r"\s+", " ", t).strip()
 
 
 _RE_NUM = re.compile(r"\b(\d{1,2})\s*[/.\-]\s*(\d{1,2})\s*[/.\-]\s*(\d{4}|\d{2})\b")

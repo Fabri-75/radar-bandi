@@ -9,6 +9,17 @@ RE_ATTO = re.compile(r"avvis|bando|bandi\b|selezion|reclutament|manifestazion\w*
                      r"proposte progettuali|richiesta di offerta|\brdo\b|servizio di|servizi di|realizzazione")
 
 
+# Il titolo annuncia un'opportunità ancora aperta (non un atto già deciso)
+RE_OPP = re.compile(r"avvis|bando|bandi\b|selezion|reclutament|manifestazion\w* (?:di )?interess|indagine (?:di )?mercato|candidatur|"
+                    r"\bcall\b|open call|invito a (?:presentare|partecipare)|proposte|richiesta di (?:preventiv|offert|proposte)|"
+                    r"ricerca (?:di )?(?:esperti|espert|associazion|operatori|soggetti|artisti|compagnie|professionisti|figure)|"
+                    r"procedura (?:comparativa|negoziata|aperta|selettiva)|co-?progettazione|elenco (?:di |degli )?(?:operatori|esperti|fornitori)|"
+                    r"albo (?:dei |degli )?(?:fornitori|esperti|operatori)|esperti? (?:estern|interno|per)|cercasi|si cercano|gara|\brdo\b|trattativa")
+# Determine e delibere: scartate, tranne quando il titolo dice che contengono un avviso
+RE_ATTO_INTERNO = re.compile(r"\b(?:determin[ae]|determinazion\w*|delibera|deliberazion\w*)\b")
+RE_ATTO_CON_AVVISO = re.compile(r"avviso|bando|manifestazion\w* (?:di )?interess|indagine di mercato")
+
+
 class Filtro:
     def __init__(self, imp):
         def rx(lista):
@@ -23,6 +34,8 @@ class Filtro:
         self.escl = rx(imp.get("parole_escludi"))
         self.esito = rx(imp.get("parole_esito"))
         self.cpv = [str(c).strip() for c in (imp.get("cpv") or [])]
+        self.mest = rx(imp.get("parole_mestiere"))
+        self.mest_spec = rx(imp.get("parole_mestiere_specifiche"))
 
     @staticmethod
     def _trova(regole, s):
@@ -30,8 +43,25 @@ class Filtro:
 
     def scartato(self, titolo):
         """Parola da escludere nel titolo -> motivo, altrimenti None."""
-        t = self._trova(self.escl, semplice(titolo))
+        s = semplice(titolo)
+        t = self._trova(self.escl, s)
+        if t and RE_ATTO_CON_AVVISO.search(s):
+            t = [x for x in t if not RE_ATTO_INTERNO.fullmatch(semplice(x))]
         return t[0] if t else None
+
+    def mestiere(self, testo):
+        """Parole del mestiere (teatro, spettacolo, letture...) presenti nel testo."""
+        return self._trova(self.mest, semplice(testo))
+
+    def mestiere_testo(self, testo):
+        """Nel testo lungo (PDF): servono due parole diverse o una molto specifica."""
+        s = semplice(testo)
+        spec = self._trova(self.mest_spec, s)
+        tutte = list(dict.fromkeys(spec + self._trova(self.mest, s)))
+        return tutte if spec or len(tutte) >= 2 else []
+
+    def opportunita(self, titolo):
+        return bool(RE_OPP.search(semplice(titolo)))
 
     def argomenti(self, testo):
         return self._trova(self.arg, semplice(testo))

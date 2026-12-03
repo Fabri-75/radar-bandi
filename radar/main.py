@@ -76,29 +76,26 @@ def valuta(v, flt, oggi, limite):
         return None
     # Testo dell'atto: PDF e pagina di dettaglio (senza menu del sito). Il testo della riga d'elenco serve solo per le date.
     testo = "\n".join(x for x in (tit, v.get("testo_pdf"), v.get("testo_dettaglio")) if x)
-    arg_tit = flt.argomenti(tit)
-    arg_txt = []
-    if not arg_tit and flt.generico(tit):
-        arg_txt = flt.argomenti_forti("\n".join(x for x in (v.get("testo_pdf"), v.get("testo_dettaglio")) if x)[:30000])
+    corpo = "\n".join(x for x in (v.get("testo_pdf"), v.get("testo_dettaglio")) if x)[:30000]
     cpv_ok = flt.cpv_utile(v.get("cpv"))
-    if not (arg_tit or arg_txt or cpv_ok):
+    # Dai siti tengo solo avvisi ancora aperti (bandi, selezioni, manifestazioni di interesse), non atti già decisi
+    if v.get("fonte", "").startswith("sito") and not flt.opportunita(tit):
         return None
-    # Dai siti tengo solo atti e avvisi, non le notizie sugli eventi
-    if v.get("fonte", "").startswith("sito") and not flt.e_atto(tit):
+    # Deve esserci il MESTIERE (teatro, spettacolo, letture, concerto, legalità...):
+    # nel titolo, oppure nel testo dell'atto se il titolo è vago ("Avviso selezione esperti")
+    mest_tit = flt.mestiere(tit)
+    mest_txt = [] if mest_tit else (flt.mestiere_testo(corpo) if flt.generico(tit) else [])
+    if not (mest_tit or mest_txt or cpv_ok):
         return None
-    # Dal solo testo degli allegati servono due parole diverse, o una molto specifica
-    SPECIFICHE = {"laboratorio teatrale", "laboratori teatrali", "improvvisazione", "drammatizzazione", "letture animate",
-                  "lettura animata", "promozione della lettura", "nati per leggere", "maggio dei libri", "patto per la lettura",
-                  "teatro ragazzi", "teatro per ragazzi", "burattini", "conferenza-spettacolo", "musica dal vivo", "stagione teatrale"}
-    if not arg_tit and not cpv_ok and len(set(arg_txt)) < 2 and not (set(arg_txt) & SPECIFICHE):
-        return None
+    arg_tit = flt.argomenti(tit)
+    arg_txt = mest_txt
     pub = v.get("pubblicazione")
     scad = v.get("scadenza") or trova_scadenza(testo, dopo=pub)
     if scad and pub and (scad - pub).days > 400:
         scad = None
     if pub and pub < limite and not (scad and scad >= oggi):
         return None
-    motivi = list(dict.fromkeys(arg_tit + arg_txt + flt.forme(tit)))
+    motivi = list(dict.fromkeys(mest_tit + arg_tit + arg_txt + flt.forme(tit)))
     if cpv_ok:
         motivi.append(f"CPV {v.get('cpv')}")
     tipo = v["tipo"]
@@ -134,7 +131,7 @@ def lavora_ente(rete, ente, flt, oggi, limite):
             continue
         if v.get("pubblicazione") and v["pubblicazione"] < limite and not (v.get("scadenza") and v["scadenza"] >= oggi):
             continue
-        promettente = flt.argomenti(v["titolo"]) or flt.generico(v["titolo"])
+        promettente = flt.mestiere(v["titolo"]) or flt.argomenti(v["titolo"]) or flt.generico(v["titolo"])
         if promettente and aperti < MAX_DETTAGLI:
             aperti += arricchisci(rete, v, flt)
         r = valuta(v, flt, oggi, limite)
@@ -258,6 +255,11 @@ def main(sigla):
         ora = {r["id"] for r in righe}
         for r in json.load(open(file, encoding="utf-8"))["righe"]:
             if r["id"] in ora:
+                continue
+            # le regole possono essere cambiate: ricontrollo anche gli avvisi vecchi
+            dal_sito = (r.get("fonti") or [{}])[0].get("nome", "sito").startswith("sito")
+            mest = flt.mestiere(r["titolo"]) or [m for m in r.get("motivi") or [] if m.startswith("CPV") or flt.mestiere_testo(m)]
+            if flt.scartato(r["titolo"]) or not mest or (dal_sito and not flt.opportunita(r["titolo"])):
                 continue
             if (r.get("scadenza") and r["scadenza"] >= oggi.isoformat()) or (r.get("pubblicazione") and r["pubblicazione"] >= limite.isoformat()):
                 r["nuovo"] = False

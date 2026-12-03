@@ -125,6 +125,101 @@ temi:
     - formazione del personale
     - comunicazione efficace
 
+# PAROLE DEL MESTIERE: un avviso viene tenuto SOLO se c'e' almeno una di queste
+# parole nel titolo (oppure, per titoli vaghi come "Avviso selezione esperti",
+# almeno due diverse nel testo dell'avviso o del PDF).
+# Le parole dei temi qui sopra (Natale, estate, biblioteca, infanzia...) servono
+# solo a etichettare: da sole non bastano piu'.
+parole_mestiere:
+  - teatr
+  - spettacol
+  - conferenza-spettacolo
+  - attore
+  - attori
+  - attrice
+  - compagnia teatrale
+  - compagnie teatrali
+  - artisti
+  - direzione artistica
+  - proposte artistiche
+  - recitazione
+  - drammatizzazione
+  - improvvisazione
+  - monologo
+  - narrazione
+  - narratore
+  - storytelling
+  - laboratori espressivi
+  - laboratorio espressivo
+  - espressivita
+  - letture animate
+  - lettura animata
+  - lettura ad alta voce
+  - letture ad alta voce
+  - animazione alla lettura
+  - promozione della lettura
+  - nati per leggere
+  - maggio dei libri
+  - burattini
+  - marionette
+  - clown
+  - cantastorie
+  - concert
+  - orchestra
+  - musica dal vivo
+  - musicisti
+  - spettacoli musicali
+  - intrattenimento
+  - animazione
+  - rassegn
+  - stagione teatrale
+  - stagione culturale
+  - eventi culturali
+  - evento culturale
+  - iniziative culturali
+  - manifestazioni culturali
+  - programmazione culturale
+  - attivita culturali
+  - legalita
+  - mafie
+  - falcone
+  - bullismo
+  - cyberbullismo
+  - affettivita
+  - educazione sentimentale
+  - educazione digitale
+  - uso consapevole
+  - social network
+  - social media
+  - disagio giovanile
+  - team building
+  - public speaking
+  - soft skill
+  - comunicazione efficace
+
+# Parole del mestiere MOLTO specifiche: ne basta una anche solo nel testo del PDF.
+parole_mestiere_specifiche:
+  - laboratorio teatrale
+  - laboratori teatrali
+  - laboratorio di teatro
+  - spettacolo teatrale
+  - spettacoli teatrali
+  - conferenza-spettacolo
+  - compagnia teatrale
+  - improvvisazione teatrale
+  - letture animate
+  - lettura animata
+  - animazione alla lettura
+  - promozione della lettura
+  - teatro ragazzi
+  - teatro per ragazzi
+  - burattini
+  - musica dal vivo
+  - stagione teatrale
+  - educazione all'affettivita
+  - educazione alla legalita
+  - cyberbullismo
+
 # Parole GENERICHE: valgono solo se sono nel TITOLO dell'avviso,
 # non se compaiono solo nel testo o negli allegati (troppi falsi allarmi).
 parole_deboli:
@@ -272,6 +367,92 @@ parole_escludi:
   - utilizzo del
   - concessione in uso
   - concessione sala
+  - divieto
+  - interruzione
+  - convocazione
+  - consiglio comunale
+  - interpellanza
+  - carta d'identita
+  - c.i.e
+  - rifacimento
+  - messa in sicurezza
+  - piano attuativo
+  - pgt
+  - circolazione
+  - voucher
+  - asilo nido
+  - servizio civile
+  - mercati
+  - hobbistic
+  - selezione allievi
+  - ammissione ai percorsi
+  - webinar
+  - rappresentanti
+  - sport per
+  - spettacolo viaggiante
+  - clil
+  - gestione delle biblioteche
+  - gestione della biblioteca
+  - gestione biblioteca
+  - tutor interni
+  - esperti interni
+  - esperto interno
+  - disciplinare gara
+  - soprasoglia
+  - prima infanzia
+  - determina
+  - determinazione
+  - delibera
+  - deliberazione
+  - servizio bar
+  - gestione bar
+  - bar e guardaroba
+  - guardaroba
+  - caffetteria
+  - punto ristoro
+  - somministrazione
+  - biglietteria
+  - custodia
+  - sorveglianza
+  - portierato
+  - facchinaggio
+  - service audio
+  - service tecnico
+  - noleggio
+  - acquisto biglietti
+  - acquisto di materiale
+  - acquisto materiale
+  - acquisto libri
+  - acquisto di libri
+  - acquisto attrezzatur
+  - biglietti
+  - uscita didattica
+  - uscite didattiche
+  - viaggio d'istruzione
+  - viaggi d'istruzione
+  - visita guidata
+  - visite guidate
+  - gadget
+  - cancelleria
+  - servizi igienici
+  - sponsorizzazion
+  - ricerca di sponsor
+  - rassegna stampa
+  - patrocinio
+  - concessione contributo
+  - concessione di contributo
+  - assegnazione contributo
+  - contributo alla
+  - contributo al 
+  - contributo all
+  - contributo economico
+  - accertamento
+  - convenzione
+  - contratto a tempo determinato
+  - tempo determinato
+  - allestimenti natalizi
+  - mercatini
+  - presepe
   - avviso per alunni
   - avviso rivolto agli alunni
   - iscrizione alunni
