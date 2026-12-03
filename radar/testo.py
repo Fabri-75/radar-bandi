@@ -175,3 +175,74 @@ def testo_pdf(dati, max_pagine=8):
             except Exception:
                 pass
     return t
+
+
+# ---------------------------------------------------------------------------
+# "In breve": frasi copiate tali e quali dal documento, una per voce.
+# Nessun riassunto inventato: se una voce non si trova, non compare.
+VOCI_SINTESI = [
+    ("Cosa chiedono", r"ha (?:per|come) oggetto|\boggetto\b|intende (?:affidare|selezionare|individuare|acquisire|reperire|avvalersi|realizzare|promuovere)"
+                      r"|si (?:intende|rende necessario) (?:acquisire|affidare|individuare|selezionare|reperire)|e indett|finalizzat\w+ a(?:ll)?|per la realizzazione d"
+                      r"|per l.affidamento|per l.individuazione|manifestazion\w+ di interesse (?:per|a)"),
+    ("Attività", r"laborator|spettacol|lettur\w* animat|concert|rassegna|percors\w+ (?:di|formativ|didattic)|incontri con|animazion|conferenz"),
+    ("Per chi / quante ore", r"\b\d+\s*ore\b|\bore complessiv|classi (?:prime|seconde|terze|quarte|quinte)|alunni (?:della|delle|dell|di)|scuola (?:dell.infanzia|primaria|secondaria)|bambini|ragazzi|famiglie|cittadin"),
+    ("Quando", r"\bdurata\b|nel periodo|\bperiodo\b|da svolgersi|si svolger|calendario|entro (?:il|la fine)|anno scolastico \d|a\.s\.? ?\d|estate \d{4}|mesi di"),
+    ("Requisiti", r"requisiti|titoli (?:richiesti|di accesso|valutabili)|in possesso d|esperienza (?:documentata|pregressa|professionale|almeno|nel)|curricul"),
+    ("Compenso", r"compenso|corrispettivo|importo (?:massimo|complessivo|a base|orario|lordo|previsto)|costo orario|retribuzion|contributo (?:massimo|di|pari)|€|\beuro\b"),
+    ("Come partecipare", r"modalita di (?:presentazione|partecipazione|invio)|dovr\w+ pervenire|devono pervenire|(?:a mezzo|tramite|via|all.indirizzo) pec|posta elettronica certificata"
+                         r"|piattaforma (?:sintel|mepa|telematica)|presentare (?:la propria )?(?:domanda|candidatura|offerta|proposta)"),
+]
+_RX_VOCI = [(n, re.compile(rx)) for n, rx in VOCI_SINTESI]
+# premesse giuridiche delle determine: non dicono cosa si chiede
+_RX_PREMESSA = re.compile(r"^(?:vist[oaie]|richiamat|considerat|dato atto|preso atto|atteso|rilevat|ritenut|accertat|premesso|in esecuzione|ai sensi|il dirigente|la dirigente|il responsabile|determina|decreta)\b")
+_RX_ABBR = re.compile(r"(?:\b(?:n|nn|art|artt|co|comma|lett|pag|prot|d|lgs|dlgs|l|dm|dpr|sig|dott|prof|ecc|es|ss|rif|tel)\.|\b[A-Z]\.)$", re.I)
+_RX_FRASI = re.compile(r"(?<=[.;!?])\s+(?=[A-ZÀ-Ý0-9«\"(])")
+
+
+def _frasi(t):
+    t = re.sub(r"-\n(?=[a-zà-ý])", "", t or "")             # parole spezzate a fine riga nei PDF
+    t = re.sub(r"[ \t\r\f\v]+", " ", t)
+    t = re.sub(r"\n\s*\n+", "\n\n", t)
+    for blocco in t.split("\n\n"):
+        blocco = re.sub(r"\s*\n\s*", " ", blocco).strip()
+        pezzi, buf = [], ""
+        for f in _RX_FRASI.split(blocco):
+            buf = (buf + " " + f) if buf else f
+            if not _RX_ABBR.search(buf):     # "n. 20", "art. 5", "D.Lgs. 36": non è fine frase
+                pezzi.append(buf)
+                buf = ""
+        if buf:
+            pezzi.append(buf)
+        for f in pezzi:
+            f = f.strip(" -•·*•")
+            if 35 <= len(f):
+                yield f
+
+
+def _taglia(f, pos, n=260):
+    if len(f) <= n:
+        return f
+    ini = max(0, min(pos - 60, len(f) - n))
+    pezzo = f[ini: ini + n]
+    if ini > 0:
+        pezzo = "…" + pezzo[pezzo.find(" ") + 1:]
+    if ini + n < len(f):
+        pezzo = pezzo[: pezzo.rfind(" ")] + "…"
+    return pezzo
+
+
+def sintesi(*testi):
+    """Fino a una frase per voce, copiata dal documento. Ritorna [{'voce':..,'testo':..}]."""
+    out, usate = [], set()
+    frasi = [f for t in testi if t for f in _frasi(t[:60000])]
+    for nome, rx in _RX_VOCI:
+        for f in frasi:
+            s = semplice(f)
+            if f in usate or _RX_PREMESSA.match(s) or len(re.findall(r"\d", s)) > len(s) / 4:
+                continue
+            m = rx.search(s)
+            if m:
+                out.append({"voce": nome, "testo": _taglia(f, m.start())})
+                usate.add(f)
+                break
+    return out

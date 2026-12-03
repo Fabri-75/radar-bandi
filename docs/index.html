@@ -65,6 +65,17 @@ tr.scartato td{opacity:.5}
 .chip.tema{background:transparent;color:var(--mute)}
 .chip.esito{background:transparent;color:var(--warn);border-color:var(--warn)}
 .motivi{font-size:13px;color:var(--mute)}
+.tab table{table-layout:fixed}
+.c-scad{width:112px}.c-imp{width:200px}.c-stato{width:136px}
+td{overflow-wrap:anywhere}
+.meta{font-size:14px;color:var(--mute);margin:3px 0 4px}
+.meta b{color:var(--ink);font-weight:600}
+details.breve{margin-top:4px;font-size:14px}
+details.breve summary{cursor:pointer;color:var(--acc);font-weight:600;min-height:28px;display:inline-flex;align-items:center}
+details.breve dl{margin:6px 0 4px;padding:8px 10px;background:var(--soft);border-left:3px solid var(--acc);border-radius:6px}
+details.breve dt{font-weight:600;font-size:13px;color:var(--mute);margin-top:4px}details.breve dt:first-child{margin-top:0}
+details.breve dd{margin:0 0 2px}
+.chi{font-size:14px;margin-top:4px}
 .vicina{color:var(--acc);font-weight:700}
 .stato-sel{min-height:36px;padding:4px 6px;font-size:14px}
 .vuoto{padding:28px;text-align:center;color:var(--mute)}
@@ -80,6 +91,7 @@ tr.scartato td{opacity:.5}
 .aiuto ol,.aiuto ul{padding-left:22px;margin:6px 0}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--card);padding:10px 16px;border-radius:8px;z-index:30}
 @media (max-width:760px){
+  .tab table{table-layout:auto}
   .tab{border:0;background:transparent}
   table.schede thead{display:none}
   table.schede tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:8px 12px}
@@ -116,6 +128,7 @@ tr.scartato td{opacity:.5}
       <div><label for="fstato">Stato</label><select id="fstato"><option value="">Tutti tranne scartati</option><option value="nuovo">Nuovi</option><option value="visto">Visti</option><option value="interessante">Interessanti</option><option value="scartato">Scartati</option><option value="*">Tutti</option></select></div>
       <label class="spunta" for="esiti"><input type="checkbox" id="esiti"> Mostra anche gli esiti</label>
       <label class="spunta" for="scaduti"><input type="checkbox" id="scaduti"> Mostra gli scaduti</label>
+      <label class="spunta" for="aperti"><input type="checkbox" id="aperti"> Apri tutti gli «In breve»</label>
       <div class="destra">
         <button type="button" class="btn" id="csv">Esporta CSV</button>
       </div>
@@ -123,10 +136,9 @@ tr.scartato td{opacity:.5}
     <p class="conta" id="conta"></p>
     <div class="tab"><table class="schede" id="tabella">
       <thead><tr>
-        <th><button type="button" data-o="scadenza">Scadenza ▲</button></th>
-        <th>Ente</th><th>Tipo</th><th>Titolo</th>
-        <th><button type="button" data-o="pubblicazione">Pubblicato</button></th>
-        <th>Importo</th><th>Chi può partecipare</th><th>Perché è stato scelto</th><th>Stato</th>
+        <th class="c-scad"><button type="button" data-o="scadenza">Scadenza ▲</button></th>
+        <th>Avviso · <button type="button" data-o="pubblicazione">ordina per pubblicazione</button></th>
+        <th class="c-imp">Importo e chi può partecipare</th><th class="c-stato">Stato</th>
       </tr></thead>
       <tbody></tbody>
     </table></div>
@@ -231,6 +243,7 @@ function temi(){
   var sel=$('#tema'),v=sel.value;
   sel.innerHTML='<option value="">Tutti i temi</option>'+Object.keys(t).sort().map(function(x){return'<option'+(x===v?' selected':'')+'>'+esc(x)+'</option>'}).join('');
 }
+function breveTesto(r){return(r.sintesi||[]).map(function(x){return x.voce+': '+x.testo}).join(' · ')}
 function filtrate(){
   var q=$('#cerca').value.trim().toLowerCase(), tema=$('#tema').value, tipo=$('#tipo').value, fs=$('#fstato').value, esiti=$('#esiti').checked, scad=$('#scaduti').checked, o=oggi();
   return dati.righe.filter(function(r){
@@ -241,7 +254,7 @@ function filtrate(){
     var st=statoDi(r);
     if(fs===''&&st==='scartato')return false;
     if(fs&&fs!=='*'&&st!==fs)return false;
-    if(q){var t=(r.ente+' '+r.titolo+' '+(r.temi||[]).join(' ')+' '+(r.motivi||[]).join(' ')+' '+(r.partecipanti||'')).toLowerCase();if(t.indexOf(q)<0)return false}
+    if(q){var t=(r.ente+' '+r.titolo+' '+(r.temi||[]).join(' ')+' '+(r.motivi||[]).join(' ')+' '+(r.partecipanti||'')+' '+breveTesto(r)).toLowerCase();if(t.indexOf(q)<0)return false}
     return true;
   }).sort(function(a,b){
     if(ordine==='pubblicazione')return (b.pubblicazione||'').localeCompare(a.pubblicazione||'');
@@ -254,32 +267,33 @@ function disegna(){
   $('#titolo').textContent='Bandi · '+(dati.tutte?'Tutta la Lombardia':dati.provincia.nome);
   var nn=dati.righe.filter(function(r){return r.nuovo}).length;
   $('#aggiornato').textContent='Ricerca del '+new Date(dati.aggiornato).toLocaleString('it-IT',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'})+' · '+nn+' nuovi';
-  var rr=filtrate();
+  var rr=filtrate(), aperti=$('#aperti').checked;scrivi('radar.aperti',aperti);
   $('#conta').textContent=rr.length+' avvisi mostrati su '+dati.righe.length+' trovati';
   $('#tabella tbody').innerHTML=rr.length?rr.map(function(r){
     var st=statoDi(r), g=r.scadenza?giorni(r.scadenza):null;
     return '<tr class="'+(r.nuovo&&st==='nuovo'?'nuovo ':'')+(st==='scartato'?'scartato':'')+'">'
-     +'<td data-l="Scadenza" class="num">'+(r.scadenza?'<span class="'+(g>=0&&g<=7?'vicina':'')+'">'+it(r.scadenza)+'</span>'+(g>=0?'<br><span class="nota">tra '+g+' gg</span>':''):'')+'</td>'
-     +'<td data-l="Ente">'+esc(r.ente)+(r.prov?' <span class="nota">('+esc(r.prov)+')</span>':'')+'</td>'
-     +'<td data-l="Tipo">'+esc(r.tipo)+'</td>'
-     +'<td data-l="Titolo" class="tit">'+(r.nuovo?'<span class="chip nuovo">nuovo</span>':'')+(r.esito?'<span class="chip esito">esito</span>':'')+'<a href="'+esc(r.link)+'" target="_blank" rel="noopener">'+esc(r.titolo)+'</a>'+(r.fonti&&r.fonti.length>1?'<br><span class="nota">anche su: '+r.fonti.slice(1).map(function(f){return'<a href="'+esc(f.link)+'" target="_blank" rel="noopener">'+esc(f.nome)+'</a>'}).join(', ')+'</span>':'')+'</td>'
-     +'<td data-l="Pubblicato" class="num">'+it(r.pubblicazione)+'</td>'
-     +'<td data-l="Importo" class="num">'+esc(r.importo||'')+'</td>'
-     +'<td data-l="Chi può partecipare">'+esc(r.partecipanti||'')+'</td>'
-     +'<td data-l="Perché" class="motivi">'+(r.temi||[]).map(function(x){return'<span class="chip tema">'+esc(x)+'</span>'}).join('')+'<br>'+esc((r.motivi||[]).join(', '))+'</td>'
+     +'<td data-l="Scadenza" class="num">'+(r.scadenza?'<span class="'+(g>=0&&g<=7?'vicina':'')+'">'+it(r.scadenza)+'</span>'+(g>=0?'<br><span class="nota">'+(g===0?'oggi':g===1?'domani':'tra '+g+' gg')+'</span>':''):'')+'</td>'
+     +'<td data-l="Avviso" class="tit">'+(r.nuovo?'<span class="chip nuovo">nuovo</span>':'')+(r.esito?'<span class="chip esito">esito</span>':'')+'<a href="'+esc(r.link)+'" target="_blank" rel="noopener">'+esc(r.titolo)+'</a>'
+       +'<div class="meta"><b>'+esc(r.ente)+'</b>'+(r.prov?' ('+esc(r.prov)+')':'')+' · '+esc(r.tipo)+(r.pubblicazione?' · pubblicato il '+it(r.pubblicazione):'')+'</div>'
+       +(r.fonti&&r.fonti.length>1?'<div class="nota">anche su: '+r.fonti.slice(1).map(function(f){return'<a href="'+esc(f.link)+'" target="_blank" rel="noopener">'+esc(f.nome)+'</a>'}).join(', ')+'</div>':'')
+       +(r.temi||[]).map(function(x){return'<span class="chip tema">'+esc(x)+'</span>'}).join('')
+       +'<details class="breve"'+(aperti?' open':'')+'><summary>'+(r.sintesi&&r.sintesi.length?'In breve':'Perché è stato scelto')+'</summary>'
+       +(r.sintesi&&r.sintesi.length?'<dl>'+r.sintesi.map(function(x){return'<dt>'+esc(x.voce)+'</dt><dd>'+esc(x.testo)+'</dd>'}).join('')+'</dl><p class="nota">Frasi copiate dal documento: controlla sempre l’atto completo.</p>':'')
+       +'<p class="nota">Parole trovate: '+esc((r.motivi||[]).join(', '))+'</p></details></td>'
+     +'<td data-l="Importo" class="num">'+esc(r.importo||'')+(r.partecipanti?'<div class="chi"><span class="nota">Chi:</span> '+esc(r.partecipanti)+'</div>':'')+'</td>'
      +'<td data-l="Stato"><select class="stato-sel" data-id="'+esc(r.id)+'" aria-label="Stato">'+STATI.map(function(s){return'<option'+(s===st?' selected':'')+'>'+s+'</option>'}).join('')+'</select></td></tr>';
-  }).join(''):'<tr><td colspan="9" class="vuoto">Nessun avviso con questi filtri.</td></tr>';
+  }).join(''):'<tr><td colspan="4" class="vuoto">Nessun avviso con questi filtri.</td></tr>';
 }
-['#cerca','#tema','#tipo','#fstato','#esiti','#scaduti'].forEach(function(s){$(s).addEventListener('input',disegna);$(s).addEventListener('change',disegna)});
+['#cerca','#tema','#tipo','#fstato','#esiti','#scaduti','#aperti'].forEach(function(s){$(s).addEventListener('input',disegna);$(s).addEventListener('change',disegna)});
 document.querySelectorAll('th button').forEach(function(b){b.addEventListener('click',function(){ordine=b.dataset.o;document.querySelectorAll('th button').forEach(function(x){x.textContent=x.textContent.replace(' ▲','')});b.textContent+=' ▲';disegna()})});
 $('#tabella').addEventListener('change',function(e){var s=e.target.closest('.stato-sel');if(!s)return;stati[s.dataset.id]=s.value;scrivi('radar.stati',stati);disegna();toast('Stato salvato: '+s.value)});
 
 // CSV per Numbers ed Excel (separatore ; e BOM)
 $('#csv').addEventListener('click',function(){
   if(!dati)return;
-  var col=['Scadenza','Ente','Provincia','Tipo','Titolo','Pubblicato','Importo','Chi può partecipare','Temi','Parole trovate','Stato','Link'];
+  var col=['Scadenza','Ente','Provincia','Tipo','Titolo','Pubblicato','Importo','Chi può partecipare','Temi','In breve','Parole trovate','Stato','Link'];
   var q=function(v){v=String(v==null?'':v);return'"'+v.replace(/"/g,'""')+'"'};
-  var righe=filtrate().map(function(r){return[it(r.scadenza),r.ente,r.prov||dati.provincia.sigla,r.tipo,r.titolo,it(r.pubblicazione),r.importo,r.partecipanti,(r.temi||[]).join(', '),(r.motivi||[]).join(', '),statoDi(r),r.link].map(q).join(';')});
+  var righe=filtrate().map(function(r){return[it(r.scadenza),r.ente,r.prov||dati.provincia.sigla,r.tipo,r.titolo,it(r.pubblicazione),r.importo,r.partecipanti,(r.temi||[]).join(', '),breveTesto(r),(r.motivi||[]).join(', '),statoDi(r),r.link].map(q).join(';')});
   var blob=new Blob(['﻿'+col.map(q).join(';')+'\r\n'+righe.join('\r\n')],{type:'text/csv;charset=utf-8'});
   var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='bandi-'+dati.provincia.sigla+'-'+oggi()+'.csv';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
 });
@@ -312,6 +326,7 @@ $('#esporta-stati').addEventListener('click',function(){var t=JSON.stringify(sta
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){toast('Stati copiati negli appunti')},function(){ta.select();toast('Seleziona e copia il testo')});else{ta.select();toast('Seleziona e copia il testo')}});
 $('#importa-stati').addEventListener('click',function(){var ta=$('#stati-txt');ta.hidden=false;ta.value='';ta.focus();$('#stati-ok').hidden=false});
 $('#stati-ok').addEventListener('click',function(){try{var n=JSON.parse($('#stati-txt').value);Object.keys(n).forEach(function(k){stati[k]=n[k]});scrivi('radar.stati',stati);disegna();toast('Stati caricati');$('#stati-ok').hidden=true}catch(e){toast('Il testo incollato non è valido')}});
+$('#aperti').checked=leggi('radar.aperti',false);
 var v0=location.hash.slice(1);if(viste.indexOf(v0)>=0)vai(v0);
 })();
 </script>

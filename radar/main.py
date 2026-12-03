@@ -19,7 +19,7 @@ from .filtro import Filtro
 from .lettori import leggi_ente
 from .fonti_nazionali import anac, sintel
 from .rete import Rete
-from .testo import semplice, testo_pdf, trova_cig, trova_date, trova_destinatari, trova_importo, trova_scadenza
+from .testo import semplice, sintesi, testo_pdf, trova_cig, trova_date, trova_destinatari, trova_importo, trova_scadenza
 
 DATI = "docs/dati"
 MAX_DETTAGLI = 25   # pagine di dettaglio/PDF aperte al massimo per ente
@@ -110,6 +110,7 @@ def valuta(v, flt, oggi, limite):
         "scadenza": scad.isoformat() if scad else None,
         "importo": v.get("importo") or trova_importo(testo),
         "partecipanti": trova_destinatari(testo),
+        "sintesi": sintesi(v.get("testo_pdf"), v.get("testo_dettaglio")),
         "motivi": motivi[:8],
         "temi": flt.temi(tit + " " + " ".join(arg_txt)) or (["Teatro e spettacoli"] if cpv_ok else []),
         "link": v["link"],
