@@ -3,10 +3,10 @@
   "sigla": "LO",
   "nome": "Lodi"
  },
- "aggiornato": "2026-12-03T13:21:14.580112+00:00",
+ "aggiornato": "2026-12-03T13:51:06.087314+00:00",
  "giorni": 60,
- "durata_minuti": 5,
- "richieste": 848,
+ "durata_minuti": 4,
+ "richieste": 782,
  "righe": [
   {
    "ente": "Comune di Codogno",
@@ -37,1284 +37,6 @@
    "cf": "02031600154",
    "id": "95b002d3ac79",
    "nuovo": false
-  },
-  {
-   "ente": "Comune di Casaletto Lodigiano",
-   "tipo": "Comune",
-   "titolo": "BANDO PUBBLICO PER L'ASSEGNAZIONE DI CONTRIBUTI PER IL POTENZIAMENTO DEI SERVIZI EDUCATIVI PER LA PRIMA INFANZIA",
-   "pubblicazione": "2026-11-06",
-   "scadenza": "2027-02-01",
-   "importo": "€ 35.000,00",
-   "partecipanti": null,
-   "motivi": [
-    "concert",
-    "contributi"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.comune.casalettolodigiano.lo.it/node/917",
-   "fonti": [
-    {
-     "nome": "sito comune.casalettolodigiano.lo.it",
-     "link": "https://www.comune.casalettolodigiano.lo.it/node/917"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "84502640158",
-   "id": "decadda144b0",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Tavazzano con Villavesco",
-   "tipo": "Comune",
-   "titolo": "DELIBERA: GIUNTA COMUNALE N.100 DEL 04/11/2026: APPROVAZIONE NUOVO SCHEMA DI CONVENZIONE CON IL MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI PER LA GESTIONE DEL PATTO PER L'INCLUSIONE SOCIALE MEDIANTE LA PIATTAFORMA DIGITALE GEPI.",
-   "pubblicazione": "2026-11-04",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "inclusione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "84503320156",
-   "id": "a861743a7434",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Sant'Angelo Lodigiano",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.281 DEL 05/11/2026: PIATTAFORMA DIGITALE PER LA GESTIONE DEI PERCORSI DI INCLUSIONE SOCIALE - PIATTAFORMA GEPI - ASSEGNO DI INCLUSIONE (ADI) - APPROVAZIONE DELLA CONVENZIONE CON IL MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI",
-   "pubblicazione": "2026-11-05",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "inclusione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito web.comune.santangelolodigiano.lo.it",
-     "link": "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "84503930152",
-   "id": "f9ee98d48b58",
-   "nuovo": false
-  },
-  {
-   "ente": "Istituto Comprensivo Iv Circolo Lodi",
-   "tipo": "Scuola",
-   "titolo": "La Scuola Secondaria I grado Ponte propone l'INDIRIZZO MUSICALE per l'A.S. 2027/2028",
-   "pubblicazione": "2026-11-06",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "musical",
-    "musicale",
-    "pon"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.iclodi4.edu.it/la-scuola-secondaria-i-grado-ponte-propone-lindirizzo-musicale-per-a-s-2027-2028/",
-   "fonti": [
-    {
-     "nome": "sito iclodi4.edu.it",
-     "link": "https://www.iclodi4.edu.it/la-scuola-secondaria-i-grado-ponte-propone-lindirizzo-musicale-per-a-s-2027-2028/"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "92559830150",
-   "id": "3c58f3dfbfe0",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Codogno",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.293 DEL 09/11/2026: CONCESSIONE CONTRIBUTO STRAORDINARIO AL CONI CR LOMBARDIA PER L'ORGANIZZAZIONE DELL'INIZIATIVA 'GIORNATA OLIMPICA 2026' IN PROGRAMMA IL 28 NOVEMBRE 2026 PRESSO LA SALA TEATRALE DEL POLO FIERISTICO G. VEZZULLI",
-   "pubblicazione": "2026-11-09",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.codogno.lo.it",
-     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "02031600154",
-   "id": "d9721795f9a1",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Codogno",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.292 DEL 09/11/2026: CONCESSIONE CONTRIBUTO STRAORDINARIO AL CLUB ALPINO ITALIANO SEZIONE DI CODOGNO PER L'ORGANIZZAZIONE DELL'INIZIATIVA 'ANGELIKA RAINER, SOGNI VERTICALI' IN PROGRAMMA IL 19 NOVEMBRE 2026 PRESSO LA SALA TEATRALE DEL POLO FIERISTICO G. VEZZULLI",
-   "pubblicazione": "2026-11-09",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.codogno.lo.it",
-     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "02031600154",
-   "id": "9cf988124834",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Codogno",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.289 DEL 09/11/2026: CONCESSIONE PATROCINIO COMUNALE ALL'ASSOCIAZIONE MOTO CLUB CODOGNO ASD PER LO SPETTACOLO DI GUIDA ACROBATICA A BORDO DI MOTOCICLETTE DENOMINATO 'FEARLESS DEVID WALL OF DEATH MOTODROME' CHE SI SVOLGERA' IN VIA A. DUCA D'AOSTA NEI GIORNI 17-18 NOVEMBRE 2",
-   "pubblicazione": "2026-11-09",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "spettacol",
-    "patrocinio"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.codogno.lo.it",
-     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "02031600154",
-   "id": "310286eb3a8a",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Codogno",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.288 DEL 09/11/2026: CONCESSIONE PATROCINIO COMUNALE ALL’ASS.CABRINIANA OGGI DI CODOGNO PER IL CONCERTO DI PIANOFORTE DENOMINATO 'DOVE LE PAROLE NON ARRIVANO LA MUSICA PARLA PER DIRIGERE I NOSTRI PASSI SULLA VIA DELLA PACE ... I PASSI DI FRANCESCO' FISSATO IL GIORNO 14.11.",
-   "pubblicazione": "2026-11-09",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "concert",
-    "patrocinio"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.codogno.lo.it",
-     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "02031600154",
-   "id": "1ddfac11d1bb",
-   "nuovo": true
-  },
-  {
-   "ente": "Centro Provinciale per L'Istruzione Degli Adulti - Lodi",
-   "tipo": "Scuola",
-   "titolo": "Decreto di rettifica in autotutela grad. provv. e graduatoria definitiva per selezione per il conferimento di incarichi individuali aventi ad oggetto la realizzazione di percorsi di alfabetizzazione per l’A.S. 2026/2027 FAMI PROG-181",
-   "pubblicazione": "2026-11-11",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "esperti esterni",
-    "selezione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/177/documento/LOMM022001",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/177/documento/LOMM022001"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "92561110153",
-   "id": "432f7a19c046",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Mulazzano",
-   "tipo": "Comune",
-   "titolo": "AVVISO PUBBLICO concessione di contributi straordinari comunali a copertura delle spese di iscrizione agli asili nido per le famiglie residenti - anno 2026",
-   "pubblicazione": "2026-11-12",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "per le famiglie",
-    "avviso pubblico",
-    "contributi"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://www.comune.mulazzano.lo.it/it/news?type=3",
-   "fonti": [
-    {
-     "nome": "sito comune.mulazzano.lo.it",
-     "link": "https://www.comune.mulazzano.lo.it/it/news?type=3"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "84504300157",
-   "id": "0d8e96ccb87f",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Codogno",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.902 DEL 12/11/2026 - SERVIZIO INTEGRAZIONE SOCIALE, INFANZIA E FAM.: INTEGRAZIONE IMPEGNO PER CONTRIBUTI ECONOMICI A SUPPORTO DELLE FAMIGLIE PER PROGETTI PRESSO I CENTRI ESTIVI - CUP J79I26000980001",
-   "pubblicazione": "2026-11-12",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "centri estivi",
-    "estiv",
-    "contributi"
-   ],
-   "temi": [
-    "Infanzia e famiglie",
-    "Estate e musica"
-   ],
-   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.codogno.lo.it",
-     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "02031600154",
-   "id": "73b68c736f8c",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Sant'Angelo Lodigiano",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.289 DEL 12/11/2026: CONCESSIONE DEL PATROCINIO E DELL'UTILIZZO GRATUITO DEL CUPOLONE A FAVORE DELLA PRO LOCO SANT'ANGELO LODIGIANO APS PER LA REALIZZAZIONE DI UNA DI SERATA MUSICALE IL 21 NOVEMBRE 2026",
-   "pubblicazione": "2026-11-12",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "musical",
-    "musicale",
-    "patrocinio"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito web.comune.santangelolodigiano.lo.it",
-     "link": "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "84503930152",
-   "id": "cc415e5cdb1c",
-   "nuovo": false
-  },
-  {
-   "ente": "IC DI CASALPUSTERLENGO",
-   "tipo": "Scuola",
-   "titolo": "Decreto avvio selezione 7 esperti e 7 tutor Progetto Piano Estate 3",
-   "pubblicazione": "2026-11-12",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "piano estate",
-    "estate",
-    "selezione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/11296/documento/LOIC80900D",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/11296/documento/LOIC80900D"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "90518620159",
-   "id": "2be9fb76ff5a",
-   "nuovo": false
-  },
-  {
-   "ente": "IC DI CASALPUSTERLENGO",
-   "tipo": "Scuola",
-   "titolo": "Avviso di selezione 7 esperti e 7 tutor per piano Estate 3",
-   "pubblicazione": "2026-11-12",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "piano estate",
-    "estate",
-    "selezione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/11300/documento/LOIC80900D",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/11300/documento/LOIC80900D"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "90518620159",
-   "id": "68fc86f1a087",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Tavazzano con Villavesco",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.406 DEL 13/11/2026 - SERVIZIO TERRITORIO E AMBIENTE: LAVORO DI SOSTITUZIONE E INSTALLAZIONE DI UN NUOVO IMPIANTO ANTINTRUSIONE PRESSO IL TEATRO - CIG: BDBCAACBA1",
-   "pubblicazione": "2026-11-13",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": "BDBCAACBA1",
-   "cf": "84503320156",
-   "id": "386d7fb92119",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Tavazzano con Villavesco",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.405 DEL 13/11/2026 - SERVIZIO SEGRETERIA GENERALE - CONTRATTI - CULTURA: FONDO PER LA LEGALITÀ E PER LA TUTELA DEGLI AMMINISTRATORI LOCALI VITTIME DI ATTI INTIMIDATORI EX LEGE 30 DICEMBRE 2021, N.234. ORGANIZZAZIONE SPETTACOLO TEATRALE FINALIZZATO ALLA PROMOZIONE DELLA LEGALITÀ (CIG. BDC",
-   "pubblicazione": "2026-11-13",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr",
-    "spettacol",
-    "legalita"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Legalita e temi civici"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": "BDCA71C4CC",
-   "cf": "84503320156",
-   "id": "65438b6d4400",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Casalpusterlengo",
-   "tipo": "Comune",
-   "titolo": "DELIBERA: GIUNTA COMUNALE N.240 DEL 19/11/2026: CONCESSIONE PATROCINIO ALL’ASSOCIAZIONE AUSER VOLONTARI CASALPUSTERLENGO ODV - ETS PER L’INIZIATIVA: TOMBOLA DI NATALE",
-   "pubblicazione": "2026-11-19",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale",
-    "patrocinio"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?IDNODE=1230"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "01507990156",
-   "id": "c31f69ec07f1",
-   "nuovo": false
-  },
-  {
-   "ente": "Consorzio per La Formazione Professionale e per L'Educazione Permanente",
-   "tipo": "Altro ente",
-   "titolo": "DELIBERA: GIUNTA COMUNALE N.240 DEL 19/11/2026: CONCESSIONE PATROCINIO ALL’ASSOCIAZIONE AUSER VOLONTARI CASALPUSTERLENGO ODV - ETS PER L’INIZIATIVA: TOMBOLA DI NATALE",
-   "pubblicazione": "2026-11-19",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale",
-    "patrocinio"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "06273760154",
-   "id": "d14e9f90184e",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Codogno",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.929 DEL 20/11/2026 - SERVIZIO AFFARI GENERALI E ISTITUZIONALI: 235 FIERA AUTUNNALE - AFFIDAMENTO INCARICO PER INTRATTENIMENTO MUSICALE CON DJ DENOMINATO VINYL ZONE DEL 22 NOVEMBRE 2026 E CONTESTUALE IMPEGNO DI SPESA",
-   "pubblicazione": "2026-11-20",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "intrattenimento",
-    "musical",
-    "musicale",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Estate e musica"
-   ],
-   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.codogno.lo.it",
-     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "02031600154",
-   "id": "725502b564bf",
-   "nuovo": false
-  },
-  {
-   "ente": "Istituto Comprensivo Carlo Collodi",
-   "tipo": "Scuola",
-   "titolo": "Determina a contrarre per spettacolo teatrale plesso infanzia Marudo 26-11-2026",
-   "pubblicazione": "2026-11-20",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr",
-    "spettacol"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/LOME0010/pjqmjd1q4h",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/LOME0010/pjqmjd1q4h"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "92559810152",
-   "id": "52593ff92ad6",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Casalpusterlengo",
-   "tipo": "Comune",
-   "titolo": "DELIBERA: GIUNTA COMUNALE N.247 DEL 24/11/2026: CONCESSIONE PATROCINIO AL CORPO BANDISTICO ORSOMANDOPER CONCERTO DI NATALE 2026 PRESSO PARROCCHIA SS.BARTOLOMEO E MARTINO",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "concert",
-    "natale",
-    "patrocinio"
-   ],
-   "temi": [
-    "Estate e musica",
-    "Natale"
-   ],
-   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?IDNODE=1230"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "01507990156",
-   "id": "7ec19ab3f1a6",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Lodi Vecchio",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.762 DEL 24/11/2026 - SETTORE VIGILANZA E COMMERCIO: IMPEGNO DI SPESA E LIQUIDAZIONE PER INCARICO PERSONALE ESTERNO POLIZIA LOCALE PER SAGRA RINGRAZIAMENTO 2026.",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "sagra"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmslodivecchio/portale/albopretorio/albopretorioconsultazione.aspx?&P=400&S=200&U=1",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmslodivecchio/portale/albopretorio/albopretorioconsultazione.aspx?&P=400&S=200&U=1"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "84502880150",
-   "id": "7009b57bc2b0",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Tavazzano con Villavesco",
-   "tipo": "Comune",
-   "titolo": "DELIBERA: GIUNTA COMUNALE N.114 DEL 24/11/2026: CONVENZIONE FRA IL COMUNE DI TAVAZZANO CON VILLAVESCO E LA SCUOLA DELL'INFANZIA PARROCCHIALE APPROVAZIONE",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "scuola dell'infanzia"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "84503320156",
-   "id": "bbf043cf992e",
-   "nuovo": true
-  },
-  {
-   "ente": "Consorzio per La Formazione Professionale e per L'Educazione Permanente",
-   "tipo": "Altro ente",
-   "titolo": "DELIBERA: GIUNTA COMUNALE N.247 DEL 24/11/2026: CONCESSIONE PATROCINIO AL CORPO BANDISTICO ORSOMANDOPER CONCERTO DI NATALE 2026 PRESSO PARROCCHIA SS.BARTOLOMEO E MARTINO",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "concert",
-    "natale",
-    "patrocinio"
-   ],
-   "temi": [
-    "Estate e musica",
-    "Natale"
-   ],
-   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "06273760154",
-   "id": "23da3d5e8ee9",
-   "nuovo": false
-  },
-  {
-   "ente": "IC DI CASALPUSTERLENGO",
-   "tipo": "Scuola",
-   "titolo": "Graduatoria provvisoria avviso 7811 del 12/11/2026 (7 moduli) piano estate 3",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "piano estate",
-    "estate"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/11383/documento/LOIC80900D",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/11383/documento/LOIC80900D"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "90518620159",
-   "id": "3b6abbfa8e1b",
-   "nuovo": false
-  },
-  {
-   "ente": "IC - BORGHETTO LODIGIANO (Villanova Del Sillaro)",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA N. 107 DEL 24-11-2026 SPETTACOLO DEL 14-12-2026 PRESSO TEATRO GIOCO VITA -PIACENZA",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Attività",
-     "testo": "…della scuola ALBO PRETORIO DETERMINA N. 107 DEL 24-11-2026 SPETTACOLO DEL 14-12-2026 PRESSO TEATRO GIOCO VITA -PIACENZA Torna indietro Data pubblicazione 24/11/2026 Data archiviazione 09/12/2026 Titolario VI.2 - Uscite e piani di spesa Ufficio responsabile…"
-    }
-   ],
-   "motivi": [
-    "teatr",
-    "spettacol"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/4122/documento/LOIC80400A",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/4122/documento/LOIC80400A"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "92517390156",
-   "id": "b1dc2b1eef5c",
-   "nuovo": false
-  },
-  {
-   "ente": "IC - BORGHETTO LODIGIANO (Villanova Del Sillaro)",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA N. 106 DEL 24-11-2026 SPETTACOLO DEL 02-12-2026 PRESSO TEATRO GIOCO VITA-PIACENZA",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Attività",
-     "testo": "…della scuola ALBO PRETORIO DETERMINA N. 106 DEL 24-11-2026 SPETTACOLO DEL 02-12-2026 PRESSO TEATRO GIOCO VITA-PIACENZA Torna indietro Data pubblicazione 24/11/2026 Data archiviazione 09/12/2026 Titolario VI.2 - Uscite e piani di spesa Ufficio responsabile…"
-    }
-   ],
-   "motivi": [
-    "teatr",
-    "spettacol"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/4120/documento/LOIC80400A",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/4120/documento/LOIC80400A"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "92517390156",
-   "id": "3a44b672cb1e",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Valera Fratta",
-   "tipo": "Comune",
-   "titolo": "ORGANIZZAZIONE DELLE MANIFESTAZIONI NATALIZIE 2026.CONCESSIONE PATROCINIO GRATUITO E CONTRIBUTO INDIRETTO AI SENSI DELL’ART. 2 COMMA 3 DEL REGOLAMENTO PER LA CONCESSIONE DI CONTRIBUTI, ED ALTRE EROGAZIONI ECONOMICHE A FAVORE DI PERSONE E SOGGETTI PUBBLICI E PRIVATI IN RELAZIONE ALLA CONCESSIONE DELL",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "natalizi",
-    "natalizie",
-    "contributi",
-    "patrocinio"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://valerafratta.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/8525414",
-   "fonti": [
-    {
-     "nome": "sito valerafratta.trasparenza-valutazione-merito.it",
-     "link": "https://valerafratta.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/8525414"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "84503080156",
-   "id": "f8ce7c2e71b9",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Codogno",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.947 DEL 25/11/2026 - SERVIZIO ISTRUZIONE E CULTURA: IMPEGNO DI SPESA A FAVORE DELL’ASSOCIAZIONE IL CASTELLO ERRANTE ODV PER LA REALIZZAZIONE DI EVENTI CULTURALI: CONCERTO DI NATALE 2026 PRESSO L’ISTITUTO TONDINI E GITA CULTURALE A SORESINA 2026 RISERVATA AI SOLI FREQUENTATORI DEL CENTRO ",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "eventi culturali",
-    "concert",
-    "natale"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Estate e musica",
-    "Natale"
-   ],
-   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.codogno.lo.it",
-     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "02031600154",
-   "id": "1e32e92fa5c7",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Codogno",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.945 DEL 25/11/2026 - SERVIZIO AFFARI GENERALI E ISTITUZIONALI: IMPEGNO DI SPESA PER RIMBORSO A FAVORE DEL SIG. DELLI SANTI RAFFAELE E DEL SIG. DOSIO CARLO DEL GETTONE DI PARTECIPAZIONE ALLA COMMISSIONE VIGILANZA PUBBLICO SPETTACOLO - LUNA PARK EDIZIONE 2026 - 235 FIERA AUTUNNALE",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "spettacol"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.codogno.lo.it",
-     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "02031600154",
-   "id": "f74e5382bf9a",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Lodi Vecchio",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.146 DEL 25/11/2026: ESAME E APPROVAZIONE SCHEMA CONVENZIONE TIROCINIO DI ORIENTAMENTO, FORMAZIONE E INSERIMENTO/REINSERIMENTO FINALIZZATO A INCLUSIONE SOCIALE, AUTONOMIA DELLE PERSONE E RIABILITAZIONE",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "inclusione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmslodivecchio/portale/albopretorio/albopretorioconsultazione.aspx?&P=400&S=200&U=1",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmslodivecchio/portale/albopretorio/albopretorioconsultazione.aspx?&P=400&S=200&U=1"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "84502880150",
-   "id": "e67312d60bc7",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Tavazzano con Villavesco",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.435 DEL 25/11/2026 - SERVIZIO SEGRETERIA GENERALE - CONTRATTI - CULTURA: FONDO PER LA LEGALITÀ E PER LA TUTELA DEGLI AMMINISTRATORI LOCALI VITTIME DI ATTI INTIMIDATORI EX LEGE 30 DICEMBRE 2021, N.234. ORGANIZZAZIONE SPETTACOLO TEATRALE FINALIZZATO ALLA PROMOZIONE DELLA LEGALITÀ (CIG.BDF7",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr",
-    "spettacol",
-    "legalita"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Legalita e temi civici"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": "BDF73B822E",
-   "cf": "84503320156",
-   "id": "e0f69f172bad",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Codogno",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.950 DEL 26/11/2026 - SERVIZIO INTEGRAZIONE SOCIALE, INFANZIA E FAM.: INTEGRAZIONE IMPEGNO PER CONTRIBUTI ECONOMICI A SUPPORTO DELLE FAMIGLIE PER PROGETTI PRESSO I CENTRI ESTIVI CUP J79I26000980001",
-   "pubblicazione": "2026-11-26",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "centri estivi",
-    "estiv",
-    "contributi"
-   ],
-   "temi": [
-    "Infanzia e famiglie",
-    "Estate e musica"
-   ],
-   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.codogno.lo.it",
-     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "02031600154",
-   "id": "273a08fbadaa",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Casalpusterlengo",
-   "tipo": "Biblioteca",
-   "titolo": "DELIBERA: GIUNTA COMUNALE N.254 DEL 27/11/2026: APPROVAZIONE CONVENZIONE CON ASSOCIAZIONE PRO LOCO CITTA’ DI CASALPUSTERLENGO PER ATTIVITA’ DI SUPPORTO ALLO STUDIO PRESSO LA BIBLIOTECA COMUNALE ANNO 2027",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "bibliotec"
-   ],
-   "temi": [
-    "Lettura e biblioteche"
-   ],
-   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?IDNODE=1230"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "01507990156",
-   "id": "16952a3254e4",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Casalpusterlengo",
-   "tipo": "Comune",
-   "titolo": "DELIBERA: GIUNTA COMUNALE N.253 DEL 27/11/2026: PATROCINIO COMUNALE E CONCESSIONE CONTRIBUTO ECONOMICO ALLA PARROCCHIA MARIA MADRE DEL SALVATORE DEI CAPPUCCINI PER LA REALIZZAZIONE DELLO SPETTACOLO TEATRALE FRANCESCO: LE CREATURE E LA SOGLIA. PRESA D'ATTO DELLA MANCATA REALIZZAZIONE DELL'INIZIATIVA ",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr",
-    "spettacol",
-    "patrocinio"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?IDNODE=1230"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "01507990156",
-   "id": "c292622637f4",
-   "nuovo": true
-  },
-  {
-   "ente": "Consorzio per La Formazione Professionale e per L'Educazione Permanente",
-   "tipo": "Altro ente",
-   "titolo": "DELIBERA: GIUNTA COMUNALE N.254 DEL 27/11/2026: APPROVAZIONE CONVENZIONE CON ASSOCIAZIONE PRO LOCO CITTA’ DI CASALPUSTERLENGO PER ATTIVITA’ DI SUPPORTO ALLO STUDIO PRESSO LA BIBLIOTECA COMUNALE ANNO 2027",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "bibliotec"
-   ],
-   "temi": [
-    "Lettura e biblioteche"
-   ],
-   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "06273760154",
-   "id": "b5b110ad2dc5",
-   "nuovo": true
-  },
-  {
-   "ente": "Consorzio per La Formazione Professionale e per L'Educazione Permanente",
-   "tipo": "Altro ente",
-   "titolo": "DELIBERA: GIUNTA COMUNALE N.253 DEL 27/11/2026: PATROCINIO COMUNALE E CONCESSIONE CONTRIBUTO ECONOMICO ALLA PARROCCHIA MARIA MADRE DEL SALVATORE DEI CAPPUCCINI PER LA REALIZZAZIONE DELLO SPETTACOLO TEATRALE FRANCESCO: LE CREATURE E LA SOGLIA. PRESA D'ATTO DELLA MANCATA REALIZZAZIONE DELL'INIZIATIVA ",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr",
-    "spettacol",
-    "patrocinio"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    },
-    {
-     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
-     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "06273760154",
-   "id": "0792db4952e0",
-   "nuovo": true
-  },
-  {
-   "ente": "IC DI CASALPUSTERLENGO",
-   "tipo": "Scuola",
-   "titolo": "Decreto conferimento incarichi moduli Piano Estate 3",
-   "pubblicazione": "2026-11-30",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "piano estate",
-    "estate"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/11404/documento/LOIC80900D",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/11404/documento/LOIC80900D"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "90518620159",
-   "id": "d98639824429",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Zelo Buon Persico",
-   "tipo": "Comune",
-   "titolo": "AVVISO: CHIUSURA UFFICI PER FESTA PATRONALE",
-   "pubblicazione": "2026-11-30",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "festa patronale"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.comune.zelo.lo.it/it/news/avviso-chiusura-uffici-per-festa-patronale",
-   "fonti": [
-    {
-     "nome": "sito comune.zelo.lo.it",
-     "link": "https://www.comune.zelo.lo.it/it/news/avviso-chiusura-uffici-per-festa-patronale"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "84507350159",
-   "id": "a051fa0e731d",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di San Fiorano",
-   "tipo": "Comune",
-   "titolo": "Avviso sospensione servizio prelievi del sangue dal 01.12.2026 al 10.01.2027",
-   "pubblicazione": "2026-12-01",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "giornata della memoria"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://comune.sanfiorano.lo.it/tipi_notizia/avvisi/",
-   "fonti": [
-    {
-     "nome": "sito comune.sanfiorano.lo.it",
-     "link": "https://comune.sanfiorano.lo.it/tipi_notizia/avvisi/"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "03946020157",
-   "id": "02ddae5a5599",
-   "nuovo": false
-  },
-  {
-   "ente": "IC DI LODI III",
-   "tipo": "Scuola",
-   "titolo": "Determina 124-2026 - CARTA PACCHI SCENOGRAFIA NATALE DID. POTENZIATA",
-   "pubblicazione": "2026-12-02",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/LOME0013/4lqmndfgeb",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/LOME0013/4lqmndfgeb"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "92559860157",
-   "id": "d11300db016f",
-   "nuovo": true
-  },
-  {
-   "ente": "IC DI LODI III",
-   "tipo": "Scuola",
-   "titolo": "Determina 123-2026 - LUMINI PER LANTERNE - CAMMININATA LUMINOSA DI NATALE",
-   "pubblicazione": "2026-12-02",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/LOME0013/m8561aja4b",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/LOME0013/m8561aja4b"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "92559860157",
-   "id": "59835313ea5d",
-   "nuovo": true
   }
  ],
  "copertura": {
@@ -1355,7 +77,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 3
    },
    {
     "nome": "Biblioteca comunale 'maestro Alberto Manzi'",
@@ -1437,7 +159,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Cornegliano Laudense",
@@ -1536,7 +258,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Villanova del Sillaro",
@@ -1686,8 +408,8 @@
      }
     ],
     "voci": 247,
-    "trovati": 8,
-    "secondi": 12
+    "trovati": 0,
+    "secondi": 13
    },
    {
     "nome": "Unione Lodigiana Grifone",
@@ -1711,7 +433,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "Unione Nord Lodigiano",
@@ -1755,7 +477,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Biblioteca \"Popolare Luigi Ricca\"",
@@ -1911,7 +633,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 9
    },
    {
     "nome": "Comune di Bertonico",
@@ -1971,7 +693,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "Comune di Borghetto Lodigiano",
@@ -2007,7 +729,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Borgo San Giovanni",
@@ -2043,7 +765,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Brembio",
@@ -2115,7 +837,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 21
    },
    {
     "nome": "Comune di Casalmaiocco",
@@ -2151,7 +873,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Casalpusterlengo",
@@ -2186,7 +908,7 @@
      }
     ],
     "voci": 387,
-    "trovati": 12,
+    "trovati": 0,
     "secondi": 14
    },
    {
@@ -2223,7 +945,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 38
    },
    {
     "nome": "Comune di Caselle Lurani",
@@ -2255,7 +977,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 33
    },
    {
     "nome": "Comune di Castelgerundo",
@@ -2307,7 +1029,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 20
    },
    {
     "nome": "Comune di Castiraga Vidardo",
@@ -2339,7 +1061,7 @@
     ],
     "voci": 48,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 26
    },
    {
     "nome": "Comune di Cavenago D'Adda",
@@ -2375,7 +1097,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di Cervignano d'Adda",
@@ -2446,7 +1168,7 @@
      }
     ],
     "voci": 291,
-    "trovati": 8,
+    "trovati": 0,
     "secondi": 37
    },
    {
@@ -2483,7 +1205,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 12
    },
    {
     "nome": "Comune di Corte Palasio",
@@ -2531,7 +1253,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "Comune di Fombio",
@@ -2599,7 +1321,7 @@
     ],
     "voci": 47,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Graffignana",
@@ -2698,7 +1420,7 @@
      }
     ],
     "voci": 88,
-    "trovati": 2,
+    "trovati": 0,
     "secondi": 13
    },
    {
@@ -2771,7 +1493,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "Comune di Massalengo",
@@ -2831,7 +1553,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 22
    },
    {
     "nome": "Comune di Montanaso Lombardo",
@@ -2865,9 +1587,9 @@
       "url": "https://www.comune.montanaso.lo.it/it/menu/news"
      }
     ],
-    "voci": 88,
+    "voci": 90,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 16
    },
    {
     "nome": "Comune di Mulazzano",
@@ -2902,8 +1624,8 @@
      }
     ],
     "voci": 33,
-    "trovati": 3,
-    "secondi": 27
+    "trovati": 0,
+    "secondi": 22
    },
    {
     "nome": "Comune di Orio Litta",
@@ -3031,7 +1753,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "Comune di Salerano Sul Lambro",
@@ -3127,7 +1849,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di San Rocco al Porto",
@@ -3223,7 +1945,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Senna Lodigiana",
@@ -3259,7 +1981,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Somaglia",
@@ -3293,9 +2015,9 @@
       "url": "https://www.comune.somaglia.lo.it/it/news?type=3"
      }
     ],
-    "voci": 146,
+    "voci": 148,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 15
    },
    {
     "nome": "Comune di Sordio",
@@ -3323,7 +2045,7 @@
     ],
     "voci": 91,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "Comune di Tavazzano con Villavesco",
@@ -3357,9 +2079,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=81"
      }
     ],
-    "voci": 207,
-    "trovati": 2,
-    "secondi": 42
+    "voci": 209,
+    "trovati": 0,
+    "secondi": 43
    },
    {
     "nome": "Comune di Terranova Dei Passerini",
@@ -3391,7 +2113,7 @@
     ],
     "voci": 48,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 13
    },
    {
     "nome": "Comune di Valera Fratta",
@@ -3423,7 +2145,7 @@
     ],
     "voci": 65,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 16
    },
    {
     "nome": "Comune di Zelo Buon Persico",
@@ -3471,7 +2193,7 @@
     ],
     "voci": 96,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 5
    },
    {
     "nome": "I.I.S. ALESSANDRO VOLTA DI LODI",
@@ -3555,7 +2277,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 10
    },
    {
     "nome": "I.T. AGOSTINO BASSI DI LODI",
@@ -3575,7 +2297,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 7
    },
    {
     "nome": "I.T. ANTONIO TOSI DI CODOGNO",
@@ -3599,7 +2321,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 10
    },
    {
     "nome": "IC - BORGHETTO LODIGIANO (Villanova Del Sillaro)",
@@ -3626,7 +2348,7 @@
      }
     ],
     "voci": 94,
-    "trovati": 2,
+    "trovati": 0,
     "secondi": 18
    },
    {
@@ -3643,7 +2365,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 9
    },
    {
     "nome": "IC DI CASALPUSTERLENGO",
@@ -3666,8 +2388,8 @@
      }
     ],
     "voci": 102,
-    "trovati": 2,
-    "secondi": 26
+    "trovati": 0,
+    "secondi": 20
    },
    {
     "nome": "IC DI CODOGNO (San Fiorano)",
@@ -3683,7 +2405,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 10
    },
    {
     "nome": "IC DI LODI I",
@@ -3707,7 +2429,7 @@
     ],
     "voci": 98,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 20
    },
    {
     "nome": "IC DI LODI III",
@@ -3722,8 +2444,8 @@
      }
     ],
     "voci": 11,
-    "trovati": 2,
-    "secondi": 81
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "IC DI LODI V",
@@ -3743,7 +2465,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 13
    },
    {
     "nome": "IC DI SOMAGLIA (San Rocco Al Porto)",
@@ -3759,7 +2481,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 2
    },
    {
     "nome": "IC FEDERICO FELLINI - TAVAZZANO (Sordio)",
@@ -3775,7 +2497,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 19
    },
    {
     "nome": "IC MARIA SCOGLIO DI LIVRAGA (Senna Lodigiana)",
@@ -3799,7 +2521,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 16
    },
    {
     "nome": "IC ROMEO FUSARI DI CASTIGLIONE (Castiglione D'Adda)",
@@ -3815,7 +2537,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - GRAMSCI - LODI VECCHIO",
@@ -3839,7 +2561,7 @@
     ],
     "voci": 69,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO COMPLETO",
@@ -3863,7 +2585,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO COMPRENSIVO DI CODOGNO",
@@ -3903,7 +2625,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 25
    },
    {
     "nome": "Istituto Comprensivo Carlo Collodi",
@@ -3918,8 +2640,8 @@
      }
     ],
     "voci": 9,
-    "trovati": 1,
-    "secondi": 55
+    "trovati": 0,
+    "secondi": 32
    },
    {
     "nome": "Istituto Comprensivo Ic Riccardo Morzenti",
@@ -3935,7 +2657,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 44
+    "secondi": 31
    },
    {
     "nome": "Istituto Comprensivo Iv Circolo Lodi",
@@ -3975,7 +2697,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 31
    },
    {
     "nome": "Istituto Comprensivo di Somaglia",
@@ -3991,7 +2713,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 68
+    "secondi": 33
    },
    {
     "nome": "LICEO GIOVANNI GANDINI DI LODI",
@@ -4011,7 +2733,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 30
    },
    {
     "nome": "LICEO GIUSEPPE NOVELLO DI CODOGNO",
@@ -4035,7 +2757,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "LICEO MAFFEO VEGIO DI LODI",
@@ -4051,7 +2773,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    }
   ],
   "fonti": [

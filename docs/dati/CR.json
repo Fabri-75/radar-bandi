@@ -3,151 +3,11 @@
   "sigla": "CR",
   "nome": "Cremona"
  },
- "aggiornato": "2026-12-03T13:16:07.800732+00:00",
+ "aggiornato": "2026-12-03T13:46:50.737399+00:00",
  "giorni": 60,
  "durata_minuti": 12,
- "richieste": 1760,
+ "richieste": 1465,
  "righe": [
-  {
-   "ente": "Comune di Castelleone",
-   "tipo": "Comune",
-   "titolo": "Corso ASACOM organizzato da CFP Canossa e Regione Lombardia, con la partecipazione del Comune per la coprogettazione e promozione dell'iniziativa. Iscrizioni fino al 05/10/2026",
-   "pubblicazione": "2026-10-05",
-   "scadenza": "2026-10-05",
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://comune.castelleone.cr.it/novita/corso-asacom-gratuito/",
-   "fonti": [
-    {
-     "nome": "sito comune.castelleone.cr.it",
-     "link": "https://comune.castelleone.cr.it/novita/corso-asacom-gratuito/"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "83001230198",
-   "id": "9a257ee0dee3",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Cremona",
-   "tipo": "Comune",
-   "titolo": "Avviso pubblico per il rinnovo di cinque comitati di quartiere e prima nomina di un nuovo comitato",
-   "pubblicazione": "2026-10-07",
-   "scadenza": "2026-10-07",
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr",
-    "avviso pubblico"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://www.comune.cremona.it/novita/avvisi/avviso-pubblico-per-rinnovo-cinque-comitati-quartiere-prima-nomina-un-nuovo",
-   "fonti": [
-    {
-     "nome": "sito comune.cremona.it",
-     "link": "https://www.comune.cremona.it/novita/avvisi/avviso-pubblico-per-rinnovo-cinque-comitati-quartiere-prima-nomina-un-nuovo"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00297960197",
-   "id": "b71f8fa15961",
-   "nuovo": false
-  },
-  {
-   "ente": "\"J. TORRIANI\" (Cremona)",
-   "tipo": "Scuola",
-   "titolo": "Determina di affidamento corsi certificazioni inglesi PET-FCE CAE a.s. 2026-2027",
-   "pubblicazione": "2026-11-10",
-   "scadenza": "2026-11-25",
-   "importo": "€ 7.172,80",
-   "partecipanti": null,
-   "motivi": [
-    "esperti esterni",
-    "affidamento"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://www.iistorriani.it/albo-pretorio/determina-di-affidamento-corsi-certificazioni-inglesi-pet-fce-cae-2026-2027",
-   "fonti": [
-    {
-     "nome": "sito iistorriani.it",
-     "link": "https://www.iistorriani.it/albo-pretorio/determina-di-affidamento-corsi-certificazioni-inglesi-pet-fce-cae-2026-2027"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "80003100197",
-   "id": "fcea9908ec11",
-   "nuovo": false
-  },
-  {
-   "ente": "IC CASALMAGGIORE \"DIOTTI\"",
-   "tipo": "Scuola",
-   "titolo": "Determina di affidamento in seguito a trattativa diretta acquisto targhe progetto Piano Estate 3^ edizione",
-   "pubblicazione": "2026-11-11",
-   "scadenza": "2026-11-26",
-   "importo": "€ 140.000,00",
-   "partecipanti": null,
-   "motivi": [
-    "piano estate",
-    "estate",
-    "affidamento"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://www.icdiotti.edu.it/albo-pretorio/determina-di-affidamento-seguito-trattativa-diretta-acquisto-targhe-progetto-piano",
-   "fonti": [
-    {
-     "nome": "sito icdiotti.edu.it",
-     "link": "https://www.icdiotti.edu.it/albo-pretorio/determina-di-affidamento-seguito-trattativa-diretta-acquisto-targhe-progetto-piano"
-    }
-   ],
-   "esito": true,
-   "cig": "BDC01C6447",
-   "cf": "81002190197",
-   "id": "46e97fbf53e8",
-   "nuovo": false
-  },
-  {
-   "ente": "ISTRUZIONE SECONDARIA SUPERIORE - 'L.EINAUDI'",
-   "tipo": "Scuola",
-   "titolo": "Determina teatro in francese classi quarte",
-   "pubblicazione": "2026-11-11",
-   "scadenza": "2026-11-26",
-   "importo": "€ 140.000,00",
-   "partecipanti": null,
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://www.einaudicremona.edu.it/albo-pretorio/determina-teatro-francese-classi-quarte",
-   "fonti": [
-    {
-     "nome": "sito einaudicremona.edu.it",
-     "link": "https://www.einaudicremona.edu.it/albo-pretorio/determina-teatro-francese-classi-quarte"
-    }
-   ],
-   "esito": false,
-   "cig": "BDC243704D",
-   "cf": "80003440197",
-   "id": "2ebb6de2536b",
-   "nuovo": false
-  },
   {
    "ente": "Comune di Rivolta D'Adda",
    "tipo": "Comune",
@@ -179,548 +39,6 @@
    "nuovo": false
   },
   {
-   "ente": "IC CASALMAGGIORE \"DIOTTI\"",
-   "tipo": "Scuola",
-   "titolo": "Determina semplificata di affidamento per acquisto materiale per laboratorio didattico arte inserito progetto Piano Estate -Modulo Manipolare la creatività 26/27",
-   "pubblicazione": "2026-11-16",
-   "scadenza": "2026-12-01",
-   "importo": "€ 140.000,00",
-   "partecipanti": null,
-   "motivi": [
-    "piano estate",
-    "estate",
-    "affidamento"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://www.icdiotti.edu.it/albo-pretorio/determina-semplificata-di-affidamento-acquisto-materiale-laboratorio-didattico-arte",
-   "fonti": [
-    {
-     "nome": "sito icdiotti.edu.it",
-     "link": "https://www.icdiotti.edu.it/albo-pretorio/determina-semplificata-di-affidamento-acquisto-materiale-laboratorio-didattico-arte"
-    }
-   ],
-   "esito": false,
-   "cig": "BDCB8528BD",
-   "cf": "81002190197",
-   "id": "8ac4b8d5b024",
-   "nuovo": false
-  },
-  {
-   "ente": "\"J. TORRIANI\" (Cremona)",
-   "tipo": "Scuola",
-   "titolo": "Decreto dirigenziale d'urgenza per l'avvio del Progetto \"Eppure non doveva affondare\" -",
-   "pubblicazione": "2026-11-19",
-   "scadenza": "2026-12-04",
-   "importo": "€ 134,49",
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "OGGETTO: Decreto dirigenziale d'urgenza per l'autorizzazione all'avvio anticipato e alla copertura finanziaria del progetto \"Eppure non doveva affondare\" (A.S. 2026/2027), sottoposto a ratifica del Consiglio d'Istituto"
-    },
-    {
-     "voce": "Attività",
-     "testo": "o l'attività consiste in due interventi formativi in presenza di natura storico-scientifica (validi anche ai fini FSL/Orientamento e inseriti nella rassegna culturale \"Bookcity anche a Cremona\" e in preparazione alla Notte dei Musei 2027);"
-    },
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "o il progetto prevede il coinvolgimento del prof. Devis Bellucci (fisico e divulgatore scientifico dell'Università di Modena) in qualità di esperto esterno per complessive 3 ore di lezione;"
-    },
-    {
-     "voce": "Quando",
-     "testo": "ESAMINATA la scheda di presentazione del progetto (acquisita agli atti in data 22/09/2026) e la relativa scheda di previsione costi per l'A.S. 2026/2027, dalle quali si evince che:"
-    },
-    {
-     "voce": "Compenso",
-     "testo": "…di esperto esterno al prof. Devis Bellucci per n. 3 ore di attività formativa, per un importo complessivo lordo stato pari a € 134,49 (centoquarantaquattro/49), da imputare alla scheda A 3.5 del Programma Annuale 2026, che presenta la necessaria capienza;"
-    }
-   ],
-   "motivi": [
-    "esperto esterno",
-    "esperti esterni"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://www.iistorriani.it/albo-pretorio/decreto-dirigenziale-durgenza-lavvio-del-progetto-eppure-non-doveva-affondare",
-   "fonti": [
-    {
-     "nome": "sito iistorriani.it",
-     "link": "https://www.iistorriani.it/albo-pretorio/decreto-dirigenziale-durgenza-lavvio-del-progetto-eppure-non-doveva-affondare"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "80003100197",
-   "id": "5e230a6ca6b8",
-   "nuovo": false
-  },
-  {
-   "ente": "IC CASALMAGGIORE \"DIOTTI\"",
-   "tipo": "Scuola",
-   "titolo": "Decisione a contrarre per servizio prenotazione per lo spettacolo “Il Baviere di Siviglia e la Rosa Incantata” al Tetro Regio di Parma per il 11/3/27 alunni sc. prim. Vicomoscano 26/27",
-   "pubblicazione": "2026-11-26",
-   "scadenza": "2026-12-11",
-   "importo": "€ 140.000,00",
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "OGGETTO: Decisione a contrarre affidamento diretto fuori Mepa Servizio prenotazione per lo spettacolo “Il Baviere di Siviglia e la Rosa Incantata” al Tetro Regio di Parma per il 11/3/27 ai sensi dell’art. 50, comma 1, lettera b) del D.Lgs. 36/2023, per uscita…"
-    },
-    {
-     "voce": "Attività",
-     "testo": "CONSIDERATO Che l’affidamento in oggetto è finalizzato alla realizzazione dell’uscita didattica del 11/3/2027 a Parma per uno spettacolo a Teatro Regio per gli alunni dell’Istituto;"
-    },
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "26/27per gli alunni di scuola primaria di Vicomoscano."
-    },
-    {
-     "voce": "Quando",
-     "testo": "…- U • di procedere alla conferma della prenotazione per anno scolastico 26/27 per gli alunni dell’Istituto; • di nominare il Dott. Violanda Pascarella quale Responsabile Unico del Procedimento, ai sensi dell’art. 15 del Dlgs n.36/2023 • che il presente…"
-    },
-    {
-     "voce": "Requisiti",
-     "testo": "…contraente, unitamente alle ragioni della sua scelta, ai requisiti di carattere generale e, se necessari, a quelli inerenti alla capacità economico-finanziaria e tecnico-professionale.” VISTO che l’art. 50 del d.lgs. 36/2023, con riferimento…"
-    },
-    {
-     "voce": "Compenso",
-     "testo": "CONSIDERATO che la spesa complessiva è stata stimata in € 734,55 escluso IVA;"
-    }
-   ],
-   "motivi": [
-    "spettacol"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://www.icdiotti.edu.it/albo-pretorio/decisione-contrarre-servizio-prenotazione-lo-spettacolo-il-baviere-di-siviglia-e-la",
-   "fonti": [
-    {
-     "nome": "sito icdiotti.edu.it",
-     "link": "https://www.icdiotti.edu.it/albo-pretorio/decisione-contrarre-servizio-prenotazione-lo-spettacolo-il-baviere-di-siviglia-e-la"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "81002190197",
-   "id": "4a68486116da",
-   "nuovo": false
-  },
-  {
-   "ente": "\"J. TORRIANI\" (Cremona)",
-   "tipo": "Scuola",
-   "titolo": "Decreto conferimento incarico Esperto Formatore studenti",
-   "pubblicazione": "2026-12-02",
-   "scadenza": "2026-12-17",
-   "importo": "€ 5.000,00",
-   "partecipanti": "Personale interno / altre scuole",
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "Oggetto: DECRETO DI CONFERIMENTO INCARICO DI ESPERTO FORMATORE (AVVISO PROT. N. 21378 DEL 07/11/2026)"
-    },
-    {
-     "voce": "Attività",
-     "testo": "…(CUP E89126001420002), per l'organizzazione e lo svolgimento di laboratori, percorsi di sensibilizzazione e moduli di monitoraggio civico rivolti agli studenti degli istituti scolastici aderenti alla Rete CPL \"Falcone e Borsellino\" della provincia di Cremona."
-    },
-    {
-     "voce": "Quando",
-     "testo": "Il compenso sarà liquidato in tre tranche cosi suddivise: ➢ 40% al termine del periodo novembre 2026 – agosto 2027 ➢ 50% al termine del periodo settembre 2027 – agosto 2028 ➢ 10% a saldo al termine del periodo settembre – dicembre 2028"
-    },
-    {
-     "voce": "Compenso",
-     "testo": "Compenso e modalità di liquidazione"
-    }
-   ],
-   "motivi": [
-    "legalita",
-    "educazione civica",
-    "falcone"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://www.iistorriani.it/albo-pretorio/decreto-conferimento-incarico-esperto-formatore-studenti",
-   "fonti": [
-    {
-     "nome": "sito iistorriani.it",
-     "link": "https://www.iistorriani.it/albo-pretorio/decreto-conferimento-incarico-esperto-formatore-studenti"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "80003100197",
-   "id": "0908a6c60f70",
-   "nuovo": true
-  },
-  {
-   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
-   "tipo": "Scuola",
-   "titolo": "Decreto di costituzione Commissione Inclusione per l’a.s. 2026-2027",
-   "pubblicazione": "2026-10-06",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "inclusione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/2388/documento/CRIC82800E",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/2388/documento/CRIC82800E"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91037340196",
-   "id": "29b9bf8a75ea",
-   "nuovo": false
-  },
-  {
-   "ente": "ISTITUTO COMPRENSIVO - I.C.'DEDALO 2000' (GUSSOLA)",
-   "tipo": "Scuola",
-   "titolo": "Graduatorie provvisorie incarichi per Progetto ESO4.6.A1.B - Insieme, verso nuovi orizzonti: percorsi laboratoriali per il consolidamento delle competenze di base e l’inclusione Obiettivo Specifico ESO4.6, Azione ESO4.6.A1 – Sotto azione ESO4.6.A1.B",
-   "pubblicazione": "2026-10-09",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Attività",
-     "testo": "…ESO4.6.A1.B - Insieme, verso nuovi orizzonti: percorsi laboratoriali per il consolidamento delle competenze di base e l’inclusione Obiettivo Specifico ESO4.6, Azione ESO4.6.A1 – Sotto azione ESO4.6.A1.B Torna indietro Data pubblicazione 09/10/2026 Data…"
-    }
-   ],
-   "motivi": [
-    "inclusione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/5046/documento/CRIC81300R",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/5046/documento/CRIC81300R"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "90005310199",
-   "id": "e7c5e48b9e9d",
-   "nuovo": false
-  },
-  {
-   "ente": "IC SORESINA \"G. BERTESI\"",
-   "tipo": "Scuola",
-   "titolo": "VERBALE DS PER VALUTAZIONE IN AUTONOMIA PER CANDIDATURE ESPERTI ESTERNI AGENDA NORD PN 21_27 in seguito alla pubblicazione dell'avviso di selezione del 02/10/2026",
-   "pubblicazione": "2026-10-19",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "esperti esterni",
-    "selezione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/3778/documento/CRIC80000P/1",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/3778/documento/CRIC80000P/1"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "92006630195",
-   "id": "9e0e0a70040a",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Pessina Cremonese",
-   "tipo": "Comune",
-   "titolo": "Si avvisano le famiglie che da lunedì 26 ottobre 2026 variano gli orari dello scuolabus per la Scuola dell'Infanzia e la Scuola Primaria.",
-   "pubblicazione": "2026-10-26",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "…Scuolabus: Nuovi Orari di Uscita dal 26 Ottobre 2026 per Scuola dell'Infanzia e Scuola Primaria (Tutte le Classi) Si informano le famiglie che, a partire da lunedì 26 ottobre 2026 , entreranno in vigore i nuovi orari di uscita e i relativi percorsi del…"
-    }
-   ],
-   "motivi": [
-    "scuola dell'infanzia"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://www.comune.pessinacremonese.cr.it/Novita/Comunicati/Trasporto-scolastico-a.s.-2026-2027-Nuovi-Orari-di-Uscita-dal-26-Ottobre-2026-per-la-Scuola-dell-Infanzia-e-la-Scuola-Primaria",
-   "fonti": [
-    {
-     "nome": "sito comune.pessinacremonese.cr.it",
-     "link": "https://www.comune.pessinacremonese.cr.it/Novita/Comunicati/Trasporto-scolastico-a.s.-2026-2027-Nuovi-Orari-di-Uscita-dal-26-Ottobre-2026-per-la-Scuola-dell-Infanzia-e-la-Scuola-Primaria"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00324120195",
-   "id": "a90480c14b22",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Stagno Lombardo",
-   "tipo": "Comune",
-   "titolo": "Si informa che Regione Lombardia ha riaperto la finestra per l’adesione alla misura per le famiglie che sono in possesso di determinati requisiti sotto meglio specificati.",
-   "pubblicazione": "2026-10-27",
-   "scadenza": null,
-   "importo": "€ 272,73",
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "…della finestra per l’adesione alla misura per le famiglie che sono in possesso dei seguenti requisiti: - Figli iscritti a nidi e micro-nidi pubblici e/o privati indicati dai Comuni e ammessi alla Misura “Nidi Gratis Plus 2025/2026”; - Attestazione…"
-    }
-   ],
-   "motivi": [
-    "per le famiglie"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://www.comune.stagnolombardo.cr.it/novita/nidi-gratis-plus-2026-2027-riapertura-termini-per-accreditamento-famiglie/",
-   "fonti": [
-    {
-     "nome": "sito comune.stagnolombardo.cr.it",
-     "link": "https://www.comune.stagnolombardo.cr.it/novita/nidi-gratis-plus-2026-2027-riapertura-termini-per-accreditamento-famiglie/"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00304830193",
-   "id": "7cc1d4ebeff6",
-   "nuovo": true
-  },
-  {
-   "ente": "\"G. ROMANI\" (Casalmaggiore)",
-   "tipo": "Scuola",
-   "titolo": "PIANO SCUOLA ESTATE 2026/27 - Verbale di valutazione candidature pervenute",
-   "pubblicazione": "2026-11-03",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Quando",
-     "testo": "AMMINISTRAZIONE TRASPARENTE PIANO SCUOLA ESTATE 2026/27 - Verbale di valutazione candidature pervenute Torna indietro Data pubblicazione 03/11/2026 Allegati Verbale di valutazione candidature pervenute.pdf Graduatorie.pdf ATTENZIONE"
-    }
-   ],
-   "motivi": [
-    "estate"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/7221/documento/CRIS00100P/1",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/7221/documento/CRIS00100P/1"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "81002570190",
-   "id": "b1260819f8e0",
-   "nuovo": false
-  },
-  {
-   "ente": "\"P.SRAFFA\" (Crema)",
-   "tipo": "Scuola",
-   "titolo": "AVVISO SELEZIONE PERSONALE DOCENTE INTERNO ESPERTO 1 MODULO TEATRO DI STRADI 2026-27 PN 21 27 Laboratorio Stradivari 2026-27 - Codice progetto ESO4.6.A4.A-FSEPNLO- 2026-1305 CUP C14D26002130007",
-   "pubblicazione": "2026-11-03",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr",
-    "selezione",
-    "fse"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/CRII0004/gps0emf1bf",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/CRII0004/gps0emf1bf"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "",
-   "id": "06772e27d41e",
-   "nuovo": false
-  },
-  {
-   "ente": "ISTRUZIONE SECONDARIA SUPERIORE - 'ANTONIO STRADIVARI'",
-   "tipo": "Scuola",
-   "titolo": "AVVISO SELEZIONE PERSONALE DOCENTE INTERNO ESPERTO 1 MODULO TEATRO DI STRADI 2026-27 PN 21 27 Laboratorio Stradivari 2026-27 - Codice progetto ESO4.6.A4.A-FSEPNLO- 2026-1305 CUP C14D26002130007",
-   "pubblicazione": "2026-11-03",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr",
-    "selezione",
-    "fse"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/CRII0004/gps0emf1bf",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/CRII0004/gps0emf1bf"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "80004640191",
-   "id": "df56fc1052c6",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Cappella De' Picenardi",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.39 DEL 04/11/2026: CONTRIBUTO ALLA PARROCCHIA DI SAN PANCRAZIO MARTIRE PER RICORRENZE DI NATALE E FESTA PATRONALE DI SANT'AGATA",
-   "pubblicazione": "2026-11-04",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "festa patronale",
-    "natale"
-   ],
-   "temi": [
-    "Estate e musica",
-    "Natale"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscappicenardi/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscappicenardi/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00312100191",
-   "id": "fde05f3d8f66",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Monte Cremasco",
-   "tipo": "Comune",
-   "titolo": "EROGAZIONE CONTRIBUTO CENTRI ESTIVI 2026",
-   "pubblicazione": "2026-11-04",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "centri estivi",
-    "estiv"
-   ],
-   "temi": [
-    "Infanzia e famiglie",
-    "Estate e musica"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmontecremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmontecremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00122220197",
-   "id": "7e5626e67d05",
-   "nuovo": false
-  },
-  {
-   "ente": "IC CASTELVERDE \"U.FERRARI\" (Casalbuttano Ed Uniti)",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA N. 30 ACQUISTO BIGLIETTI TEATRO BELLINI - VIA PAL - CLASSI 3^ 4^ 5^ PRIMARIA DI MCASALBUTTANO DELO 17 MARZO 2027",
-   "pubblicazione": "2026-11-10",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/9647/documento/CRIC803006",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/9647/documento/CRIC803006"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "93037630196",
-   "id": "087b5026cbbf",
-   "nuovo": false
-  },
-  {
-   "ente": "IC CASTELVERDE \"U.FERRARI\" (Casalbuttano Ed Uniti)",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA N. 27 ACQUISTO BIGLIETTI TEATRO BELLINI DEL 06 APRILE 2027 INFANZIA DI CORTE DE' FRATI",
-   "pubblicazione": "2026-11-10",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/9643/documento/CRIC803006",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/9643/documento/CRIC803006"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "93037630196",
-   "id": "8f879cd6fffc",
-   "nuovo": false
-  },
-  {
    "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
    "tipo": "Scuola",
    "titolo": "Avviso di selezione per il reclutamento di una compagnia teatrale per la realizzazione del progetto ” Teatro a Scuola” in occasione del S. Natale a.s. 2026/27 scuola dell'infanzia di Chieve e di Vaiano Cremasco",
@@ -736,6 +54,7 @@
    ],
    "motivi": [
     "teatr",
+    "compagnia teatrale",
     "scuola dell'infanzia",
     "natale",
     "selezione",
@@ -764,61 +83,6 @@
    "nuovo": false
   },
   {
-   "ente": "Comune di Vaiano Cremasco",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.236 DEL 10/11/2026 - SETTORE AMMINISTRATIVO: ACCERTAMENTO D'ENTRATA PER TRASFERIMENTI DA REGIONE LOMBARDIA, PER LO SVOLGIMENTO DEI SERVIZI A SUPPORTO DELL'INCLUSIONE SCOLASTICA DEGLI STUDENTI CON DISABILITA' SCUOLA SECONDARIA DI SECONDO GRADO - ACCONTO A.S. 2026-2027 E PRESUNTO SALDO A.S",
-   "pubblicazione": "2026-11-10",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "inclusione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvaianocremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvaianocremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00122230196",
-   "id": "e27a54fb6e81",
-   "nuovo": false
-  },
-  {
-   "ente": "\"LUIGI CHIESA\" (Dovera)",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA DI AFFIDAMENTO PER ACQUISTO ARREDO \"CASA MAGICA\" PER SCUOLA DELL'INFANZIA DI SPINO D'ADDA",
-   "pubblicazione": "2026-11-10",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "scuola dell'infanzia",
-    "affidamento"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://www.icspinodadda.edu.it/albo-pretorio/determina-di-affidamento-acquisto-arredo-casa-magica-scuola-dellinfanzia-di-spino",
-   "fonti": [
-    {
-     "nome": "sito icspinodadda.edu.it",
-     "link": "https://www.icspinodadda.edu.it/albo-pretorio/determina-di-affidamento-acquisto-arredo-casa-magica-scuola-dellinfanzia-di-spino"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "",
-   "id": "c0b50d145f63",
-   "nuovo": false
-  },
-  {
    "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
    "tipo": "Scuola",
    "titolo": "Avviso di selezione per il reclutamento di una compagnia teatrale in lingua francese per la realizzazione del progetto “Théâtre Français International” scuole secondarie di primo grado di Bagnolo e Vaiano Cremasco",
@@ -834,6 +98,7 @@
    ],
    "motivi": [
     "teatr",
+    "compagnia teatrale",
     "selezione",
     "reclutamento"
    ],
@@ -856,534 +121,6 @@
   {
    "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
    "tipo": "Scuola",
-   "titolo": "Determina dirigenziale di avvio procedura per la selezione di una compagnia teatrale in lingua francese per la realizzazione del progetto “Théâtre Français International” per le scuole secondario di primo grado di bagnolo e Vaiano Cremasco",
-   "pubblicazione": "2026-11-11",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…la selezione di una compagnia teatrale in lingua francese per la realizzazione del progetto “Théâtre Français International” per le scuole secondario di primo grado di bagnolo e Vaiano Cremasco Torna indietro Data pubblicazione 11/11/2026 Data archiviazione…"
-    }
-   ],
-   "motivi": [
-    "teatr",
-    "selezione",
-    "scuola dell'infanzia",
-    "natale"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Infanzia e famiglie",
-    "Natale"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/2706/documento/CRIC82800E",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/2706/documento/CRIC82800E"
-    },
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/2700/documento/CRIC82800E"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91037340196",
-   "id": "458914a9f86f",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Ripalta Cremasca",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.118 DEL 13/11/2026: APPROVAZIONE CONTRIBUTO ANNUALE SOCIO PARTECIPANTE SOSTENITORE ORDINARIO A FAVORE DELLA FONDAZIONE TEATRO SAN DOMENICO DI CREMA - STAGIONE 2026-27",
-   "pubblicazione": "2026-11-13",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsripaltacremasca/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsripaltacremasca/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00301970190",
-   "id": "03e14794985a",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Ostiano",
-   "tipo": "Comune",
-   "titolo": "CONTRIBUTI DIPOFAM-SERVIZIO CRED 2026- ATTO DI RICONDUCIBILITA' DELLA SPESA AL FONDO PER LE ATTIVITA' SOCIO-EDUCATIVE A FAVORE DEI MINORI -CODICE TEMPLATE N.2606001",
-   "pubblicazione": "2026-11-16",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr",
-    "contributi"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://www.comune.ostiano.cr.it/novita/stagione-teatrale-2026-acrobatiche-poetiche-la-papessa/",
-   "fonti": [
-    {
-     "nome": "sito comune.ostiano.cr.it",
-     "link": "https://www.comune.ostiano.cr.it/novita/stagione-teatrale-2026-acrobatiche-poetiche-la-papessa/"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00322970195",
-   "id": "67198fa3295e",
-   "nuovo": false
-  },
-  {
-   "ente": "\"P.SRAFFA\" (Crema)",
-   "tipo": "Scuola",
-   "titolo": "DECRETO DI APPROVAZIONE VERBALE COMMISSIONE DI VALUTAZIONE PN 21 27 MODULO TEATRO",
-   "pubblicazione": "2026-11-17",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/CRII0004/a1eodd5542",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/CRII0004/a1eodd5542"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "",
-   "id": "d87340a39683",
-   "nuovo": false
-  },
-  {
-   "ente": "ISTRUZIONE SECONDARIA SUPERIORE - 'ANTONIO STRADIVARI'",
-   "tipo": "Scuola",
-   "titolo": "DECRETO DI APPROVAZIONE VERBALE COMMISSIONE DI VALUTAZIONE PN 21 27 MODULO TEATRO",
-   "pubblicazione": "2026-11-17",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/CRII0004/a1eodd5542",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/CRII0004/a1eodd5542"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "80004640191",
-   "id": "3f3da3691b5a",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Bagnolo Cremasco",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.483 DEL 17/11/2026 - SETTORE AFFARI GENERALI: AFFIDAMENTO DIRETTO SPETTACOLO CIRCENSE IN DATA 12.12.2026 IN OCCASIONE DELLA FESTA DI S.LUCIA- CIG BDCFDC7A15",
-   "pubblicazione": "2026-11-17",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "spettacol",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbagnolocremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbagnolocremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": "BDCFDC7A15",
-   "cf": "00116170192",
-   "id": "d615fe6faf1a",
-   "nuovo": false
-  },
-  {
-   "ente": "L.SC.UMANE\"S. ANGUISSOLA\" (Cremona)",
-   "tipo": "Scuola",
-   "titolo": "DECRETO PUBBLICAZIONE GRADUATORIA DEFINITIVA INCARICHI PIANO ESTATE 2026/27 CUP: E14D26003790007",
-   "pubblicazione": "2026-11-17",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "piano estate",
-    "estate"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/3326/documento/CRPM02000E",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/3326/documento/CRPM02000E"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "80004700193",
-   "id": "06aee8248cfb",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Paderno Ponchielli",
-   "tipo": "Comune",
-   "titolo": "Open day - Scuola dell'infanzia Paderno Ponchielli",
-   "pubblicazione": "2026-11-18",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "scuola dell'infanzia",
-    "pon"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://www.comune.padernoponchielli.cr.it/it/news?type=1",
-   "fonti": [
-    {
-     "nome": "sito comune.padernoponchielli.cr.it",
-     "link": "https://www.comune.padernoponchielli.cr.it/it/news?type=1"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00314360199",
-   "id": "60d7283a5a97",
-   "nuovo": false
-  },
-  {
-   "ente": "IC CREMONA UNO",
-   "tipo": "Scuola",
-   "titolo": "Decisione a contrarre_140_Acquisto sussidi di modesta entità per progetto didattico musicale/motorio Scuola Infanzia S. Ambrogio",
-   "pubblicazione": "2026-11-18",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "musical",
-    "musicale"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/15722/documento/CRIC82100Q",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/15722/documento/CRIC82100Q"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "93055700194",
-   "id": "f648dafe2c40",
-   "nuovo": false
-  },
-  {
-   "ente": "I.I.S. \"G. GALILEI (Crema)",
-   "tipo": "Scuola",
-   "titolo": "INCARICO PIANO SCUOLA ESTATE_ESPERTO PER IL MODULO FORMATIVO ALFABETIZZAZIONE AL DOCENTE LUCIANA CHIODO GRANDI",
-   "pubblicazione": "2026-11-18",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "estate"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/11507/documento/CRIS009009",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/11507/documento/CRIS009009"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "",
-   "id": "2f61ec5d0fad",
-   "nuovo": false
-  },
-  {
-   "ente": "ISTRUZIONE SECONDARIA SUPERIORE - 'G. GALILEI'",
-   "tipo": "Scuola",
-   "titolo": "INCARICO PIANO SCUOLA ESTATE_ESPERTO PER IL MODULO FORMATIVO ALFABETIZZAZIONE AL DOCENTE LUCIANA CHIODO GRANDI",
-   "pubblicazione": "2026-11-18",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "estate"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/11507/documento/CRIS009009",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/11507/documento/CRIS009009"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "82011270194",
-   "id": "9252635fbad9",
-   "nuovo": false
-  },
-  {
-   "ente": "IC CREMONA UNO",
-   "tipo": "Scuola",
-   "titolo": "AVVISO PUBBLICO DI SELEZIONE PER IL RECLUTAMENTO DI ESPERTI ESTERNI Attuazione Progetti di ampliamento dell'Offerta Formativa (PTOF) – A.S. 2026/2027",
-   "pubblicazione": "2026-11-19",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "Oggetto: Domanda di partecipazione all'Avviso Pubblico per il reclutamento di Esperti Esterni – Progetti PTOF A. S. 2026/2027 (Prot. n. [______________] del [______________]."
-    },
-    {
-     "voce": "Attività",
-     "testo": "Esperienze pregresse di docenza/laboratorio in progetti 4 pt per analoghi presso istituzioni scolastiche (statali o paritarie progetto/anno dello stesso ordine di scuola) (Max 20 pt)"
-    },
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "DICHIARA 1. di essere cittadino/a italiano/a o di uno degli Stati membri dell'Unione Europea;"
-    },
-    {
-     "voce": "Quando",
-     "testo": "…Progetti di ampliamento dell'Offerta Formativa (PTOF) – A.S. 2026/2027 Torna indietro Data pubblicazione 19/11/2026 Data archiviazione 04/12/2026 Titolario IV.5 - Progetti e materiali didattici Ufficio responsabile CONTABILITÀ Utente responsabile Nessun…"
-    },
-    {
-     "voce": "Requisiti",
-     "testo": "5. di essere in possesso del seguente titolo di studio/abilitazione richiesto per l'accesso:"
-    }
-   ],
-   "motivi": [
-    "esperti esterni",
-    "ptof",
-    "avviso pubblico",
-    "selezione",
-    "reclutamento"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/15727/documento/CRIC82100Q",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/15727/documento/CRIC82100Q"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "93055700194",
-   "id": "113ca60e8acf",
-   "nuovo": false
-  },
-  {
-   "ente": "\"G. ASELLI\" (Cremona)",
-   "tipo": "Scuola",
-   "titolo": "Decisione a contrarre n.213/2026 - Teatro filosofico \"Critone\" di Platone n.2 repliche il 11/01/2027",
-   "pubblicazione": "2026-11-19",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/1948/documento/CRPS01000V",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/1948/documento/CRPS01000V"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "80003260199",
-   "id": "377f5d6ba51f",
-   "nuovo": false
-  },
-  {
-   "ente": "ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTELLEONE)",
-   "tipo": "Scuola",
-   "titolo": "DECRETO AVVIO AFFIDAMENTO PROGETTO TEATRO A.S. 2026/2027",
-   "pubblicazione": "2026-11-19",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Quando",
-     "testo": "ALBO PRETORIO DECRETO AVVIO AFFIDAMENTO PROGETTO TEATRO A.S. 2026/2027 Torna indietro Data pubblicazione 19/11/2026 Data archiviazione 04/12/2026 Titolario IV.5 - Progetti e materiali didattici Ufficio responsabile Nessun ufficio responsabile specificato…"
-    }
-   ],
-   "motivi": [
-    "teatr",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/6798/documento/CRIC804002",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/6798/documento/CRIC804002"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "92006670191",
-   "id": "52be61be5919",
-   "nuovo": false
-  },
-  {
-   "ente": "IC CASALMAGGIORE \"G.MARCONI\"",
-   "tipo": "Scuola",
-   "titolo": "PUBBLICAZIONE VERBALE E GRADUATORIE PROVVISORIE CON ASSEGNAZIONE MODULI PROGETTO PN 21/27 \"SCUOLA ESTATE\" AVVISO AL PROT. N. 9503 DEL 06/11/2026",
-   "pubblicazione": "2026-11-20",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "estate"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/13864/documento/CRIC816008",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/13864/documento/CRIC816008"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "81002130193",
-   "id": "2ba63ea4035b",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Monte Cremasco",
-   "tipo": "Comune",
-   "titolo": "EROGAZIONE CONTRIBUTO CENTRI ESTIVI 2025 ALLA PARROCCHIA DI MONTE CREMASCO (CR)",
-   "pubblicazione": "2026-11-21",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "centri estivi",
-    "estiv"
-   ],
-   "temi": [
-    "Infanzia e famiglie",
-    "Estate e musica"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmontecremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmontecremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "00122220197",
-   "id": "4c760a6e4b27",
-   "nuovo": false
-  },
-  {
-   "ente": "ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTELLEONE)",
-   "tipo": "Scuola",
-   "titolo": "DECISIONE A CONTRARRE PROGETTO TEATRO A.S. 2026/2027 DOC EDUCATIONAL",
-   "pubblicazione": "2026-11-23",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Quando",
-     "testo": "ALBO PRETORIO DECISIONE A CONTRARRE PROGETTO TEATRO A.S. 2026/2027 DOC EDUCATIONAL Torna indietro Data pubblicazione 23/11/2026 Data archiviazione 08/12/2026 Titolario VI.2 - Uscite e piani di spesa Ufficio responsabile Nessun ufficio responsabile specificato…"
-    }
-   ],
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/6806/documento/CRIC804002",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/6806/documento/CRIC804002"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "92006670191",
-   "id": "4af3a87a1aa7",
-   "nuovo": false
-  },
-  {
-   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
-   "tipo": "Scuola",
    "titolo": "Verbale commissione relativo all'Avviso pubblico prot.n. 8939 del 07.11.2026 relativo all'individuazione di una compagnia teatrale per il progetto \"Lettura scenica di un'opera letteraria\" alla scuola secondaria di Vaiano Cremasco.",
    "pubblicazione": "2026-11-23",
    "scadenza": null,
@@ -1397,6 +134,7 @@
    ],
    "motivi": [
     "teatr",
+    "compagnia teatrale",
     "avviso pubblico"
    ],
    "temi": [
@@ -1413,61 +151,6 @@
    "cig": null,
    "cf": "91037340196",
    "id": "e1ecd2bf0f96",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Capralba",
-   "tipo": "Comune",
-   "titolo": "Avviso di chiusura degli uffici comunali per festa patronale",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "festa patronale"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.comune.capralba.cr.it/it/news?type=3",
-   "fonti": [
-    {
-     "nome": "sito comune.capralba.cr.it",
-     "link": "https://www.comune.capralba.cr.it/it/news?type=3"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00323260190",
-   "id": "149e3daec073",
-   "nuovo": false
-  },
-  {
-   "ente": "\"G. ASELLI\" (Cremona)",
-   "tipo": "Scuola",
-   "titolo": "Circolare n. 212 - Pubblicazione Decreto Team antibullismo e cyberbullismo- Team per l’emergenza antibullismo e cyberbullismo- Tavolo permanente di monitoraggio per la prevenzione ed il contrasto dei fenomeni di bullismo e cyberbullismo",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "bullismo",
-    "cyberbullismo"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/1952/documento/CRPS01000V",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/1952/documento/CRPS01000V"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "80003260199",
-   "id": "e756b5b83286",
    "nuovo": false
   },
   {
@@ -1531,134 +214,6 @@
    "nuovo": false
   },
   {
-   "ente": "Comune di Bonemerse",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.58 DEL 26/11/2026 - AREA AMMINISTRATIVA: BANDO LOMBARDIA STYLE - ID PROGETTO 7245793 CUP B29I25001450006: AFFIDAMENTO SPETTACOLO DI CLOWN E GIOCOLERIA PER MERCATINO DI NATALE ALLA DITTA SMART SOCIETA' COOPERATIVA - IMPRESA SOCIALE: IMPEGNO DI SPESA - CIG BE00A4E6A4",
-   "pubblicazione": "2026-11-26",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "spettacol",
-    "natale",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Natale"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbonemerse/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbonemerse/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": "BE00A4E6A4",
-   "cf": "00308090190",
-   "id": "95bc774d6dbf",
-   "nuovo": false
-  },
-  {
-   "ente": "ISTITUTO COMPRENSIVO - 'PROF.E.CALVI'",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA A CONTRARRE PER TRATTATIVA SU MEPA PROCEDURA D’ACQUISTO N. 6925452 – ACQUISTO STRUMENTI MUSICALI A.S. 2026/27 _ AI SENSI DELL’ART. 50 COMMA 1, LETTERA B DEL D.LGS.36/2023",
-   "pubblicazione": "2026-11-26",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Quando",
-     "testo": "…D’ACQUISTO N. 6925452 – ACQUISTO STRUMENTI MUSICALI A.S. 2026/27 _ AI SENSI DELL’ART. 50 COMMA 1, LETTERA B DEL D.LGS.36/2023 Torna indietro Data pubblicazione 26/11/2026 Allegati Determina a contrarre per TRATTATIVA SU MEPA N. 6925452 STRUMENTI…"
-    }
-   ],
-   "motivi": [
-    "musical"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/4764/documento/CRIC81800X/1",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/4764/documento/CRIC81800X/1"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91036360195",
-   "id": "439df7a829bd",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Casale Cremasco-vidolasco",
-   "tipo": "Biblioteca",
-   "titolo": "DETERMINA N.193 DEL 27/11/2026 - AREA AMMINISTRATIVA: ACQUISTO DI MATERIALE DI PRIMO CONSUMO PER LA BIBLIOTECA - ANNO 2026. CIG: BD898D6559. INTEGRAZIONE DETERMINA N. 172/2026.",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "bibliotec"
-   ],
-   "temi": [
-    "Lettura e biblioteche"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasalecremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasalecremasco/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": "BD898D6559",
-   "cf": "00301440194",
-   "id": "f42cec618476",
-   "nuovo": false
-  },
-  {
-   "ente": "IC SORESINA \"G. BERTESI\"",
-   "tipo": "Scuola",
-   "titolo": "Istituzione commissione valutazione candidature esperti esterni piano estate 2026_2027 e contestuale ocnvocazione",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Quando",
-     "testo": "…commissione valutazione candidature esperti esterni piano estate 2026_2027 e contestuale ocnvocazione Torna indietro Data pubblicazione 27/11/2026 Data archiviazione 12/12/2026 Titolario VII - PERSONALE Ufficio responsabile Nessun ufficio responsabile…"
-    }
-   ],
-   "motivi": [
-    "esperti esterni",
-    "piano estate",
-    "estate"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/3891/documento/CRIC80000P",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/3891/documento/CRIC80000P"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "92006630195",
-   "id": "4e49564a1803",
-   "nuovo": true
-  },
-  {
    "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
    "tipo": "Scuola",
    "titolo": "Verbale commissione e graduatoria provvisoria relativi all'Avviso pubblico prot.n. 9070 del 11.11.2026 relativo all'individuazione di esperto per il progetto \"Teatro in lingua francese\".",
@@ -1692,290 +247,6 @@
    "cf": "91037340196",
    "id": "6c4efda7c7a9",
    "nuovo": false
-  },
-  {
-   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
-   "tipo": "Scuola",
-   "titolo": "Determina e Avviso di selezione per il conferimento di incarichi a esperti interni all’Amm., di altra Amm. e, in subordine, a personale esterno per la realizzazione del progetto “LABORATORIO MUSICALE” nelle scuole primarie dell’Istituto.",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "ALBO PRETORIO Determina e Avviso di selezione per il conferimento di incarichi a esperti interni all’Amm., di altra Amm. e, in subordine, a personale esterno per la realizzazione del progetto “LABORATORIO MUSICALE” nelle scuole primarie dell’Istituto."
-    },
-    {
-     "voce": "Requisiti",
-     "testo": "…Allegato A (domanda di partecipazione).docx Allegato B (titoli valutabili).docx Allegato C (offerta economica).docx Allegato D (certificazione insussistenza).docx Allegato E.pdf Allegato F (dati conto corrente).docx ATTENZIONE"
-    }
-   ],
-   "motivi": [
-    "musical",
-    "musicale",
-    "selezione"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/2856/documento/CRIC82800E",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/2856/documento/CRIC82800E"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91037340196",
-   "id": "43fb233c0eb4",
-   "nuovo": true
-  },
-  {
-   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
-   "tipo": "Scuola",
-   "titolo": "Avviso di selezione per il reclutamento di esperti interni all'Amm. o di altra Amm. e in subordine a personale esterno per la realizzazione del progetto “Educazione all’Affettività” nelle classi terze delle scuole secondarie di primo grado dell’istituto",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…o di altra Amm. e in subordine a personale esterno per la realizzazione del progetto “Educazione all’Affettività” nelle classi terze delle scuole secondarie di primo grado dell’istituto Torna indietro Data pubblicazione 27/11/2026 Data archiviazione…"
-    }
-   ],
-   "motivi": [
-    "affettivita",
-    "selezione",
-    "reclutamento"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/2834/documento/CRIC82800E",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/2834/documento/CRIC82800E"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91037340196",
-   "id": "4e355df0a078",
-   "nuovo": false
-  },
-  {
-   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
-   "tipo": "Scuola",
-   "titolo": "Determina dirigenziale di avvio procedura per la selezione di un esperto interno all’Amm. o di altra Amm. e in subordine a personale esterno per il reclutamento Progetto “Educazione all’Affettività “scuole secondarie di primo grado di bagnolo e Vaiano Cr.",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "affettivita",
-    "selezione",
-    "reclutamento"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/2833/documento/CRIC82800E",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/2833/documento/CRIC82800E"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91037340196",
-   "id": "4c252667fd09",
-   "nuovo": false
-  },
-  {
-   "ente": "IC SORESINA \"G. BERTESI\"",
-   "tipo": "Scuola",
-   "titolo": "Decreto pubblicazione graduatoria provvisoria esperti esterni PIANO ESTATE 2026_2027",
-   "pubblicazione": "2026-11-30",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Quando",
-     "testo": "…graduatoria provvisoria esperti esterni PIANO ESTATE 2026_2027 Torna indietro Data pubblicazione 30/11/2026 Data archiviazione 15/12/2026 Titolario VII - PERSONALE Ufficio responsabile Nessun ufficio responsabile specificato Utente responsabile…"
-    }
-   ],
-   "motivi": [
-    "esperti esterni",
-    "piano estate",
-    "estate"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/3925/documento/CRIC80000P",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/3925/documento/CRIC80000P"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "92006630195",
-   "id": "0ac1ebc51493",
-   "nuovo": true
-  },
-  {
-   "ente": "IC SORESINA \"G. BERTESI\"",
-   "tipo": "Scuola",
-   "titolo": "Verbale commissione valutazione candidature esperti esterni piano estate 2026_2027",
-   "pubblicazione": "2026-11-30",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Quando",
-     "testo": "…commissione valutazione candidature esperti esterni piano estate 2026_2027 Torna indietro Data pubblicazione 30/11/2026 Data archiviazione 15/12/2026 Titolario II.11 - Commissioni e gruppi di lavoro Ufficio responsabile Nessun ufficio responsabile…"
-    }
-   ],
-   "motivi": [
-    "esperti esterni",
-    "piano estate",
-    "estate"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/3894/documento/CRIC80000P",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/3894/documento/CRIC80000P"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "92006630195",
-   "id": "7588e2a3abc5",
-   "nuovo": true
-  },
-  {
-   "ente": "L.SC.UMANE\"S. ANGUISSOLA\" (Cremona)",
-   "tipo": "Scuola",
-   "titolo": "DECRETO DI AVVIO DEL MODULO FORMATIVO “Parole, rispetto, libertà – Modulo B” nell’ambito del Piano Estate 2026-2027 – Programma Nazionale “Scuola e competenze” 2021-2027 – FSE+ – Avviso Pubblico prot. n. 112894 dell’11/05/2026.",
-   "pubblicazione": "2026-12-02",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Quando",
-     "testo": "ALBO DECRETO DI AVVIO DEL MODULO FORMATIVO “Parole, rispetto, libertà – Modulo B” nell’ambito del Piano Estate 2026-2027 – Programma Nazionale “Scuola e competenze” 2021-2027 – FSE+ – Avviso Pubblico prot. n. 112894 dell’11/05/2026."
-    }
-   ],
-   "motivi": [
-    "piano estate",
-    "estate",
-    "avviso pubblico",
-    "fse"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/3367/documento/CRPM02000E",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/3367/documento/CRPM02000E"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "80004700193",
-   "id": "6e9c3ed70f5a",
-   "nuovo": true
-  },
-  {
-   "ente": "L.SC.UMANE\"S. ANGUISSOLA\" (Cremona)",
-   "tipo": "Scuola",
-   "titolo": "DECRETO DI INDIVIDUAZIONE DEI DOCENTI ESPERTI E TUTOR per la realizzazione del modulo formativo “Parole, rispetto, libertà – Modulo B”, nell’ambito del Piano Estate 2026-2027 – Programma Nazionale “Scuola e competenze” 2021-2027 – FSE+",
-   "pubblicazione": "2026-12-02",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "ALBO DECRETO DI INDIVIDUAZIONE DEI DOCENTI ESPERTI E TUTOR per la realizzazione del modulo formativo “Parole, rispetto, libertà – Modulo B”, nell’ambito del Piano Estate 2026-2027 – Programma Nazionale “Scuola e competenze” 2021-2027 – FSE+ Torna indietro…"
-    }
-   ],
-   "motivi": [
-    "piano estate",
-    "estate",
-    "fse"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/3364/documento/CRPM02000E",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/3364/documento/CRPM02000E"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "80004700193",
-   "id": "d5a24e38b155",
-   "nuovo": true
-  },
-  {
-   "ente": "L.SC.UMANE\"S. ANGUISSOLA\" (Cremona)",
-   "tipo": "Scuola",
-   "titolo": "DECRETO INDIVIDUAZIONE DOCENTE EPERTO E TUTOR MODULO PAROLE IN REDAZIONE PIANO ESTATE 2026/27",
-   "pubblicazione": "2026-12-03",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Quando",
-     "testo": "…DOCENTE EPERTO E TUTOR MODULO PAROLE IN REDAZIONE PIANO ESTATE 2026/27 Torna indietro Data pubblicazione 03/12/2026 Data archiviazione 18/12/2026 Titolario IV.2 - Attività extracurricolari Ufficio responsabile Nessun ufficio responsabile specificato…"
-    }
-   ],
-   "motivi": [
-    "piano estate",
-    "estate"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/3368/documento/CRPM02000E",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/3368/documento/CRPM02000E"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "80004700193",
-   "id": "e3c428896bf9",
-   "nuovo": true
   }
  ],
  "copertura": {
@@ -2039,172 +310,6 @@
     "trovati": 0
    },
    {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Torre De' Picenardi",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.facebook.com/bibliotecabonemerse/",
-    "esito": "non letto",
-    "motivo": "bloccato da robots.txt",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comunecicognolo.cr.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.uninedelmona.cr.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comunedisangiovanniincroce.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comunesergnano.it/biblioteca.html",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comunecasalecremascovidolasco.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://rbb.provincia.brescia.it/opac/advanced?op_1=and&field_4=title&lop_4=1&value_4=&field_5=autha&lop_5=1&value_5=garbarino+paola&field_6=q&lop_6=1&value_6=&field_7=home-lib&lop_7=1&value_7=&submit=&sort=score&page=20",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale 'Giuseppe Bonisoli'",
-    "tipo": "Biblioteca",
-    "sito": "https://opac.provincia.cremona.it/library/VESCOVATO/",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale Elio Bozzetti medico e sindaco",
-    "tipo": "Biblioteca",
-    "sito": "https://opac.provincia.brescia.it/library/biblioteca-di-chieve/",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale Giancarla Assandri",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Gussola",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Giuditta Grisi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Robecco D'Oglio",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Martina Ghironi Civardi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Gombito",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Remo Contardi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Annicco",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Salina Teresa (Zina)",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comune.trescorecremasco.gov.it/servizi/biblioteca/index.aspx",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "Biblioteca comunale Walter Tobagi",
-    "tipo": "Biblioteca",
-    "sito": "https://www.camisano.cr.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "Comune di Castelvisconti",
     "tipo": "Comune",
     "sito": "https://www.comune.castelvisconti.cr.it/",
@@ -2224,7 +329,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 1
    },
    {
     "nome": "Comune di Crotta d'Adda",
@@ -2246,7 +351,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "Comune di Izano",
@@ -2301,7 +406,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 4
    },
    {
     "nome": "Comune di Robecco D'Oglio",
@@ -2455,7 +560,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 47
    },
    {
     "nome": "Consorzio Casalasco Servizi Sociali",
@@ -2479,7 +584,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 15
    },
    {
     "nome": "Unione Dei Comuni Centuriati di Bonemerse e Malagnino",
@@ -2499,7 +604,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 31
    },
    {
     "nome": "Unione Dei Comuni Lombarda Dei Fontanili",
@@ -2535,7 +640,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Unione Dei Comuni Lombarda Terrae Fluminis",
@@ -2575,7 +680,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 10
    },
    {
     "nome": "Unione Lombarda Terre di Pievi e Castelli",
@@ -2598,12 +703,16 @@
      },
      {
       "nome": "Trasparenza",
+      "url": "http://www.halleyweb.com/utrpvcst/zf/index.php/trasparenza/index/index/categoria/166/page/item"
+     },
+     {
+      "nome": "Trasparenza",
       "url": "http://www.halleyweb.com/utrpvcst/zf/index.php/trasparenza/index/index/categoria/8"
      }
     ],
-    "voci": 18,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 37
    },
    {
     "nome": "Unione Lombarda dei Comuni Oglio - Ciria",
@@ -2631,7 +740,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 7
    },
    {
     "nome": "Unione Municipia",
@@ -2735,7 +844,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 5
    },
    {
     "nome": "Unione di Comuni Lombarda Unione del Delmona",
@@ -2771,727 +880,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 15
-   },
-   {
-    "nome": "Biblioteca Enzo Mainardi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ticengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca civica",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Pizzighettone (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Acquanegra Cremonese (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Calvatone (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Capergnanica (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Casaletto Ceredano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Casalmorano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Credera Rubbiano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Dovera (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Fiesco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Formigara (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Martignana di Po (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Montodine (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Offanengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Paderno Ponchielli (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Pandino (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Pescarolo Ed Uniti (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Pozzaglio ed Uniti (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ricengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ripalta Arpina (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ripalta Guerina (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Rivarolo del Re Ed Uniti (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Salvirola (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Sospiro (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Trigolo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Campagnola Cremasca (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "http://halleyweb.com/c019054/hh/index.php",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.halleyweb.com/c019054/hh/login.php"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 8
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.unionecenturiati.cr.it/biblioteca-comunale-malagnino/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionecenturiati.cr.it/it/page/150492"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.unionecenturiati.cr.it/it/news"
-     }
-    ],
-    "voci": 6,
-    "trovati": 0,
-    "secondi": 29
-   },
-   {
-    "nome": "Biblioteca comunale \"Adelio Lazzarinetti\" - Servizio Biblioteche Unione del Delmona",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comune.persicodosimo.cr.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/bandi-e-avvisi/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/bandi-e-avvisi/bandi-e-avvisi-del-comune-di-persico-dosimo/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/amministrazione-trasparente/amministrazione-trasparente-del-comune-di-persico-dosimo/bandi-di-gara-e-contratti-del-comune-di-persico-dosimo/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/albo-pretorio/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/albo-pretorio/albo-pretorio-dellunione-di-comuni-lombarda-unione-del-delmona/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/albo-pretorio/albo-pretorio-del-comune-di-gadesco-pieve-delmona/"
-     }
-    ],
-    "voci": 8,
-    "trovati": 0,
-    "secondi": 17
-   },
-   {
-    "nome": "Biblioteca comunale 'Alda Merini'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Bagnolo Cremasco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale 'Italo Mauri'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ripalta Cremasca (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale 'Paolo Origgi'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Vailate (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale 'Rosalba Schiavini'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Pianengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale - Sala polifunzionale 'Chiesa Vecchia'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Casaletto Vaprio (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Anton Enrico Mortara",
-    "tipo": "Biblioteca",
-    "sito": "http://bibliocasalmaggiore.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Cultura",
-      "url": "https://www.bibliocasalmaggiore.it/it/biblioteca/"
-     }
-    ],
-    "voci": 56,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
-    "nome": "Biblioteca comunale Carlo Bertolazzi",
-    "tipo": "Biblioteca",
-    "sito": "https://www.bibliotecarivolta.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.bibliotecarivolta.it/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale Ernesto Clerici",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Spinadesco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Fiorino Soldi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Cella Dati (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale G. Bragadini",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Stagno Lombardo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Pablo Neruda",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Romanengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Prof. R. Cabrini",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Soresina (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale UCL Municipia",
-    "tipo": "Biblioteca",
-    "sito": "https://www.unionemunicipia.it/biblioteca/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionemunicipia.it/category/bandi_concorsi/"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.unionemunicipia.it/albo-pretorio/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.unionemunicipia.it/amministrazione-trasparente/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.unionemunicipia.it/trasparenza/bandi-di-gara-e-contratti/"
-     }
-    ],
-    "voci": 20,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "Biblioteca comunale Virgilio Brocchi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Castelleone (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale comune di voltido",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Voltido (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Capralba",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Capralba (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Madignano",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Madignano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Monte Cremasco",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Monte Cremasco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Ostiano",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ostiano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di San Bassano",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comune.sanbassano.cr.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.sanbassano.cr.it/it/news?type=3"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.sanbassano.cr.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.sanbassano.cr.it/it/news?type=1"
-     },
-     {
-      "nome": "Cultura",
-      "url": "https://www.comune.sanbassano.cr.it/it/events"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanbassano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://trasparenza.comune.sanbassano.cr.it/"
-     }
-    ],
-    "voci": 97,
-    "trovati": 0,
-    "secondi": 59
-   },
-   {
-    "nome": "Biblioteca comunale di San Daniele Po",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di San Daniele Po (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale don Lorenzo Milani",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Vaiano Cremasco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca dei Musei civici di Cremona",
-    "tipo": "Biblioteca",
-    "sito": "http://musei.comune.cremona.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://musei.comune.cremona.it/it"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca del Museo Civico",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comunecrema.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.crema.cr.it/it/news?type=3"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.crema.cr.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.crema.cr.it/it/news?type=1"
-     },
-     {
-      "nome": "Cultura",
-      "url": "https://www.comune.crema.cr.it/it/events"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://crema.trasparenza-valutazione-merito.it/"
-     }
-    ],
-    "voci": 123,
-    "trovati": 0,
-    "secondi": 39
-   },
-   {
-    "nome": "Biblioteca pubblica comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Moscazzano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca pubblica comunale Sergio Torresani",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Casalbuttano Ed Uniti (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Centro Culturale Don Florindo Caserini-Biblioteca",
-    "tipo": "Biblioteca",
-    "sito": "http://www.comune.grumellocremoneseeduniti.cr.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c019051/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c019051/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c019051/zf/index.php/trasparenza/index/index/categoria/148"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c019051/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://comune.grumellocremoneseeduniti.cr.it/novita/3-avviso"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.grumellocremoneseeduniti.cr.it/novita"
-     }
-    ],
-    "voci": 26,
-    "trovati": 0,
-    "secondi": 33
-   },
-   {
-    "nome": "Centro culturale Agorà",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Castelverde (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Centro di Documentazione Cecilia Guerini Rocco",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Spino d'Adda (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Centro fumetto Andrea Pazienza",
-    "tipo": "Biblioteca",
-    "sito": "http://www.cfapaz.org/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.cfapaz.org/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Libreria civica",
-    "tipo": "Biblioteca",
-    "sito": "https://www.bibliocremona.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Cultura",
-      "url": "https://bibliocremona.it/biblioteca/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://bibliocremona.it/amministrazione-trasparente/"
-     }
-    ],
-    "voci": 5,
-    "trovati": 0,
-    "secondi": 13
+    "secondi": 9
    },
    {
     "nome": "Comune di Acquanegra Cremonese",
@@ -3527,7 +916,7 @@
     ],
     "voci": 88,
     "trovati": 0,
-    "secondi": 59
+    "secondi": 68
    },
    {
     "nome": "Comune di Agnadello",
@@ -3563,7 +952,7 @@
     ],
     "voci": 43,
     "trovati": 0,
-    "secondi": 58
+    "secondi": 54
    },
    {
     "nome": "Comune di Annicco",
@@ -3599,7 +988,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 43
    },
    {
     "nome": "Comune di Azzanello",
@@ -3663,7 +1052,7 @@
     ],
     "voci": 60,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 22
    },
    {
     "nome": "Comune di Bonemerse",
@@ -3698,8 +1087,8 @@
      }
     ],
     "voci": 80,
-    "trovati": 1,
-    "secondi": 25
+    "trovati": 0,
+    "secondi": 23
    },
    {
     "nome": "Comune di Bordolano",
@@ -3717,9 +1106,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbordolano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
      }
     ],
-    "voci": 13,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 52
+    "secondi": 50
    },
    {
     "nome": "Comune di Calvatone",
@@ -3739,7 +1128,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "Comune di Camisano",
@@ -3775,7 +1164,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 43
    },
    {
     "nome": "Comune di Campagnola Cremasca",
@@ -3807,7 +1196,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 18
    },
    {
     "nome": "Comune di Capergnanica",
@@ -3879,7 +1268,7 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 40
    },
    {
     "nome": "Comune di Cappella De' Picenardi",
@@ -3898,7 +1287,7 @@
      }
     ],
     "voci": 23,
-    "trovati": 1,
+    "trovati": 0,
     "secondi": 32
    },
    {
@@ -3935,7 +1324,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Casalbuttano Ed Uniti",
@@ -3971,7 +1360,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 31
    },
    {
     "nome": "Comune di Casale Cremasco-vidolasco",
@@ -4006,8 +1395,8 @@
      }
     ],
     "voci": 98,
-    "trovati": 1,
-    "secondi": 47
+    "trovati": 0,
+    "secondi": 42
    },
    {
     "nome": "Comune di Casaletto Ceredano",
@@ -4031,7 +1420,7 @@
     ],
     "voci": 39,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 25
    },
    {
     "nome": "Comune di Casaletto Vaprio",
@@ -4067,7 +1456,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 34
    },
    {
     "nome": "Comune di Casaletto di Sopra",
@@ -4139,7 +1528,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 12
    },
    {
     "nome": "Comune di Casalmorano",
@@ -4175,7 +1564,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 23
    },
    {
     "nome": "Comune di Castel Gabbiano",
@@ -4207,7 +1596,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 12
    },
    {
     "nome": "Comune di Casteldidone",
@@ -4267,7 +1656,7 @@
     ],
     "voci": 662,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 60
    },
    {
     "nome": "Comune di Castelverde",
@@ -4323,7 +1712,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "Comune di Chieve",
@@ -4395,7 +1784,7 @@
     ],
     "voci": 154,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 20
    },
    {
     "nome": "Comune di Corte de' Cortesi con Cignone",
@@ -4431,7 +1820,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Corte de' Frati",
@@ -4491,7 +1880,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 19
    },
    {
     "nome": "Comune di Crema",
@@ -4519,7 +1908,7 @@
     ],
     "voci": 118,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 33
    },
    {
     "nome": "Comune di Cremona",
@@ -4555,7 +1944,7 @@
     ],
     "voci": 213,
     "trovati": 0,
-    "secondi": 131
+    "secondi": 88
    },
    {
     "nome": "Comune di Cremosano",
@@ -4591,7 +1980,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Cumignano sul Naviglio",
@@ -4623,7 +2012,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 17
    },
    {
     "nome": "Comune di Derovere",
@@ -4675,7 +2064,7 @@
     ],
     "voci": 51,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 21
    },
    {
     "nome": "Comune di Fiesco",
@@ -4695,7 +2084,7 @@
     ],
     "voci": 38,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 6
    },
    {
     "nome": "Comune di Formigara",
@@ -4759,7 +2148,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 37
    },
    {
     "nome": "Comune di Gadesco Pieve Delmona",
@@ -4795,7 +2184,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 11
    },
    {
     "nome": "Comune di Genivolta",
@@ -4859,7 +2248,7 @@
     ],
     "voci": 71,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 14
    },
    {
     "nome": "Comune di Gombito",
@@ -4891,7 +2280,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 24
    },
    {
     "nome": "Comune di Grontardo",
@@ -4919,7 +2308,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 20
    },
    {
     "nome": "Comune di Gussola",
@@ -4951,7 +2340,7 @@
     ],
     "voci": 38,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di Isola Dovarese",
@@ -4975,7 +2364,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "Comune di Malagnino",
@@ -5011,7 +2400,7 @@
     ],
     "voci": 85,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 26
    },
    {
     "nome": "Comune di Martignana di Po",
@@ -5082,8 +2471,8 @@
      }
     ],
     "voci": 48,
-    "trovati": 1,
-    "secondi": 18
+    "trovati": 0,
+    "secondi": 19
    },
    {
     "nome": "Comune di Montodine",
@@ -5119,7 +2508,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 27
    },
    {
     "nome": "Comune di Moscazzano",
@@ -5155,7 +2544,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 21
    },
    {
     "nome": "Comune di Motta Baluffi",
@@ -5191,7 +2580,7 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Offanengo",
@@ -5227,7 +2616,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Olmeneta",
@@ -5279,7 +2668,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 38
    },
    {
     "nome": "Comune di Paderno Ponchielli",
@@ -5314,8 +2703,8 @@
      }
     ],
     "voci": 16,
-    "trovati": 1,
-    "secondi": 14
+    "trovati": 0,
+    "secondi": 15
    },
    {
     "nome": "Comune di Pandino",
@@ -5379,7 +2768,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "Comune di Pessina Cremonese",
@@ -5414,8 +2803,8 @@
      }
     ],
     "voci": 39,
-    "trovati": 1,
-    "secondi": 26
+    "trovati": 0,
+    "secondi": 25
    },
    {
     "nome": "Comune di Piadena Drizzona",
@@ -5463,7 +2852,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 15
    },
    {
     "nome": "Comune di Pieranica",
@@ -5499,7 +2888,7 @@
     ],
     "voci": 43,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 17
    },
    {
     "nome": "Comune di Pieve D'Olmi",
@@ -5535,7 +2924,7 @@
     ],
     "voci": 144,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 35
    },
    {
     "nome": "Comune di Pieve San Giacomo",
@@ -5563,7 +2952,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 14
    },
    {
     "nome": "Comune di Pizzighettone",
@@ -5599,7 +2988,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Quintano",
@@ -5635,7 +3024,7 @@
     ],
     "voci": 39,
     "trovati": 0,
-    "secondi": 54
+    "secondi": 48
    },
    {
     "nome": "Comune di Ricengo",
@@ -5671,7 +3060,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "Comune di Ripalta Cremasca",
@@ -5706,8 +3095,8 @@
      }
     ],
     "voci": 34,
-    "trovati": 1,
-    "secondi": 25
+    "trovati": 0,
+    "secondi": 21
    },
    {
     "nome": "Comune di Ripalta Guerina",
@@ -5743,7 +3132,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Rivarolo del Re Ed Uniti",
@@ -5765,21 +3154,21 @@
       "url": "https://rivarolodelreeduniti.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21198"
      },
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.rivarolodelreeduniti.cr.it/it/news?type=3"
-     },
-     {
       "nome": "Notizie",
       "url": "https://www.comune.rivarolodelreeduniti.cr.it/it/menu/news"
      },
      {
       "nome": "Notizie",
       "url": "https://www.comune.rivarolodelreeduniti.cr.it/it/news?type=2"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://rivarolodelreeduniti.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 26,
+    "voci": 19,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 17
    },
    {
     "nome": "Comune di Rivolta D'Adda",
@@ -5810,12 +3199,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsrivoltadadda/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsrivoltadadda/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=81"
      }
     ],
     "voci": 39,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 20
    },
    {
     "nome": "Comune di Romanengo",
@@ -5939,7 +3328,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di San Martino del Lago",
@@ -5955,7 +3344,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 68
    },
    {
     "nome": "Comune di Scandolara Ravara",
@@ -5991,7 +3380,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Scandolara Ripa D'Oglio",
@@ -6019,7 +3408,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Sergnano",
@@ -6055,7 +3444,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 18
    },
    {
     "nome": "Comune di Sesto Ed Uniti",
@@ -6091,7 +3480,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Solarolo Rainerio",
@@ -6107,15 +3496,11 @@
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.solarolorainerio.cr.it/bandi/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.solarolorainerio.cr.it/notizie/"
      }
     ],
-    "voci": 58,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 14
    },
    {
     "nome": "Comune di Soncino",
@@ -6211,7 +3596,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 13
    },
    {
     "nome": "Comune di Spinadesco",
@@ -6234,20 +3619,20 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.spinadesco.cr.it/it/news?type=3"
+      "url": "https://comune.spinadesco.cr.it/it/news?type=3"
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.spinadesco.cr.it/it/news?type=3&from_menu=1"
+      "url": "https://comune.spinadesco.cr.it/it/news?type=3&from_menu=1"
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.spinadesco.cr.it/it/menu/news"
+      "url": "https://comune.spinadesco.cr.it/it/menu/news"
      }
     ],
     "voci": 150,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 68
    },
    {
     "nome": "Comune di Spineda",
@@ -6283,7 +3668,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Spino d'Adda",
@@ -6311,7 +3696,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 19
    },
    {
     "nome": "Comune di Stagno Lombardo",
@@ -6334,8 +3719,8 @@
      }
     ],
     "voci": 17,
-    "trovati": 1,
-    "secondi": 16
+    "trovati": 0,
+    "secondi": 15
    },
    {
     "nome": "Comune di Ticengo",
@@ -6371,7 +3756,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Torlino Vimercati",
@@ -6403,7 +3788,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 47
    },
    {
     "nome": "Comune di Tornata",
@@ -6427,7 +3812,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Torre De' Picenardi",
@@ -6463,7 +3848,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 41
    },
    {
     "nome": "Comune di Torricella del Pizzo",
@@ -6491,7 +3876,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 12
    },
    {
     "nome": "Comune di Trescore Cremasco",
@@ -6519,7 +3904,7 @@
     ],
     "voci": 43,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di Trigolo",
@@ -6551,7 +3936,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 15
    },
    {
     "nome": "Comune di Vaiano Cremasco",
@@ -6583,7 +3968,7 @@
     ],
     "voci": 53,
     "trovati": 0,
-    "secondi": 48
+    "secondi": 47
    },
    {
     "nome": "Comune di Vailate",
@@ -6619,7 +4004,7 @@
     ],
     "voci": 52,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 43
    },
    {
     "nome": "Comune di Volongo",
@@ -6655,7 +4040,7 @@
     ],
     "voci": 63,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 16
    },
    {
     "nome": "Comune di Voltido",
@@ -6669,9 +4054,9 @@
       "url": "https://comune.voltido.cr.it/bandi/"
      }
     ],
-    "voci": 58,
+    "voci": 69,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 42
    },
    {
     "nome": "\"A. GHISLERI - BELTRAMI\" (Cremona)",
@@ -6695,7 +4080,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 16
    },
    {
     "nome": "\"ANTONIO STRADIVARI\" (Cremona)",
@@ -6727,7 +4112,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 7
    },
    {
     "nome": "\"DANIELE MANIN\" (Cremona)",
@@ -6751,7 +4136,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 21
    },
    {
     "nome": "\"G. ASELLI\" (Cremona)",
@@ -6778,8 +4163,8 @@
      }
     ],
     "voci": 41,
-    "trovati": 1,
-    "secondi": 66
+    "trovati": 0,
+    "secondi": 71
    },
    {
     "nome": "\"G. ROMANI\" (Casalmaggiore)",
@@ -6806,8 +4191,8 @@
      }
     ],
     "voci": 135,
-    "trovati": 1,
-    "secondi": 218
+    "trovati": 0,
+    "secondi": 198
    },
    {
     "nome": "\"J. TORRIANI\" (Cremona)",
@@ -6826,7 +4211,7 @@
      }
     ],
     "voci": 81,
-    "trovati": 2,
+    "trovati": 0,
     "secondi": 47
    },
    {
@@ -6847,7 +4232,7 @@
     ],
     "voci": 171,
     "trovati": 0,
-    "secondi": 54
+    "secondi": 17
    },
    {
     "nome": "\"P.SRAFFA\" (Crema)",
@@ -6862,8 +4247,8 @@
      }
     ],
     "voci": 10,
-    "trovati": 1,
-    "secondi": 16
+    "trovati": 0,
+    "secondi": 14
    },
    {
     "nome": "\"STANGA\" (Cremona)",
@@ -6877,9 +4262,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIS00200E/1/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 48,
+    "voci": 49,
     "trovati": 0,
-    "secondi": 155
+    "secondi": 107
    },
    {
     "nome": "CPIA 1 CREMONA",
@@ -6899,7 +4284,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 13
    },
    {
     "nome": "I.I.S LUCA PACIOLI (Crema)",
@@ -6915,7 +4300,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 7
    },
    {
     "nome": "I.I.S. \"G. GALILEI (Crema)",
@@ -6935,7 +4320,7 @@
     ],
     "voci": 55,
     "trovati": 0,
-    "secondi": 183
+    "secondi": 156
    },
    {
     "nome": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
@@ -6950,8 +4335,8 @@
      }
     ],
     "voci": 85,
-    "trovati": 14,
-    "secondi": 256
+    "trovati": 8,
+    "secondi": 202
    },
    {
     "nome": "IC CASALMAGGIORE \"DIOTTI\"",
@@ -6970,8 +4355,8 @@
      }
     ],
     "voci": 43,
-    "trovati": 2,
-    "secondi": 35
+    "trovati": 0,
+    "secondi": 23
    },
    {
     "nome": "IC CASALMAGGIORE \"G.MARCONI\"",
@@ -6994,8 +4379,8 @@
      }
     ],
     "voci": 56,
-    "trovati": 1,
-    "secondi": 39
+    "trovati": 0,
+    "secondi": 33
    },
    {
     "nome": "IC CASTELVERDE \"U.FERRARI\" (Casalbuttano Ed Uniti)",
@@ -7018,8 +4403,8 @@
      }
     ],
     "voci": 209,
-    "trovati": 2,
-    "secondi": 171
+    "trovati": 0,
+    "secondi": 17
    },
    {
     "nome": "IC CREMA TRE - NELSON MANDELA",
@@ -7063,7 +4448,7 @@
     ],
     "voci": 47,
     "trovati": 0,
-    "secondi": 44
+    "secondi": 33
    },
    {
     "nome": "IC CREMONA DUE",
@@ -7085,9 +4470,9 @@
       "url": "https://iccremona2.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 10,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 26
    },
    {
     "nome": "IC CREMONA QUATTRO",
@@ -7115,7 +4500,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 19
    },
    {
     "nome": "IC CREMONA TRE",
@@ -7143,7 +4528,7 @@
     ],
     "voci": 41,
     "trovati": 0,
-    "secondi": 82
+    "secondi": 78
    },
    {
     "nome": "IC CREMONA UNO",
@@ -7166,8 +4551,8 @@
      }
     ],
     "voci": 21,
-    "trovati": 1,
-    "secondi": 105
+    "trovati": 0,
+    "secondi": 86
    },
    {
     "nome": "IC FALCONE BORSELLINO-OFFANENGO (Casaletto Di Sopra)",
@@ -7215,7 +4600,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 22
    },
    {
     "nome": "IC PIZZIGHETTONE SAN BASSANO",
@@ -7243,7 +4628,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 50
+    "secondi": 36
    },
    {
     "nome": "IC SERGNANO \"PRIMO LEVI\" (Camisano)",
@@ -7295,7 +4680,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 186
+    "secondi": 117
    },
    {
     "nome": "IC SORESINA \"G. BERTESI\"",
@@ -7314,8 +4699,8 @@
      }
     ],
     "voci": 113,
-    "trovati": 4,
-    "secondi": 78
+    "trovati": 0,
+    "secondi": 51
    },
    {
     "nome": "IC SOSPIRO \"G.B.PUERARI\"",
@@ -7337,9 +4722,9 @@
       "url": "https://icsospiro.edu.it/novita/amministrazione-trasparente-3/"
      }
     ],
-    "voci": 18,
+    "voci": 19,
     "trovati": 0,
-    "secondi": 94
+    "secondi": 22
    },
    {
     "nome": "IC TRESCORE CREMASCO (Vailate)",
@@ -7355,7 +4740,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 3
    },
    {
     "nome": "IC VESCOVATO \"U.FOSCOLO\" (Gadesco-Pieve Delmona)",
@@ -7383,7 +4768,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 23
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - 'PROF.E.CALVI'",
@@ -7410,8 +4795,8 @@
      }
     ],
     "voci": 96,
-    "trovati": 1,
-    "secondi": 202
+    "trovati": 0,
+    "secondi": 77
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. VISCONTEO DI PANDINO",
@@ -7435,7 +4820,7 @@
     ],
     "voci": 76,
     "trovati": 0,
-    "secondi": 180
+    "secondi": 33
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C.'DEDALO 2000' (GUSSOLA)",
@@ -7458,8 +4843,8 @@
      }
     ],
     "voci": 94,
-    "trovati": 1,
-    "secondi": 103
+    "trovati": 0,
+    "secondi": 68
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC 'E.FERMI' (MONTODINE)",
@@ -7479,7 +4864,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTELLEONE)",
@@ -7506,8 +4891,8 @@
      }
     ],
     "voci": 31,
-    "trovati": 2,
-    "secondi": 153
+    "trovati": 0,
+    "secondi": 134
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'ANTONIO STRADIVARI'",
@@ -7522,7 +4907,7 @@
      }
     ],
     "voci": 10,
-    "trovati": 1,
+    "trovati": 0,
     "secondi": 10
    },
    {
@@ -7543,7 +4928,7 @@
     ],
     "voci": 55,
     "trovati": 0,
-    "secondi": 123
+    "secondi": 93
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'L.EINAUDI'",
@@ -7563,7 +4948,7 @@
     ],
     "voci": 60,
     "trovati": 0,
-    "secondi": 43
+    "secondi": 5
    },
    {
     "nome": "Istituto Comprensivo Crema Due",
@@ -7587,7 +4972,7 @@
     ],
     "voci": 159,
     "trovati": 0,
-    "secondi": 73
+    "secondi": 74
    },
    {
     "nome": "Istituto di Istruzione Superiore P. Sraffa",
@@ -7603,7 +4988,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 17
    },
    {
     "nome": "L.SC.UMANE\"S. ANGUISSOLA\" (Cremona)",
@@ -7626,8 +5011,8 @@
      }
     ],
     "voci": 121,
-    "trovati": 3,
-    "secondi": 127
+    "trovati": 0,
+    "secondi": 118
    },
    {
     "nome": "RACCHETTI - DA VINCI (Crema)",
@@ -7660,6 +5045,8 @@
     "letti": 19
    }
   ],
-  "note": []
+  "note": [
+   "Anagrafe biblioteche ICCU non raggiungibile (errore 504)"
+  ]
  }
 }

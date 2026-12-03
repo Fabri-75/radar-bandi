@@ -1,884 +1,850 @@
-13:05:38 Bergamo: 500 enti {'Altro ente': 10, 'Comune': 243, 'Scuola': 177, 'Biblioteca': 70}
-13:05:38   inizio Comune di Adrara San Martino https://comune.adrarasanmartino.bg.it/
-13:05:38   inizio Comune di Adrara San Rocco https://www.comune.adrarasanrocco.bg.it/
-13:05:38   inizio Comune di Albano Sant'Alessandro https://www.comune.albano.bg.it/
-13:05:38   inizio Comune di Albino https://www.comune.albino.bg.it/
-13:05:38   inizio Comune di Algua https://www.comune.algua.bg.it/
-13:05:38   inizio Comune di Alme' https://www.comune.alme.bg.it/
-13:05:38   inizio Comune di Villa D'Alme' https://www.comune.villadalme.bg.it/
-13:05:38   inizio Comune di Almenno San Bartolomeo https://www.comune.almennosanbartolomeo.bergamo.it/
-13:05:38   inizio Comune di Almenno San Salvatore https://www.comune.almenno-san-salvatore.bg.it/
-13:05:38   inizio Comune di Alzano Lombardo https://www.comune.alzano.bg.it/
-13:05:52   inizio Comune di Ambivere https://www.comune.ambivere.bg.it/
-13:05:52 [1/440] Comune di Almenno San Bartolomeo              letto     voci= 20 utili= 0 
-13:05:56   inizio Comune di Antegnate https://www.comune.antegnate.bg.it/
-13:05:56 [2/440] Comune di Alzano Lombardo                     letto     voci= 32 utili= 0 
-13:05:59   inizio Comune di Arcene https://www.comune.arcene.bg.it/
-13:05:59 [3/440] Comune di Algua                               letto     voci= 36 utili= 0 
-13:06:05   inizio Comune di Ardesio https://www.comune.ardesio.bg.it/
-13:06:05 [4/440] Comune di Adrara San Martino                  letto     voci=  6 utili= 0 
-13:06:10   inizio Comune di Arzago D'Adda https://www.comune.arzago.bg.it/
-13:06:10 [5/440] Comune di Almenno San Salvatore               letto     voci=120 utili= 0 
-13:06:12   inizio Comune di Averara https://www.comune.averara.bg.it/
-13:06:12 [6/440] Comune di Arzago D'Adda                       non letto voci=  0 utili= 0 bloccato da robots.txt
-13:06:21   inizio Comune di Aviatico https://comune.aviatico.bg.it/
-13:06:21 [7/440] Comune di Albino                              letto     voci=136 utili= 0 
-13:06:24   inizio Comune di Azzano San Paolo https://comune.azzanosanpaolo.bg.it/
-13:06:24 [8/440] Comune di Arcene                              letto     voci= 13 utili= 0 
-13:06:25   inizio Comune di Azzone https://www.comune.azzone.bg.it/
-13:06:25 [9/440] Comune di Adrara San Rocco                    letto     voci= 55 utili= 3 
-13:06:26   inizio Comune di Bagnatica https://www.comune.bagnatica.bg.it/
-13:06:26 [10/440] Comune di Azzone                              non letto voci=  0 utili= 0 bloccato da robots.txt
-13:06:26   inizio Comune di Barbata https://www.comune.barbata.bg.it/
-13:06:26 [11/440] Comune di Averara                             letto     voci= 10 utili= 0 
-13:06:28   inizio Comune di Bariano https://www.comune.bariano.bg.it/
-13:06:28 [12/440] Comune di Barbata                             non letto voci=  0 utili= 0 bloccato da robots.txt
-13:06:28   inizio Comune di Barzana https://www.comune.barzana.bg.it/
-13:06:28 [13/440] Comune di Ambivere                            letto     voci= 65 utili= 1 
-13:06:30   inizio Comune di Bedulita https://www.comune.bedulita.bg.it/
-13:06:30 [14/440] Comune di Barzana                             non letto voci=  0 utili= 0 bloccato da robots.txt
-13:06:33   inizio Comune di Berbenno https://www.comune.berbenno.bg.it/
-13:06:33 [15/440] Comune di Villa D'Alme'                       letto     voci=176 utili= 0 
-13:06:34   inizio Comune di Bergamo https://www.comune.bergamo.it/
-13:06:34 [16/440] Comune di Berbenno                            non letto voci=  0 utili= 0 bloccato da robots.txt
-13:06:37   inizio Comune di Berzo San Fermo https://www.comune.berzo-san-fermo.bg.it/
-13:06:37 [17/440] Comune di Antegnate                           letto     voci=147 utili= 2 
-13:06:39   inizio Comune di Bianzano https://www.comune.bianzano.bg.it/
-13:06:39 [18/440] Comune di Alme'                               letto     voci=180 utili= 0 
-13:06:45   inizio Comune di Blello https://www.comune.blello.bg.it/
-13:06:45 [19/440] Comune di Bagnatica                           letto     voci= 28 utili= 0 
-13:06:46   inizio Comune di Bolgare https://www.comune.bolgare.bg.it/
-13:06:46 [20/440] Comune di Azzano San Paolo                    letto     voci= 12 utili= 0 
-13:06:50   inizio Comune di Boltiere https://www.comune.boltiere.bg.it/
-13:06:50 [21/440] Comune di Aviatico                            letto     voci= 36 utili= 0 
-13:06:52   inizio Comune di Bonate Sotto https://www.comune.bonatesotto.bg.it/
-13:06:52 [22/440] Comune di Bianzano                            letto     voci= 18 utili= 0 
-13:06:54   inizio Comune di Bonate Sopra https://www.comune.bonatesopra.bg.it/
-13:06:54 [23/440] Comune di Bonate Sotto                        non letto voci=  0 utili= 0 bloccato da robots.txt
-13:06:55   inizio Comune di Borgo di Terzo https://www.comune.borgo-di-terzo.bg.it/
-13:06:55 [24/440] Comune di Albano Sant'Alessandro              letto     voci= 43 utili= 0 
-13:06:56   inizio Comune di Bossico https://www.comune.bossico.bg.it/
-13:06:56 [25/440] Comune di Bedulita                            non letto voci=  0 utili= 0 sito irraggiungibile
-13:07:02   inizio Comune di Bottanuco https://www.comune.bottanuco.bg.it/
-13:07:02 [26/440] Comune di Berzo San Fermo                     letto     voci= 55 utili= 0 
-13:07:03   inizio Comune di Bracca https://www.comune.bracca.bg.it/
-13:07:03 [27/440] Comune di Ardesio                             letto     voci= 54 utili= 0 
-13:07:07   inizio Comune di Branzi https://www.comune.branzi.bg.it/
-13:07:07 [28/440] Comune di Bolgare                             letto     voci= 27 utili= 0 
-13:07:08   inizio Comune di Brembate https://www.comune.brembate.bg.it/
-13:07:08 [29/440] Comune di Branzi                              non letto voci=  0 utili= 0 bloccato da robots.txt
-13:07:09   inizio Comune di Brembate di Sopra https://www.comune.brembatedisopra.bg.it/
-13:07:09 [30/440] Comune di Boltiere                            letto     voci= 30 utili= 0 
-13:07:10   inizio Comune di Brignano Gera d'Adda https://www.comune.brignano.bg.it/
-13:07:10 [31/440] Comune di Borgo di Terzo                      letto     voci= 35 utili= 0 
-13:07:10   inizio Comune di Brumano https://www.comune.brumano.bg.it/
-13:07:10 [32/440] Comune di Bariano                             letto     voci=104 utili= 0 
-13:07:19   inizio Comune di Brusaporto https://www.comune.brusaporto.bg.it/
-13:07:19 [33/440] Comune di Blello                              letto     voci= 10 utili= 0 
-13:07:19   inizio Comune di San Paolo D'Argon https://www.comune.sanpaolodargon.bg.it/
-13:07:19 [34/440] Comune di Brembate                            letto     voci= 45 utili= 0 
-13:07:22   inizio Comune di Calcinate https://www.comune.calcinate.bg.it/
-13:07:22 [35/440] Comune di Bossico                             non letto voci=  0 utili= 0 sito irraggiungibile
-13:07:26   inizio Comune di Calcio http://www.comune.calcio.bg.it/
-13:07:26 [36/440] Comune di Brignano Gera d'Adda                letto     voci=  6 utili= 0 
-13:07:30   inizio Comune di Calusco D'Adda https://www.comune.caluscodadda.bg.it/
-13:07:30 [37/440] Comune di Brusaporto                          letto     voci= 13 utili= 0 
-13:07:32   inizio Comune di Calvenzano https://www.comune.calvenzano.bg.it/
-13:07:32 [38/440] Comune di Brembate di Sopra                   letto     voci= 45 utili= 0 
-13:07:36   inizio Comune di Camerata Cornello https://www.comune.cameratacornello.bg.it/
-13:07:36 [39/440] Comune di Bracca                              letto     voci=  8 utili= 0 
-13:07:37   inizio Comune di Canonica d'Adda https://www.comune.canonicadadda.bg.it/
-13:07:37 [40/440] Comune di Brumano                             non letto voci=  0 utili= 0 sito irraggiungibile
-13:07:39   inizio Comune di Capizzone https://www.comune.capizzone.bg.it/
-13:07:39 [41/440] Comune di Bonate Sopra                        letto     voci= 31 utili= 0 
-13:07:40   inizio Comune di Capriate San Gervasio https://www.comune.capriate-san-gervasio.bg.it/
-13:07:40 [42/440] Comune di Capizzone                           non letto voci=  0 utili= 0 bloccato da robots.txt
-13:07:44   inizio Comune di Caprino Bergamasco https://www.comune.caprinobergamasco.bg.it/
-13:07:44 [43/440] Comune di Calcinate                           letto     voci= 41 utili= 0 
-13:07:44   inizio Comune di Caravaggio https://www.comune.caravaggio.bg.it/
-13:07:44 [44/440] Comune di Bottanuco                           letto     voci= 77 utili= 0 
-13:07:49   inizio Comune di Carobbio Degli Angeli https://www.comune.carobbio.bg.it/
-13:07:49 [45/440] Comune di San Paolo D'Argon                   letto     voci= 17 utili= 0 
-13:07:51   inizio Comune di Carona https://www.comune.carona.bg.it/
-13:07:51 [46/440] Comune di Calcio                              letto     voci= 44 utili= 3 
-13:07:51   inizio Comune di Carvico https://www.comune.carvico.bg.it/
-13:07:51 [47/440] Comune di Camerata Cornello                   letto     voci= 33 utili= 0 
-13:08:02   inizio Comune di Casazza https://www.comune.casazza.bg.it/
-13:08:02 [48/440] Comune di Bergamo                             letto     voci=238 utili= 0 
-13:08:04   inizio Comune di Casirate D'Adda https://comune.casirate.bg.it/
-13:08:04 [49/440] Comune di Caprino Bergamasco                  letto     voci= 41 utili= 0 
-13:08:11   inizio Comune di Casnigo https://www.comune.casnigo.bg.it/
-13:08:11 [50/440] Comune di Caravaggio                          letto     voci= 45 utili= 0 
-13:08:11   inizio Comune di Cassiglio https://www.comune.cassiglio.bg.it/
-13:08:11 [51/440] Comune di Calusco D'Adda                      letto     voci=169 utili= 0 
-13:08:13   inizio Comune di Castelli Calepio https://www.comune.castellicalepio.bg.it/
-13:08:13 [52/440] Comune di Capriate San Gervasio               letto     voci= 50 utili= 0 
-13:08:15   inizio Comune di Castel Rozzone https://www.comune.castelrozzone.bg.it/
-13:08:15 [53/440] Comune di Castelli Calepio                    non letto voci=  0 utili= 0 bloccato da robots.txt
-13:08:15   inizio Comune di Castione della Presolana https://www.comune.castione.bg.it/
-13:08:15 [54/440] Comune di Carobbio Degli Angeli               non letto voci=  0 utili= 0 sito irraggiungibile
-13:08:16   inizio Comune di Castro (BG) https://www.comune.castro.bg.it/
-13:08:16 [55/440] Comune di Canonica d'Adda                     letto     voci=186 utili= 0 
-13:08:17   inizio Comune di Isola di Fondra https://www.comune.isoladifondra.bg.it/
-13:08:17 [56/440] Comune di Carvico                             non letto voci=  0 utili= 0 sito irraggiungibile
-13:08:18   inizio Comune di Cavernago https://www.comune.cavernago.bg.it/
-13:08:18 [57/440] Comune di Casazza                             letto     voci= 26 utili= 0 
-13:08:29   inizio Comune di Cazzano Sant'Andrea https://www.comune.cazzano.bg.it/
-13:08:29 [58/440] Comune di Cassiglio                           letto     voci= 10 utili= 0 
-13:08:30   inizio Comune di Cenate Sopra https://www.comune.cenatesopra.bg.it/
-13:08:30 [59/440] Comune di Cazzano Sant'Andrea                 non letto voci=  0 utili= 0 bloccato da robots.txt
-13:08:32   inizio Comune di Cenate Sotto https://www.comune.cenatesotto.bg.it/
-13:08:32 [60/440] Comune di Isola di Fondra                     letto     voci= 42 utili= 0 
-13:08:33   inizio Comune di Cene https://www.comune.cene.bg.it/
-13:08:33 [61/440] Comune di Calvenzano                          letto     voci= 67 utili= 0 
-13:08:34   inizio Comune di Cerete https://www.comune.cerete.bg.it/
-13:08:34 [62/440] Comune di Cenate Sotto                        non letto voci=  0 utili= 0 bloccato da robots.txt
-13:08:36   inizio Comune di Chignolo d Isola https://www.comune.chignolodisola.bg.it/
-13:08:36 [63/440] Comune di Castel Rozzone                      letto     voci=  6 utili= 0 
-13:08:36   inizio Comune di Chiuduno https://www.comune.chiuduno.bg.it/
-13:08:36 [64/440] Comune di Carona                              letto     voci= 49 utili= 0 
-13:08:36   inizio Comune di Cisano Bergamasco https://www.comune.cisano.bg.it/
-13:08:36 [65/440] Comune di Cavernago                           letto     voci= 18 utili= 0 
-13:08:38   inizio Comune di Ciserano https://www.comune.ciserano.bg.it/
-13:08:38 [66/440] Comune di Chiuduno                            non letto voci=  0 utili= 0 bloccato da robots.txt
-13:08:40   inizio Comune di Cividate al Piano https://www.comune.cividatealpiano.bg.it/
-13:08:40 [67/440] Comune di Castro (BG)                         letto     voci= 32 utili= 0 
-13:08:45   inizio Comune di Ubiale Clanezzo https://www.comune.ubialeclanezzo.bg.it/
-13:08:45 [68/440] Comune di Casirate D'Adda                     letto     voci= 62 utili= 0 
-13:08:47   inizio Comune di Clusone https://www.comune.clusone.bg.it/
-13:08:47 [69/440] Comune di Cerete                              letto     voci= 43 utili= 0 
-13:08:56   inizio Comune di Colere https://www.comune.colere.bg.it/
-13:08:56 [70/440] Comune di Cividate al Piano                   letto     voci= 15 utili= 2 
-13:08:56   inizio Comune di Cologno al Serio https://www.comune.colognoalserio.bg.it/
-13:08:56 [71/440] Comune di Cenate Sopra                        non letto voci=  0 utili= 0 sito irraggiungibile
-13:08:57   inizio Comune di Colzate https://www.comune.colzate.bg.it/
-13:08:57 [72/440] Comune di Colere                              non letto voci=  0 utili= 0 bloccato da robots.txt
-13:08:57   inizio Comune di Comun Nuovo https://www.comune.comunnuovo.bg.it/
-13:08:57 [73/440] Comune di Cene                                letto     voci= 93 utili= 0 
-13:09:03   inizio Comune di Corna Imagna https://www.comune.cornaimagna.bg.it/
-13:09:03 [74/440] Comune di Casnigo                             letto     voci=188 utili= 0 
-13:09:04   inizio Comune di Cornalba https://www.comune.cornalba.bg.it/
-13:09:04 [75/440] Comune di Corna Imagna                        non letto voci=  0 utili= 0 bloccato da robots.txt
-13:09:06   inizio Comune di Cortenuova https://www.comune.cortenuova.bg.it/
-13:09:06 [76/440] Comune di Ubiale Clanezzo                     letto     voci= 15 utili= 0 
-13:09:13   inizio Comune di Costa Valle Imagna https://www.comune.costavalleimagna.bg.it/
-13:09:13 [77/440] Comune di Comun Nuovo                         letto     voci= 99 utili= 0 
-13:09:17   inizio Comune di Costa di Mezzate https://www.comune.costadimezzate.bg.it/
-13:09:17 [78/440] Comune di Cortenuova                          letto     voci= 26 utili= 0 
-13:09:20   inizio Comune di Costa Serina https://www.comune.costaserina.bg.it/
-13:09:20 [79/440] Comune di Colzate                             letto     voci= 51 utili= 0 
-13:09:21   inizio Comune di Costa Volpino https://www.comune.costavolpino.bg.it/
-13:09:21 [80/440] Comune di Chignolo d Isola                    letto     voci=172 utili= 0 
-13:09:21   inizio Comune di Covo https://www.comune.covo.bg.it/
-13:09:21 [81/440] Comune di Clusone                             letto     voci=119 utili= 0 
-13:09:23   inizio Comune di Credaro https://www.comune.credaro.bg.it/
-13:09:23 [82/440] Comune di Covo                                non letto voci=  0 utili= 0 bloccato da robots.txt
-13:09:28   inizio Comune di Curno https://www.comune.curno.bg.it/
-13:09:28 [83/440] Comune di Cornalba                            letto     voci= 25 utili= 0 
-13:09:29   inizio Comune di Cusio https://www.comune.cusio.bg.it/
-13:09:29 [84/440] Comune di Cisano Bergamasco                   letto     voci=166 utili= 0 
-13:09:29   inizio Comune di Dalmine https://www.comune.dalmine.bg.it/
-13:09:29 [85/440] Comune di Ciserano                            letto     voci=180 utili= 0 
-13:09:35   inizio Comune di Dossena https://www.comune.dossena.bg.it/
-13:09:35 [86/440] Comune di Costa di Mezzate                    letto     voci= 17 utili= 0 
-13:09:36   inizio Comune di Endine Gaiano https://www.comune.endine-gaiano.bg.it/
-13:09:36 [87/440] Comune di Costa Volpino                       letto     voci= 22 utili= 0 
-13:09:39   inizio Comune di Entratico https://www.comune.entratico.bg.it/
-13:09:39 [88/440] Comune di Costa Valle Imagna                  letto     voci= 35 utili= 0 
-13:09:40   inizio Comune di Fara Gera D'Adda https://www.comune.farageradadda.bg.it/
-13:09:40 [89/440] Comune di Cusio                               letto     voci=  3 utili= 0 
-13:09:47   inizio Comune di Fara Olivana Con Sola https://www.comune.faraolivanaconsola.bg.it/
-13:09:47 [90/440] Comune di Endine Gaiano                       letto     voci= 23 utili= 0 
-13:09:49   inizio Comune di Filago https://www.comune.filago.bg.it/
-13:09:49 [91/440] Comune di Dossena                             letto     voci= 48 utili= 0 
-13:09:49   inizio Comune di Fino del Monte https://www.comune.finodelmonte.bg.it/
-13:09:49 [92/440] Comune di Castione della Presolana            letto     voci= 40 utili= 0 
-13:09:54   inizio Comune di Fiorano Al Serio https://www.comune.fioranoalserio.bg.it/
-13:09:54 [93/440] Comune di Fara Olivana Con Sola               letto     voci= 91 utili= 0 
-13:09:56   inizio Comune di Fontanella https://www.comune.fontanella.bg.it/
-13:09:56 [94/440] Comune di Cologno al Serio                    letto     voci=203 utili= 0 
-13:09:58   inizio Comune di Fonteno https://www.comune.fonteno.bg.it/
-13:09:58 [95/440] Comune di Fontanella                          non letto voci=  0 utili= 0 bloccato da robots.txt
-13:10:00   inizio Comune di Foppolo https://www.comune.foppolo.bg.it/
-13:10:00 [96/440] Comune di Fino del Monte                      letto     voci= 43 utili= 0 
-13:10:04   inizio Comune di Foresto Sparso https://www.comune.forestosparso.bg.it/
-13:10:04 [97/440] Comune di Entratico                           letto     voci= 38 utili= 0 
-13:10:04   inizio Comune di Fornovo San Giovanni https://www.comune.fornovosangiovanni.bg.it/
-13:10:04 [98/440] Comune di Dalmine                             letto     voci=134 utili= 0 
-13:10:04   inizio Comune di Fuipiano Valle Imagna https://www.comune.fuipianovalleimagna.bg.it/
-13:10:04 [99/440] Comune di Credaro                             letto     voci= 37 utili= 0 
-13:10:05   inizio Comune di Gandellino https://www.comune.gandellino.bg.it/
-13:10:05 [100/440] Comune di Foresto Sparso                      non letto voci=  0 utili= 0 bloccato da robots.txt
-13:10:11   inizio Comune di Gandino https://www.comune.gandino.bg.it/
-13:10:11 [101/440] Comune di Fonteno                             letto     voci= 16 utili= 0 
-13:10:14   inizio Comune di Gandosso https://www.comune.gandosso.bg.it/
-13:10:14 [102/440] Comune di Costa Serina                        letto     voci= 66 utili= 0 
-13:10:15   inizio Comune di Gaverina Terme https://www.comune.gaverina-terme.bg.it/
-13:10:15 [103/440] Comune di Filago                              non letto voci=  0 utili= 0 sito irraggiungibile
-13:10:17   inizio Comune di Gazzaniga https://www.comune.gazzaniga.bg.it/
-13:10:17 [104/440] Comune di Curno                               letto     voci=183 utili= 0 
-13:10:24   inizio Comune di Ghisalba https://www.comune.ghisalba.bg.it/
-13:10:24 [105/440] Comune di Gandino                             letto     voci= 26 utili= 2 
-13:10:24   inizio Comune di Gorlago https://www.comune.gorlago.bg.it/
-13:10:24 [106/440] Comune di Fara Gera D'Adda                    letto     voci= 36 utili= 0 
-13:10:31   inizio Comune di Gorle https://www.comune.gorle.bg.it/
-13:10:31 [107/440] Comune di Gazzaniga                           letto     voci= 17 utili= 0 
-13:10:31   inizio Comune di Gorno https://www.comune.gorno.bg.it/
-13:10:31 [108/440] Comune di Fuipiano Valle Imagna               non letto voci=  0 utili= 0 sito irraggiungibile
-13:10:32   inizio Comune di Grassobbio https://www.comune.grassobbio.bg.it/
-13:10:32 [109/440] Comune di Gorle                               non letto voci=  0 utili= 0 bloccato da robots.txt
-13:10:32   inizio Comune di Gromo https://www.comune.gromo.bg.it/
-13:10:32 [110/440] Comune di Gorno                               non letto voci=  0 utili= 0 bloccato da robots.txt
-13:10:36   inizio Comune di Grone https://www.comune.grone.bg.it/
-13:10:36 [111/440] Comune di Fiorano Al Serio                    letto     voci= 55 utili= 4 
-13:10:37   inizio Comune di Grumello del Monte https://www.comune.grumellodelmonte.bg.it/
-13:10:37 [112/440] Comune di Foppolo                             letto     voci= 39 utili= 0 
-13:10:38   inizio Comune di Isso https://www.comune.isso.bg.it/
-13:10:38 [113/440] Comune di Ghisalba                            letto     voci= 30 utili= 0 
-13:10:42   inizio Comune di Lallio https://www.comune.lallio.bg.it/
-13:10:42 [114/440] Comune di Gaverina Terme                      non letto voci=  0 utili= 0 sito irraggiungibile
-13:10:43   inizio Comune di Leffe https://www.comune.leffe.bg.it/
-13:10:43 [115/440] Comune di Lallio                              non letto voci=  0 utili= 0 bloccato da robots.txt
-13:10:50   inizio Comune di Lenna https://www.comune.lenna.bg.it/
-13:10:50 [116/440] Comune di Grone                               letto     voci= 39 utili= 0 
-13:10:51 [117/440] Comune di Fornovo San Giovanni                letto     voci= 19 utili= 0 
-13:10:51   inizio Comune di Levate https://www.comune.levate.bg.it/
-13:10:53   inizio Comune di Locatello https://www.comune.locatello.bg.it/
-13:10:53 [118/440] Comune di Levate                              non letto voci=  0 utili= 0 bloccato da robots.txt
-13:10:54   inizio Comune di Lovere https://www.comune.lovere.bg.it/
-13:10:54 [119/440] Comune di Locatello                           non letto voci=  0 utili= 0 bloccato da robots.txt
-13:10:55   inizio Comune di Lurano https://www.comune.lurano.bg.it/
-13:10:55 [120/440] Comune di Gorlago                             letto     voci=  3 utili= 0 
-13:10:57   inizio Comune di Luzzana https://www.comune.luzzana.bg.it/
-13:10:57 [121/440] Comune di Gandosso                            letto     voci= 34 utili= 0 
-13:10:59   inizio Comune di Madone https://www.comune.madone.bg.it/
-13:10:59 [122/440] Comune di Grassobbio                          letto     voci= 29 utili= 0 
-13:11:05   inizio Comune di Mapello https://www.comune.mapello.bg.it/
-13:11:05 [123/440] Comune di Leffe                               letto     voci= 45 utili= 0 
-13:11:05   inizio Comune di Martinengo https://www.comune.martinengo.bg.it/
-13:11:05 [124/440] Comune di Isso                                non letto voci=  0 utili= 0 sito irraggiungibile
-13:11:09   inizio Comune di Medolago https://www.comune.medolago.bg.it/
-13:11:09 [125/440] Comune di Gromo                               letto     voci=105 utili= 0 
-13:11:11   inizio Comune di Mezzoldo https://www.comune.mezzoldo.bg.it/
-13:11:11 [126/440] Comune di Luzzana                             letto     voci=  3 utili= 0 
-13:11:12   inizio Comune di Misano di Gera D'Adda https://www.comune.misano.bg.it/
-13:11:12 [127/440] Comune di Gandellino                          letto     voci= 28 utili= 0 
-13:11:21   inizio Comune di Moio De' Calvi https://www.comune.moiodecalvi.bg.it/
-13:11:21 [128/440] Comune di Medolago                            letto     voci=  9 utili= 0 
-13:11:23   inizio Comune di Monasterolo del Castello https://www.comune.monasterolo-del-castello.bg.it/
-13:11:23 [129/440] Comune di Moio De' Calvi                      non letto voci=  0 utili= 0 bloccato da robots.txt
-13:11:24   inizio Comune di Montello https://www.comune.montello.bg.it/
-13:11:24 [130/440] Comune di Lurano                              letto     voci= 18 utili= 0 
-13:11:24   inizio Comune di Morengo https://www.comune.morengo.bg.it/
-13:11:24 [131/440] Comune di Grumello del Monte                  letto     voci=180 utili= 1 
-13:11:25   inizio Comune di Mornico al Serio https://www.comune.mornicoalserio.bg.it/
-13:11:25 [132/440] Comune di Montello                            non letto voci=  0 utili= 0 bloccato da robots.txt
-13:11:26   inizio Comune di Mozzanica https://www.comune.mozzanica.bg.it/
-13:11:26 [133/440] Comune di Mornico al Serio                    non letto voci=  0 utili= 0 bloccato da robots.txt
-13:11:29   inizio Comune di Mozzo https://www.comune.mozzo.bg.it/
-13:11:29 [134/440] Comune di Mapello                             letto     voci= 20 utili= 0 
-13:11:30   inizio Comune di Nembro https://www.comune.nembro.bg.it/
-13:11:30 [135/440] Comune di Lenna                               letto     voci= 51 utili= 0 
-13:11:32   inizio Comune di Ponte Nossa https://www.comune.pontenossa.bg.it/
-13:11:32 [136/440] Comune di Martinengo                          letto     voci= 32 utili= 0 
-13:11:38   inizio Comune di Olmo al Brembo https://www.comune.olmoalbrembo.bg.it/
-13:11:38 [137/440] Comune di Monasterolo del Castello            letto     voci= 11 utili= 0 
-13:11:38   inizio Comune di Oltre il Colle https://www.comune.oltreilcolle.bg.it/
-13:11:38 [138/440] Comune di Misano di Gera D'Adda               non letto voci=  0 utili= 0 sito irraggiungibile
-13:11:51   inizio Comune di Oltressenda Alta https://www.comune.oltressendaalta.bg.it/
-13:11:51 [139/440] Comune di Mezzoldo                            letto     voci= 22 utili= 0 
-13:11:52   inizio Comune di Oneta https://www.comune.oneta.bg.it/
-13:11:52 [140/440] Comune di Oltressenda Alta                    non letto voci=  0 utili= 0 bloccato da robots.txt
-13:11:55   inizio Comune di Onore https://www.comune.onore.bg.it/
-13:11:55 [141/440] Comune di Nembro                              letto     voci= 47 utili= 0 
-13:11:59   inizio Comune di Orio Al Serio https://www.comune.orioalserio.bg.it/
-13:11:59 [142/440] Comune di Ponte Nossa                         non letto voci=  0 utili= 0 sito irraggiungibile
-13:11:59   inizio Comune di Ornica https://www.comune.ornica.bg.it/
-13:11:59 [143/440] Comune di Lovere                              letto     voci=163 utili= 0 
-13:12:01   inizio Comune di Osio Sopra https://www.comune.osiosopra.bg.it/
-13:12:01 [144/440] Comune di Olmo al Brembo                      letto     voci= 39 utili= 1 
-13:12:05   inizio Comune di Osio Sotto https://www.comune.osiosotto.bg.it/
-13:12:05 [145/440] Comune di Oltre il Colle                      non letto voci=  0 utili= 0 sito irraggiungibile
-13:12:06   inizio Comune di Pagazzano https://www.comune.pagazzano.bg.it/
-13:12:06 [146/440] Comune di Oneta                               letto     voci=  2 utili= 0 
-13:12:10   inizio Comune di Paladina https://www.comune.paladina.bg.it/
-13:12:10 [147/440] Comune di Morengo                             letto     voci= 48 utili= 0 
-13:12:11   inizio Comune di Palazzago https://www.comune.palazzago.bg.it/
-13:12:11 [148/440] Comune di Paladina                            non letto voci=  0 utili= 0 bloccato da robots.txt
-13:12:14   inizio Comune di Palosco https://www.comune.palosco.bg.it/
-13:12:14 [149/440] Comune di Pagazzano                           letto     voci= 52 utili= 0 
-13:12:14   inizio Comune di Parre https://www.comune.parre.bg.it/
-13:12:14 [150/440] Comune di Ornica                              letto     voci= 19 utili= 0 
-13:12:15   inizio Comune di Parzanica https://www.comune.parzanica.bg.it/
-13:12:15 [151/440] Comune di Osio Sopra                          letto     voci= 21 utili= 0 
-13:12:16   inizio Comune di Pedrengo https://www.comune.pedrengo.bg.it/
-13:12:16 [152/440] Comune di Parre                               non letto voci=  0 utili= 0 bloccato da robots.txt
-13:12:17   inizio Comune di Peia https://www.comune.peia.bg.it/
-13:12:17 [153/440] Comune di Orio Al Serio                       letto     voci= 22 utili= 0 
-13:12:26   inizio Comune di Pianico https://www.comune.pianico.bg.it/
-13:12:26 [154/440] Comune di Onore                               letto     voci= 78 utili= 1 
-13:12:30   inizio Comune di Piario https://www.comune.piario.bg.it/
-13:12:30 [155/440] Comune di Pedrengo                            letto     voci=  8 utili= 0 
-13:12:32   inizio Comune di Piazza Brembana https://www.comune.piazzabrembana.bg.it/
-13:12:32 [156/440] Comune di Mozzo                               letto     voci=189 utili= 0 
-13:12:33   inizio Comune di Piazzatorre https://www.comune.piazzatorre.bg.it/
-13:12:33 [157/440] Comune di Palosco                             letto     voci= 23 utili= 0 
-13:12:34   inizio Comune di Piazzolo https://www.comune.piazzolo.bg.it/
-13:12:34 [158/440] Comune di Peia                                letto     voci= 42 utili= 0 
-13:12:39   inizio Comune di Pognano https://www.comune.pognano.bg.it/
-13:12:39 [159/440] Comune di Madone                              letto     voci=211 utili= 1 
-13:12:41   inizio Comune di Ponteranica https://www.comune.ponteranica.bg.it/
-13:12:41 [160/440] Comune di Pianico                             letto     voci= 42 utili= 0 
-13:12:42   inizio Comune di Ponte San Pietro https://www.comune.pontesanpietro.bg.it/
-13:12:42 [161/440] Comune di Osio Sotto                          letto     voci=119 utili= 0 
-13:12:44   inizio Comune di Pontida https://www.comune.pontida.bg.it/
-13:12:44 [162/440] Comune di Palazzago                           letto     voci= 53 utili= 0 
-13:12:47   inizio Comune di Pontirolo Nuovo https://www.comune.pontirolonuovo.bg.it/
-13:12:47 [163/440] Comune di Piazza Brembana                     letto     voci=105 utili= 4 
-13:12:50   inizio Comune di Pradalunga https://www.comune.pradalunga.bg.it/
-13:12:50 [164/440] Comune di Parzanica                           letto     voci= 23 utili= 0 
-13:12:57   inizio Comune di Predore https://www.comune.predore.bg.it/
-13:12:57 [165/440] Comune di Piario                              letto     voci= 41 utili= 0 
-13:12:57   inizio Comune di Premolo https://www.comune.premolo.bg.it/
-13:12:57 [166/440] Comune di Ponteranica                         letto     voci=203 utili= 9 
-13:12:58   inizio Comune di Presezzo https://www.comune.presezzo.bg.it/
-13:12:58 [167/440] Comune di Premolo                             non letto voci=  0 utili= 0 bloccato da robots.txt
-13:13:02   inizio Comune di Pumenengo https://www.comune.pumenengo.bg.it/
-13:13:02 [168/440] Comune di Mozzanica                           letto     voci= 96 utili= 6 
-13:13:07   inizio Comune di Ranica https://www.comune.ranica.bg.it/
-13:13:07 [169/440] Comune di Pontida                             letto     voci= 56 utili= 1 
-13:13:08   inizio Comune di Ranzanico https://www.comune.ranzanico.bg.it/
-13:13:08 [170/440] Comune di Ponte San Pietro                    letto     voci= 36 utili= 0 
-13:13:09   inizio Comune di Riva di Solto https://www.comune.rivadisolto.bg.it/
-13:13:09 [171/440] Comune di Ranzanico                           non letto voci=  0 utili= 0 bloccato da robots.txt
-13:13:10   inizio Comune di Rogno https://www.comune.rogno.bg.it/
-13:13:10 [172/440] Comune di Piazzolo                            letto     voci= 16 utili= 0 
-13:13:10   inizio Comune di Romano di Lombardia https://www.comune.romano.bg.it/
-13:13:10 [173/440] Comune di Pontirolo Nuovo                     letto     voci= 45 utili= 0 
-13:13:11   inizio Comune di Roncobello https://www.comune.roncobello.bg.it/
-13:13:11 [174/440] Comune di Pognano                             letto     voci= 35 utili= 0 
-13:13:12   inizio Comune di Roncola https://www.comune.roncola.bg.it/
-13:13:12 [175/440] Comune di Predore                             letto     voci= 61 utili= 2 
-13:13:13   inizio Comune di Rota d'Imagna https://www.comune.rotadimagna.bg.it/
-13:13:13 [176/440] Comune di Piazzatorre                         letto     voci= 31 utili= 0 
-13:13:14   inizio Comune di Rovetta https://www.comune.rovetta.bg.it/
-13:13:14 [177/440] Comune di Rota d'Imagna                       non letto voci=  0 utili= 0 bloccato da robots.txt
-13:13:16   inizio Comune di San Giovanni Bianco https://www.comune.sangiovannibianco.bg.it/
-13:13:16 [178/440] Comune di Pumenengo                           letto     voci=  7 utili= 0 
-13:13:17   inizio Comune di San Pellegrino Terme https://www.comune.sanpellegrinoterme.bg.it/
-13:13:17 [179/440] Comune di San Giovanni Bianco                 non letto voci=  0 utili= 0 bloccato da robots.txt
-13:13:23   inizio Comune di Santa Brigida https://www.comune.santabrigida.bg.it/
-13:13:23 [180/440] Comune di Presezzo                            letto     voci= 45 utili= 0 
-13:13:28   inizio Comune di Sarnico https://www.comune.sarnico.bg.it/
-13:13:28 [181/440] Comune di Pradalunga                          letto     voci= 34 utili= 0 
-13:13:29   inizio Comune di Scanzorosciate https://www.comune.scanzorosciate.bg.it/
-13:13:29 [182/440] Comune di Rovetta                             letto     voci=  5 utili= 0 
-13:13:31   inizio Comune di Schilpario https://www.comune.schilpario.bg.it/
-13:13:31   inizio Comune di Sedrina https://www.comune.sedrina.bg.it/
-13:13:31 [183/440] Comune di Riva di Solto                       letto     voci= 32 utili= 0 
-13:13:31 [184/440] Comune di Romano di Lombardia                 letto     voci= 25 utili= 0 
-13:13:32   inizio Comune di Selvino https://www.comune.selvino.bg.it/
-13:13:32 [185/440] Comune di Schilpario                          non letto voci=  0 utili= 0 bloccato da robots.txt
-13:13:34   inizio Comune di Seriate https://www.comune.seriate.bg.it/
-13:13:34 [186/440] Comune di Rogno                               letto     voci= 56 utili= 0 
-13:13:35   inizio Comune di Serina https://comune.serina.bg.it/
-13:13:35 [187/440] Comune di Santa Brigida                       letto     voci= 13 utili= 0 
-13:13:35   inizio Comune di Solto Collina https://www.comune.solto-collina.bg.it/
-13:13:35 [188/440] Comune di Roncola                             letto     voci= 36 utili= 0 
-13:13:36   inizio Comune di Solza https://www.comune.solza.bg.it/
-13:13:36 [189/440] Comune di Solto Collina                       non letto voci=  0 utili= 0 bloccato da robots.txt
-13:13:37   inizio Comune di Sorisole https://www.comune.sorisole.bg.it/
-13:13:37 [190/440] Comune di San Pellegrino Terme                letto     voci= 47 utili= 0 
-13:13:38   inizio Comune di Sotto il Monte Giovanni XXIII https://www.comune.sottoilmontegiovannixxiii.bg.it/
-13:13:38 [191/440] Comune di Sorisole                            non letto voci=  0 utili= 0 bloccato da robots.txt
-13:13:48   inizio Comune di Sovere https://www.comune.sovere.bg.it/
-13:13:48 [192/440] Comune di Sedrina                             letto     voci= 31 utili= 0 
-13:13:49   inizio Comune di Spinone Al  Lago https://www.comune.spinone-al-lago.bg.it/
-13:13:49 [193/440] Comune di Selvino                             letto     voci= 36 utili= 0 
-13:13:50   inizio Comune di Spirano https://www.comune.spirano.bg.it/
-13:13:50 [194/440] Comune di Roncobello                          letto     voci= 67 utili= 1 
-13:13:53   inizio Comune di Stezzano https://www.comune.stezzano.bg.it/
-13:13:53 [195/440] Comune di Serina                              letto     voci=146 utili= 6 
-13:13:54   inizio Comune di Strozza https://www.comune.strozza.bg.it/
-13:13:54 [196/440] Comune di Sotto il Monte Giovanni XXIII       letto     voci= 56 utili= 0 
-13:13:58   inizio Comune di Suisio https://www.comune.suisio.bg.it/
-13:13:58 [197/440] Comune di Spinone Al  Lago                    letto     voci= 42 utili= 0 
-13:14:01   inizio Comune di Taleggio https://www.comune.taleggio.bg.it/
-13:14:01 [198/440] Comune di Sovere                              letto     voci=  5 utili= 0 
-13:14:04   inizio Comune di Tavernola Bergamasca https://www.comune.tavernola-bergamasca.bg.it/
-13:14:04 [199/440] Comune di Seriate                             letto     voci=  8 utili= 0 
-13:14:06   inizio Comune di Telgate https://www.comune.telgate.bg.it/
-13:14:06 [200/440] Comune di Scanzorosciate                      letto     voci= 90 utili= 5 
-13:14:07   inizio Comune di Terno d'Isola https://www.comune.ternodisola.bg.it/
-13:14:07 [201/440] Comune di Telgate                             non letto voci=  0 utili= 0 bloccato da robots.txt
-13:14:10   inizio Comune di Torre Boldone https://www.comune.torreboldone.bg.it/
-13:14:10 [202/440] Comune di Solza                               letto     voci= 36 utili= 0 
-13:14:12   inizio Comune di Torre de' Roveri https://www.comune.torrederoveri.bg.it/
-13:14:12 [203/440] Comune di Ranica                              letto     voci=153 utili= 2 
-13:14:13   inizio Comune di Torre Pallavicina https://www.comune.torrepallavicina.bg.it/
-13:14:13 [204/440] Comune di Spirano                             letto     voci= 31 utili= 3 
-13:14:15   inizio Comune di Trescore Balneario https://www.comune.trescore-balneario.bg.it/
-13:14:15 [205/440] Comune di Torre Pallavicina                   non letto voci=  0 utili= 0 bloccato da robots.txt
-13:14:16   inizio Comune di Treviglio https://www.comune.treviglio.bg.it/
-13:14:16 [206/440] Comune di Trescore Balneario                  non letto voci=  0 utili= 0 bloccato da robots.txt
-13:14:20   inizio Comune di Treviolo https://www.comune.treviolo.bg.it/
-13:14:20 [207/440] Comune di Strozza                             non letto voci=  0 utili= 0 sito irraggiungibile
-13:14:20   inizio Comune di Urgnano https://www.comune.urgnano.bg.it/
-13:14:20 [208/440] Comune di Stezzano                            letto     voci= 47 utili= 0 
-13:14:22   inizio Comune di Valbondione https://www.comune.valbondione.bg.it/
-13:14:22 [209/440] Comune di Sarnico                             letto     voci=128 utili= 3 
-13:14:29   inizio Comune di Valbrembo https://www.comune.valbrembo.bg.it/
-13:14:29 [210/440] Comune di Torre Boldone                       letto     voci=  4 utili= 0 
-13:14:29   inizio Comune di Valgoglio https://www.comune.valgoglio.bg.it/
-13:14:29 [211/440] Comune di Taleggio                            letto     voci= 54 utili= 0 
-13:14:36   inizio Comune di Valleve https://www.comune.valleve.bg.it/
-13:14:36 [212/440] Comune di Torre de' Roveri                    letto     voci= 85 utili= 1 
-13:14:40   inizio Comune di Valnegra https://www.comune.valnegra.bg.it/
-13:14:40 [213/440] Comune di Treviolo                            letto     voci= 38 utili= 1 
-13:14:44   inizio Comune di Valtorta https://www.comune.valtorta.bg.it/
-13:14:44 [214/440] Comune di Urgnano                             letto     voci=  9 utili= 0 
-13:14:49   inizio Comune di Vedeseta https://www.comune.vedeseta.bg.it/
-13:14:49 [215/440] Comune di Valbondione                         letto     voci= 71 utili= 6 
-13:14:50   inizio Comune di Verdellino https://www.comune.verdellino.bg.it/
-13:14:50 [216/440] Comune di Suisio                              letto     voci=184 utili= 0 
-13:14:52   inizio Comune di Verdello https://www.comune.verdello.bg.it/
-13:14:52 [217/440] Comune di Verdellino                          non letto voci=  0 utili= 0 bloccato da robots.txt
-13:14:55   inizio Comune di Vertova https://www.comune.vertova.bg.it/
-13:14:55 [218/440] Comune di Valleve                             letto     voci= 49 utili= 0 
-13:14:58   inizio Comune di Viadanica https://www.comune.viadanica.bg.it/
-13:14:58 [219/440] Comune di Valbrembo                           letto     voci= 32 utili= 0 
-13:14:58   inizio Comune di Songavazzo https://www.comune.songavazzo.bg.it/
-13:14:58 [220/440] Comune di Valtorta                            letto     voci= 22 utili= 0 
-13:15:02   inizio Comune di Vigano San Martino https://www.comune.vigano-san-martino.bg.it/
-13:15:02 [221/440] Comune di Treviglio                           letto     voci= 96 utili= 7 
-13:15:02   inizio Comune di Vigolo https://www.comune.vigolo.bg.it/
-13:15:02 [222/440] Comune di Tavernola Bergamasca                letto     voci= 35 utili= 0 
-13:15:05   inizio Comune di Villa D'Adda https://www.comune.villadadda.bg.it/
-13:15:05 [223/440] Comune di Verdello                            letto     voci=  7 utili= 0 
-13:15:06   inizio Comune di Villa di Serio https://www.comune.villadiserio.bg.it/
-13:15:06 [224/440] Comune di Terno d'Isola                       letto     voci=182 utili= 0 
-13:15:07   inizio Comune di Villa D'ogna https://www.comune.villadogna.bg.it/
-13:15:07 [225/440] Comune di Vedeseta                            letto     voci= 20 utili= 0 
-13:15:13   inizio Comune di Villongo https://www.comune.villongo.bg.it/
-13:15:13 [226/440] Comune di Songavazzo                          letto     voci= 55 utili= 0 
-13:15:18   inizio Comune di Vilminore di Scalve https://www.comune.vilminore.bg.it/
-13:15:18 [227/440] Comune di Valgoglio                           letto     voci= 11 utili= 0 
-13:15:19   inizio Comune di Zandobbio https://www.comune.zandobbio.bg.it/
-13:15:19 [228/440] Comune di Valnegra                            letto     voci= 44 utili= 2 
-13:15:19   inizio Comune di Zanica https://www.comune.zanica.bg.it/
-13:15:19 [229/440] Comune di Vilminore di Scalve                 non letto voci=  0 utili= 0 bloccato da robots.txt
-13:15:21   inizio Comune di Zogno https://www.comune.zogno.bg.it/
-13:15:21 [230/440] Comune di Zanica                              non letto voci=  0 utili= 0 bloccato da robots.txt
-13:15:26   inizio Comune di Sant'Omobono Terme https://www.comune.santomobonoterme.bg.it/
-13:15:26 [231/440] Comune di Vigano San Martino                  letto     voci= 34 utili= 0 
-13:15:29   inizio Comune di Val Brembilla https://www.comune.valbrembilla.bg.it/
-13:15:29 [232/440] Comune di Villongo                            letto     voci= 22 utili= 0 
-13:15:34   inizio Comune di Torre De' Busi https://www.comune.torre-debusi.bg.it/
-13:15:34 [233/440] Comune di Vertova                             letto     voci= 61 utili= 5 
-13:15:38   inizio Consorzio Ambiente Territorio e Servizi https://www.consorzioats.it/
-13:15:38 [234/440] Comune di Villa D'ogna                        letto     voci= 42 utili= 5 
-13:15:38   inizio Consorzio Polizia Locale Isola B.sca https://www.polizialocaleisolabg.it/
-13:15:38 [235/440] Comune di Vigolo                              letto     voci= 36 utili= 0 
-13:15:42   inizio Unione Insieme sul Serio https://www.unionesulserio.it/
-13:15:42 [236/440] Consorzio Polizia Locale Isola B.sca          non letto voci=  0 utili= 0 sito irraggiungibile
-13:15:43   inizio Consorzio Servizi Val Cavallina https://www.consorzioservizi.valcavallina.bg.it/
-13:15:43 [237/440] Comune di Viadanica                           letto     voci= 35 utili= 0 
-13:15:43   inizio Unione Comuni della Presolana https://www.unionepresolana.bg.it/
-13:15:43 [238/440] Comune di Val Brembilla                       letto     voci= 20 utili= 0 
-13:15:46   inizio Unione Comunale Dei Colli https://www.unionedeicolli.it/
-13:15:46 [239/440] Comune di Zandobbio                           letto     voci= 30 utili= 0 
-13:15:51   inizio Unione di Comuni Isola Bergamasca https://www.unione.isola.bg.it/
-13:15:51 [240/440] Unione Comuni della Presolana                 letto     voci=  8 utili= 0 
-13:15:53   inizio Unione dei Comuni Lombarda Alme' e Villa D'Alme' https://www.unionealmevilladalme.it/
-13:15:53 [241/440] Comune di Sant'Omobono Terme                  non letto voci=  0 utili= 0 sito irraggiungibile
-13:15:56   inizio Unione Media Val Cavallina https://www.unione.media-val-cavallina.bg.it/
-13:15:56 [242/440] Comune di Zogno                               letto     voci= 55 utili= 0 
-13:15:57   inizio BONATE SOTTO "CLARA LEVI" (Madone) https://www.icbonatesotto.gov.it/
-13:15:57 [243/440] Comune di Villa di Serio                      letto     voci=185 utili= 1 
-13:16:02   inizio TERNO ISOLA -PADRE C.ALBISETTI (Terno D'Isola) https://www.icternodisola.it/
-13:16:02 [244/440] BONATE SOTTO "CLARA LEVI" (Madone)            non letto voci=  0 utili= 0 sito irraggiungibile
-13:16:03   inizio ROVETTA - IC ANDREA FANTONI https://www.scuolerovetta.edu.it/
-13:16:03 [245/440] Consorzio Servizi Val Cavallina               letto     voci= 30 utili= 0 
-13:16:04   inizio GIULIA GABRIELI (Brusaporto) https://www.icbagnatica.edu.it/
-13:16:04 [246/440] Consorzio Ambiente Territorio e Servizi       non letto voci=  0 utili= 0 sito irraggiungibile
-13:16:05   inizio VILLA D'ALME (Alme') https://www.icvilla.edu.it/
-13:16:05 [247/440] Comune di Villa D'Adda                        letto     voci=178 utili= 0 
-13:16:06   inizio BERGAMO "I MILLE" https://www.icimille.edu.it/
-13:16:06 [248/440] Unione Comunale Dei Colli                     letto     voci= 13 utili= 0 
-13:16:07   inizio "ARCHIMEDE" (Treviglio) https://www.isarchimede.edu.it/
-13:16:07 [249/440] Comune di Torre De' Busi                      letto     voci= 45 utili= 0 
-13:16:09   inizio "CESARE PESENTI" (Bergamo) https://www.istitutopesenti.edu.it/
-13:16:09 [250/440] Unione Insieme sul Serio                      non letto voci=  0 utili= 0 sito irraggiungibile
-13:16:12   inizio "VITTORIO EMANUELE II" (Bergamo) https://www.vittorioemanuele.edu.it/
-13:16:12 [251/440] Unione dei Comuni Lombarda Alme' e Villa D'Al letto     voci= 30 utili= 0 
-13:16:15   inizio TAVERNOLA BERGAMASCA https://www.ictavernolabergamasca.edu.it/
-13:16:15 [252/440] Unione di Comuni Isola Bergamasca             letto     voci=107 utili= 0 
-13:16:16   inizio CALCINATE - ALDO MORO https://www.iccalcinate.edu.it/
-13:16:16 [253/440] "ARCHIMEDE" (Treviglio)                       letto     voci= 12 utili= 0 
-13:16:20   inizio ROMANO DI LOMBARDIA"GB. RUBINI" https://www.istitutocomprensivogbrubini.edu.it/
-13:16:20 [254/440] "CESARE PESENTI" (Bergamo)                    non letto voci=  0 utili= 0 errore 429
-13:16:21   inizio PONTE NOSSA https://www.icpontenossa.edu.it/
-13:16:21 [255/440] TERNO ISOLA -PADRE C.ALBISETTI (Terno D'Isola letto     voci= 20 utili= 0 
-13:16:22   inizio TREVIGLIO "DE AMICIS" https://www.icdeamicistreviglio.edu.it/
-13:16:22 [256/440] ROVETTA - IC ANDREA FANTONI                   letto     voci= 20 utili= 0 
-13:16:25   inizio "ALDA MERINI" SCANZOROSCIATE https://www.icscanzorosciate.edu.it/
-13:16:25 [257/440] CALCINATE - ALDO MORO                         letto     voci=  8 utili= 0 
-13:16:30   inizio CISERANO https://www.icciserano.edu.it/
-13:16:30 [258/440] VILLA D'ALME (Alme')                          letto     voci= 20 utili= 1 
-13:16:33   inizio MAPELLO - PIERA GELPI https://www.icmapello.edu.it/
-13:16:33 [259/440] CISERANO                                      letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:16:35   inizio "MAIRONI DA PONTE" (Presezzo) https://www.bettyambiveri.edu.it/
-13:16:35 [260/440] "ALDA MERINI" SCANZOROSCIATE                  letto     voci=  7 utili= 0 
-13:16:35   inizio "PAOLO SARPI" (Bergamo) https://www.liceosarpi.bg.it/
-13:16:35 [261/440] BERGAMO "I MILLE"                             letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:16:40   inizio S. OMOBONO TERME (Locatello) https://www.icsantomobono.edu.it/
-13:16:40 [262/440] MAPELLO - PIERA GELPI                         letto     voci= 20 utili= 0 
-13:16:41   inizio GANDINO (Casnigo) https://www.icgandino.edu.it/
-13:16:41 [263/440] PONTE NOSSA                                   letto     voci=  7 utili= 0 
-13:16:42   inizio "SERAFINO RIVA" (Sarnico) https://www.istitutoriva.edu.it/
-13:16:42 [264/440] TAVERNOLA BERGAMASCA                          letto     voci= 13 utili= 0 
-13:16:44   inizio BERGAMO - DONADONI https://www.istitutodonadoni.edu.it/
-13:16:44 [265/440] "VITTORIO EMANUELE II" (Bergamo)              letto     voci= 10 utili= 0 
-13:16:47   inizio CALCIO MARTIRI DELLA RESISTENZA (Torre Pallavicina https://www.iccalcio.edu.it/
-13:16:47 [266/440] "SERAFINO RIVA" (Sarnico)                     letto     voci=  1 utili= 0 
-13:16:48   inizio I.C. SARNICO - E. DONADONI https://www.icdonadonisarnico.edu.it/
-13:16:48 [267/440] "PAOLO SARPI" (Bergamo)                       letto     voci=  7 utili= 0 
-13:16:49   inizio BERGAMO - DA ROSCIATE https://www.icdarosciate.edu.it/
-13:16:49 [268/440] S. OMOBONO TERME (Locatello)                  letto     voci= 13 utili= 0 
-13:16:50   inizio BERGAMO - G.D. PETTENI (Torre Boldone) https://www.icpetteni.edu.it/
-13:16:50 [269/440] "MAIRONI DA PONTE" (Presezzo)                 letto     voci=  1 utili= 0 
-13:16:52   inizio VILMINORE DI SCALVE https://www.icvilminorediscalve.gov.it/
-13:16:52 [270/440] CALCIO MARTIRI DELLA RESISTENZA (Torre Pallav non letto voci=  0 utili= 0 errore 509
-13:16:57   inizio VALNEGRA - F. GERVASONI (Olmo Al Brembo) https://www.icvalnegra.edu.it/
-13:16:57 [271/440] VILMINORE DI SCALVE                           non letto voci=  0 utili= 0 sito irraggiungibile
-13:16:59   inizio "DECIO CELERI" (Lovere) https://www.liceoceleri.edu.it/
-13:16:59 [272/440] GIULIA GABRIELI (Brusaporto)                  letto     voci= 10 utili= 0 
-13:17:01   inizio ALBINO - G.SOLARI https://www.icalbino.edu.it/
-13:17:01 [273/440] BERGAMO - G.D. PETTENI (Torre Boldone)        letto     voci=  9 utili= 0 
-13:17:03   inizio "DAVID MARIA TUROLDO" (Zogno) https://www.istitutoturoldo.edu.it/
-13:17:03 [274/440] VALNEGRA - F. GERVASONI (Olmo Al Brembo)      letto     voci= 12 utili= 0 
-13:17:05   inizio BORGO DI TERZO (Vigano San Martino) https://www.icborgoditerzo.edu.it/
-13:17:05 [275/440] ROMANO DI LOMBARDIA"GB. RUBINI"               letto     voci= 11 utili= 0 
-13:17:05   inizio BERGAMO - MAZZI (Orio Al Serio) https://www.icmazzi.edu.it/
-13:17:05 [276/440] ALBINO - G.SOLARI                             letto     voci=  1 utili= 0 
-13:17:07   inizio STEZZANO "CAROLI" https://www.iccaroli.edu.it/
-13:17:07 [277/440] BERGAMO - DONADONI                            letto     voci= 62 utili= 0 
-13:17:09   inizio SPIRANO https://www.icspirano.edu.it/
-13:17:09 [278/440] I.C. SARNICO - E. DONADONI                    letto     voci= 15 utili= 0 
-13:17:10   inizio "VALLE D'ARGON" (San Paolo D'Argon) https://www.icsanpaolodargon.edu.it/
-13:17:10 [279/440] BERGAMO - DA ROSCIATE                         letto     voci=  6 utili= 0 
-13:17:13   inizio "ZENALE E BUTINONE" (Treviglio) https://www.zenale.edu.it/
-13:17:14 [280/440] BORGO DI TERZO (Vigano San Martino)           letto     voci=  5 utili= 0 
-13:17:14   inizio VERDELLINO - ZINGONIA https://www.icverdellino.edu.it/
-13:17:14 [281/440] "VALLE D'ARGON" (San Paolo D'Argon)           non letto voci=  0 utili= 0 sito irraggiungibile
-13:17:14   inizio LOVERE https://www.iclovere.edu.it/
-13:17:14 [282/440] SPIRANO                                       letto     voci=  7 utili= 0 
-13:17:17   inizio OSIO SOTTO -PAPA GIOVANNI XXIII https://icosiosotto-papagiovanni.edu.it/
-13:17:17 [283/440] "ZENALE E BUTINONE" (Treviglio)               letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:17:17   inizio "ETTORE MAJORANA" (Seriate) https://www.ettoremajorana.edu.it/
-13:17:17 [284/440] "DAVID MARIA TUROLDO" (Zogno)                 letto     voci= 14 utili= 0 
-13:17:19   inizio GRUMELLO DEL MONTE https://www.icgrumellodelmonte.edu.it/
-13:17:19 [285/440] "DECIO CELERI" (Lovere)                       letto     voci= 52 utili= 0 
-13:17:22   inizio "LUIGI EINAUDI" (Dalmine) https://www.isiseinaudi.it/
-13:17:22 [286/440] BERGAMO - MAZZI (Orio Al Serio)               letto     voci= 24 utili= 0 
-13:17:28   inizio COVO - L. LOTTO http://www.scuolecovo.edu.it/
-13:17:28 [287/440] "ETTORE MAJORANA" (Seriate)                   letto     voci=  1 utili= 0 
-13:17:33   inizio LEFFE https://www.icleffe.gov.it/
-13:17:33 [288/440] LOVERE                                        letto     voci= 52 utili= 0 
-13:17:33   inizio GORLAGO - ALDO MORO (Montello) https://www.icgorlago.gov.it/
-13:17:33 [289/440] "LUIGI EINAUDI" (Dalmine)                     letto     voci=  8 utili= 0 
-13:17:36   inizio PONTE S. PIETRO (Ponte San Pietro) https://www.icpontesanpietro.eu/
-13:17:36 [290/440] COVO - L. LOTTO                               letto     voci=  1 utili= 0 
-13:17:37   inizio BERGAMO - CAMOZZI https://www.iccamozzibergamo.gov.it/
-13:17:37 [291/440] LEFFE                                         non letto voci=  0 utili= 0 sito irraggiungibile
-13:17:38   inizio ISTITUTO COMPRENSIVO TRESCORE (Trescore Balneario) https://ictrescorebalneario.edu.it/
-13:17:38 [292/440] GORLAGO - ALDO MORO (Montello)                non letto voci=  0 utili= 0 sito irraggiungibile
-13:17:39   inizio "ANDREA FANTONI" (Clusone) https://www.istitutofantoni.edu.it/
-13:17:39 [293/440] OSIO SOTTO -PAPA GIOVANNI XXIII               letto     voci= 36 utili= 0 
-13:17:40   inizio SAN GIOVANNI BIANCO https://www.icsangiovannibianco.edu.it/
-13:17:40 [294/440] "ANDREA FANTONI" (Clusone)                    letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:17:41   inizio "GINO STRADA" - CASIRATE (Arzago D'Adda) https://icginostradacasirate.edu.it/
-13:17:41 [295/440] GANDINO (Casnigo)                             letto     voci= 13 utili= 1 
-13:17:41   inizio ZOGNO https://www.iczogno.gov.it/
-13:17:41 [296/440] Unione Media Val Cavallina                    non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-13:17:42   inizio DALMINE "A. MORO" https://www.icmorodalmine.gov.it/
-13:17:42 [297/440] BERGAMO - CAMOZZI                             non letto voci=  0 utili= 0 sito irraggiungibile
-13:17:46   inizio CAPRIATE S.G. " A. MANZONI" (Filago) https://www.iccapriate.gov.it/
-13:17:46 [298/440] ZOGNO                                         non letto voci=  0 utili= 0 sito irraggiungibile
-13:17:47   inizio ALZANO LOMBARDO https://www.icalzanolombardo.edu.it/
-13:17:47 [299/440] DALMINE "A. MORO"                             non letto voci=  0 utili= 0 sito irraggiungibile
-13:17:48   inizio BERGAMO DE AMICIS https://www.istitutodeamicisbergamo.edu.it/
-13:17:48 [300/440] PONTE S. PIETRO (Ponte San Pietro)            letto     voci= 13 utili= 0 
-13:17:50   inizio "MARIAGRAZIA MAMOLI" (Bergamo) https://www.istitutomamoli.edu.it/
-13:17:50 [301/440] CAPRIATE S.G. " A. MANZONI" (Filago)          non letto voci=  0 utili= 0 sito irraggiungibile
-13:17:53   inizio NEMBRO - E.TALPINO https://www.icnembro.edu.it/
-13:17:53 [302/440] BERGAMO DE AMICIS                             non letto voci=  0 utili= 0 sito irraggiungibile
-13:17:54   inizio CURNO https://www.iccurno.edu.it/
-13:17:54 [303/440] STEZZANO "CAROLI"                             letto     voci= 13 utili= 0 
-13:17:59   inizio BERGAMO - V.MUZIO https://www.icmuzio.gov.it/
-13:17:59 [304/440] ALZANO LOMBARDO                               letto     voci= 20 utili= 0 
-13:18:01   inizio ROMANO DI LOMBARDIA "E.FERMI" https://www.icfermiromano.gov.it/
-13:18:01 [305/440] VERDELLINO - ZINGONIA                         letto     voci= 55 utili= 1 
-13:18:02   inizio VILLONGO (Gandosso) https://www.icvillongo.it/
-13:18:02 [306/440] CURNO                                         letto     voci=  6 utili= 0 
-13:18:04   inizio SOVERE "DANIELE SPADA" https://www.icsovere.edu.it/
-13:18:04 [307/440] BERGAMO - V.MUZIO                             non letto voci=  0 utili= 0 sito irraggiungibile
-13:18:04   inizio I. C. "G. CARDUCCI" (Dalmine) https://www.iccarducci.edu.it/
-13:18:04 [308/440] ISTITUTO COMPRENSIVO TRESCORE (Trescore Balne letto     voci= 12 utili= 0 
-13:18:05   inizio COSTA VOLPINO https://www.iccostavolpino.edu.it/
-13:18:05 [309/440] ROMANO DI LOMBARDIA "E.FERMI"                 non letto voci=  0 utili= 0 sito irraggiungibile
-13:18:05   inizio ISTITUTO COMPRENSIVO CHIUDUNO (Bolgare) https://www.icchiuduno.edu.it/
-13:18:05 [310/440] NEMBRO - E.TALPINO                            letto     voci= 10 utili= 0 
-13:18:06   inizio "IVAN PIANA" (Lovere) https://www.ispiana.edu.it/
-13:18:06 [311/440] "MARIAGRAZIA MAMOLI" (Bergamo)                letto     voci=  4 utili= 0 
-13:18:09   inizio "VALLE SERIANA" (Gazzaniga) https://www.istitutovalleseriana.edu.it/
-13:18:09 [312/440] VILLONGO (Gandosso)                           non letto voci=  0 utili= 0 errore 526
-13:18:09   inizio IC VALLE SERINA-S.PELLEGRINO T. (San Pellegrino Te https://www.icvalleserinasanpellegrinoterme.edu.it/
-13:18:09 [313/440] SOVERE "DANIELE SPADA"                        letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:18:12   inizio GAZZANIGA (Cene) https://www.icgazzaniga.edu.it/
-13:18:12 [314/440] GRUMELLO DEL MONTE                            letto     voci= 50 utili= 2 
-13:18:14   inizio "GIULIO NATTA" (Bergamo) https://www.nattabg.gov.it/
-13:18:14 [315/440] "VALLE SERIANA" (Gazzaniga)                   non letto voci=  0 utili= 0 errore 509
-13:18:14   inizio "LORENZO FEDERICI" (Trescore Balneario) https://www.liceofederici.edu.it/
-13:18:14 [316/440] ISTITUTO COMPRENSIVO CHIUDUNO (Bolgare)       letto     voci=  1 utili= 0 
-13:18:14   inizio ISTITUTO COMPRENSIVO "C. ZONCA" (Treviolo) https://www.ictreviolo.edu.it/
-13:18:14 [317/440] "IVAN PIANA" (Lovere)                         non letto voci=  0 utili= 0 errore 509
-13:18:15   inizio TREVIGLIO "GROSSI" https://www.icgrossitreviglio.it/
-13:18:15 [318/440] I. C. "G. CARDUCCI" (Dalmine)                 letto     voci= 13 utili= 1 
-13:18:18   inizio BONATE SOPRA "ALDO MORO" https://www.icaldomorobonatesopra.gov.it/
-13:18:18 [319/440] IC VALLE SERINA-S.PELLEGRINO T. (San Pellegri letto     voci= 10 utili= 0 
-13:18:18   inizio I.T. TECNOLOGICO ED ECONOMICO VILMINORE (Vilminore https://www.icvilminorediscalve.edu.it/
-13:18:18 [320/440] "GIULIO NATTA" (Bergamo)                      non letto voci=  0 utili= 0 sito irraggiungibile
-13:18:19   inizio CISANO BERGAMASCO (Caprino Bergamasco) http://www.comprensivocisano.edu.it/
-13:18:19 [321/440] TREVIGLIO "GROSSI"                            non letto voci=  0 utili= 0 sito irraggiungibile
-13:18:20   inizio MOZZANICA "L. DA VINCI" (Fornovo San Giovanni) https://www.icmozzanica.edu.it/
-13:18:20 [322/440] GAZZANIGA (Cene)                              letto     voci= 22 utili= 0 
-13:18:22   inizio ISTITUTO "RITA LEVI-MONTALCINI" (Bottanuco) https://www.icsuisio.edu.it/
-13:18:22 [323/440] BONATE SOPRA "ALDO MORO"                      non letto voci=  0 utili= 0 sito irraggiungibile
-13:18:23   inizio COLOGNO - "ABATE G.BRAVI" (Cologno Al Serio) https://www.iccolognoalserio.it/
-13:18:23 [324/440] ISTITUTO COMPRENSIVO "C. ZONCA" (Treviolo)    letto     voci=  9 utili= 0 
-13:18:29   inizio I.C. "B. COLLEONI" URGNANO https://www.icurgnano.gov.it/
-13:18:29 [325/440] CISANO BERGAMASCO (Caprino Bergamasco)        letto     voci= 12 utili= 0 
-13:18:31   inizio GROMO - SORELLE DE MARCHI (Valgoglio) https://www.icgromo.gov.it/
-13:18:31 [326/440] TREVIGLIO "DE AMICIS"                         letto     voci=134 utili= 6 
-13:18:34   inizio "GIOVANNI FALCONE" (Bergamo) https://www.liceofalconebg.edu.it/
-13:18:34 [327/440] I.C. "B. COLLEONI" URGNANO                    non letto voci=  0 utili= 0 sito irraggiungibile
-13:18:36   inizio I.C. FARA D'ADDA (Pontirolo Nuovo) https://www.icfara.gov.it/
-13:18:36 [328/440] GROMO - SORELLE DE MARCHI (Valgoglio)         non letto voci=  0 utili= 0 sito irraggiungibile
-13:18:37   inizio "GAETANO CANTONI" (Treviglio) https://www.agrariacantoni.edu.it/
-13:18:37 [329/440] ISTITUTO "RITA LEVI-MONTALCINI" (Bottanuco)   letto     voci= 18 utili= 1 
-13:18:37   inizio BREMBATE SOTTO https://www.icbrembate.it/
-13:18:37 [330/440] "LORENZO FEDERICI" (Trescore Balneario)       letto     voci=  5 utili= 0 
-13:18:39   inizio SERIATE - CESARE BATTISTI https://www.icbattistiseriate.edu.it/
-13:18:39 [331/440] MOZZANICA "L. DA VINCI" (Fornovo San Giovanni letto     voci=  3 utili= 0 
-13:18:39   inizio SAN PELLEGRINO TERME https://www.issanpellegrino.edu.it/
-13:18:39 [332/440] I.T. TECNOLOGICO ED ECONOMICO VILMINORE (Vilm letto     voci= 32 utili= 0 
-13:18:40   inizio BARIANO https://www.icbariano.edu.it/
-13:18:40 [333/440] I.C. FARA D'ADDA (Pontirolo Nuovo)            non letto voci=  0 utili= 0 sito irraggiungibile
-13:18:43   inizio VAL BREMBILLA-GIOVANNI XXIII https://www.icvalbrembilla.edu.it/
-13:18:43 [334/440] "GIOVANNI FALCONE" (Bergamo)                  letto     voci= 13 utili= 3 
-13:18:43   inizio RANICA - MARIA PIAZZOLI https://www.icranica.edu.it/
-13:18:43 [335/440] SAN GIOVANNI BIANCO                           letto     voci= 27 utili= 6 
-13:18:44   inizio "G.B. RUBINI" (Romano Di Lombardia) https://www.gbrubini.edu.it/
-13:18:44 [336/440] "GAETANO CANTONI" (Treviglio)                 letto     voci= 10 utili= 0 
-13:18:45   inizio CASAZZA (Monasterolo Del Castello) https://www.iccasazza.edu.it/
-13:18:45 [337/440] SERIATE - CESARE BATTISTI                     letto     voci= 14 utili= 0 
-13:18:46   inizio MARTINENGO https://www.icmartinengo.edu.it/
-13:18:46 [338/440] "GINO STRADA" - CASIRATE (Arzago D'Adda)      letto     voci= 32 utili= 3 
-13:18:47   inizio "ALFREDO SONZOGNI" (Nembro) https://www.alberghierosonzogni.it/
-13:18:47 [339/440] SAN PELLEGRINO TERME                          non letto voci=  0 utili= 0 errore 509
-13:18:49   inizio ZANICA https://www.iczanica.it/
-13:18:49 [340/440] MARTINENGO                                    letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:18:50   inizio ARCENE - C.CONSONNI (Lurano) https://www.icarcene.it/
-13:18:50 [341/440] BREMBATE SOTTO                                letto     voci= 16 utili= 0 
-13:18:51   inizio C.P.I.A. 1 BERGAMO https://www.cpia1bergamo.edu.it/
-13:18:51 [342/440] "G.B. RUBINI" (Romano Di Lombardia)           letto     voci=  8 utili= 0 
-13:18:51   inizio VERDELLO "DON MILANI" https://www.icverdello.edu.it/
-13:18:51 [343/440] ZANICA                                        letto     voci=  2 utili= 0 
-13:18:54   inizio VERTOVA (Colzate) https://www.icvertova.edu.it/
-13:18:54   inizio "GUGLIELMO OBERDAN" (Treviglio) https://www.oberdan.edu.it/
-13:18:54 [344/440] COSTA VOLPINO                                 letto     voci= 37 utili= 0 
-13:18:54 [345/440] RANICA - MARIA PIAZZOLI                       letto     voci= 22 utili= 6 
-13:18:54   inizio ISTITUTO COMPRENSIVO CONVITTO (Lovere) https://www.convittolovere.edu.it/
-13:18:54 [346/440] COLOGNO - "ABATE G.BRAVI" (Cologno Al Serio)  letto     voci= 13 utili= 2 
-13:18:54   inizio "CATERINA CANIANA" (Bergamo) https://www.istitutocaniana.edu.it/
-13:18:54 [347/440] VERDELLO "DON MILANI"                         letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:18:54   inizio CASTELLI CAL.- FRA A.DA CALEPIO (Castelli Calepio) https://www.iccalepio.edu.it/
-13:18:54 [348/440] ARCENE - C.CONSONNI (Lurano)                  non letto voci=  0 utili= 0 sito irraggiungibile
-13:18:55   inizio SORISOLE "A. LANFRANCHI" https://www.icsorisole.edu.it/
-13:18:55 [349/440] VAL BREMBILLA-GIOVANNI XXIII                  letto     voci=  8 utili= 0 
-13:18:55   inizio IC MASTRI CARAVAGGINI (Caravaggio) https://icmastricaravaggini.edu.it/
-13:18:55 [350/440] CASAZZA (Monasterolo Del Castello)            letto     voci= 13 utili= 0 
-13:18:56   inizio CLUSONE (Piario) https://www.icclusone.edu.it/
-13:18:56 [351/440] "ALFREDO SONZOGNI" (Nembro)                   letto     voci= 12 utili= 0 
-13:18:57   inizio VILLA DI SERIO - F.NULLO https://www.icvilladiserio.edu.it/
-13:18:57 [352/440] ISTITUTO COMPRENSIVO CONVITTO (Lovere)        letto     voci=  1 utili= 0 
-13:18:58   inizio ALMENNO S.BARTOLOMEO L.ANGELINI (Palazzago) https://www.iclangelini.gov.it/
-13:18:58 [353/440] "GUGLIELMO OBERDAN" (Treviglio)               letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:19:02   inizio ALMENNO S.SALV. -GIOVANNI XXIII (Almenno San Salva https://www.icalmennosansalvatore.edu.it/
-13:19:02 [354/440] BARIANO                                       letto     voci= 30 utili= 0 
-13:19:02   inizio "GUIDO GALLI" (Bergamo) https://www.istitutoguidogalli.edu.it/
-13:19:02 [355/440] ALMENNO S.BARTOLOMEO L.ANGELINI (Palazzago)   non letto voci=  0 utili= 0 sito irraggiungibile
-13:19:03   inizio "GIACOMO QUARENGHI" (Bergamo) https://www.istitutoquarenghi.edu.it/
-13:19:03 [356/440] SORISOLE "A. LANFRANCHI"                      letto     voci= 15 utili= 0 
-13:19:09   inizio BERGAMO - S.LUCIA https://www.icsantalucia.edu.it/
-13:19:09 [357/440] "CATERINA CANIANA" (Bergamo)                  letto     voci= 11 utili= 0 
-13:19:09   inizio CPIA 2 BERGAMO (Verdellino) https://www.cpiatreviglio.edu.it/
-13:19:09 [358/440] VERTOVA (Colzate)                             letto     voci=  1 utili= 0 
-13:19:14   inizio ISTITUTO COMPRENSIVO AZZANOS.P. (Azzano San Paolo) https://www.azzanoscuole.edu.it/
-13:19:14 [359/440] ALMENNO S.SALV. -GIOVANNI XXIII (Almenno San  letto     voci= 10 utili= 0 
-13:19:14   inizio "LORENZO LOTTO" (Trescore Balneario) https://islotto.edu.it/
-13:19:14 [360/440] CPIA 2 BERGAMO (Verdellino)                   letto     voci=  5 utili= 0 
-13:19:14   inizio LICEO LINGUISTICO "CESARE BATTISTI" (Lovere) https://www.convittolovere.gov.it/
-13:19:14 [361/440] CLUSONE (Piario)                              letto     voci= 26 utili= 0 
-13:19:15   inizio CARVICO - E. FERMI https://www.iccarvico.edu.it/
-13:19:15 [362/440] C.P.I.A. 1 BERGAMO                            letto     voci= 21 utili= 0 
-13:19:16   inizio CALUSCO D'ADDA https://www.scuolacalusco.edu.it/
-13:19:16 [363/440] VILLA DI SERIO - F.NULLO                      letto     voci= 21 utili= 0 
-13:19:16   inizio "OSCAR ARNULFO ROMERO" (Albino) https://www.isisromero.it/
-13:19:16 [364/440] ISTITUTO COMPRENSIVO AZZANOS.P. (Azzano San P letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:19:18   inizio " GIACOMO E PIO MANZU' " (Bergamo) https://www.lasbg.it/
-13:19:18 [365/440] IC MASTRI CARAVAGGINI (Caravaggio)            letto     voci=  3 utili= 0 
-13:19:18   inizio "GALILEO GALILEI" (Caravaggio) https://www.liceogalilei.edu.it/
-13:19:18 [366/440] "GIACOMO QUARENGHI" (Bergamo)                 letto     voci= 23 utili= 0 
-13:19:19   inizio "SIMONE WEIL" (Treviglio) https://www.isweil.edu.it/
-13:19:19 [367/440] LICEO LINGUISTICO "CESARE BATTISTI" (Lovere)  non letto voci=  0 utili= 0 sito irraggiungibile
-13:19:20   inizio "MARIO RIGONI STERN" (Bergamo) https://www.iisrigonistern.it/
-13:19:20 [368/440] "LORENZO LOTTO" (Trescore Balneario)          letto     voci=  5 utili= 0 
-13:19:21   inizio "LORENZO MASCHERONI" (Bergamo) https://www.liceomascheroni.it/
-13:19:21 [369/440] BERGAMO - S.LUCIA                             letto     voci= 14 utili= 0 
-13:19:21   inizio "PIETRO PALEOCAPA" (Bergamo) https://www.itispaleocapa.it/
-13:19:21 [370/440] CASTELLI CAL.- FRA A.DA CALEPIO (Castelli Cal letto     voci=  3 utili= 0 
-13:19:22   inizio "DON LORENZO MILANI" (Romano Di Lombardia) https://www.liceodonmilaniromano.edu.it/
-13:19:22 [371/440] "OSCAR ARNULFO ROMERO" (Albino)               letto     voci=  2 utili= 0 
-13:19:23   inizio "GUGLIELMO MARCONI" (Dalmine) https://www.itisdalmine.edu.it/
-13:19:23 [372/440] "GUIDO GALLI" (Bergamo)                       letto     voci= 27 utili= 0 
-13:19:25   inizio GORLE https://www.icgorle.it/
-13:19:25 [373/440] "DON LORENZO MILANI" (Romano Di Lombardia)    letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:19:25   inizio "FILIPPO LUSSANA" (Bergamo) https://www.liceolussana.edu.it/
-13:19:25 [374/440] "GALILEO GALILEI" (Caravaggio)                letto     voci=  7 utili= 0 
-13:19:26   inizio "P. SECCO SUARDO" (Bergamo) https://www.suardo.edu.it/
-13:19:26 [375/440] CALUSCO D'ADDA                                letto     voci= 15 utili= 0 
-13:19:26   inizio "EDOARDO AMALDI" (Alzano Lombardo) https://www.liceoamaldi.edu.it/
-13:19:26 [376/440] "SIMONE WEIL" (Treviglio)                     non letto voci=  0 utili= 0 errore 509
-13:19:26   inizio Istituto Comprensivo Dalmine A.Moro https://www.icmorodalmine.edu.it/
-13:19:26 [377/440] " GIACOMO E PIO MANZU' " (Bergamo)            letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:19:29   inizio Istituto Comprensivo De Amicis Treviglio https://www.icdeamicistreviglio.it/
-13:19:29 [378/440] "LORENZO MASCHERONI" (Bergamo)                letto     voci=  3 utili= 0 
-13:19:29   inizio Istituto Comprensivo Treviglio Grossi https://www.icgrossitreviglio.edu.it/
-13:19:29 [379/440] Istituto Comprensivo Dalmine A.Moro           letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:19:32   inizio Istituto Superiore Bortolo Belotti https://www.isbelotti.edu.it/
-13:19:32 [380/440] "FILIPPO LUSSANA" (Bergamo)                   letto     voci=  1 utili= 0 
-13:19:32   inizio Istituto Statale di Istruzione Superiore Guido Gal https://www.isgalli.edu.it/
-13:19:32 [381/440] Istituto Comprensivo De Amicis Treviglio      non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 403)
-13:19:33   inizio ISTITUTO COMPRENSIVO - BERGAMO DE AMICIS https://www.icdeamicisbergamo.edu.it/
-13:19:33 [382/440] Istituto Comprensivo Treviglio Grossi         letto     voci=  4 utili= 0 
-13:19:35   inizio ISTITUTO COMPRENSIVO - BERGAMO V.MUZIO https://www.icmuzio.edu.it/
-13:19:35 [383/440] "MARIO RIGONI STERN" (Bergamo)                letto     voci=  7 utili= 0 
-13:19:36   inizio ISTITUTO COMPRENSIVO - BERGAMO - CAMOZZI https://www.iccamozzi.edu.it/
-13:19:36 [384/440] "P. SECCO SUARDO" (Bergamo)                   letto     voci= 15 utili= 0 
-13:19:40   inizio ISTITUTO COMPRENSIVO - ALMENNO S.B. LUIGI ANGELINI https://www.iclangelini.edu.it/
-13:19:40 [385/440] "EDOARDO AMALDI" (Alzano Lombardo)            letto     voci= 15 utili= 6 
-13:19:40   inizio ISTITUTO COMPRENSIVO - ARCENE - C.CONSONNI https://www.icarcene.edu.it/
-13:19:40 [386/440] ISTITUTO COMPRENSIVO - BERGAMO DE AMICIS      letto     voci=  9 utili= 0 
-13:19:41   inizio ISTITUTO COMPRENSIVO - BONATE SOPRA - ALDO MORO https://www.icaldomorobonatesopra.it/
-13:19:41 [387/440] Istituto Statale di Istruzione Superiore Guid letto     voci= 17 utili= 0 
-13:19:43   inizio ISTITUTO COMPRENSIVO - BONATE SOTTO I C. 'CLARA LE https://www.icbonatesotto.it/
-13:19:43 [388/440] "GUGLIELMO MARCONI" (Dalmine)                 letto     voci= 12 utili= 0 
-13:19:43   inizio ISTITUTO COMPRENSIVO - BREMBATE SOTTO https://www.icbrembate.edu.it/
-13:19:43 [389/440] ISTITUTO COMPRENSIVO - ARCENE - C.CONSONNI    letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:19:45   inizio ISTITUTO COMPRENSIVO - CAPRIATE S.G. ' A. MANZONI' https://www.iccapriate.edu.it/
-13:19:45 [390/440] ISTITUTO COMPRENSIVO - ALMENNO S.B. LUIGI ANG letto     voci=  3 utili= 0 
-13:19:48   inizio ISTITUTO COMPRENSIVO - FARA D'ADDA https://www.icfara.edu.it/
-13:19:48 [391/440] GORLE                                         letto     voci=  9 utili= 0 
-13:19:53   inizio ISTITUTO COMPRENSIVO - GORLAGO - ALDO MORO https://www.icgorlago.edu.it/
-13:19:53 [392/440] ISTITUTO COMPRENSIVO - BREMBATE SOTTO         letto     voci= 16 utili= 0 
-13:19:56   inizio ISTITUTO COMPRENSIVO - GROMO - SORELLE DE MARCHI https://icgromo.edu.it/
-13:19:56 [393/440] ISTITUTO COMPRENSIVO - CAPRIATE S.G. ' A. MAN letto     voci=  5 utili= 0 
-13:19:56   inizio ISTITUTO COMPRENSIVO - LEFFE ISTITUTO COMPRENSIVO https://www.icleffe.edu.it/
-13:19:56 [394/440] ISTITUTO COMPRENSIVO - BONATE SOPRA - ALDO MO letto     voci= 13 utili= 0 
-13:19:57   inizio ISTITUTO COMPRENSIVO - OSIO SOPRA https://www.icosiosopra.edu.it/
-13:19:57 [395/440] ISTITUTO COMPRENSIVO - BONATE SOTTO I C. 'CLA letto     voci=  8 utili= 0 
-13:19:57   inizio ISTITUTO COMPRENSIVO - MOZZANICA 'L. DA VINCI' https://www.icmozzanica.gov.it/
-13:19:57 [396/440] ISTITUTO COMPRENSIVO - BERGAMO - CAMOZZI      letto     voci=  8 utili= 0 
-13:20:01   inizio ISTITUTO COMPRENSIVO - PONTE S. PIETRO https://www.icpontesanpietro.edu.it/
-13:20:01 [397/440] Istituto Superiore Bortolo Belotti            letto     voci= 22 utili= 0 
-13:20:01   inizio ISTITUTO COMPRENSIVO - SAN PAOLO D'ARGON https://www.icvalledargon.edu.it/
-13:20:02 [398/440] ISTITUTO COMPRENSIVO - BERGAMO V.MUZIO        letto     voci= 18 utili= 0 
-13:20:02   inizio ISTITUTO COMPRENSIVO - SERIATE - ALDO MORO https://www.aldomoroseriate.edu.it/
-13:20:02 [399/440] ISTITUTO COMPRENSIVO - MOZZANICA 'L. DA VINCI non letto voci=  0 utili= 0 sito irraggiungibile
-13:20:04   inizio ISTITUTO COMPRENSIVO - TERNO ISOLA -PADRE C.ALBISE https://www.icternodisola.edu.it/
-13:20:04 [400/440] ISTITUTO COMPRENSIVO - GROMO - SORELLE DE MAR letto     voci= 55 utili= 1 
-13:20:05   inizio ISTITUTO COMPRENSIVO - VILLONGO https://www.icvillongo.edu.it/
-13:20:05 [401/440] CARVICO - E. FERMI                            letto     voci= 89 utili= 6 
-13:20:06   inizio ISTITUTO COMPRENSIVO - ZOGNO https://www.iczogno.edu.it/
-13:20:06 [402/440] ISTITUTO COMPRENSIVO - FARA D'ADDA            letto     voci= 15 utili= 0 
-13:20:09   inizio ISTITUTO COMPRENSIVO - ZANICA ISTITUTO COMPRENSIVO https://www.iczanica.edu.it/
-13:20:09 [403/440] ISTITUTO COMPRENSIVO - OSIO SOPRA             letto     voci= 15 utili= 0 
-13:20:12   inizio ISTITUTO COMPRENSIVO - ROMANO DI LOMBARDIA 'E.FERM https://www.icfermiromano.edu.it/
-13:20:12 [404/440] ISTITUTO COMPRENSIVO - PONTE S. PIETRO        letto     voci= 13 utili= 0 
-13:20:15   inizio ISTITUTO COMPRENSIVO - COLOGNO AL SERIO 'BRAVI' https://www.iccolognoalserio.edu.it/
-13:20:15 [405/440] ISTITUTO COMPRENSIVO - TERNO ISOLA -PADRE C.A letto     voci= 20 utili= 0 
-13:20:15   inizio ISTITUTO COMPRENSIVO - URGNANO 'B. COLLEONI' https://www.icurgnano.edu.it/
-13:20:15 [406/440] ISTITUTO COMPRENSIVO - ROMANO DI LOMBARDIA 'E letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:20:15   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'MAIRONI DA PONT https://www.maironidaponte.edu.it/
-13:20:15 [407/440] ISTITUTO COMPRENSIVO - SERIATE - ALDO MORO    letto     voci=  7 utili= 0 
-13:20:18   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'OSCAR ARNULFO R https://www.isisromero.edu.it/
-13:20:18 [408/440] ISTITUTO COMPRENSIVO - ZANICA ISTITUTO COMPRE letto     voci=  4 utili= 0 
-13:20:23   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'LUIGI EINAUDI' https://www.isiseinaudi.edu.it/
-13:20:23 [409/440] ISTITUTO COMPRENSIVO - ZOGNO                  letto     voci=  9 utili= 0 
-13:20:23   inizio ISTRUZIONE SECONDARIA SUPERIORE - DI BERGAMO https://www.iisrigonistern.edu.it/
-13:20:23 [410/440] ISTITUTO COMPRENSIVO - COLOGNO AL SERIO 'BRAV letto     voci=  3 utili= 0 
-13:20:29   inizio ISTRUZIONE SECONDARIA SUPERIORE - I.S.I.S.'GIULIO  https://www.nattabg.it/
-13:20:29 [411/440] ISTRUZIONE SECONDARIA SUPERIORE - DI BERGAMO  letto     voci=  2 utili= 0 
-13:20:31   inizio ISTITUTO TECNICO INDUSTRIALE - PIETRO PALEOCAPA https://www.itispaleocapa.edu.it/
-13:20:31 [412/440] ISTRUZIONE SECONDARIA SUPERIORE - 'LUIGI EINA letto     voci=  8 utili= 0 
-13:20:32   inizio Istituto Comprensivo "A. Tiraboschi" di Paladina - https://www.ictiraboschi.edu.it/
-13:20:32 [413/440] ISTRUZIONE SECONDARIA SUPERIORE - 'MAIRONI DA letto     voci= 23 utili= 0 
-13:20:35   inizio Biblioteca comunale https://www.rbbg.it/library/ADRARA-SAN-MARTINO/
-13:20:35 [414/440] ISTRUZIONE SECONDARIA SUPERIORE - 'OSCAR ARNU letto     voci=  4 utili= 0 
-13:20:35   inizio Biblioteca comunale https://www.sbi.nordovest.bg.it/bedulita
-13:20:35 [415/440] Istituto Comprensivo "A. Tiraboschi" di Palad letto     voci=  3 utili= 0 
-13:20:37   inizio Biblioteca civica Angelo Mai e Archivi storici http://www.bibliotecamai.org/
-13:20:37 [416/440] ISTRUZIONE SECONDARIA SUPERIORE - I.S.I.S.'GI letto     voci= 15 utili= 0 
-13:20:38   inizio Biblioteca naturalistica del Museo civico di scien https://www.museoscienzebergamo.it/il-museo/biblioteca/
-13:20:38 [417/440] Biblioteca comunale                           non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 403)
-13:20:40   inizio Biblioteca comunale https://www.comune.berzo-san-fermo.bg,it/
-13:20:40 [418/440] ISTITUTO TECNICO INDUSTRIALE - PIETRO PALEOCA letto     voci= 16 utili= 0 
-13:20:41   inizio Biblioteca comunale Il Drago Verde https://opacbg.provincia.brescia.it/
-13:20:41 [419/440] Biblioteca civica Angelo Mai e Archivi storic letto     voci=  7 utili= 0 
-13:20:43   inizio Biblioteca comunale Don Angelo Ubiali e Martino Vi http://clavisbg.provincia.brescia.it/
-13:20:43 [420/440] ISTITUTO COMPRENSIVO - SAN PAOLO D'ARGON      letto     voci= 10 utili= 0 
-13:20:44   inizio Biblioteca comunale https://www.sbi.bassapianura.bg.it/
-13:20:44 [421/440] Biblioteca comunale                           non letto voci=  0 utili= 0 sito irraggiungibile
-13:20:49   inizio Biblioteca Centro Cultura -Tullio Carrara http://biblioteca.nembro.net/
-13:20:49 [422/440] Biblioteca comunale                           non letto voci=  0 utili= 0 sito irraggiungibile
-13:20:52   inizio Biblioteca comunale http://www.comune.onore.gov.it/
-13:20:52 [423/440] Biblioteca Centro Cultura -Tullio Carrara     non letto voci=  0 utili= 0 sito irraggiungibile
-13:20:52   inizio Biblioteca comunale https://www.comunepradalunga.it/
-13:20:52 [424/440] Biblioteca naturalistica del Museo civico di  letto     voci= 10 utili= 0 
-13:20:55   inizio Biblioteca civica M. Valgimigli https://www.comune.vilminore@cmscalve.bg.it/
-13:20:55 [425/440] Biblioteca comunale                           non letto voci=  0 utili= 0 sito irraggiungibile
-13:20:55   inizio Biblioteca dell'Accademia Carrara e GAMeC https://www.lacarrara.it/visita/servizi/biblioteca/
-13:20:55 [426/440] Biblioteca comunale                           non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 503)
-13:20:56   inizio Biblioteca della Fondazione Donizetti https://www.teatrodonizetti.it/it/fondazione-teatro-donizetti/
-13:20:56 [427/440] Biblioteca civica M. Valgimigli               non letto voci=  0 utili= 0 bloccato da robots.txt
-13:20:58   inizio Biblioteca comunale decentrata C. Caversazzi https://bergamo.biblioteche.it/
-13:20:58 [428/440] ISTITUTO COMPRENSIVO - LEFFE ISTITUTO COMPREN letto     voci= 83 utili= 1 
-13:21:02   inizio Biblioteca comunale Decentrata B. Ambiveri https://biblioteche.comune.bergamo.it/library/biblioteca-betty-ambiveri
-13:21:02 [429/440] ISTITUTO COMPRENSIVO - VILLONGO               letto     voci= 30 utili= 0 
-13:21:03   inizio Biblioteca comunale di Zanica https://www.comune.zanica@tiscali.it/
-13:21:03 [430/440] Biblioteca comunale decentrata C. Caversazzi  letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:21:07 [431/440] Biblioteca comunale Decentrata B. Ambiveri    letto     voci=  0 utili= 0 sezione avvisi non trovata
-13:21:08 [432/440] Biblioteca dell'Accademia Carrara e GAMeC     letto     voci= 24 utili= 0 
-13:21:08 [433/440] ISTITUTO COMPRENSIVO - URGNANO 'B. COLLEONI'  letto     voci= 32 utili= 0 
-13:21:09 [434/440] Biblioteca comunale di Zanica                 non letto voci=  0 utili= 0 certificato di sicurezza non valido
-13:21:15 [435/440] Biblioteca comunale                           letto     voci=  5 utili= 0 
-13:21:20 [436/440] Biblioteca comunale Don Angelo Ubiali e Marti non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-13:21:22 [437/440] ISTITUTO COMPRENSIVO - GORLAGO - ALDO MORO    letto     voci= 31 utili= 4 
-13:21:28 [438/440] Biblioteca della Fondazione Donizetti         letto     voci=160 utili= 0 
-13:21:42 [439/440] "PIETRO PALEOCAPA" (Bergamo)                  non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-13:21:53 [440/440] Biblioteca comunale Il Drago Verde            non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-13:22:11 ANAC pubblicità legale: 1 avvisi letti, 0 utili
-13:22:17 Sintel Lombardia: 97 avvisi letti, 7 utili
-13:22:17 FINE: 181 avvisi utili, 382/500 siti letti, 3776 richieste, 17 min
+13:38:21 Bergamo: 430 enti {'Comune': 243, 'Altro ente': 10, 'Scuola': 177}
+13:38:21   inizio Comune di Adrara San Martino https://comune.adrarasanmartino.bg.it/
+13:38:21   inizio Comune di Adrara San Rocco https://www.comune.adrarasanrocco.bg.it/
+13:38:21   inizio Comune di Albano Sant'Alessandro https://www.comune.albano.bg.it/
+13:38:21   inizio Comune di Albino https://www.comune.albino.bg.it/
+13:38:21   inizio Comune di Algua https://www.comune.algua.bg.it/
+13:38:21   inizio Comune di Alme' https://www.comune.alme.bg.it/
+13:38:21   inizio Comune di Villa D'Alme' https://www.comune.villadalme.bg.it/
+13:38:21   inizio Comune di Almenno San Bartolomeo https://www.comune.almennosanbartolomeo.bergamo.it/
+13:38:21   inizio Comune di Almenno San Salvatore https://www.comune.almenno-san-salvatore.bg.it/
+13:38:21   inizio Comune di Alzano Lombardo https://www.comune.alzano.bg.it/
+13:38:34   inizio Comune di Ambivere https://www.comune.ambivere.bg.it/
+13:38:34 [1/423] Comune di Almenno San Bartolomeo              letto     voci= 20 utili= 0 
+13:38:35   inizio Comune di Antegnate https://www.comune.antegnate.bg.it/
+13:38:35 [2/423] Comune di Adrara San Martino                  letto     voci= 26 utili= 0 
+13:38:37   inizio Comune di Arcene https://www.comune.arcene.bg.it/
+13:38:37 [3/423] Comune di Alzano Lombardo                     letto     voci= 32 utili= 0 
+13:38:40   inizio Comune di Ardesio https://www.comune.ardesio.bg.it/
+13:38:40 [4/423] Comune di Algua                               letto     voci= 36 utili= 0 
+13:38:46   inizio Comune di Arzago D'Adda https://www.comune.arzago.bg.it/
+13:38:46 [5/423] Comune di Almenno San Salvatore               letto     voci=120 utili= 0 
+13:38:48   inizio Comune di Averara https://www.comune.averara.bg.it/
+13:38:48 [6/423] Comune di Arzago D'Adda                       non letto voci=  0 utili= 0 bloccato da robots.txt
+13:38:57   inizio Comune di Aviatico https://comune.aviatico.bg.it/
+13:38:57 [7/423] Comune di Albino                              letto     voci=136 utili= 0 
+13:38:58   inizio Comune di Azzano San Paolo https://comune.azzanosanpaolo.bg.it/
+13:38:58 [8/423] Comune di Ambivere                            letto     voci= 65 utili= 0 
+13:39:00   inizio Comune di Azzone https://www.comune.azzone.bg.it/
+13:39:00 [9/423] Comune di Arcene                              letto     voci= 13 utili= 0 
+13:39:01   inizio Comune di Bagnatica https://www.comune.bagnatica.bg.it/
+13:39:01 [10/423] Comune di Averara                             letto     voci= 10 utili= 0 
+13:39:01   inizio Comune di Barbata https://www.comune.barbata.bg.it/
+13:39:01 [11/423] Comune di Azzone                              non letto voci=  0 utili= 0 bloccato da robots.txt
+13:39:03   inizio Comune di Bariano https://www.comune.bariano.bg.it/
+13:39:03 [12/423] Comune di Barbata                             non letto voci=  0 utili= 0 bloccato da robots.txt
+13:39:06   inizio Comune di Barzana https://www.comune.barzana.bg.it/
+13:39:06 [13/423] Comune di Albano Sant'Alessandro              letto     voci= 76 utili= 3 
+13:39:07   inizio Comune di Bedulita https://www.comune.bedulita.bg.it/
+13:39:07 [14/423] Comune di Barzana                             non letto voci=  0 utili= 0 bloccato da robots.txt
+13:39:09   inizio Comune di Berbenno https://www.comune.berbenno.bg.it/
+13:39:09 [15/423] Comune di Villa D'Alme'                       letto     voci=187 utili= 0 
+13:39:13   inizio Comune di Bergamo https://www.comune.bergamo.it/
+13:39:13 [16/423] Comune di Berbenno                            non letto voci=  0 utili= 0 bloccato da robots.txt
+13:39:14   inizio Comune di Berzo San Fermo https://www.comune.berzo-san-fermo.bg.it/
+13:39:14 [17/423] Comune di Alme'                               letto     voci=193 utili= 0 
+13:39:14   inizio Comune di Bianzano https://www.comune.bianzano.bg.it/
+13:39:14 [18/423] Comune di Azzano San Paolo                    letto     voci= 12 utili= 0 
+13:39:19   inizio Comune di Blello https://www.comune.blello.bg.it/
+13:39:19 [19/423] Comune di Antegnate                           letto     voci=147 utili= 0 
+13:39:20   inizio Comune di Bolgare https://www.comune.bolgare.bg.it/
+13:39:20 [20/423] Comune di Adrara San Rocco                    letto     voci= 56 utili= 0 
+13:39:20   inizio Comune di Boltiere https://www.comune.boltiere.bg.it/
+13:39:20 [21/423] Comune di Bagnatica                           letto     voci= 28 utili= 0 
+13:39:22   inizio Comune di Bonate Sotto https://www.comune.bonatesotto.bg.it/
+13:39:22 [22/423] Comune di Bedulita                            letto     voci= 71 utili= 0 
+13:39:23   inizio Comune di Bonate Sopra https://www.comune.bonatesopra.bg.it/
+13:39:23 [23/423] Comune di Bonate Sotto                        non letto voci=  0 utili= 0 bloccato da robots.txt
+13:39:24   inizio Comune di Borgo di Terzo https://www.comune.borgo-di-terzo.bg.it/
+13:39:24 [24/423] Comune di Bianzano                            letto     voci= 18 utili= 0 
+13:39:26   inizio Comune di Bossico https://www.comune.bossico.bg.it/
+13:39:26 [25/423] Comune di Aviatico                            letto     voci= 36 utili= 0 
+13:39:34   inizio Comune di Bottanuco https://www.comune.bottanuco.bg.it/
+13:39:34 [26/423] Comune di Borgo di Terzo                      letto     voci= 35 utili= 0 
+13:39:36   inizio Comune di Bracca https://www.comune.bracca.bg.it/
+13:39:36 [27/423] Comune di Boltiere                            letto     voci= 30 utili= 0 
+13:39:39   inizio Comune di Branzi https://www.comune.branzi.bg.it/
+13:39:39 [28/423] Comune di Ardesio                             letto     voci= 54 utili= 0 
+13:39:40   inizio Comune di Brembate https://www.comune.brembate.bg.it/
+13:39:40 [29/423] Comune di Branzi                              non letto voci=  0 utili= 0 bloccato da robots.txt
+13:39:40   inizio Comune di Brembate di Sopra https://www.comune.brembatedisopra.bg.it/
+13:39:40 [30/423] Comune di Bariano                             letto     voci=104 utili= 0 
+13:39:41   inizio Comune di Brignano Gera d'Adda https://www.comune.brignano.bg.it/
+13:39:41 [31/423] Comune di Bolgare                             letto     voci= 27 utili= 0 
+13:39:42   inizio Comune di Brumano https://www.comune.brumano.bg.it/
+13:39:42 [32/423] Comune di Berzo San Fermo                     letto     voci= 55 utili= 0 
+13:39:44   inizio Comune di Brusaporto https://www.comune.brusaporto.bg.it/
+13:39:44 [33/423] Comune di Brumano                             letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:39:45   inizio Comune di San Paolo D'Argon https://www.comune.sanpaolodargon.bg.it/
+13:39:45 [34/423] Comune di Bossico                             letto     voci= 15 utili= 0 
+13:39:51   inizio Comune di Calcinate https://www.comune.calcinate.bg.it/
+13:39:51 [35/423] Comune di Brembate                            letto     voci= 45 utili= 0 
+13:39:54   inizio Comune di Calcio http://www.comune.calcio.bg.it/
+13:39:54 [36/423] Comune di Brusaporto                          letto     voci= 13 utili= 0 
+13:39:56   inizio Comune di Calusco D'Adda https://www.comune.caluscodadda.bg.it/
+13:39:56 [37/423] Comune di Blello                              letto     voci= 10 utili= 0 
+13:39:58   inizio Comune di Calvenzano https://www.comune.calvenzano.bg.it/
+13:39:58 [38/423] Comune di Calcio                              non letto voci=  0 utili= 0 errore 504
+13:40:00   inizio Comune di Camerata Cornello https://www.comune.cameratacornello.bg.it/
+13:40:00 [39/423] Comune di Bottanuco                           letto     voci= 77 utili= 0 
+13:40:03   inizio Comune di Canonica d'Adda https://www.comune.canonicadadda.bg.it/
+13:40:03 [40/423] Comune di Brembate di Sopra                   letto     voci= 45 utili= 0 
+13:40:08   inizio Comune di Capizzone https://www.comune.capizzone.bg.it/
+13:40:08 [41/423] Comune di Calcinate                           letto     voci= 41 utili= 0 
+13:40:09   inizio Comune di Capriate San Gervasio https://www.comune.capriate-san-gervasio.bg.it/
+13:40:09 [42/423] Comune di Bracca                              letto     voci=  8 utili= 0 
+13:40:10   inizio Comune di Caprino Bergamasco https://www.comune.caprinobergamasco.bg.it/
+13:40:10 [43/423] Comune di Capizzone                           non letto voci=  0 utili= 0 bloccato da robots.txt
+13:40:11   inizio Comune di Caravaggio https://www.comune.caravaggio.bg.it/
+13:40:11 [44/423] Comune di Bonate Sopra                        letto     voci= 36 utili= 0 
+13:40:14   inizio Comune di Carobbio Degli Angeli https://www.comune.carobbio.bg.it/
+13:40:14 [45/423] Comune di Camerata Cornello                   letto     voci= 33 utili= 0 
+13:40:19   inizio Comune di Carona https://www.comune.carona.bg.it/
+13:40:19 [46/423] Comune di Brignano Gera d'Adda                letto     voci= 10 utili= 0 
+13:40:24   inizio Comune di Carvico https://www.comune.carvico.bg.it/
+13:40:24 [47/423] Comune di San Paolo D'Argon                   letto     voci= 32 utili= 0 
+13:40:32   inizio Comune di Casazza https://www.comune.casazza.bg.it/
+13:40:32 [48/423] Comune di Caravaggio                          letto     voci= 45 utili= 0 
+13:40:36   inizio Comune di Casirate D'Adda https://comune.casirate.bg.it/
+13:40:36 [49/423] Comune di Carvico                             letto     voci= 40 utili= 0 
+13:40:36   inizio Comune di Casnigo https://www.comune.casnigo.bg.it/
+13:40:36 [50/423] Comune di Calusco D'Adda                      letto     voci=169 utili= 0 
+13:40:36   inizio Comune di Cassiglio https://www.comune.cassiglio.bg.it/
+13:40:36 [51/423] Comune di Carobbio Degli Angeli               letto     voci= 51 utili= 0 
+13:40:38   inizio Comune di Castelli Calepio https://www.comune.castellicalepio.bg.it/
+13:40:38 [52/423] Comune di Canonica d'Adda                     letto     voci=186 utili= 0 
+13:40:39   inizio Comune di Castel Rozzone https://www.comune.castelrozzone.bg.it/
+13:40:39 [53/423] Comune di Castelli Calepio                    non letto voci=  0 utili= 0 bloccato da robots.txt
+13:40:41   inizio Comune di Castione della Presolana https://www.comune.castione.bg.it/
+13:40:41 [54/423] Comune di Caprino Bergamasco                  letto     voci= 47 utili= 0 
+13:40:42   inizio Comune di Castro (BG) https://www.comune.castro.bg.it/
+13:40:42 [55/423] Comune di Bergamo                             letto     voci=238 utili= 0 
+13:40:43   inizio Comune di Isola di Fondra https://www.comune.isoladifondra.bg.it/
+13:40:43 [56/423] Comune di Casazza                             letto     voci= 26 utili= 0 
+13:40:46   inizio Comune di Cavernago https://www.comune.cavernago.bg.it/
+13:40:46 [57/423] Comune di Capriate San Gervasio               letto     voci= 62 utili= 0 
+13:40:52   inizio Comune di Cazzano Sant'Andrea https://www.comune.cazzano.bg.it/
+13:40:52 [58/423] Comune di Cassiglio                           letto     voci= 17 utili= 0 
+13:40:53   inizio Comune di Cenate Sopra https://www.comune.cenatesopra.bg.it/
+13:40:53 [59/423] Comune di Cazzano Sant'Andrea                 non letto voci=  0 utili= 0 bloccato da robots.txt
+13:40:55   inizio Comune di Cenate Sotto https://www.comune.cenatesotto.bg.it/
+13:40:55 [60/423] Comune di Isola di Fondra                     letto     voci= 42 utili= 0 
+13:40:55   inizio Comune di Cene https://www.comune.cene.bg.it/
+13:40:55 [61/423] Comune di Cenate Sopra                        letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:40:56   inizio Comune di Cerete https://www.comune.cerete.bg.it/
+13:40:56 [62/423] Comune di Cenate Sotto                        non letto voci=  0 utili= 0 bloccato da robots.txt
+13:40:59   inizio Comune di Chignolo d Isola https://www.comune.chignolodisola.bg.it/
+13:40:59 [63/423] Comune di Castel Rozzone                      letto     voci=  6 utili= 0 
+13:40:59   inizio Comune di Chiuduno https://www.comune.chiuduno.bg.it/
+13:40:59 [64/423] Comune di Calvenzano                          letto     voci= 67 utili= 0 
+13:41:01   inizio Comune di Cisano Bergamasco https://www.comune.cisano.bg.it/
+13:41:01 [65/423] Comune di Chiuduno                            non letto voci=  0 utili= 0 bloccato da robots.txt
+13:41:02   inizio Comune di Ciserano https://www.comune.ciserano.bg.it/
+13:41:02 [66/423] Comune di Carona                              letto     voci= 49 utili= 0 
+13:41:04   inizio Comune di Cividate al Piano https://www.comune.cividatealpiano.bg.it/
+13:41:04 [67/423] Comune di Cavernago                           letto     voci= 49 utili= 0 
+13:41:04   inizio Comune di Ubiale Clanezzo https://www.comune.ubialeclanezzo.bg.it/
+13:41:05 [68/423] Comune di Cerete                              letto     voci= 43 utili= 0 
+13:41:06   inizio Comune di Clusone https://www.comune.clusone.bg.it/
+13:41:06 [69/423] Comune di Castro (BG)                         letto     voci= 32 utili= 0 
+13:41:17   inizio Comune di Colere https://www.comune.colere.bg.it/
+13:41:17 [70/423] Comune di Casirate D'Adda                     letto     voci= 62 utili= 0 
+13:41:18   inizio Comune di Cologno al Serio https://www.comune.colognoalserio.bg.it/
+13:41:18 [71/423] Comune di Colere                              non letto voci=  0 utili= 0 bloccato da robots.txt
+13:41:19   inizio Comune di Colzate https://www.comune.colzate.bg.it/
+13:41:19 [72/423] Comune di Cene                                letto     voci= 93 utili= 0 
+13:41:19   inizio Comune di Comun Nuovo https://www.comune.comunnuovo.bg.it/
+13:41:19 [73/423] Comune di Cividate al Piano                   letto     voci= 15 utili= 1 
+13:41:22   inizio Comune di Corna Imagna https://www.comune.cornaimagna.bg.it/
+13:41:22 [74/423] Comune di Ubiale Clanezzo                     letto     voci= 15 utili= 0 
+13:41:23   inizio Comune di Cornalba https://www.comune.cornalba.bg.it/
+13:41:23 [75/423] Comune di Corna Imagna                        non letto voci=  0 utili= 0 bloccato da robots.txt
+13:41:24   inizio Comune di Cortenuova https://www.comune.cortenuova.bg.it/
+13:41:24 [76/423] Comune di Casnigo                             letto     voci=188 utili= 0 
+13:41:31   inizio Comune di Costa Valle Imagna https://www.comune.costavalleimagna.bg.it/
+13:41:31 [77/423] Comune di Cortenuova                          letto     voci= 26 utili= 0 
+13:41:32   inizio Comune di Costa di Mezzate https://www.comune.costadimezzate.bg.it/
+13:41:32 [78/423] Comune di Comun Nuovo                         letto     voci= 99 utili= 0 
+13:41:34   inizio Comune di Costa Serina https://www.comune.costaserina.bg.it/
+13:41:34 [79/423] Comune di Cornalba                            letto     voci= 25 utili= 0 
+13:41:39   inizio Comune di Costa Volpino https://www.comune.costavolpino.bg.it/
+13:41:39 [80/423] Comune di Clusone                             letto     voci=119 utili= 0 
+13:41:42   inizio Comune di Covo https://www.comune.covo.bg.it/
+13:41:42 [81/423] Comune di Colzate                             letto     voci= 61 utili= 0 
+13:41:43   inizio Comune di Credaro https://www.comune.credaro.bg.it/
+13:41:43 [82/423] Comune di Costa di Mezzate                    letto     voci= 17 utili= 0 
+13:41:43   inizio Comune di Curno https://www.comune.curno.bg.it/
+13:41:43 [83/423] Comune di Covo                                non letto voci=  0 utili= 0 bloccato da robots.txt
+13:41:51   inizio Comune di Cusio https://www.comune.cusio.bg.it/
+13:41:51 [84/423] Comune di Ciserano                            letto     voci=183 utili= 0 
+13:41:54   inizio Comune di Dalmine https://www.comune.dalmine.bg.it/
+13:41:54 [85/423] Comune di Costa Volpino                       letto     voci= 22 utili= 0 
+13:41:57   inizio Comune di Dossena https://www.comune.dossena.bg.it/
+13:41:57 [86/423] Comune di Costa Valle Imagna                  letto     voci= 45 utili= 0 
+13:41:59   inizio Comune di Endine Gaiano https://www.comune.endine-gaiano.bg.it/
+13:41:59 [87/423] Comune di Cisano Bergamasco                   letto     voci=177 utili= 0 
+13:42:02   inizio Comune di Entratico https://www.comune.entratico.bg.it/
+13:42:02 [88/423] Comune di Cusio                               letto     voci=  3 utili= 0 
+13:42:03   inizio Comune di Fara Gera D'Adda https://www.comune.farageradadda.bg.it/
+13:42:03 [89/423] Comune di Chignolo d Isola                    letto     voci=180 utili= 0 
+13:42:08   inizio Comune di Fara Olivana Con Sola https://www.comune.faraolivanaconsola.bg.it/
+13:42:08 [90/423] Comune di Dossena                             letto     voci= 48 utili= 0 
+13:42:08   inizio Comune di Filago https://www.comune.filago.bg.it/
+13:42:08 [91/423] Comune di Cologno al Serio                    letto     voci=203 utili= 0 
+13:42:13   inizio Comune di Fino del Monte https://www.comune.finodelmonte.bg.it/
+13:42:13 [92/423] Comune di Endine Gaiano                       letto     voci= 23 utili= 0 
+13:42:14   inizio Comune di Fiorano Al Serio https://www.comune.fioranoalserio.bg.it/
+13:42:14 [93/423] Comune di Costa Serina                        letto     voci= 66 utili= 0 
+13:42:14   inizio Comune di Fontanella https://www.comune.fontanella.bg.it/
+13:42:14 [94/423] Comune di Fara Olivana Con Sola               letto     voci= 91 utili= 0 
+13:42:16   inizio Comune di Fonteno https://www.comune.fonteno.bg.it/
+13:42:16 [95/423] Comune di Fontanella                          non letto voci=  0 utili= 0 bloccato da robots.txt
+13:42:16   inizio Comune di Foppolo https://www.comune.foppolo.bg.it/
+13:42:16 [96/423] Comune di Castione della Presolana            letto     voci= 40 utili= 0 
+13:42:23   inizio Comune di Foresto Sparso https://www.comune.forestosparso.bg.it/
+13:42:23 [97/423] Comune di Fino del Monte                      letto     voci= 43 utili= 0 
+13:42:24   inizio Comune di Fornovo San Giovanni https://www.comune.fornovosangiovanni.bg.it/
+13:42:24 [98/423] Comune di Foresto Sparso                      non letto voci=  0 utili= 0 bloccato da robots.txt
+13:42:25   inizio Comune di Fuipiano Valle Imagna https://www.comune.fuipianovalleimagna.bg.it/
+13:42:25 [99/423] Comune di Credaro                             letto     voci= 37 utili= 0 
+13:42:29   inizio Comune di Gandellino https://www.comune.gandellino.bg.it/
+13:42:29 [100/423] Comune di Dalmine                             letto     voci=134 utili= 0 
+13:42:29   inizio Comune di Gandino https://www.comune.gandino.bg.it/
+13:42:29 [101/423] Comune di Fonteno                             letto     voci= 16 utili= 0 
+13:42:29   inizio Comune di Gandosso https://www.comune.gandosso.bg.it/
+13:42:29 [102/423] Comune di Entratico                           letto     voci= 44 utili= 0 
+13:42:31   inizio Comune di Gaverina Terme https://www.comune.gaverina-terme.bg.it/
+13:42:31 [103/423] Comune di Curno                               letto     voci=201 utili= 0 
+13:42:32   inizio Comune di Gazzaniga https://www.comune.gazzaniga.bg.it/
+13:42:32 [104/423] Comune di Fuipiano Valle Imagna               letto     voci= 30 utili= 0 
+13:42:34   inizio Comune di Ghisalba https://www.comune.ghisalba.bg.it/
+13:42:34 [105/423] Comune di Filago                              letto     voci= 31 utili= 0 
+13:42:41   inizio Comune di Gorlago https://www.comune.gorlago.bg.it/
+13:42:41 [106/423] Comune di Gandino                             letto     voci= 26 utili= 0 
+13:42:46   inizio Comune di Gorle https://www.comune.gorle.bg.it/
+13:42:46 [107/423] Comune di Gazzaniga                           letto     voci= 17 utili= 0 
+13:42:46   inizio Comune di Gorno https://www.comune.gorno.bg.it/
+13:42:46 [108/423] Comune di Fara Gera D'Adda                    letto     voci= 36 utili= 0 
+13:42:47   inizio Comune di Grassobbio https://www.comune.grassobbio.bg.it/
+13:42:47 [109/423] Comune di Gorle                               non letto voci=  0 utili= 0 bloccato da robots.txt
+13:42:47   inizio Comune di Gromo https://www.comune.gromo.bg.it/
+13:42:47 [110/423] Comune di Ghisalba                            letto     voci= 30 utili= 1 
+13:42:47   inizio Comune di Grone https://www.comune.grone.bg.it/
+13:42:47 [111/423] Comune di Gorno                               non letto voci=  0 utili= 0 bloccato da robots.txt
+13:42:49   inizio Comune di Grumello del Monte https://www.comune.grumellodelmonte.bg.it/
+13:42:49 [112/423] Comune di Gaverina Terme                      letto     voci= 22 utili= 0 
+13:42:52   inizio Comune di Isso https://www.comune.isso.bg.it/
+13:42:52 [113/423] Comune di Foppolo                             letto     voci= 39 utili= 0 
+13:42:52   inizio Comune di Lallio https://www.comune.lallio.bg.it/
+13:42:52 [114/423] Comune di Fiorano Al Serio                    letto     voci= 55 utili= 4 
+13:42:53   inizio Comune di Leffe https://www.comune.leffe.bg.it/
+13:42:53 [115/423] Comune di Lallio                              non letto voci=  0 utili= 0 bloccato da robots.txt
+13:43:00   inizio Comune di Lenna https://www.comune.lenna.bg.it/
+13:43:00 [116/423] Comune di Fornovo San Giovanni                letto     voci= 19 utili= 0 
+13:43:01   inizio Comune di Levate https://www.comune.levate.bg.it/
+13:43:01 [117/423] Comune di Grone                               letto     voci= 42 utili= 0 
+13:43:02   inizio Comune di Locatello https://www.comune.locatello.bg.it/
+13:43:02 [118/423] Comune di Levate                              non letto voci=  0 utili= 0 bloccato da robots.txt
+13:43:03   inizio Comune di Lovere https://www.comune.lovere.bg.it/
+13:43:03 [119/423] Comune di Isso                                letto     voci= 26 utili= 0 
+13:43:04   inizio Comune di Lurano https://www.comune.lurano.bg.it/
+13:43:04 [120/423] Comune di Locatello                           non letto voci=  0 utili= 0 bloccato da robots.txt
+13:43:06   inizio Comune di Luzzana https://www.comune.luzzana.bg.it/
+13:43:06 [121/423] Comune di Gandosso                            letto     voci= 34 utili= 0 
+13:43:10   inizio Comune di Madone https://www.comune.madone.bg.it/
+13:43:10 [122/423] Comune di Leffe                               letto     voci= 45 utili= 0 
+13:43:15   inizio Comune di Mapello https://www.comune.mapello.bg.it/
+13:43:15 [123/423] Comune di Gorlago                             letto     voci= 11 utili= 0 
+13:43:18   inizio Comune di Martinengo https://www.comune.martinengo.bg.it/
+13:43:18 [124/423] Comune di Luzzana                             letto     voci=  3 utili= 0 
+13:43:24   inizio Comune di Medolago https://www.comune.medolago.bg.it/
+13:43:24 [125/423] Comune di Gromo                               letto     voci=105 utili= 0 
+13:43:30   inizio Comune di Mezzoldo https://www.comune.mezzoldo.bg.it/
+13:43:30 [126/423] Comune di Grassobbio                          letto     voci= 49 utili= 0 
+13:43:32   inizio Comune di Misano di Gera D'Adda https://www.comune.misano.bg.it/
+13:43:32 [127/423] Comune di Medolago                            letto     voci=  9 utili= 0 
+13:43:35   inizio Comune di Moio De' Calvi https://www.comune.moiodecalvi.bg.it/
+13:43:35 [128/423] Comune di Lurano                              letto     voci= 19 utili= 0 
+13:43:35   inizio Comune di Monasterolo del Castello https://www.comune.monasterolo-del-castello.bg.it/
+13:43:35 [129/423] Comune di Lenna                               letto     voci= 51 utili= 0 
+13:43:35   inizio Comune di Montello https://www.comune.montello.bg.it/
+13:43:35 [130/423] Comune di Gandellino                          letto     voci= 28 utili= 0 
+13:43:36   inizio Comune di Morengo https://www.comune.morengo.bg.it/
+13:43:36 [131/423] Comune di Moio De' Calvi                      non letto voci=  0 utili= 0 bloccato da robots.txt
+13:43:36   inizio Comune di Mornico al Serio https://www.comune.mornicoalserio.bg.it/
+13:43:36 [132/423] Comune di Montello                            non letto voci=  0 utili= 0 bloccato da robots.txt
+13:43:38   inizio Comune di Mozzanica https://www.comune.mozzanica.bg.it/
+13:43:38 [133/423] Comune di Mornico al Serio                    non letto voci=  0 utili= 0 bloccato da robots.txt
+13:43:39   inizio Comune di Mozzo https://www.comune.mozzo.bg.it/
+13:43:39 [134/423] Comune di Grumello del Monte                  letto     voci=196 utili= 0 
+13:43:43   inizio Comune di Nembro https://www.comune.nembro.bg.it/
+13:43:43 [135/423] Comune di Mapello                             letto     voci= 34 utili= 0 
+13:43:45   inizio Comune di Ponte Nossa https://www.comune.pontenossa.bg.it/
+13:43:45 [136/423] Comune di Martinengo                          letto     voci= 37 utili= 0 
+13:43:46   inizio Comune di Olmo al Brembo https://www.comune.olmoalbrembo.bg.it/
+13:43:46 [137/423] Comune di Monasterolo del Castello            letto     voci= 11 utili= 0 
+13:43:49   inizio Comune di Oltre il Colle https://www.comune.oltreilcolle.bg.it/
+13:43:49 [138/423] Comune di Lovere                              letto     voci=163 utili= 0 
+13:43:55   inizio Comune di Oltressenda Alta https://www.comune.oltressendaalta.bg.it/
+13:43:55 [139/423] Comune di Oltre il Colle                      letto     voci= 38 utili= 0 
+13:43:57   inizio Comune di Oneta https://www.comune.oneta.bg.it/
+13:43:57 [140/423] Comune di Oltressenda Alta                    non letto voci=  0 utili= 0 bloccato da robots.txt
+13:43:59   inizio Comune di Onore https://www.comune.onore.bg.it/
+13:43:59 [141/423] Comune di Misano di Gera D'Adda               letto     voci=447 utili= 0 
+13:44:00   inizio Comune di Orio Al Serio https://www.comune.orioalserio.bg.it/
+13:44:00 [142/423] Comune di Ponte Nossa                         letto     voci= 24 utili= 0 
+13:44:03   inizio Comune di Ornica https://www.comune.ornica.bg.it/
+13:44:03 [143/423] Comune di Olmo al Brembo                      letto     voci= 39 utili= 0 
+13:44:08   inizio Comune di Osio Sopra https://www.comune.osiosopra.bg.it/
+13:44:08 [144/423] Comune di Mezzoldo                            letto     voci= 22 utili= 0 
+13:44:08   inizio Comune di Osio Sotto https://www.comune.osiosotto.bg.it/
+13:44:08 [145/423] Comune di Nembro                              letto     voci= 63 utili= 0 
+13:44:10   inizio Comune di Pagazzano https://www.comune.pagazzano.bg.it/
+13:44:10 [146/423] Comune di Oneta                               letto     voci=  2 utili= 0 
+13:44:17   inizio Comune di Paladina https://www.comune.paladina.bg.it/
+13:44:17 [147/423] Comune di Onore                               letto     voci= 78 utili= 0 
+13:44:18   inizio Comune di Palazzago https://www.comune.palazzago.bg.it/
+13:44:18 [148/423] Comune di Pagazzano                           letto     voci= 52 utili= 0 
+13:44:18   inizio Comune di Palosco https://www.comune.palosco.bg.it/
+13:44:18 [149/423] Comune di Paladina                            non letto voci=  0 utili= 0 bloccato da robots.txt
+13:44:18   inizio Comune di Parre https://www.comune.parre.bg.it/
+13:44:18 [150/423] Comune di Orio Al Serio                       letto     voci= 22 utili= 0 
+13:44:19   inizio Comune di Parzanica https://www.comune.parzanica.bg.it/
+13:44:19 [151/423] Comune di Morengo                             letto     voci= 48 utili= 0 
+13:44:19   inizio Comune di Pedrengo https://www.comune.pedrengo.bg.it/
+13:44:19 [152/423] Comune di Ornica                              letto     voci= 26 utili= 0 
+13:44:19   inizio Comune di Peia https://www.comune.peia.bg.it/
+13:44:19 [153/423] Comune di Parre                               non letto voci=  0 utili= 0 bloccato da robots.txt
+13:44:20   inizio Comune di Pianico https://www.comune.pianico.bg.it/
+13:44:20 [154/423] Comune di Osio Sopra                          letto     voci= 21 utili= 0 
+13:44:30   inizio Comune di Piario https://www.comune.piario.bg.it/
+13:44:30 [155/423] Comune di Peia                                letto     voci= 42 utili= 0 
+13:44:31 [156/423] Comune di Pianico                             letto     voci= 42 utili= 0 
+13:44:31   inizio Comune di Piazza Brembana https://www.comune.piazzabrembana.bg.it/
+13:44:33   inizio Comune di Piazzatorre https://www.comune.piazzatorre.bg.it/
+13:44:33 [157/423] Comune di Pedrengo                            letto     voci=  8 utili= 0 
+13:44:35   inizio Comune di Piazzolo https://www.comune.piazzolo.bg.it/
+13:44:35 [158/423] Comune di Palosco                             letto     voci= 23 utili= 0 
+13:44:38   inizio Comune di Pognano https://www.comune.pognano.bg.it/
+13:44:38 [159/423] Comune di Madone                              letto     voci=211 utili= 0 
+13:44:39   inizio Comune di Ponteranica https://www.comune.ponteranica.bg.it/
+13:44:39 [160/423] Comune di Palazzago                           letto     voci= 73 utili= 0 
+13:44:42   inizio Comune di Ponte San Pietro https://www.comune.pontesanpietro.bg.it/
+13:44:42 [161/423] Comune di Piazza Brembana                     letto     voci=105 utili= 0 
+13:44:46   inizio Comune di Pontida https://www.comune.pontida.bg.it/
+13:44:46 [162/423] Comune di Osio Sotto                          letto     voci=119 utili= 0 
+13:44:48   inizio Comune di Pontirolo Nuovo https://www.comune.pontirolonuovo.bg.it/
+13:44:48 [163/423] Comune di Mozzo                               letto     voci=198 utili= 0 
+13:44:51   inizio Comune di Pradalunga https://www.comune.pradalunga.bg.it/
+13:44:51 [164/423] Comune di Ponteranica                         letto     voci=205 utili= 0 
+13:44:51   inizio Comune di Predore https://www.comune.predore.bg.it/
+13:44:51 [165/423] Comune di Piario                              letto     voci= 44 utili= 0 
+13:44:55   inizio Comune di Premolo https://www.comune.premolo.bg.it/
+13:44:55 [166/423] Comune di Parzanica                           letto     voci= 23 utili= 0 
+13:44:56   inizio Comune di Presezzo https://www.comune.presezzo.bg.it/
+13:44:56 [167/423] Comune di Premolo                             non letto voci=  0 utili= 0 bloccato da robots.txt
+13:45:00   inizio Comune di Pumenengo https://www.comune.pumenengo.bg.it/
+13:45:00 [168/423] Comune di Predore                             letto     voci= 61 utili= 0 
+13:45:01   inizio Comune di Ranica https://www.comune.ranica.bg.it/
+13:45:01 [169/423] Comune di Ponte San Pietro                    letto     voci= 36 utili= 0 
+13:45:02   inizio Comune di Ranzanico https://www.comune.ranzanico.bg.it/
+13:45:02 [170/423] Comune di Pontida                             letto     voci= 53 utili= 0 
+13:45:03   inizio Comune di Riva di Solto https://www.comune.rivadisolto.bg.it/
+13:45:03 [171/423] Comune di Ranzanico                           non letto voci=  0 utili= 0 bloccato da robots.txt
+13:45:04   inizio Comune di Rogno https://www.comune.rogno.bg.it/
+13:45:04 [172/423] Comune di Mozzanica                           letto     voci= 96 utili= 0 
+13:45:04   inizio Comune di Romano di Lombardia https://www.comune.romano.bg.it/
+13:45:04 [173/423] Comune di Pognano                             letto     voci= 40 utili= 0 
+13:45:10   inizio Comune di Roncobello https://www.comune.roncobello.bg.it/
+13:45:10 [174/423] Comune di Piazzolo                            letto     voci= 16 utili= 0 
+13:45:11   inizio Comune di Roncola https://www.comune.roncola.bg.it/
+13:45:11 [175/423] Comune di Piazzatorre                         letto     voci= 31 utili= 0 
+13:45:12   inizio Comune di Rota d'Imagna https://www.comune.rotadimagna.bg.it/
+13:45:12 [176/423] Comune di Pumenengo                           letto     voci=  7 utili= 0 
+13:45:13   inizio Comune di Rovetta https://www.comune.rovetta.bg.it/
+13:45:13 [177/423] Comune di Rota d'Imagna                       non letto voci=  0 utili= 0 bloccato da robots.txt
+13:45:17   inizio Comune di San Giovanni Bianco https://www.comune.sangiovannibianco.bg.it/
+13:45:17 [178/423] Comune di Riva di Solto                       letto     voci= 32 utili= 0 
+13:45:19   inizio Comune di San Pellegrino Terme https://www.comune.sanpellegrinoterme.bg.it/
+13:45:19 [179/423] Comune di San Giovanni Bianco                 non letto voci=  0 utili= 0 bloccato da robots.txt
+13:45:19   inizio Comune di Santa Brigida https://www.comune.santabrigida.bg.it/
+13:45:19 [180/423] Comune di Rogno                               letto     voci= 56 utili= 0 
+13:45:22   inizio Comune di Sarnico https://www.comune.sarnico.bg.it/
+13:45:22 [181/423] Comune di Presezzo                            letto     voci= 45 utili= 0 
+13:45:23   inizio Comune di Scanzorosciate https://www.comune.scanzorosciate.bg.it/
+13:45:23 [182/423] Comune di Romano di Lombardia                 letto     voci= 25 utili= 0 
+13:45:25   inizio Comune di Schilpario https://www.comune.schilpario.bg.it/
+13:45:25 [183/423] Comune di Pontirolo Nuovo                     letto     voci= 58 utili= 0 
+13:45:26   inizio Comune di Sedrina https://www.comune.sedrina.bg.it/
+13:45:26 [184/423] Comune di Schilpario                          non letto voci=  0 utili= 0 bloccato da robots.txt
+13:45:30   inizio Comune di Selvino https://www.comune.selvino.bg.it/
+13:45:30 [185/423] Comune di Santa Brigida                       letto     voci= 13 utili= 0 
+13:45:31   inizio Comune di Seriate https://www.comune.seriate.bg.it/
+13:45:31 [186/423] Comune di Rovetta                             letto     voci=  5 utili= 0 
+13:45:39   inizio Comune di Serina https://comune.serina.bg.it/
+13:45:39 [187/423] Comune di San Pellegrino Terme                letto     voci= 51 utili= 0 
+13:45:42   inizio Comune di Solto Collina https://www.comune.solto-collina.bg.it/
+13:45:42 [188/423] Comune di Pradalunga                          letto     voci= 53 utili= 0 
+13:45:42   inizio Comune di Solza https://www.comune.solza.bg.it/
+13:45:42 [189/423] Comune di Scanzorosciate                      letto     voci= 90 utili= 0 
+13:45:43   inizio Comune di Sorisole https://www.comune.sorisole.bg.it/
+13:45:43 [190/423] Comune di Sedrina                             letto     voci= 33 utili= 0 
+13:45:44   inizio Comune di Sotto il Monte Giovanni XXIII https://www.comune.sottoilmontegiovannixxiii.bg.it/
+13:45:44 [191/423] Comune di Solto Collina                       non letto voci=  0 utili= 0 bloccato da robots.txt
+13:45:44   inizio Comune di Sovere https://www.comune.sovere.bg.it/
+13:45:44 [192/423] Comune di Sorisole                            non letto voci=  0 utili= 0 bloccato da robots.txt
+13:45:52   inizio Comune di Spinone Al  Lago https://www.comune.spinone-al-lago.bg.it/
+13:45:52 [193/423] Comune di Selvino                             letto     voci= 32 utili= 0 
+13:45:52   inizio Comune di Spirano https://www.comune.spirano.bg.it/
+13:45:52 [194/423] Comune di Roncobello                          letto     voci= 67 utili= 0 
+13:45:53   inizio Comune di Stezzano https://www.comune.stezzano.bg.it/
+13:45:53 [195/423] Comune di Roncola                             letto     voci= 32 utili= 0 
+13:45:55   inizio Comune di Strozza https://www.comune.strozza.bg.it/
+13:45:55 [196/423] Comune di Sotto il Monte Giovanni XXIII       letto     voci= 56 utili= 0 
+13:45:56   inizio Comune di Suisio https://www.comune.suisio.bg.it/
+13:45:56 [197/423] Comune di Seriate                             letto     voci=  8 utili= 0 
+13:45:57   inizio Comune di Taleggio https://www.comune.taleggio.bg.it/
+13:45:57 [198/423] Comune di Sovere                              letto     voci=  5 utili= 0 
+13:45:58   inizio Comune di Tavernola Bergamasca https://www.comune.tavernola-bergamasca.bg.it/
+13:45:58 [199/423] Comune di Serina                              letto     voci=146 utili= 0 
+13:46:05   inizio Comune di Telgate https://www.comune.telgate.bg.it/
+13:46:05 [200/423] Comune di Spinone Al  Lago                    letto     voci= 42 utili= 0 
+13:46:06   inizio Comune di Terno d'Isola https://www.comune.ternodisola.bg.it/
+13:46:06 [201/423] Comune di Telgate                             non letto voci=  0 utili= 0 bloccato da robots.txt
+13:46:06   inizio Comune di Torre Boldone https://www.comune.torreboldone.bg.it/
+13:46:06 [202/423] Comune di Sarnico                             letto     voci=128 utili= 0 
+13:46:08   inizio Comune di Torre de' Roveri https://www.comune.torrederoveri.bg.it/
+13:46:08 [203/423] Comune di Ranica                              letto     voci=152 utili= 0 
+13:46:10   inizio Comune di Torre Pallavicina https://www.comune.torrepallavicina.bg.it/
+13:46:10 [204/423] Comune di Stezzano                            letto     voci= 51 utili= 0 
+13:46:10   inizio Comune di Trescore Balneario https://www.comune.trescore-balneario.bg.it/
+13:46:10 [205/423] Comune di Spirano                             letto     voci= 34 utili= 0 
+13:46:11   inizio Comune di Treviglio https://www.comune.treviglio.bg.it/
+13:46:11 [206/423] Comune di Torre Pallavicina                   non letto voci=  0 utili= 0 bloccato da robots.txt
+13:46:11   inizio Comune di Treviolo https://www.comune.treviolo.bg.it/
+13:46:11 [207/423] Comune di Trescore Balneario                  non letto voci=  0 utili= 0 bloccato da robots.txt
+13:46:17   inizio Comune di Urgnano https://www.comune.urgnano.bg.it/
+13:46:17 [208/423] Comune di Strozza                             letto     voci= 78 utili= 0 
+13:46:22   inizio Comune di Valbondione https://www.comune.valbondione.bg.it/
+13:46:22 [209/423] Comune di Taleggio                            letto     voci= 54 utili= 0 
+13:46:24   inizio Comune di Valbrembo https://www.comune.valbrembo.bg.it/
+13:46:24 [210/423] Comune di Solza                               letto     voci= 30 utili= 0 
+13:46:28   inizio Comune di Valgoglio https://www.comune.valgoglio.bg.it/
+13:46:28 [211/423] Comune di Torre de' Roveri                    letto     voci= 85 utili= 0 
+13:46:29   inizio Comune di Valleve https://www.comune.valleve.bg.it/
+13:46:29 [212/423] Comune di Torre Boldone                       letto     voci=  7 utili= 0 
+13:46:31   inizio Comune di Valnegra https://www.comune.valnegra.bg.it/
+13:46:31 [213/423] Comune di Treviolo                            letto     voci= 38 utili= 0 
+13:46:41   inizio Comune di Valtorta https://www.comune.valtorta.bg.it/
+13:46:41 [214/423] Comune di Urgnano                             letto     voci= 38 utili= 0 
+13:46:42   inizio Comune di Vedeseta https://www.comune.vedeseta.bg.it/
+13:46:42 [215/423] Comune di Valleve                             letto     voci= 49 utili= 0 
+13:46:50   inizio Comune di Verdellino https://www.comune.verdellino.bg.it/
+13:46:50 [216/423] Comune di Valbondione                         letto     voci= 71 utili= 0 
+13:46:51   inizio Comune di Verdello https://www.comune.verdello.bg.it/
+13:46:51 [217/423] Comune di Valtorta                            letto     voci= 22 utili= 0 
+13:46:51   inizio Comune di Vertova https://www.comune.vertova.bg.it/
+13:46:51 [218/423] Comune di Verdellino                          non letto voci=  0 utili= 0 bloccato da robots.txt
+13:46:56   inizio Comune di Viadanica https://www.comune.viadanica.bg.it/
+13:46:56 [219/423] Comune di Treviglio                           letto     voci= 96 utili= 2 
+13:46:59   inizio Comune di Songavazzo https://www.comune.songavazzo.bg.it/
+13:46:59 [220/423] Comune di Verdello                            letto     voci=  7 utili= 0 
+13:46:59   inizio Comune di Vigano San Martino https://www.comune.vigano-san-martino.bg.it/
+13:46:59 [221/423] Comune di Valbrembo                           letto     voci= 90 utili= 0 
+13:47:01   inizio Comune di Vigolo https://www.comune.vigolo.bg.it/
+13:47:01 [222/423] Comune di Tavernola Bergamasca                letto     voci= 35 utili= 0 
+13:47:03   inizio Comune di Villa D'Adda https://www.comune.villadadda.bg.it/
+13:47:03 [223/423] Comune di Vedeseta                            letto     voci= 24 utili= 0 
+13:47:04   inizio Comune di Villa di Serio https://www.comune.villadiserio.bg.it/
+13:47:04 [224/423] Comune di Suisio                              letto     voci=188 utili= 0 
+13:47:08   inizio Comune di Villa D'ogna https://www.comune.villadogna.bg.it/
+13:47:08 [225/423] Comune di Valnegra                            letto     voci= 44 utili= 0 
+13:47:08   inizio Comune di Villongo https://www.comune.villongo.bg.it/
+13:47:08 [226/423] Comune di Songavazzo                          letto     voci= 55 utili= 0 
+13:47:13   inizio Comune di Vilminore di Scalve https://www.comune.vilminore.bg.it/
+13:47:13 [227/423] Comune di Valgoglio                           letto     voci= 11 utili= 0 
+13:47:14   inizio Comune di Zandobbio https://www.comune.zandobbio.bg.it/
+13:47:14 [228/423] Comune di Vilminore di Scalve                 non letto voci=  0 utili= 0 bloccato da robots.txt
+13:47:15   inizio Comune di Zanica https://www.comune.zanica.bg.it/
+13:47:15 [229/423] Comune di Vertova                             letto     voci= 61 utili= 1 
+13:47:16   inizio Comune di Zogno https://www.comune.zogno.bg.it/
+13:47:16 [230/423] Comune di Zanica                              non letto voci=  0 utili= 0 bloccato da robots.txt
+13:47:21   inizio Comune di Sant'Omobono Terme https://www.comune.santomobonoterme.bg.it/
+13:47:21 [231/423] Comune di Villongo                            letto     voci= 22 utili= 0 
+13:47:22   inizio Comune di Val Brembilla https://www.comune.valbrembilla.bg.it/
+13:47:22 [232/423] Comune di Vigano San Martino                  letto     voci= 37 utili= 0 
+13:47:23   inizio Comune di Torre De' Busi https://www.comune.torre-debusi.bg.it/
+13:47:23 [233/423] Comune di Sant'Omobono Terme                  letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:47:27   inizio Consorzio Ambiente Territorio e Servizi https://www.consorzioats.it/
+13:47:27 [234/423] Comune di Terno d'Isola                       letto     voci=183 utili= 0 
+13:47:29   inizio Consorzio Polizia Locale Isola B.sca https://www.polizialocaleisolabg.it/
+13:47:29 [235/423] Consorzio Ambiente Territorio e Servizi       letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:47:30   inizio Unione Insieme sul Serio https://www.unionesulserio.it/
+13:47:30 [236/423] Comune di Villa D'ogna                        letto     voci= 44 utili= 1 
+13:47:32   inizio Consorzio Servizi Val Cavallina https://www.consorzioservizi.valcavallina.bg.it/
+13:47:32 [237/423] Unione Insieme sul Serio                      letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:47:33   inizio Unione Comuni della Presolana https://www.unionepresolana.bg.it/
+13:47:33 [238/423] Comune di Viadanica                           letto     voci= 35 utili= 0 
+13:47:34   inizio Unione Comunale Dei Colli https://www.unionedeicolli.it/
+13:47:34 [239/423] Consorzio Polizia Locale Isola B.sca          non letto voci=  0 utili= 0 sito irraggiungibile
+13:47:36   inizio Unione di Comuni Isola Bergamasca https://www.unione.isola.bg.it/
+13:47:36 [240/423] Comune di Val Brembilla                       letto     voci= 20 utili= 0 
+13:47:38   inizio Unione dei Comuni Lombarda Alme' e Villa D'Alme' https://www.unionealmevilladalme.it/
+13:47:38 [241/423] Comune di Vigolo                              letto     voci= 36 utili= 0 
+13:47:39   inizio Unione Media Val Cavallina https://www.unione.media-val-cavallina.bg.it/
+13:47:39 [242/423] Comune di Zogno                               letto     voci= 55 utili= 0 
+13:47:41   inizio BONATE SOTTO "CLARA LEVI" (Madone) https://www.icbonatesotto.gov.it/
+13:47:41 [243/423] Unione Comuni della Presolana                 letto     voci=  8 utili= 0 
+13:47:41   inizio TERNO ISOLA -PADRE C.ALBISETTI (Terno D'Isola) https://www.icternodisola.it/
+13:47:41 [244/423] Consorzio Servizi Val Cavallina               letto     voci= 30 utili= 0 
+13:47:46   inizio ROVETTA - IC ANDREA FANTONI https://www.scuolerovetta.edu.it/
+13:47:46 [245/423] BONATE SOTTO "CLARA LEVI" (Madone)            non letto voci=  0 utili= 0 sito irraggiungibile
+13:47:53   inizio GIULIA GABRIELI (Brusaporto) https://www.icbagnatica.edu.it/
+13:47:53 [246/423] Unione Comunale Dei Colli                     letto     voci= 13 utili= 0 
+13:47:59   inizio VILLA D'ALME https://www.icvilla.edu.it/
+13:47:59 [247/423] Unione di Comuni Isola Bergamasca             letto     voci=107 utili= 0 
+13:47:59   inizio BERGAMO "I MILLE" https://www.icimille.edu.it/
+13:47:59 [248/423] TERNO ISOLA -PADRE C.ALBISETTI (Terno D'Isola letto     voci= 20 utili= 0 
+13:48:01   inizio "ARCHIMEDE" (Treviglio) https://www.isarchimede.edu.it/
+13:48:01 [249/423] BERGAMO "I MILLE"                             letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:48:05   inizio "CESARE PESENTI" (Bergamo) https://www.istitutopesenti.edu.it/
+13:48:05 [250/423] ROVETTA - IC ANDREA FANTONI                   letto     voci= 20 utili= 0 
+13:48:08   inizio "VITTORIO EMANUELE II" (Bergamo) https://www.vittorioemanuele.edu.it/
+13:48:08 [251/423] Comune di Torre De' Busi                      letto     voci= 45 utili= 0 
+13:48:11   inizio TAVERNOLA BERGAMASCA https://www.ictavernolabergamasca.edu.it/
+13:48:11 [252/423] "ARCHIMEDE" (Treviglio)                       letto     voci= 12 utili= 0 
+13:48:12   inizio CALCINATE - ALDO MORO https://www.iccalcinate.edu.it/
+13:48:12 [253/423] Comune di Villa D'Adda                        letto     voci=188 utili= 0 
+13:48:16   inizio ROMANO DI LOMBARDIA"GB. RUBINI" https://www.istitutocomprensivogbrubini.edu.it/
+13:48:16 [254/423] "CESARE PESENTI" (Bergamo)                    non letto voci=  0 utili= 0 errore 429
+13:48:16   inizio PONTE NOSSA https://www.icpontenossa.edu.it/
+13:48:16 [255/423] Unione dei Comuni Lombarda Alme' e Villa D'Al letto     voci= 46 utili= 0 
+13:48:17   inizio TREVIGLIO "DE AMICIS" https://www.icdeamicistreviglio.edu.it/
+13:48:17 [256/423] GIULIA GABRIELI (Brusaporto)                  letto     voci= 10 utili= 0 
+13:48:18   inizio "ALDA MERINI" SCANZOROSCIATE https://www.icscanzorosciate.edu.it/
+13:48:18 [257/423] Comune di Zandobbio                           letto     voci= 52 utili= 0 
+13:48:19   inizio CISERANO https://www.icciserano.edu.it/
+13:48:19 [258/423] Comune di Villa di Serio                      letto     voci=210 utili= 0 
+13:48:19   inizio MAPELLO - PIERA GELPI https://www.icmapello.edu.it/
+13:48:19 [259/423] VILLA D'ALME                                  letto     voci= 20 utili= 0 
+13:48:20   inizio "MAIRONI DA PONTE" (Presezzo) https://www.bettyambiveri.edu.it/
+13:48:20 [260/423] CALCINATE - ALDO MORO                         letto     voci=  8 utili= 0 
+13:48:20   inizio "PAOLO SARPI" (Bergamo) https://www.liceosarpi.bg.it/
+13:48:20 [261/423] "VITTORIO EMANUELE II" (Bergamo)              letto     voci= 10 utili= 0 
+13:48:21   inizio S. OMOBONO TERME (Locatello) https://www.icsantomobono.edu.it/
+13:48:21 [262/423] ROMANO DI LOMBARDIA"GB. RUBINI"               letto     voci= 11 utili= 0 
+13:48:21   inizio GANDINO (Casnigo) https://www.icgandino.edu.it/
+13:48:21 [263/423] CISERANO                                      letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:48:25   inizio "SERAFINO RIVA" (Sarnico) https://www.istitutoriva.edu.it/
+13:48:25 [264/423] MAPELLO - PIERA GELPI                         letto     voci= 20 utili= 0 
+13:48:28   inizio BERGAMO - DONADONI https://www.istitutodonadoni.edu.it/
+13:48:28 [265/423] PONTE NOSSA                                   letto     voci=  7 utili= 0 
+13:48:29   inizio CALCIO MARTIRI DELLA RESISTENZA (Torre Pallavicina https://www.iccalcio.edu.it/
+13:48:29 [266/423] S. OMOBONO TERME (Locatello)                  letto     voci= 13 utili= 0 
+13:48:30   inizio I.C. SARNICO - E. DONADONI https://www.icdonadonisarnico.edu.it/
+13:48:30 [267/423] "SERAFINO RIVA" (Sarnico)                     non letto voci=  0 utili= 0 errore 509
+13:48:30   inizio BERGAMO - DA ROSCIATE https://www.icdarosciate.edu.it/
+13:48:30 [268/423] "ALDA MERINI" SCANZOROSCIATE                  letto     voci=  7 utili= 0 
+13:48:33   inizio BERGAMO - G.D. PETTENI (Torre Boldone) https://www.icpetteni.edu.it/
+13:48:33 [269/423] "PAOLO SARPI" (Bergamo)                       letto     voci=  7 utili= 0 
+13:48:34   inizio VILMINORE DI SCALVE https://www.icvilminorediscalve.gov.it/
+13:48:34 [270/423] "MAIRONI DA PONTE" (Presezzo)                 letto     voci=  9 utili= 0 
+13:48:34   inizio VALNEGRA - F. GERVASONI (Olmo Al Brembo) https://www.icvalnegra.edu.it/
+13:48:34 [271/423] CALCIO MARTIRI DELLA RESISTENZA (Torre Pallav non letto voci=  0 utili= 0 errore 509
+13:48:39   inizio "DECIO CELERI" (Lovere) https://www.liceoceleri.edu.it/
+13:48:39 [272/423] VILMINORE DI SCALVE                           non letto voci=  0 utili= 0 sito irraggiungibile
+13:48:39   inizio ALBINO - G.SOLARI https://www.icalbino.edu.it/
+13:48:39 [273/423] VALNEGRA - F. GERVASONI (Olmo Al Brembo)      letto     voci= 12 utili= 0 
+13:48:42   inizio "DAVID MARIA TUROLDO" (Zogno) https://www.istitutoturoldo.edu.it/
+13:48:42 [274/423] BERGAMO - G.D. PETTENI (Torre Boldone)        letto     voci=  9 utili= 0 
+13:48:43   inizio BORGO DI TERZO (Vigano San Martino) https://www.icborgoditerzo.edu.it/
+13:48:43 [275/423] ALBINO - G.SOLARI                             letto     voci=  1 utili= 0 
+13:48:48   inizio BERGAMO - MAZZI (Orio Al Serio) https://www.icmazzi.edu.it/
+13:48:48 [276/423] TAVERNOLA BERGAMASCA                          letto     voci= 13 utili= 0 
+13:48:49   inizio STEZZANO "CAROLI" https://www.iccaroli.edu.it/
+13:48:49 [277/423] BERGAMO - DA ROSCIATE                         letto     voci=  6 utili= 0 
+13:48:54   inizio SPIRANO https://www.icspirano.edu.it/
+13:48:54 [278/423] BORGO DI TERZO (Vigano San Martino)           letto     voci=  5 utili= 0 
+13:48:55   inizio "VALLE D'ARGON" (San Paolo D'Argon) https://www.icsanpaolodargon.edu.it/
+13:48:55 [279/423] "DAVID MARIA TUROLDO" (Zogno)                 letto     voci= 14 utili= 0 
+13:48:56   inizio "ZENALE E BUTINONE" (Treviglio) https://www.zenale.edu.it/
+13:48:56 [280/423] SPIRANO                                       letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:48:57   inizio VERDELLINO - ZINGONIA https://www.icverdellino.edu.it/
+13:48:57 [281/423] GANDINO (Casnigo)                             letto     voci= 13 utili= 0 
+13:48:58   inizio LOVERE https://www.iclovere.edu.it/
+13:48:58 [282/423] I.C. SARNICO - E. DONADONI                    letto     voci= 15 utili= 0 
+13:48:59   inizio OSIO SOTTO -PAPA GIOVANNI XXIII https://icosiosotto-papagiovanni.edu.it/
+13:48:59 [283/423] BERGAMO - DONADONI                            letto     voci= 62 utili= 0 
+13:48:59   inizio "ETTORE MAJORANA" (Seriate) https://www.ettoremajorana.edu.it/
+13:48:59 [284/423] "ZENALE E BUTINONE" (Treviglio)               letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:49:00   inizio GRUMELLO DEL MONTE https://www.icgrumellodelmonte.edu.it/
+13:49:00 [285/423] BERGAMO - MAZZI (Orio Al Serio)               letto     voci= 24 utili= 0 
+13:49:00   inizio "LUIGI EINAUDI" (Dalmine) https://www.isiseinaudi.it/
+13:49:00 [286/423] "VALLE D'ARGON" (San Paolo D'Argon)           non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:02   inizio COVO - L. LOTTO http://www.scuolecovo.edu.it/
+13:49:02 [287/423] "DECIO CELERI" (Lovere)                       letto     voci= 52 utili= 0 
+13:49:05   inizio LEFFE https://www.icleffe.gov.it/
+13:49:05 [288/423] "ETTORE MAJORANA" (Seriate)                   letto     voci=  1 utili= 0 
+13:49:10   inizio GORLAGO - ALDO MORO (Montello) https://www.icgorlago.gov.it/
+13:49:10 [289/423] LEFFE                                         non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:12   inizio PONTE S. PIETRO (Ponte San Pietro) https://www.icpontesanpietro.eu/
+13:49:12 [290/423] "LUIGI EINAUDI" (Dalmine)                     letto     voci=  8 utili= 0 
+13:49:12   inizio BERGAMO - CAMOZZI https://www.iccamozzibergamo.gov.it/
+13:49:12 [291/423] LOVERE                                        letto     voci= 52 utili= 0 
+13:49:15   inizio ISTITUTO COMPRENSIVO TRESCORE (Trescore Balneario) https://ictrescorebalneario.edu.it/
+13:49:15 [292/423] GORLAGO - ALDO MORO (Montello)                non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:17   inizio "ANDREA FANTONI" (Clusone) https://www.istitutofantoni.edu.it/
+13:49:17 [293/423] BERGAMO - CAMOZZI                             non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:18   inizio SAN GIOVANNI BIANCO https://www.icsangiovannibianco.edu.it/
+13:49:18 [294/423] OSIO SOTTO -PAPA GIOVANNI XXIII               letto     voci= 36 utili= 0 
+13:49:19   inizio "GINO STRADA" - CASIRATE (Arzago D'Adda) https://icginostradacasirate.edu.it/
+13:49:19 [295/423] "ANDREA FANTONI" (Clusone)                    letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:49:25   inizio ZOGNO https://www.iczogno.gov.it/
+13:49:25 [296/423] PONTE S. PIETRO (Ponte San Pietro)            letto     voci= 13 utili= 0 
+13:49:26   inizio DALMINE "A. MORO" https://www.icmorodalmine.gov.it/
+13:49:26 [297/423] Unione Media Val Cavallina                    non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
+13:49:29   inizio CAPRIATE S.G. " A. MANZONI" (Filago) https://www.iccapriate.gov.it/
+13:49:29 [298/423] STEZZANO "CAROLI"                             letto     voci= 13 utili= 0 
+13:49:31   inizio ALZANO LOMBARDO https://www.icalzanolombardo.edu.it/
+13:49:31 [299/423] ZOGNO                                         non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:31   inizio BERGAMO DE AMICIS https://www.istitutodeamicisbergamo.edu.it/
+13:49:31 [300/423] DALMINE "A. MORO"                             non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:33   inizio "MARIAGRAZIA MAMOLI" (Bergamo) https://www.istitutomamoli.edu.it/
+13:49:33 [301/423] GRUMELLO DEL MONTE                            letto     voci= 50 utili= 0 
+13:49:34   inizio NEMBRO - E.TALPINO https://www.icnembro.edu.it/
+13:49:34 [302/423] CAPRIATE S.G. " A. MANZONI" (Filago)          non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:35   inizio CURNO https://www.iccurno.edu.it/
+13:49:35 [303/423] BERGAMO DE AMICIS                             non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:37   inizio BERGAMO - V.MUZIO https://www.icmuzio.gov.it/
+13:49:37 [304/423] VERDELLINO - ZINGONIA                         letto     voci= 55 utili= 0 
+13:49:41   inizio ROMANO DI LOMBARDIA "E.FERMI" https://www.icfermiromano.gov.it/
+13:49:41 [305/423] ALZANO LOMBARDO                               letto     voci= 20 utili= 0 
+13:49:42   inizio VILLONGO (Gandosso) https://www.icvillongo.it/
+13:49:42 [306/423] BERGAMO - V.MUZIO                             non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:42   inizio SOVERE "DANIELE SPADA" https://www.icsovere.edu.it/
+13:49:42 [307/423] ISTITUTO COMPRENSIVO TRESCORE (Trescore Balne letto     voci= 12 utili= 0 
+13:49:43   inizio I. C. "G. CARDUCCI" (Dalmine) https://www.iccarducci.edu.it/
+13:49:43 [308/423] NEMBRO - E.TALPINO                            letto     voci= 10 utili= 0 
+13:49:43   inizio COSTA VOLPINO https://www.iccostavolpino.edu.it/
+13:49:43 [309/423] CURNO                                         letto     voci=  6 utili= 0 
+13:49:46   inizio ISTITUTO COMPRENSIVO CHIUDUNO (Bolgare) https://www.icchiuduno.edu.it/
+13:49:46 [310/423] ROMANO DI LOMBARDIA "E.FERMI"                 non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:48   inizio "IVAN PIANA" (Lovere) https://www.ispiana.edu.it/
+13:49:48 [311/423] "MARIAGRAZIA MAMOLI" (Bergamo)                letto     voci=  4 utili= 0 
+13:49:48   inizio "VALLE SERIANA" (Gazzaniga) https://www.istitutovalleseriana.edu.it/
+13:49:48 [312/423] "GINO STRADA" - CASIRATE (Arzago D'Adda)      letto     voci= 32 utili= 0 
+13:49:48   inizio IC VALLE SERINA-S.PELLEGRINO T. (San Pellegrino Te https://www.icvalleserinasanpellegrinoterme.edu.it/
+13:49:48 [313/423] VILLONGO (Gandosso)                           non letto voci=  0 utili= 0 errore 526
+13:49:52   inizio GAZZANIGA (Cene) https://www.icgazzaniga.edu.it/
+13:49:52 [314/423] ISTITUTO COMPRENSIVO CHIUDUNO (Bolgare)       non letto voci=  0 utili= 0 errore 509
+13:49:52   inizio "GIULIO NATTA" (Bergamo) https://www.nattabg.gov.it/
+13:49:52 [315/423] I. C. "G. CARDUCCI" (Dalmine)                 letto     voci= 13 utili= 0 
+13:49:53   inizio "LORENZO FEDERICI" (Trescore Balneario) https://www.liceofederici.edu.it/
+13:49:53 [316/423] "IVAN PIANA" (Lovere)                         non letto voci=  0 utili= 0 errore 509
+13:49:54   inizio ISTITUTO COMPRENSIVO "C. ZONCA" (Treviolo) https://www.ictreviolo.edu.it/
+13:49:54 [317/423] "VALLE SERIANA" (Gazzaniga)                   non letto voci=  0 utili= 0 errore 509
+13:49:58   inizio TREVIGLIO "GROSSI" https://www.icgrossitreviglio.it/
+13:49:58 [318/423] "GIULIO NATTA" (Bergamo)                      non letto voci=  0 utili= 0 sito irraggiungibile
+13:49:58   inizio BONATE SOPRA "ALDO MORO" https://www.icaldomorobonatesopra.gov.it/
+13:49:58 [319/423] IC VALLE SERINA-S.PELLEGRINO T. (San Pellegri letto     voci= 10 utili= 0 
+13:49:58   inizio I.T. TECNOLOGICO ED ECONOMICO VILMINORE (Vilminore https://www.icvilminorediscalve.edu.it/
+13:49:58 [320/423] SOVERE "DANIELE SPADA"                        letto     voci= 10 utili= 0 
+13:50:00   inizio CISANO BERGAMASCO (Caprino Bergamasco) http://www.comprensivocisano.edu.it/
+13:50:00 [321/423] GAZZANIGA (Cene)                              letto     voci= 22 utili= 0 
+13:50:03   inizio MOZZANICA "L. DA VINCI" (Fornovo San Giovanni) https://www.icmozzanica.edu.it/
+13:50:03 [322/423] TREVIGLIO "GROSSI"                            non letto voci=  0 utili= 0 sito irraggiungibile
+13:50:03   inizio ISTITUTO "RITA LEVI-MONTALCINI" (Bottanuco) https://www.icsuisio.edu.it/
+13:50:03 [323/423] BONATE SOPRA "ALDO MORO"                      non letto voci=  0 utili= 0 sito irraggiungibile
+13:50:03   inizio COLOGNO - "ABATE G.BRAVI" (Cologno Al Serio) https://www.iccolognoalserio.it/
+13:50:03 [324/423] ISTITUTO COMPRENSIVO "C. ZONCA" (Treviolo)    letto     voci=  9 utili= 0 
+13:50:11   inizio I.C. "B. COLLEONI" URGNANO https://www.icurgnano.gov.it/
+13:50:11 [325/423] CISANO BERGAMASCO (Caprino Bergamasco)        letto     voci= 12 utili= 0 
+13:50:12   inizio GROMO - SORELLE DE MARCHI (Valgoglio) https://www.icgromo.gov.it/
+13:50:12 [326/423] SAN GIOVANNI BIANCO                           letto     voci= 27 utili= 0 
+13:50:15   inizio "GIOVANNI FALCONE" (Bergamo) https://www.liceofalconebg.edu.it/
+13:50:15 [327/423] MOZZANICA "L. DA VINCI" (Fornovo San Giovanni letto     voci=  3 utili= 0 
+13:50:15   inizio I.C. FARA D'ADDA (Pontirolo Nuovo) https://www.icfara.gov.it/
+13:50:15 [328/423] I.T. TECNOLOGICO ED ECONOMICO VILMINORE (Vilm letto     voci= 32 utili= 0 
+13:50:15   inizio "GAETANO CANTONI" (Treviglio) https://www.agrariacantoni.edu.it/
+13:50:15 [329/423] I.C. "B. COLLEONI" URGNANO                    non letto voci=  0 utili= 0 sito irraggiungibile
+13:50:16   inizio BREMBATE SOTTO https://www.icbrembate.it/
+13:50:16 [330/423] "LORENZO FEDERICI" (Trescore Balneario)       letto     voci=  5 utili= 0 
+13:50:17   inizio SERIATE - CESARE BATTISTI https://www.icbattistiseriate.edu.it/
+13:50:17 [331/423] "GAETANO CANTONI" (Treviglio)                 letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:50:17   inizio SAN PELLEGRINO TERME https://www.issanpellegrino.edu.it/
+13:50:17 [332/423] ISTITUTO "RITA LEVI-MONTALCINI" (Bottanuco)   letto     voci= 18 utili= 0 
+13:50:17   inizio BARIANO https://www.icbariano.edu.it/
+13:50:17 [333/423] GROMO - SORELLE DE MARCHI (Valgoglio)         non letto voci=  0 utili= 0 sito irraggiungibile
+13:50:20   inizio VAL BREMBILLA-GIOVANNI XXIII https://www.icvalbrembilla.edu.it/
+13:50:20 [334/423] I.C. FARA D'ADDA (Pontirolo Nuovo)            non letto voci=  0 utili= 0 sito irraggiungibile
+13:50:23   inizio RANICA - MARIA PIAZZOLI https://www.icranica.edu.it/
+13:50:23 [335/423] SERIATE - CESARE BATTISTI                     letto     voci= 14 utili= 0 
+13:50:23   inizio "G.B. RUBINI" (Romano Di Lombardia) https://www.gbrubini.edu.it/
+13:50:23 [336/423] TREVIGLIO "DE AMICIS"                         letto     voci=134 utili= 2 
+13:50:25   inizio CASAZZA (Monasterolo Del Castello) https://www.iccasazza.edu.it/
+13:50:25 [337/423] "GIOVANNI FALCONE" (Bergamo)                  letto     voci= 13 utili= 0 
+13:50:27   inizio MARTINENGO https://www.icmartinengo.edu.it/
+13:50:27 [338/423] COSTA VOLPINO                                 letto     voci= 37 utili= 0 
+13:50:28   inizio "ALFREDO SONZOGNI" (Nembro) https://www.alberghierosonzogni.it/
+13:50:28 [339/423] COLOGNO - "ABATE G.BRAVI" (Cologno Al Serio)  letto     voci= 13 utili= 0 
+13:50:29   inizio ZANICA https://www.iczanica.it/
+13:50:29 [340/423] SAN PELLEGRINO TERME                          non letto voci=  0 utili= 0 errore 509
+13:50:29   inizio ARCENE - C.CONSONNI (Lurano) https://www.icarcene.it/
+13:50:29 [341/423] BREMBATE SOTTO                                letto     voci= 16 utili= 0 
+13:50:30   inizio C.P.I.A. 1 BERGAMO https://www.cpia1bergamo.edu.it/
+13:50:30 [342/423] "G.B. RUBINI" (Romano Di Lombardia)           letto     voci=  8 utili= 0 
+13:50:30   inizio VERDELLO "DON MILANI" https://www.icverdello.edu.it/
+13:50:30 [343/423] MARTINENGO                                    letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:50:31   inizio VERTOVA (Colzate) https://www.icvertova.edu.it/
+13:50:31 [344/423] VAL BREMBILLA-GIOVANNI XXIII                  letto     voci=  8 utili= 0 
+13:50:31   inizio "GUGLIELMO OBERDAN" (Treviglio) https://www.oberdan.edu.it/
+13:50:31 [345/423] ZANICA                                        letto     voci=  2 utili= 0 
+13:50:33   inizio ISTITUTO COMPRENSIVO CONVITTO (Lovere) https://www.convittolovere.edu.it/
+13:50:33   inizio "CATERINA CANIANA" (Bergamo) https://www.istitutocaniana.edu.it/
+13:50:33 [346/423] VERDELLO "DON MILANI"                         letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:50:33 [347/423] RANICA - MARIA PIAZZOLI                       letto     voci= 22 utili= 1 
+13:50:34   inizio CASTELLI CAL.- FRA A.DA CALEPIO (Castelli Calepio) https://www.iccalepio.edu.it/
+13:50:34 [348/423] ARCENE - C.CONSONNI (Lurano)                  non letto voci=  0 utili= 0 sito irraggiungibile
+13:50:35   inizio SORISOLE "A. LANFRANCHI" https://www.icsorisole.edu.it/
+13:50:35 [349/423] CASAZZA (Monasterolo Del Castello)            letto     voci= 13 utili= 0 
+13:50:35   inizio IC MASTRI CARAVAGGINI (Caravaggio) https://icmastricaravaggini.edu.it/
+13:50:35 [350/423] "GUGLIELMO OBERDAN" (Treviglio)               letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:50:36   inizio CLUSONE (Piario) https://www.icclusone.edu.it/
+13:50:36 [351/423] "ALFREDO SONZOGNI" (Nembro)                   letto     voci= 12 utili= 0 
+13:50:38   inizio VILLA DI SERIO - F.NULLO https://www.icvilladiserio.edu.it/
+13:50:38 [352/423] BARIANO                                       letto     voci= 30 utili= 0 
+13:50:39   inizio ALMENNO S.BARTOLOMEO L.ANGELINI (Palazzago) https://www.iclangelini.gov.it/
+13:50:39 [353/423] ISTITUTO COMPRENSIVO CONVITTO (Lovere)        non letto voci=  0 utili= 0 errore 509
+13:50:42   inizio ALMENNO S.SALV. -GIOVANNI XXIII (Almenno San Salva https://www.icalmennosansalvatore.edu.it/
+13:50:42 [354/423] SORISOLE "A. LANFRANCHI"                      letto     voci= 15 utili= 0 
+13:50:44   inizio "GUIDO GALLI" (Bergamo) https://www.istitutoguidogalli.edu.it/
+13:50:44 [355/423] ALMENNO S.BARTOLOMEO L.ANGELINI (Palazzago)   non letto voci=  0 utili= 0 sito irraggiungibile
+13:50:45   inizio "GIACOMO QUARENGHI" (Bergamo) https://www.istitutoquarenghi.edu.it/
+13:50:45 [356/423] VERTOVA (Colzate)                             letto     voci=  1 utili= 0 
+13:50:47   inizio BERGAMO - S.LUCIA https://www.icsantalucia.edu.it/
+13:50:47 [357/423] "CATERINA CANIANA" (Bergamo)                  letto     voci= 11 utili= 0 
+13:50:49   inizio CPIA 2 BERGAMO (Verdellino) https://www.cpiatreviglio.edu.it/
+13:50:49 [358/423] BERGAMO - S.LUCIA                             letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:50:51   inizio ISTITUTO COMPRENSIVO AZZANOS.P. (Azzano San Paolo) https://www.azzanoscuole.edu.it/
+13:50:51 [359/423] C.P.I.A. 1 BERGAMO                            letto     voci= 21 utili= 0 
+13:50:53   inizio "LORENZO LOTTO" (Trescore Balneario) https://islotto.edu.it/
+13:50:53 [360/423] VILLA DI SERIO - F.NULLO                      letto     voci= 21 utili= 0 
+13:50:53   inizio LICEO LINGUISTICO "CESARE BATTISTI" (Lovere) https://www.convittolovere.gov.it/
+13:50:53 [361/423] ISTITUTO COMPRENSIVO AZZANOS.P. (Azzano San P letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:50:53   inizio CARVICO - E. FERMI https://www.iccarvico.edu.it/
+13:50:53 [362/423] CPIA 2 BERGAMO (Verdellino)                   letto     voci=  5 utili= 0 
+13:50:54   inizio CALUSCO D'ADDA https://www.scuolacalusco.edu.it/
+13:50:54 [363/423] "LORENZO LOTTO" (Trescore Balneario)          letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:50:55   inizio "OSCAR ARNULFO ROMERO" (Albino) https://www.isisromero.it/
+13:50:55 [364/423] ALMENNO S.SALV. -GIOVANNI XXIII (Almenno San  letto     voci= 10 utili= 0 
+13:50:55   inizio " GIACOMO E PIO MANZU' " (Bergamo) https://www.lasbg.it/
+13:50:55 [365/423] CLUSONE (Piario)                              letto     voci= 26 utili= 1 
+13:50:55   inizio "GALILEO GALILEI" (Caravaggio) https://www.liceogalilei.edu.it/
+13:50:55 [366/423] "GIACOMO QUARENGHI" (Bergamo)                 letto     voci= 23 utili= 0 
+13:50:56   inizio "SIMONE WEIL" (Treviglio) https://www.isweil.edu.it/
+13:50:56 [367/423] IC MASTRI CARAVAGGINI (Caravaggio)            letto     voci=  3 utili= 0 
+13:50:58   inizio "MARIO RIGONI STERN" (Bergamo) https://www.iisrigonistern.it/
+13:50:58 [368/423] " GIACOMO E PIO MANZU' " (Bergamo)            letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:50:58   inizio "LORENZO MASCHERONI" (Bergamo) https://www.liceomascheroni.it/
+13:50:58 [369/423] LICEO LINGUISTICO "CESARE BATTISTI" (Lovere)  non letto voci=  0 utili= 0 sito irraggiungibile
+13:50:58   inizio "PIETRO PALEOCAPA" (Bergamo) https://www.itispaleocapa.it/
+13:50:58 [370/423] CASTELLI CAL.- FRA A.DA CALEPIO (Castelli Cal letto     voci=  3 utili= 0 
+13:51:01   inizio "DON LORENZO MILANI" (Romano Di Lombardia) https://www.liceodonmilaniromano.edu.it/
+13:51:01 [371/423] "OSCAR ARNULFO ROMERO" (Albino)               letto     voci=  2 utili= 0 
+13:51:02   inizio "GUGLIELMO MARCONI" (Dalmine) https://www.itisdalmine.edu.it/
+13:51:02 [372/423] "GUIDO GALLI" (Bergamo)                       letto     voci= 27 utili= 0 
+13:51:02   inizio GORLE https://www.icgorle.it/
+13:51:02 [373/423] "SIMONE WEIL" (Treviglio)                     non letto voci=  0 utili= 0 errore 509
+13:51:02   inizio "FILIPPO LUSSANA" (Bergamo) https://www.liceolussana.edu.it/
+13:51:02 [374/423] "GALILEO GALILEI" (Caravaggio)                letto     voci=  7 utili= 0 
+13:51:04   inizio "P. SECCO SUARDO" (Bergamo) https://www.suardo.edu.it/
+13:51:04 [375/423] CALUSCO D'ADDA                                letto     voci= 15 utili= 0 
+13:51:04   inizio "EDOARDO AMALDI" (Alzano Lombardo) https://www.liceoamaldi.edu.it/
+13:51:04 [376/423] "DON LORENZO MILANI" (Romano Di Lombardia)    letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:51:05   inizio Istituto Comprensivo Dalmine A.Moro https://www.icmorodalmine.edu.it/
+13:51:05 [377/423] "LORENZO MASCHERONI" (Bergamo)                letto     voci=  3 utili= 0 
+13:51:08   inizio Istituto Comprensivo De Amicis Treviglio https://www.icdeamicistreviglio.it/
+13:51:08 [378/423] Istituto Comprensivo Dalmine A.Moro           letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:51:09   inizio Istituto Comprensivo Treviglio Grossi https://www.icgrossitreviglio.edu.it/
+13:51:09 [379/423] "MARIO RIGONI STERN" (Bergamo)                letto     voci=  7 utili= 0 
+13:51:10   inizio Istituto Superiore Bortolo Belotti https://www.isbelotti.edu.it/
+13:51:10 [380/423] "FILIPPO LUSSANA" (Bergamo)                   letto     voci=  1 utili= 0 
+13:51:11   inizio Istituto Statale di Istruzione Superiore Guido Gal https://www.isgalli.edu.it/
+13:51:11 [381/423] Istituto Comprensivo De Amicis Treviglio      non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 403)
+13:51:12   inizio ISTITUTO COMPRENSIVO - BERGAMO DE AMICIS https://www.icdeamicisbergamo.edu.it/
+13:51:12 [382/423] "P. SECCO SUARDO" (Bergamo)                   letto     voci= 15 utili= 0 
+13:51:13   inizio ISTITUTO COMPRENSIVO - BERGAMO V.MUZIO https://www.icmuzio.edu.it/
+13:51:13 [383/423] Istituto Comprensivo Treviglio Grossi         letto     voci=  4 utili= 0 
+13:51:16   inizio ISTITUTO COMPRENSIVO - BERGAMO - CAMOZZI https://www.iccamozzi.edu.it/
+13:51:16 [384/423] "EDOARDO AMALDI" (Alzano Lombardo)            letto     voci= 15 utili= 0 
+13:51:16   inizio ISTITUTO COMPRENSIVO - ALMENNO S.B. LUIGI ANGELINI https://www.iclangelini.edu.it/
+13:51:16 [385/423] Istituto Statale di Istruzione Superiore Guid non letto voci=  0 utili= 0 errore 509
+13:51:17   inizio ISTITUTO COMPRENSIVO - ARCENE - C.CONSONNI https://www.icarcene.edu.it/
+13:51:17 [386/423] ISTITUTO COMPRENSIVO - BERGAMO DE AMICIS      letto     voci=  9 utili= 0 
+13:51:19   inizio ISTITUTO COMPRENSIVO - BONATE SOPRA - ALDO MORO https://www.icaldomorobonatesopra.it/
+13:51:19 [387/423] "GUGLIELMO MARCONI" (Dalmine)                 letto     voci= 12 utili= 0 
+13:51:20   inizio ISTITUTO COMPRENSIVO - BONATE SOTTO I C. 'CLARA LE https://www.icbonatesotto.it/
+13:51:20 [388/423] ISTITUTO COMPRENSIVO - ARCENE - C.CONSONNI    letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:51:21   inizio ISTITUTO COMPRENSIVO - BREMBATE SOTTO https://www.icbrembate.edu.it/
+13:51:21 [389/423] ISTITUTO COMPRENSIVO - ALMENNO S.B. LUIGI ANG letto     voci=  3 utili= 0 
+13:51:23   inizio ISTITUTO COMPRENSIVO - CAPRIATE S.G. ' A. MANZONI' https://www.iccapriate.edu.it/
+13:51:23 [390/423] GORLE                                         letto     voci=  9 utili= 0 
+13:51:30   inizio ISTITUTO COMPRENSIVO - FARA D'ADDA https://www.icfara.edu.it/
+13:51:30 [391/423] ISTITUTO COMPRENSIVO - BREMBATE SOTTO         letto     voci= 16 utili= 0 
+13:51:32   inizio ISTITUTO COMPRENSIVO - GORLAGO - ALDO MORO https://www.icgorlago.edu.it/
+13:51:32 [392/423] ISTITUTO COMPRENSIVO - BONATE SOPRA - ALDO MO letto     voci= 13 utili= 0 
+13:51:33   inizio ISTITUTO COMPRENSIVO - GROMO - SORELLE DE MARCHI https://icgromo.edu.it/
+13:51:33 [393/423] Istituto Superiore Bortolo Belotti            letto     voci= 22 utili= 0 
+13:51:33   inizio ISTITUTO COMPRENSIVO - LEFFE ISTITUTO COMPRENSIVO https://www.icleffe.edu.it/
+13:51:33 [394/423] ISTITUTO COMPRENSIVO - CAPRIATE S.G. ' A. MAN letto     voci=  5 utili= 0 
+13:51:34   inizio ISTITUTO COMPRENSIVO - OSIO SOPRA https://www.icosiosopra.edu.it/
+13:51:34 [395/423] ISTITUTO COMPRENSIVO - BERGAMO V.MUZIO        letto     voci= 18 utili= 0 
+13:51:34   inizio ISTITUTO COMPRENSIVO - MOZZANICA 'L. DA VINCI' https://www.icmozzanica.gov.it/
+13:51:34 [396/423] ISTITUTO COMPRENSIVO - BONATE SOTTO I C. 'CLA letto     voci=  8 utili= 0 
+13:51:36   inizio ISTITUTO COMPRENSIVO - PONTE S. PIETRO https://www.icpontesanpietro.edu.it/
+13:51:36 [397/423] ISTITUTO COMPRENSIVO - BERGAMO - CAMOZZI      letto     voci=  8 utili= 0 
+13:51:39   inizio ISTITUTO COMPRENSIVO - SAN PAOLO D'ARGON https://www.icvalledargon.edu.it/
+13:51:39 [398/423] ISTITUTO COMPRENSIVO - MOZZANICA 'L. DA VINCI non letto voci=  0 utili= 0 sito irraggiungibile
+13:51:41   inizio ISTITUTO COMPRENSIVO - SERIATE - ALDO MORO https://www.aldomoroseriate.edu.it/
+13:51:41 [399/423] ISTITUTO COMPRENSIVO - FARA D'ADDA            letto     voci= 15 utili= 0 
+13:51:42   inizio ISTITUTO COMPRENSIVO - TERNO ISOLA -PADRE C.ALBISE https://www.icternodisola.edu.it/
+13:51:42 [400/423] ISTITUTO COMPRENSIVO - GROMO - SORELLE DE MAR letto     voci= 55 utili= 0 
+13:51:43   inizio ISTITUTO COMPRENSIVO - VILLONGO https://www.icvillongo.edu.it/
+13:51:43 [401/423] CARVICO - E. FERMI                            letto     voci= 89 utili= 0 
+13:51:44   inizio ISTITUTO COMPRENSIVO - ZOGNO https://www.iczogno.edu.it/
+13:51:44 [402/423] ISTITUTO COMPRENSIVO - PONTE S. PIETRO        letto     voci= 13 utili= 0 
+13:51:45   inizio ISTITUTO COMPRENSIVO - ZANICA ISTITUTO COMPRENSIVO https://www.iczanica.edu.it/
+13:51:45 [403/423] ISTITUTO COMPRENSIVO - OSIO SOPRA             letto     voci= 15 utili= 0 
+13:51:50   inizio ISTITUTO COMPRENSIVO - ROMANO DI LOMBARDIA 'E.FERM https://www.icfermiromano.edu.it/
+13:51:50 [404/423] ISTITUTO COMPRENSIVO - LEFFE ISTITUTO COMPREN letto     voci= 83 utili= 0 
+13:51:52   inizio ISTITUTO COMPRENSIVO - COLOGNO AL SERIO 'BRAVI' https://www.iccolognoalserio.edu.it/
+13:51:52 [405/423] ISTITUTO COMPRENSIVO - TERNO ISOLA -PADRE C.A letto     voci= 20 utili= 0 
+13:51:52   inizio ISTITUTO COMPRENSIVO - URGNANO 'B. COLLEONI' https://www.icurgnano.edu.it/
+13:51:52 [406/423] ISTITUTO COMPRENSIVO - ROMANO DI LOMBARDIA 'E letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:51:54   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'MAIRONI DA PONT https://www.maironidaponte.edu.it/
+13:51:54 [407/423] ISTITUTO COMPRENSIVO - ZANICA ISTITUTO COMPRE letto     voci=  4 utili= 0 
+13:51:56   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'OSCAR ARNULFO R https://www.isisromero.edu.it/
+13:51:56 [408/423] ISTITUTO COMPRENSIVO - SAN PAOLO D'ARGON      letto     voci= 10 utili= 0 
+13:51:59   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'LUIGI EINAUDI' https://www.isiseinaudi.edu.it/
+13:51:59 [409/423] ISTITUTO COMPRENSIVO - ZOGNO                  letto     voci=  9 utili= 0 
+13:52:01   inizio ISTRUZIONE SECONDARIA SUPERIORE - DI BERGAMO https://www.iisrigonistern.edu.it/
+13:52:01 [410/423] ISTITUTO COMPRENSIVO - SERIATE - ALDO MORO    letto     voci=  7 utili= 0 
+13:52:06   inizio ISTRUZIONE SECONDARIA SUPERIORE - I.S.I.S.'GIULIO  https://www.nattabg.it/
+13:52:06 [411/423] ISTITUTO COMPRENSIVO - COLOGNO AL SERIO 'BRAV letto     voci= 12 utili= 0 
+13:52:07   inizio ISTITUTO TECNICO INDUSTRIALE - PIETRO PALEOCAPA https://www.itispaleocapa.edu.it/
+13:52:07 [412/423] ISTRUZIONE SECONDARIA SUPERIORE - DI BERGAMO  letto     voci=  2 utili= 0 
+13:52:08   inizio Istituto Comprensivo "A. Tiraboschi" di Paladina - https://www.ictiraboschi.edu.it/
+13:52:08 [413/423] ISTRUZIONE SECONDARIA SUPERIORE - 'LUIGI EINA letto     voci=  8 utili= 0 
+13:52:11 [414/423] Istituto Comprensivo "A. Tiraboschi" di Palad letto     voci=  3 utili= 0 
+13:52:11 [415/423] ISTRUZIONE SECONDARIA SUPERIORE - 'MAIRONI DA letto     voci= 23 utili= 0 
+13:52:12 [416/423] ISTRUZIONE SECONDARIA SUPERIORE - I.S.I.S.'GI letto     voci= 15 utili= 0 
+13:52:12 [417/423] ISTITUTO COMPRENSIVO - VILLONGO               letto     voci= 30 utili= 0 
+13:52:14 [418/423] ISTITUTO TECNICO INDUSTRIALE - PIETRO PALEOCA letto     voci= 16 utili= 0 
+13:52:15 [419/423] ISTRUZIONE SECONDARIA SUPERIORE - 'OSCAR ARNU letto     voci=  4 utili= 0 
+13:52:18 [420/423] ISTITUTO COMPRENSIVO - URGNANO 'B. COLLEONI'  letto     voci= 32 utili= 0 
+13:52:29 [421/423] ISTITUTO COMPRENSIVO - GORLAGO - ALDO MORO    letto     voci= 31 utili= 0 
+13:52:34 [422/423] COVO - L. LOTTO                               non letto voci=  0 utili= 0 errore 509
+13:53:20 [423/423] "PIETRO PALEOCAPA" (Bergamo)                  non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
+13:53:38 ANAC pubblicità legale: 1 avvisi letti, 0 utili
+13:53:45 Sintel Lombardia: 97 avvisi letti, 4 utili
+13:53:45 FINE: 22 avvisi utili, 343/430 siti letti, 3460 richieste, 18 min

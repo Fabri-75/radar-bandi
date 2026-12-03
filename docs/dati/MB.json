@@ -3,66 +3,50 @@
   "sigla": "MB",
   "nome": "Monza e della Brianza"
  },
- "aggiornato": "2026-12-03T13:32:36.926548+00:00",
+ "aggiornato": "2026-12-03T14:01:29.697100+00:00",
  "giorni": 60,
- "durata_minuti": 11,
- "richieste": 1692,
+ "durata_minuti": 10,
+ "richieste": 1609,
  "righe": [
   {
-   "ente": "Comune di Brugherio",
-   "tipo": "Biblioteca",
-   "titolo": "SERVIZIO DI STAMPA MATERIALE INFORMATIVO PER GLI EVENTI DELLA BIBLIOTECA CIVICA IN PROGRAMMA NEI MESI DI NOVEMBRE E DICEMBRE 2026",
-   "pubblicazione": "2026-10-16",
-   "scadenza": "2026-10-20",
-   "importo": "€ 455,00",
+   "ente": "Comune di Nova Milanese",
+   "tipo": "Comune",
+   "titolo": "Partecipa alla selezione fotografica per il Calendario 2027 del Parco Grugnotorto Villoresi e Brianza Centrale!",
+   "pubblicazione": "2026-10-12",
+   "scadenza": "2026-10-18",
+   "importo": null,
    "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "bibliotec"
-   ],
-   "temi": [
-    "Lettura e biblioteche"
-   ],
-   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=225471306",
-   "fonti": [
+   "sintesi": [
     {
-     "nome": "Sintel",
-     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=225471306"
+     "voce": "Attività",
+     "testo": "Fino al 24 dicembre, un ricco programma di iniziative, spettacoli, laboratori, concerti e momenti di incontro animerà Nova Milanese, coinvolgendo grandi e piccini."
+    },
+    {
+     "voce": "Quando",
+     "testo": "Notizie 27 novembre 2026 Il Natale a Nova Milanese: un calendario di eventi per vivere insieme la magia delle feste!"
     }
    ],
-   "esito": false,
-   "cig": "BD70598143",
-   "cf": "03243880154",
-   "id": "863f16b3528a",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Meda",
-   "tipo": "Comune",
-   "titolo": "AVVISO PUBBLICO PER MANIFESTAZIONE D'INTERESSE CENTRO ANZIANI P. BUSNELLI",
-   "pubblicazione": "2026-10-08",
-   "scadenza": "2026-10-26",
-   "importo": "€ 5.000,00",
-   "partecipanti": "Associazioni / ETS",
    "motivi": [
-    "musical",
-    "avviso pubblico"
+    "spettacol",
+    "concert",
+    "selezione"
    ],
    "temi": [
+    "Teatro e spettacoli",
     "Estate e musica"
    ],
-   "link": "https://www.comune.meda.mb.it/amministrazione-trasparente/bandi-di-gara-e-contratti/dettaglio-bandi-di-gara/AVVISO-PUBBLICO-PER-MANIFESTAZIONE-DINTERESSE-CENTRO-ANZIANI-P.-BUSNELLI/",
+   "link": "https://www.comune.novamilanese.mb.it/it/news?type=1",
    "fonti": [
     {
-     "nome": "sito comune.meda.mb.it",
-     "link": "https://www.comune.meda.mb.it/amministrazione-trasparente/bandi-di-gara-e-contratti/dettaglio-bandi-di-gara/AVVISO-PUBBLICO-PER-MANIFESTAZIONE-DINTERESSE-CENTRO-ANZIANI-P.-BUSNELLI/"
+     "nome": "sito comune.novamilanese.mb.it",
+     "link": "https://www.comune.novamilanese.mb.it/it/news?type=1"
     }
    ],
    "esito": false,
    "cig": null,
-   "cf": "01745100154",
-   "id": "3cf8cb0e6665",
-   "nuovo": false
+   "cf": "01731060156",
+   "id": "0d5e86d7600b",
+   "nuovo": true
   },
   {
    "ente": "Comune di Brugherio",
@@ -121,6 +105,34 @@
    "cf": "00870790151",
    "id": "f025401e307a",
    "nuovo": false
+  },
+  {
+   "ente": "Comune di Brugherio",
+   "tipo": "Comune",
+   "titolo": "AFFIDAMENTO DIRETTO AI SENSI DELL'ARTICOLO 50, COMMA 1, LETTERA B), DEL D.LGS. N. 36/2023 DEL SERVIZIO DI PROGETTAZIONE E REALIZZAZIONE DELLA RIQUALIFICAZIONE ARTISTICA DEL SOTTOPASSAGGIO/PONTE DI VIALE LOMBARDIA",
+   "pubblicazione": "2026-11-04",
+   "scadenza": "2026-11-09",
+   "importo": "€ 35.500,00",
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "artisti",
+    "affidamento",
+    "pon"
+   ],
+   "temi": [],
+   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=226175267",
+   "fonti": [
+    {
+     "nome": "Sintel",
+     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=226175267"
+    }
+   ],
+   "esito": true,
+   "cig": "BDBCBA591D",
+   "cf": "03243880154",
+   "id": "4f8d9654b445",
+   "nuovo": true
   },
   {
    "ente": "Comune di Cornate D'Adda",
@@ -247,39 +259,6 @@
    "nuovo": false
   },
   {
-   "ente": "ENRICO TOTI (Lentate Sul Seveso)",
-   "tipo": "Scuola",
-   "titolo": "Avviso per il reclutamento di esperti interni esterni da impiegare nella realizzazione delle progettualità del diritto 2026/27",
-   "pubblicazione": "2026-11-19",
-   "scadenza": "2026-12-03",
-   "importo": "€ 3.065,40",
-   "partecipanti": "Esperti / persone fisiche, Personale interno / altre scuole",
-   "motivi": [
-    "esperti esterni",
-    "bullismo",
-    "cyberbullismo",
-    "musical",
-    "reclutamento"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Legalita e temi civici",
-    "Estate e musica"
-   ],
-   "link": "https://www.iclentate.edu.it/albo-pretorio/avviso-il-reclutamento-di-esperti-interni-esterni-da-impiegare-nella-realizzazione",
-   "fonti": [
-    {
-     "nome": "sito iclentate.edu.it",
-     "link": "https://www.iclentate.edu.it/albo-pretorio/avviso-il-reclutamento-di-esperti-interni-esterni-da-impiegare-nella-realizzazione"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91128650156",
-   "id": "174ca73edded",
-   "nuovo": false
-  },
-  {
    "ente": "Comune di Macherio",
    "tipo": "Comune",
    "titolo": "SERVIZIO DI SUPPORTO ON THE JOB AL PERSONALE DEL SETTORE TECNICO – COMPLETAMENTO DELLE ATTIVITÀ NEL PERIODO 4 – 31 DICEMBRE 2026",
@@ -317,1138 +296,6 @@
    "cf": "01039700156",
    "id": "f38d35f9ae0d",
    "nuovo": true
-  },
-  {
-   "ente": "ENRICO TOTI (Lentate Sul Seveso)",
-   "tipo": "Scuola",
-   "titolo": "Decreto di avvio avviso per il reclutamento di esperti interni esterni da impiegare nella realizzazione delle progettualità del diritto 2026/27",
-   "pubblicazione": "2026-11-19",
-   "scadenza": "2026-12-04",
-   "importo": "€ 3.065,40",
-   "partecipanti": null,
-   "motivi": [
-    "esperti esterni",
-    "bullismo",
-    "cyberbullismo",
-    "musical",
-    "reclutamento"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Legalita e temi civici",
-    "Estate e musica"
-   ],
-   "link": "https://www.iclentate.edu.it/albo-pretorio/decreto-di-avvio-avviso-il-reclutamento-di-esperti-interni-esterni-da-impiegare-nella",
-   "fonti": [
-    {
-     "nome": "sito iclentate.edu.it",
-     "link": "https://www.iclentate.edu.it/albo-pretorio/decreto-di-avvio-avviso-il-reclutamento-di-esperti-interni-esterni-da-impiegare-nella"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91128650156",
-   "id": "790cf7229f62",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Brugherio",
-   "tipo": "Biblioteca",
-   "titolo": "Bando per il volontariato presso la Biblioteca Civica",
-   "pubblicazione": "2026-10-14",
-   "scadenza": "2026-12-30",
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Come partecipare",
-     "testo": "Avvisi 1 dicembre 2026 Festa di San Sebastiano 2027: aperto l'avviso pubblico per le sponsorizzazioni Le manifestazioni di interesse dovranno pervenire entro le ore 12 del 30 dicembre 2026."
-    }
-   ],
-   "motivi": [
-    "bibliotec"
-   ],
-   "temi": [
-    "Lettura e biblioteche"
-   ],
-   "link": "https://www.comune.brugherio.mb.it/it/news?type=3",
-   "fonti": [
-    {
-     "nome": "sito comune.brugherio.mb.it",
-     "link": "https://www.comune.brugherio.mb.it/it/news?type=3"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "03243880154",
-   "id": "e5cd8da19883",
-   "nuovo": false
-  },
-  {
-   "ente": "F.LLI CERVI (Limbiate)",
-   "tipo": "Scuola",
-   "titolo": "Nomina dirigenziale relativa alle attività di direzione e coordinamento per l’attuazione del progetto Fondi Strutturali Europei – Programma Nazionale “Scuola e competenze” 2021-2027 –Priorità 01 – Scuola e competenze – Fondo Sociale Europeo Plus (FSE+) – Obiettivo Specifico ESO4.6, Azione ESO4.6.A4 ",
-   "pubblicazione": "2026-10-04",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "piano estate",
-    "inclusione",
-    "estate",
-    "estiv",
-    "avviso pubblico",
-    "fse"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=393",
-   "fonti": [
-    {
-     "nome": "sito iccervilimbiate.edu.it",
-     "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=393"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91132080150",
-   "id": "8ed65b068b36",
-   "nuovo": false
-  },
-  {
-   "ente": "F.LLI CERVI (Limbiate)",
-   "tipo": "Scuola",
-   "titolo": "Avviso di selezione esterno per il reclutamento di un esperto esterno per il PROGETTO MUSICA nella scuola primaria - a. s. 2026/2027",
-   "pubblicazione": "2026-10-21",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "esperto esterno",
-    "selezione",
-    "reclutamento"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=399",
-   "fonti": [
-    {
-     "nome": "sito iccervilimbiate.edu.it",
-     "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=399"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91132080150",
-   "id": "2bf137572525",
-   "nuovo": false
-  },
-  {
-   "ente": "F.LLI CERVI (Limbiate)",
-   "tipo": "Scuola",
-   "titolo": "FIRMATO_timbro_Decisione a contrarre PN estate 2026-2027",
-   "pubblicazione": "2026-10-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "estate"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=400",
-   "fonti": [
-    {
-     "nome": "sito iccervilimbiate.edu.it",
-     "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=400"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91132080150",
-   "id": "24318ab4cd55",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Desio",
-   "tipo": "Comune",
-   "titolo": "Sponsorizzazione eventi culturali autunno/inverno 2026: l'avviso per le imprese prorogato al 30 ottobre",
-   "pubblicazione": "2026-10-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "eventi culturali"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://www.comune.desio.mb.it/it/news?type=3",
-   "fonti": [
-    {
-     "nome": "sito comune.desio.mb.it",
-     "link": "https://www.comune.desio.mb.it/it/news?type=3"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "00834770158",
-   "id": "43964ad3c358",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Concorezzo",
-   "tipo": "Comune",
-   "titolo": "Contributo economico per la compartecipazione al costo di iscrizione di minori ai centri estivi - Graduatoria assegnanzioni",
-   "pubblicazione": "2026-10-28",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "centri estivi",
-    "estiv"
-   ],
-   "temi": [
-    "Infanzia e famiglie",
-    "Estate e musica"
-   ],
-   "link": "https://www.comune.concorezzo.mb.it/it/news?type=3",
-   "fonti": [
-    {
-     "nome": "sito comune.concorezzo.mb.it",
-     "link": "https://www.comune.concorezzo.mb.it/it/news?type=3"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "03032720157",
-   "id": "494bc637b965",
-   "nuovo": false
-  },
-  {
-   "ente": "F.LLI CERVI (Limbiate)",
-   "tipo": "Scuola",
-   "titolo": "FIRMATO_timbro_Decreto pubblicazione graduatorie provvisorie Esperto PN estate",
-   "pubblicazione": "2026-11-04",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "estate"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=409",
-   "fonti": [
-    {
-     "nome": "sito iccervilimbiate.edu.it",
-     "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=409"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91132080150",
-   "id": "ef557149fc58",
-   "nuovo": false
-  },
-  {
-   "ente": "F.LLI CERVI (Limbiate)",
-   "tipo": "Scuola",
-   "titolo": "FIRMATO_timbro_Decreto pubblicazione graduatorie provvisorie Tutor PN estate",
-   "pubblicazione": "2026-11-04",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "estate"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=408",
-   "fonti": [
-    {
-     "nome": "sito iccervilimbiate.edu.it",
-     "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=408"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91132080150",
-   "id": "ac38fe1709c5",
-   "nuovo": false
-  },
-  {
-   "ente": "F.LLI CERVI (Limbiate)",
-   "tipo": "Scuola",
-   "titolo": "Verbale valutazione selezione Esperti e Tutor PN Estate",
-   "pubblicazione": "2026-11-04",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "estate",
-    "selezione"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=407",
-   "fonti": [
-    {
-     "nome": "sito iccervilimbiate.edu.it",
-     "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=407"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91132080150",
-   "id": "285492e2d1e4",
-   "nuovo": false
-  },
-  {
-   "ente": "ENZO BONTEMPI (Agrate Brianza)",
-   "tipo": "Scuola",
-   "titolo": "Decreto di avvio della procedura comparativa per il conferimento di incarichi individuali di Esperto e Tutor per la selezione di personale docente interno finalizzata alla realizzazione dei percorsi formativi previsti dal progetto Piano estate 26/27",
-   "pubblicazione": "2026-11-04",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "piano estate",
-    "estate",
-    "selezione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/15815/documento/MBIC8EY00R/1",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/15815/documento/MBIC8EY00R/1"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "87005370157",
-   "id": "4685f947c7a3",
-   "nuovo": false
-  },
-  {
-   "ente": "F.LLI CERVI (Limbiate)",
-   "tipo": "Scuola",
-   "titolo": "Decreto di costituzione della Commissione e contestuale convocazione — Avviso di selezione esterno prot. n. 3537 del 21/10/2026 per il reclutamento di un Esperto esterno per il Progetto MUSICA nella scuola primaria — a. s. 2026/2027",
-   "pubblicazione": "2026-11-05",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "esperto esterno",
-    "selezione",
-    "reclutamento"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=410",
-   "fonti": [
-    {
-     "nome": "sito iccervilimbiate.edu.it",
-     "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=410"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91132080150",
-   "id": "d95301488c8c",
-   "nuovo": false
-  },
-  {
-   "ente": "IC G.RODARI/MACHERIO",
-   "tipo": "Scuola",
-   "titolo": "Determina per affidamento diretto per l’acquisto della cartuccia di ricambio PAD-PAK per Bambini per Samaritan PAD comprendente Elettrodi e Batteria per il defibrillatore ubicato presso la scuola dell’Infanzia",
-   "pubblicazione": "2026-11-06",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "per bambini",
-    "affidamento"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0137/34hiab5gkb",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0137/34hiab5gkb"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "85009290157",
-   "id": "a4bf1051d053",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Biassono",
-   "tipo": "Biblioteca",
-   "titolo": "DETERMINA N.818 DEL 09/11/2026 - SETTORE SERVIZI AL CITTADINO: ACQUISTO BORSE PER CONSEGNA LIBRI BIBLIOTECA COMUNALE IMPEGNO DI SPESA CIG BDB5A173CC",
-   "pubblicazione": "2026-11-09",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "bibliotec"
-   ],
-   "temi": [
-    "Lettura e biblioteche"
-   ],
-   "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.biassono.org",
-     "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": "BDB5A173CC",
-   "cf": "02336340159",
-   "id": "35327de5f5f6",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Biassono",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.816 DEL 09/11/2026 - SETTORE SERVIZI AL CITTADINO: SPETTACOLO TEATRALE IN OCCASIONE DELLA GIORNATA INTERNAZIONALE PER L’ELIMINAZIONE DELLA VIOLENZA CONTRO LE DONNE IMPEGNO DI SPESA CIG BDB56284CB",
-   "pubblicazione": "2026-11-09",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr",
-    "spettacol"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.biassono.org",
-     "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": "BDB56284CB",
-   "cf": "02336340159",
-   "id": "a33f99db9fa5",
-   "nuovo": false
-  },
-  {
-   "ente": "F.LLI CERVI (Limbiate)",
-   "tipo": "Scuola",
-   "titolo": "Conferimento incarico individuale per attività di supporto al coordinamento — Progetto PN Estate Costruire competenze, Coltivare talenti — CNP ES04.6.A4.A-FSEPN- 1.0-2026-1732 - CUP B84D26003510007.",
-   "pubblicazione": "2026-11-09",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "estate",
-    "fse"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=414",
-   "fonti": [
-    {
-     "nome": "sito iccervilimbiate.edu.it",
-     "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=414"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91132080150",
-   "id": "df08bdf3bff4",
-   "nuovo": false
-  },
-  {
-   "ente": "F.LLI CERVI (Limbiate)",
-   "tipo": "Scuola",
-   "titolo": "Decreto di individuazione di n. I docente per il conferimento di incarico di supporto al coordinamento — Progetto PN Estate Costruire competenze, Coltivare talenti — CNP ES04.6.A4.A-FSEPN-LO-2026-1732 - CUP B84D26003510007.",
-   "pubblicazione": "2026-11-09",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "estate",
-    "fse"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=413",
-   "fonti": [
-    {
-     "nome": "sito iccervilimbiate.edu.it",
-     "link": "https://www.iccervilimbiate.edu.it/albo-pretorio/?action=visatto&id=413"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91132080150",
-   "id": "056a8c6b7d4e",
-   "nuovo": false
-  },
-  {
-   "ente": "II VIA STELVIO (Cesano Maderno)",
-   "tipo": "Scuola",
-   "titolo": "Servizio di consulenza gratuito per le famiglie offerto dal Centro Psico Pedagogico Bracco, CPP – Cesano Maderno",
-   "pubblicazione": "2026-11-10",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "Oggetto: Attivazione e promozione dello Sportello di Consulenza e Ascolto Psicologico Gratuito – Centro Psico Pedagogico Bracco (CPP)"
-    },
-    {
-     "voce": "Attività",
-     "testo": "CONSULENZA GENITORI Incontriamo i genitori e li aiutiamo a riflettere sul loro ruolo, sul rapporto con i figli e sulle difficoltà da affrontare nel percorso di crescita."
-    },
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "…Un luogo di ascolto struttura sanitaria ambulatoriale per sostenere e supporto il benessere alle famiglie e a servizio completo orientata alla delle nuove agli insegnanti prevenzione, diagnosi e cura in regime generazioni. del territorio. di day hospital."
-    }
-   ],
-   "motivi": [
-    "per le famiglie"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://ic2viastelvio.edu.it/notizie/1027-servizio-di-consulenza-gratuito-per-le-famiglie-offerto-dal-centro-psico-pedagogico-bracco-cpp-cesano-maderno",
-   "fonti": [
-    {
-     "nome": "sito ic2viastelvio.edu.it",
-     "link": "https://ic2viastelvio.edu.it/notizie/1027-servizio-di-consulenza-gratuito-per-le-famiglie-offerto-dal-centro-psico-pedagogico-bracco-cpp-cesano-maderno"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "83011530157",
-   "id": "631e43d22e99",
-   "nuovo": false
-  },
-  {
-   "ente": "IC A. NEGRI/CAVENAGO B. (Cavenago Di Brianza)",
-   "tipo": "Scuola",
-   "titolo": "AVVISO PUBBLICO DI SELEZIONE COMPARATIVA per il conferimento di incarichi di ESPERTO e TUTOR nell’ambito dei Percorsi di formazione del personale docente – Decreto del Ministro dell’Istruzione e del Merito 6 marzo 2026, n. 38 – Programma Nazionale “Scuola e competenze” 2021-2027 – Fondo Sociale Euro",
-   "pubblicazione": "2026-11-10",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "formazione del personale",
-    "avviso pubblico",
-    "selezione",
-    "fse"
-   ],
-   "temi": [
-    "Formazione e team building"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0182/6fldr55avl",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0182/6fldr55avl"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "94030920154",
-   "id": "8a6d2d4a266c",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Bellusco",
-   "tipo": "Biblioteca",
-   "titolo": "Programmazione Biblioteca - Avviso pubblico per la raccolta di proposte",
-   "pubblicazione": "2026-11-11",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "bibliotec",
-    "avviso pubblico"
-   ],
-   "temi": [
-    "Lettura e biblioteche"
-   ],
-   "link": "https://www.comune.bellusco.mb.it/it/news?type=3",
-   "fonti": [
-    {
-     "nome": "sito comune.bellusco.mb.it",
-     "link": "https://www.comune.bellusco.mb.it/it/news?type=3"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "03352640159",
-   "id": "d4b16e7bd6d4",
-   "nuovo": false
-  },
-  {
-   "ente": "IC A.DIAZ-MEDA",
-   "tipo": "Scuola",
-   "titolo": "Decisione a contrarre per l’affidamento diretto riguardante n°1 spettacolo teatrale in lingua spagnola per gli alunni delle classi seconde del Plesso Anna Frank dell’IC “A. Diaz”",
-   "pubblicazione": "2026-11-12",
-   "scadenza": null,
-   "importo": "€ 800,00",
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…Istituto Comprensivo Statale Armando Diaz 91074020156 Oggetto del bando: Decisione a contrarre per l’affidamento diretto riguardante n°1 spettacolo teatrale in lingua spagnola per gli alunni delle classi seconde del Plesso Anna Frank dell’IC “A. Diaz”…"
-    },
-    {
-     "voce": "Attività",
-     "testo": "…7061 Decisione a contrarre per l’affidamento diretto riguardante n°1 spettacolo teatrale in lingua spagnola per gli alunni delle classi seconde del Plesso Anna Frank dell’IC “A. Diaz” 20/11/2026 05/12/2026 Bandi di gare Prot. n. 7061 del 12/11/2026 01/01/2032"
-    }
-   ],
-   "motivi": [
-    "teatr",
-    "spettacol",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://icdiazmeda.edu.it/avcp/decisione-a-contrarre-per-laffidamento-diretto-riguardante-n1-spettacolo-teatrale-in-lingua-spagnola-per-gli-alunni-delle-classi-seconde-del-plesso-anna-frank-dellic-a/",
-   "fonti": [
-    {
-     "nome": "sito icdiazmeda.edu.it",
-     "link": "https://icdiazmeda.edu.it/avcp/decisione-a-contrarre-per-laffidamento-diretto-riguardante-n1-spettacolo-teatrale-in-lingua-spagnola-per-gli-alunni-delle-classi-seconde-del-plesso-anna-frank-dellic-a/"
-    }
-   ],
-   "esito": true,
-   "cig": "BDC2235820",
-   "cf": "91074020156",
-   "id": "c0b9b697f390",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Seveso",
-   "tipo": "Comune",
-   "titolo": "Contributi centri estivi 2026, le graduatorie provvisorie",
-   "pubblicazione": "2026-11-16",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "centri estivi",
-    "estiv",
-    "contributi"
-   ],
-   "temi": [
-    "Infanzia e famiglie",
-    "Estate e musica"
-   ],
-   "link": "https://www.comune.seveso.mb.it/it/news?type=3",
-   "fonti": [
-    {
-     "nome": "sito comune.seveso.mb.it",
-     "link": "https://www.comune.seveso.mb.it/it/news?type=3"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "01650780156",
-   "id": "3420c2265835",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Villasanta",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.190 DEL 16/11/2026: APPROVAZIONE DELLA CONVENZIONE CON IL MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI PER LA GESTIONE DELLE FUNZIONI DI COMPETENZA NELL’AMBITO DELLA PIATTAFORMA PER IL PATTO PER L’INCLUSIONE SOCIALE (GEPI), AI SENSI DELL’ARTICOLO 6, COMMA 9, DEL DECRETO",
-   "pubblicazione": "2026-11-16",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "inclusione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://servizionline.comune.villasanta.mb.it/cmsvillasanta/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.villasanta.mb.it",
-     "link": "https://servizionline.comune.villasanta.mb.it/cmsvillasanta/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "03245720150",
-   "id": "205c0c940708",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Villasanta",
-   "tipo": "Comune",
-   "titolo": "Delibera: Giunta Comunale N.187 DEL 16/11/2026: CONTRIBUTO ANNUALE ALLA PARROCCHIA DI VILLASANTA PER LA FUNZIONE EDUCATIVA E SOCIALE SVOLTA DAGLI ORATORI- DEFINIZIONE DELL'IMPORTO CORRISPONDENTE A CIASCUN MINORE ISCRITTO ALLE ATTIVITA ESTIVE- ANNO 2026.",
-   "pubblicazione": "2026-11-16",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "estiv"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://servizionline.comune.villasanta.mb.it/cmsvillasanta/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.villasanta.mb.it",
-     "link": "https://servizionline.comune.villasanta.mb.it/cmsvillasanta/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "03245720150",
-   "id": "0e70574d1244",
-   "nuovo": false
-  },
-  {
-   "ente": "IC A.DIAZ-MEDA",
-   "tipo": "Scuola",
-   "titolo": "Decisione a contrarre per affidamento diretto tramite PCP all’ASSOCIAZIONE LOFFICINA DEL PLANETARIO per acquisto dei biglietti relativi alla partecipazione dello spettacolo “STELLE E CO” per l’u.d. delle classi quinte scuola primaria dell’I.C. “A. DIAZ” il giorno 16 Dicembre 2026",
-   "pubblicazione": "2026-11-16",
-   "scadenza": null,
-   "importo": "€ 252,00",
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…Istituto Comprensivo Statale Armando Diaz 91074020156 Oggetto del bando: Decisione a contrarre per affidamento diretto tramite PCP all’ASSOCIAZIONE LOFFICINA DEL PLANETARIO per acquisto dei biglietti relativi alla partecipazione dello spettacolo “STELLE…"
-    },
-    {
-     "voce": "Attività",
-     "testo": "…per acquisto dei biglietti relativi alla partecipazione dello spettacolo “STELLE E CO” per l’u.d. delle classi quinte scuola primaria dell’I.C. “A. DIAZ” il giorno 16 Dicembre 2026 20/11/2026 05/12/2026 Bandi di gare Prot. n. 7266 del 16/11/2026 01/01/2032"
-    }
-   ],
-   "motivi": [
-    "spettacol",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://icdiazmeda.edu.it/avcp/decisione-a-contrarre-per-affidamento-diretto-tramite-pcp-allassociazione-lofficina-del-planetario-per-acquisto-dei-biglietti-relativi-alla-partecipazione-dello-spettacolo-stelle-e-c/",
-   "fonti": [
-    {
-     "nome": "sito icdiazmeda.edu.it",
-     "link": "https://icdiazmeda.edu.it/avcp/decisione-a-contrarre-per-affidamento-diretto-tramite-pcp-allassociazione-lofficina-del-planetario-per-acquisto-dei-biglietti-relativi-alla-partecipazione-dello-spettacolo-stelle-e-c/"
-    }
-   ],
-   "esito": true,
-   "cig": "BDCF9E66A3",
-   "cf": "91074020156",
-   "id": "a64d2d413a02",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Sovico",
-   "tipo": "Biblioteca",
-   "titolo": "GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DEL SERVIZIO DI GESTIONE DELLA BIBLIOTECA CIVICA “S. QUASIMODO” DEL COMUNE DI SOVICO (MB) CON IL CRITERIO DELL’OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA SULLA BASE DEL MIGLIOR RAPPORTO QUALITÀ/PREZZO",
-   "pubblicazione": "2026-11-16",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "bibliotec",
-    "affidamento"
-   ],
-   "temi": [
-    "Lettura e biblioteche"
-   ],
-   "link": "https://pubblicitalegale.anticorruzione.it/bandi/053f6a56-d775-48d1-b37f-8f1828cf7707",
-   "fonti": [
-    {
-     "nome": "ANAC",
-     "link": "https://pubblicitalegale.anticorruzione.it/bandi/053f6a56-d775-48d1-b37f-8f1828cf7707"
-    }
-   ],
-   "esito": false,
-   "cig": "BC9AE084C1",
-   "cf": "00866640154",
-   "id": "09383e98b50a",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Triuggio",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.491 DEL 16/11/2026 - SETTORE SOCIO EDUCATIVO: IMPEGNO DI SPESA PER DIRITTI SIAE PER SPETTACOO TEATRALE IMPOSTORA DEL 25.11.2026 ESENTE CIG",
-   "pubblicazione": "2026-11-16",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "83007340157",
-   "id": "602892b513ff",
-   "nuovo": false
-  },
-  {
-   "ente": "MARGHERITA HACK (Nova Milanese)",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA DI AGGIUDICAZIONE INCARICO DI ESPERTO ESTERNO PER PROGETTO TEATRO PER LE CLASSI QUARTE SCUOLA PRIMARIA A.S. 2026/2027",
-   "pubblicazione": "2026-11-16",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr",
-    "esperto esterno"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0258/4ftklgmftk",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0258/4ftklgmftk"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "83047280157",
-   "id": "7d4c159863dd",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Triuggio",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.494 DEL 17/11/2026 - SETTORE SOCIO EDUCATIVO: IMPEGNO DI SPESA PER ESECUZIONE DELLO SPETTACOLO TEATRALE IMPOSTORA IN OCCASIONE DELLA GIORNATA INTERNAZIONALE PER L'ELIMINAZIONE DELLA VIOLENZA SULLE DONNE CIG BDC91E2086",
-   "pubblicazione": "2026-11-17",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr",
-    "spettacol"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": "BDC91E2086",
-   "cf": "83007340157",
-   "id": "657bd5cfe40b",
-   "nuovo": false
-  },
-  {
-   "ente": "IC A.DIAZ-MEDA",
-   "tipo": "Scuola",
-   "titolo": "Decisione a contrarre per affidamento diretto in PCP alla ditta Bar Movida di Andrea Falcone per servizio catering serata evento di internazionalizzazione",
-   "pubblicazione": "2026-11-17",
-   "scadenza": null,
-   "importo": "€ 330,00",
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…Istituto Comprensivo Statale Armando Diaz 91074020156 Oggetto del bando: Decisione a contrarre per affidamento diretto in PCP alla ditta Bar Movida di Andrea Falcone per servizio catering serata evento di internazionalizzazione Procedura di scelta del…"
-    }
-   ],
-   "motivi": [
-    "falcone",
-    "affidamento"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://icdiazmeda.edu.it/avcp/decisione-a-contrarre-per-affidamento-diretto-in-pcp-alla-ditta-bar-movida-di-andrea-falcone-per-servizio-catering-serata-evento-di-internazionalizzazione-2/",
-   "fonti": [
-    {
-     "nome": "sito icdiazmeda.edu.it",
-     "link": "https://icdiazmeda.edu.it/avcp/decisione-a-contrarre-per-affidamento-diretto-in-pcp-alla-ditta-bar-movida-di-andrea-falcone-per-servizio-catering-serata-evento-di-internazionalizzazione-2/"
-    }
-   ],
-   "esito": true,
-   "cig": "BDD3185D06",
-   "cf": "91074020156",
-   "id": "ffefd58c4fa2",
-   "nuovo": false
-  },
-  {
-   "ente": "PRIMO LEVI (Seregno)",
-   "tipo": "Scuola",
-   "titolo": "Decreto pubblicazione graduatoria provvisoria istanze Esperto Sci Piano Estate 2026",
-   "pubblicazione": "2026-11-17",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "piano estate",
-    "estate"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIIT0081/m7ei2clq1i",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/MIIT0081/m7ei2clq1i"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91011150157",
-   "id": "a9969a4f571e",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Carate Brianza",
-   "tipo": "Comune",
-   "titolo": "Proroga - Ricerca di sponsor a sostegno delle iniziative legate al Progetto “Carate On Ice-Magie di Natale 2026”",
-   "pubblicazione": "2026-11-18",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "Avvisi 2 dicembre 2026 Avviso alla cittadinanza - Apertura straordinaria dell’Ufficio di Stato Civile – 7 dicembre 2026 Apertura straordinaria dell’Ufficio di Stato Civile – 7 dicembre 2026."
-    }
-   ],
-   "motivi": [
-    "natale"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://www.comune.caratebrianza.mb.it/it/news?type=3",
-   "fonti": [
-    {
-     "nome": "sito comune.caratebrianza.mb.it",
-     "link": "https://www.comune.caratebrianza.mb.it/it/news?type=3"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "01495680157",
-   "id": "9c369aec4a5a",
-   "nuovo": false
-  },
-  {
-   "ente": "IC BAGATTI VALSECCHI/VAREDO",
-   "tipo": "Scuola",
-   "titolo": "DECISIONE A CONTRARRE PER USCITA DIDATTICA AL TEATRO VERDI DEL 24/11/2026 CL.2^C - 2^D SC. SECONDARIA #135/2026",
-   "pubblicazione": "2026-11-18",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://www.portaleargo.it/albopretorio/online/#/SC15175/atti",
-   "fonti": [
-    {
-     "nome": "sito portaleargo.it",
-     "link": "https://www.portaleargo.it/albopretorio/online/#/SC15175/atti"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91074040154",
-   "id": "0348d9a5a17c",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Bernareggio",
-   "tipo": "Comune",
-   "titolo": "LIQUIDAZIONE DEL CONTRIBUTO STRAORDINARIO A FAVORE DI ASSOCIAZIONE CULTURALE DELLEALI ETS PER LA REALIZZAZIONE DELLO SPETTACOLO \"LA BOTTEGA DELL'ARIA\"",
-   "pubblicazione": "2026-11-18",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "spettacol"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10650271",
-   "fonti": [
-    {
-     "nome": "sito bernareggio.trasparenza-valutazione-merito.it",
-     "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10650271"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "87001490157",
-   "id": "89bd15c84a0d",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Bernareggio",
-   "tipo": "Comune",
-   "titolo": "CONCESSIONE PATROCINIO ALL'ASSOCIAZIONE PRO LOCO BERNAREGGIO PER EVENTO \"ASPETTANDO IL NATALE\" DEL 05/12/2026",
-   "pubblicazione": "2026-11-18",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "natale",
-    "patrocinio"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10647451",
-   "fonti": [
-    {
-     "nome": "sito bernareggio.trasparenza-valutazione-merito.it",
-     "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10647451"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "87001490157",
-   "id": "505fd37b70eb",
-   "nuovo": false
-  },
-  {
-   "ente": "IC A.DIAZ-MEDA",
-   "tipo": "Scuola",
-   "titolo": "Decisione a contrarre per affidamento diretto tramite PCP all’Impresa LA DANZA IMMOBILE SRL IMPRESA SOCIALE ETS per acquisto dei biglietti relativi alla partecipazione dello spettacolo teatrale “PANDIZERO. Storie dolci di Natale” per l’u.d. delle classi seconde scuole primarie dell’I.C. “A. DIAZ” il",
-   "pubblicazione": "2026-11-19",
-   "scadenza": null,
-   "importo": "€ 760,00",
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…Istituto Comprensivo Statale Armando Diaz 91074020156 Oggetto del bando: Decisione a contrarre per affidamento diretto tramite PCP all’Impresa LA DANZA IMMOBILE SRL IMPRESA SOCIALE ETS per acquisto dei biglietti relativi alla partecipazione dello…"
-    },
-    {
-     "voce": "Attività",
-     "testo": "…Categoria Note Data Oblio Corrente 0000299/2026 7298 Decisione a contrarre per affidamento diretto tramite PCP all’Impresa LA DANZA IMMOBILE SRL IMPRESA SOCIALE ETS per acquisto dei biglietti relativi alla partecipazione dello spettacolo teatrale “PANDIZERO."
-    },
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "Storie dolci di Natale” per l’u.d. delle classi seconde scuole primarie dell’I.C. “A. DIAZ” il giorno 14 Dicembre 2026 c/o il Teatro Binario 7 di Monza Procedura di scelta del contraente: 23-affidamento diretto Importo di aggiudicazione: € 760.00 Data di…"
-    }
-   ],
-   "motivi": [
-    "teatr",
-    "spettacol",
-    "natale",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Natale"
-   ],
-   "link": "https://icdiazmeda.edu.it/avcp/decisione-a-contrarre-per-affidamento-diretto-tramite-pcp-allimpresa-la-danza-immobile-srl-impresa-sociale-ets-per-acquisto-dei-biglietti-relativi-alla-partecipazione-dello-spettacolo-teatral/",
-   "fonti": [
-    {
-     "nome": "sito icdiazmeda.edu.it",
-     "link": "https://icdiazmeda.edu.it/avcp/decisione-a-contrarre-per-affidamento-diretto-tramite-pcp-allimpresa-la-danza-immobile-srl-impresa-sociale-ets-per-acquisto-dei-biglietti-relativi-alla-partecipazione-dello-spettacolo-teatral/"
-    }
-   ],
-   "esito": true,
-   "cig": "BDDE09EBC9",
-   "cf": "91074020156",
-   "id": "50a21dba0923",
-   "nuovo": false
-  },
-  {
-   "ente": "IIS ETTORE MAJORANA (Cesano Maderno)",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA A CONTRARRE - USCITA DIDATTICA DEL 01-12-2026 PER PARTECIPAZIONE A SPETTACOLO TEATRALE",
-   "pubblicazione": "2026-11-19",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr",
-    "spettacol"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/880/documento/MBIS06200Q",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/880/documento/MBIS06200Q"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "83006860155",
-   "id": "a8c37ae6671e",
-   "nuovo": false
   },
   {
    "ente": "ENZO BONTEMPI (Agrate Brianza)",
@@ -1519,1089 +366,6 @@
    "nuovo": false
   },
   {
-   "ente": "IIS ETTORE MAJORANA (Cesano Maderno)",
-   "tipo": "Scuola",
-   "titolo": "PUBBLICAZIONE GRADUATORIE PROVVISORIE – AVVISO PROT. N° 0010076/VI.2/U DEL 03/10/2026 - SELEZIONE DI ESPERTI E TUTOR - PIANO ESTATE 2026-2027 - PN 2021-2027",
-   "pubblicazione": "2026-11-20",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Quando",
-     "testo": "…DEL 03/10/2026 - SELEZIONE DI ESPERTI E TUTOR - PIANO ESTATE 2026-2027 - PN 2021-2027 Torna indietro Data pubblicazione 20/11/2026 Data archiviazione 05/12/2026 Titolario VI.2 - Uscite e piani di spesa Ufficio responsabile ACQUISTI E CONTABILITÀ Utente…"
-    }
-   ],
-   "motivi": [
-    "piano estate",
-    "estate",
-    "selezione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/904/documento/MBIS06200Q",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/904/documento/MBIS06200Q"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "83006860155",
-   "id": "6a626b24bc91",
-   "nuovo": false
-  },
-  {
-   "ente": "IIS ETTORE MAJORANA (Cesano Maderno)",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA A CONTRARRE -PERCORSO FORMATIVO PEDAGOGIA ALLA LEGALITÀ - BULLISMO E CYBERBULLISMO..",
-   "pubblicazione": "2026-11-20",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Attività",
-     "testo": "ALBO PRETORIO DETERMINA A CONTRARRE -PERCORSO FORMATIVO PEDAGOGIA ALLA LEGALITÀ - BULLISMO E CYBERBULLISMO.."
-    }
-   ],
-   "motivi": [
-    "legalita",
-    "bullismo",
-    "cyberbullismo"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/900/documento/MBIS06200Q",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/900/documento/MBIS06200Q"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "83006860155",
-   "id": "055e1db1994b",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Bernareggio",
-   "tipo": "Comune",
-   "titolo": "CONCESSIONE PATROCINIO ALLA ASSOCIAZIONE POLITEAMA PER MOSTRA D'ARTE COLLETTIVA \"MATERIALI DI GUERRA E DI PACE\" E CONFERENZA \"NATALE A GAZA 2.0\"",
-   "pubblicazione": "2026-11-20",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "natale",
-    "patrocinio"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10654457",
-   "fonti": [
-    {
-     "nome": "sito bernareggio.trasparenza-valutazione-merito.it",
-     "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10654457"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "87001490157",
-   "id": "edb15a925795",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Renate",
-   "tipo": "Comune",
-   "titolo": "AFFIDAMENTO DIRETTO ALLA PROF.SSA ELISABETTA SANGALLI PER LA REALIZZAZIONE DELLA SERATA STORICO-LETTERARIA “LA MONACA DI MONZA. I MILLE VOLTI DELLA VIOLENZA FEMMINILE” IN OCCASIONE DELLA GIORNATA INTERNAZIONALE PER L’ELIMINAZIONE DELLA VIOLENZA CONTRO LE DONNE – IMPEGNO DI SPESA. CIG BCA29CB664.",
-   "pubblicazione": "2026-11-20",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "educazione civica",
-    "affidamento"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://renate.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10654577",
-   "fonti": [
-    {
-     "nome": "sito renate.trasparenza-valutazione-merito.it",
-     "link": "https://renate.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10654577"
-    }
-   ],
-   "esito": true,
-   "cig": "BCA29CB664",
-   "cf": "83003560154",
-   "id": "fa0fa4d51350",
-   "nuovo": false
-  },
-  {
-   "ente": "IC A. NEGRI/CAVENAGO B. (Cavenago Di Brianza)",
-   "tipo": "Scuola",
-   "titolo": "Determina per l’affidamento diretto per l’acquisto di biglietti per lo spettacolo teatrale “Fashion Victims” ai sensi dell’art. 50, comma 1, lettera b , del Decreto Legislativo n. 36/2023, fuori MEPA",
-   "pubblicazione": "2026-11-20",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr",
-    "spettacol",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0182/5l60siscjp",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0182/5l60siscjp"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "94030920154",
-   "id": "b235e1df590e",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Biassono",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.864 DEL 23/11/2026 - SETTORE SERVIZI SOCIALI: IMPEGNO DI SPESA PER LA PRIMA RATA DEL CONTRIBUTO DI CUI ALLE VIGENTI CONVENZIONI A FAVORE DELLE SCUOLE DELL'INFANZIA PARITARIE BIASSONESI PER L’ANNO SCOLASTICO 2026/2027.",
-   "pubblicazione": "2026-11-23",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "scuole dell'infanzia"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.biassono.org",
-     "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "02336340159",
-   "id": "264eb199e913",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Giussano",
-   "tipo": "Comune",
-   "titolo": "APPROVAZIONE SCHEMA DI CONVENZIONE TRA IL MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI E IL COMUNE DI GIUSSANO PER L'ACCESSO E LA GESTIONE DELLA PIATTAFORMA GEPI, FINALIZZATA ALL'ATTUAZIONE DELL'ASSEGNO DI INCLUSIONE (ADI) E DEL SUPPORTO PER LA FORMAZIONE E IL LAVORO (SFL). PERIODO 2026-2029.",
-   "pubblicazione": "2026-11-23",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "inclusione"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://albo.comune.giussano.mb.it/web/trasparenza/albo-pretorio/-/papca/display/10658764",
-   "fonti": [
-    {
-     "nome": "sito albo.comune.giussano.mb.it",
-     "link": "https://albo.comune.giussano.mb.it/web/trasparenza/albo-pretorio/-/papca/display/10658764"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "01063800153",
-   "id": "d801ab0d41ce",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Biassono",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.869 DEL 24/11/2026 - SETTORE SERVIZI AL CITTADINO: PANNELLI POLIONDA PER INIZIATIVA IN CAMPO CULTURALE NATALE NEL BORGO 2025 DETERMINAZIONE A CONTRARRE E CONTESTUALE IMPEGNO DI SPESA - CIG: BDEDB71862",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.biassono.org",
-     "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": "BDEDB71862",
-   "cf": "02336340159",
-   "id": "0235f44bedfb",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Carate Brianza",
-   "tipo": "Biblioteca",
-   "titolo": "Avviso pubblico per l’individuazione di un coordinatore a titolo gratuito di eventi di presentazione di libri e di gruppi di lettura presso la biblioteca civica nel periodo gennaio 2027 – maggio 2028.",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "Avvisi 2 dicembre 2026 Avviso alla cittadinanza - Apertura straordinaria dell’Ufficio di Stato Civile – 7 dicembre 2026 Apertura straordinaria dell’Ufficio di Stato Civile – 7 dicembre 2026."
-    }
-   ],
-   "motivi": [
-    "bibliotec",
-    "avviso pubblico"
-   ],
-   "temi": [
-    "Lettura e biblioteche"
-   ],
-   "link": "https://www.comune.caratebrianza.mb.it/it/news?type=3",
-   "fonti": [
-    {
-     "nome": "sito comune.caratebrianza.mb.it",
-     "link": "https://www.comune.caratebrianza.mb.it/it/news?type=3"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "01495680157",
-   "id": "ce1cdd62b784",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Bernareggio",
-   "tipo": "Comune",
-   "titolo": "CIG: BDC8E60B75 - AFFIDAMENTO REALIZZAZIONE SPETTACOLO \"EVVIVA IL PANETTONE\" IN DATA 30/11/2026 PRESSO AUDITORIUM EUROPA",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "spettacol",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10660916",
-   "fonti": [
-    {
-     "nome": "sito bernareggio.trasparenza-valutazione-merito.it",
-     "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10660916"
-    }
-   ],
-   "esito": false,
-   "cig": "BDC8E60B75",
-   "cf": "87001490157",
-   "id": "e9a6601baa1f",
-   "nuovo": false
-  },
-  {
-   "ente": "IC CESARE BATTISTI COGLIATE",
-   "tipo": "Scuola",
-   "titolo": "Decreto_Nomina docenti_Uscita sul territorio presso la Biblioteca Comunale – Laboratorio \"Storie che bussano alla porta\" - Classi 1A-1B- 1C Scuola primaria \"Cesare battisti\" Cogliate",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "bibliotec"
-   ],
-   "temi": [
-    "Lettura e biblioteche"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/7625/documento/MBIC86600V",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/7625/documento/MBIC86600V"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91074000158",
-   "id": "26cfc8496b24",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Triuggio",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.509 DEL 25/11/2026 - SETTORE SOCIO EDUCATIVO: MANIFESTAZIONE INTERESSE PER ALLESTIMENTO SERVIZIO BAR E GUARDAROBA IN OCCASIONE DELLA FESTA DI NATALE 2026",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "83007340157",
-   "id": "688e2de95c14",
-   "nuovo": false
-  },
-  {
-   "ente": "MANZONI (Vimercate)",
-   "tipo": "Scuola",
-   "titolo": "AVVISO PUBBLICO PER CONFERIMENTO DI INCARICO DI ESPERTO ESTERNO PERSONE FISICHE PER LA PROGETTUALITA’ - A.S. 2026-27",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "esperto esterno",
-    "avviso pubblico"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0267/ifkdpi7p9p",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0267/ifkdpi7p9p"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "94054710150",
-   "id": "c6d3768e93dd",
-   "nuovo": false
-  },
-  {
-   "ente": "MANZONI (Vimercate)",
-   "tipo": "Scuola",
-   "titolo": "Determina di avvio avviso esperto esterno Progetti PDS a.s. 2026/2027",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "esperto esterno"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0267/640igtfq3m",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0267/640igtfq3m"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "94054710150",
-   "id": "af8fd3a985c4",
-   "nuovo": false
-  },
-  {
-   "ente": "IC A. NEGRI/CAVENAGO B. (Cavenago Di Brianza)",
-   "tipo": "Scuola",
-   "titolo": "Nomina commissione valutazione esperti interni ed esterni_ progetti PTOF 2026-27",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "ptof"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0182/1aiums8qec",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0182/1aiums8qec"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "94030920154",
-   "id": "2ddcf29d0073",
-   "nuovo": false
-  },
-  {
-   "ente": "PRIMO LEVI (Seregno)",
-   "tipo": "Scuola",
-   "titolo": "Decreto pubblicazione graduatoria definitiva Esperto Sci Piano Estate 2026",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "piano estate",
-    "estate"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIIT0081/8lv7qekkmb",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/MIIT0081/8lv7qekkmb"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "91011150157",
-   "id": "9c2ba92b9b7f",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Monza",
-   "tipo": "Comune",
-   "titolo": "APPROVAZIONE PROGETTO DI CONFCOMMERCIO E AS.COM PER L'ILLUMINAZIONE DI ALCUNE VIE CITTADINE E REALIZZAZIONE DI EVENTI IN OCCASIONE DELLE FESTIVITÀ NATALIZIE 2026. CONTRIBUTO DIRETTO",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "natalizi",
-    "natalizie"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://monza.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/868998",
-   "fonti": [
-    {
-     "nome": "sito monza.trasparenza-valutazione-merito.it",
-     "link": "https://monza.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/868998"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "02030880153",
-   "id": "a9f2f6cf9de1",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Biassono",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.876 DEL 26/11/2026 - SETTORE SERVIZI AL CITTADINO: AVVISO PUBBLICO PER LA RICERCA DI SPONSOR DI NATURA ECONOMICA E TECNICA PER LA REALIZZAZIONE DEL NATALE NEL BORGO EDIZIONE 2026 ACCOGLIMENTO OFFERTE DI SPONSORIZZAZIONE ED ACCERTAMENTO IN ENTRATA",
-   "pubblicazione": "2026-11-26",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale",
-    "avviso pubblico"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.biassono.org",
-     "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "02336340159",
-   "id": "a90329234918",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Triuggio",
-   "tipo": "Comune",
-   "titolo": "AVVISO MANIFESTAZIONE INTERESSE PER ALLESTIMENTO SERVIZIO BAR E GUARDAROBA IN OCCASIONE DELLA “FESTA DI NATALE 2026”",
-   "pubblicazione": "2026-11-26",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "83007340157",
-   "id": "21e934ef57c0",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Bernareggio",
-   "tipo": "Comune",
-   "titolo": "LIQUIDAZIONE DEI CONTRIBUTI PREVISTI A FAVORE A FAVORE DELLA FONDAZIONE G. BONACINA ETS, PER IL SOSTEGNO ALLA SCUOLA DELL'INFANZIA - A.S. 2026/2027 CON CONTESTUALE RIDUZIONE DELL'IMPEGNO DI SPESA ASSUNTO CON DETERMINAZIONE N. 462 DEL 27/10/2026 AD OGGETTO: \"ATTUAZIONE DI INTERVENTI PREVISTI NEL PIAN",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…2026 Numero di registro 1037 Proponente Servizi scolastici Oggetto LIQUIDAZIONE DEI CONTRIBUTI PREVISTI A FAVORE A FAVORE DELLA FONDAZIONE G. BONACINA ETS, PER IL SOSTEGNO ALLA SCUOLA DELL'INFANZIA - A.S. 2026/2027 CON CONTESTUALE RIDUZIONE DELL'IMPEGNO DI…"
-    },
-    {
-     "voce": "Quando",
-     "testo": "…Data esecutività 27/11/2026 Classifica ARCHIVIO GENERALE Periodo Pubblicazione 27/11/2026 - 12/12/2026 Provenienza Interna Stato attivo Numero allegati 2 Titolo Descrizione Scarica Determinazione n. 00548/2026 Documento principale Visto Contabile dgs firma…"
-    }
-   ],
-   "motivi": [
-    "scuola dell'infanzia",
-    "contributi"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10674658",
-   "fonti": [
-    {
-     "nome": "sito bernareggio.trasparenza-valutazione-merito.it",
-     "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10674658"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "87001490157",
-   "id": "ab884877babb",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Busnago",
-   "tipo": "Comune",
-   "titolo": "CONCESSIONE DI PATROCINIO ONEROSO A PROLOCO BUSNAGO APS PER L'EVENTO \"I MERCATINI DI NATALE\" DEL 13 DICEMBRE 2026",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…2026 Numero di registro 767 Proponente Ufficio Segreteria Oggetto CONCESSIONE DI PATROCINIO ONEROSO A PROLOCO BUSNAGO APS PER L'EVENTO \"I MERCATINI DI NATALE\" DEL 13 DICEMBRE 2026 Data atto 23/11/2026 Data esecutività 07/12/2026 Classifica Associazionismo e…"
-    }
-   ],
-   "motivi": [
-    "natale",
-    "patrocinio"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10675289",
-   "fonti": [
-    {
-     "nome": "sito busnago.trasparenza-valutazione-merito.it",
-     "link": "https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10675289"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "02843410156",
-   "id": "03a192422047",
-   "nuovo": false
-  },
-  {
-   "ente": "IC A. NEGRI/CAVENAGO B. (Cavenago Di Brianza)",
-   "tipo": "Scuola",
-   "titolo": "Decreto di pubblicazone delle graduatorie _esperti progetti PTOF 2026-27",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "ptof"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0182/ml1tf6a7b3",
-   "fonti": [
-    {
-     "nome": "sito web.spaggiari.eu",
-     "link": "https://web.spaggiari.eu/sdg2/Documenti/MIME0182/ml1tf6a7b3"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "94030920154",
-   "id": "3fd93d5c9268",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Bernareggio",
-   "tipo": "Comune",
-   "titolo": "LIQUIDAZIONE DELL'ACCONTO DEI CONTRIBUTI A FAVORE DELLA FONDAZIONE G. BONACINA ETS, PER IL SOSTEGNO ALLA SCUOLA DELL'INFANZIA - A.S. 2026/2027",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "scuola dell'infanzia",
-    "contributi"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10672995",
-   "fonti": [
-    {
-     "nome": "sito bernareggio.trasparenza-valutazione-merito.it",
-     "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10672995"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "87001490157",
-   "id": "c790ee6f8773",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Bernareggio",
-   "tipo": "Comune",
-   "titolo": "LIQUIDAZIONE DELL'ACCONTO DEI CONTRIBUTI A FAVORE DELLA SCUOLA DELL’INFANZIA PARITARIA “DON ERNESTO TORNAGHI” , PER IL SOSTEGNO ALLA SCUOLA DELL'INFANZIA - A.S. 2026/2027",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "scuola dell'infanzia",
-    "contributi"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10672983",
-   "fonti": [
-    {
-     "nome": "sito bernareggio.trasparenza-valutazione-merito.it",
-     "link": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10672983"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "87001490157",
-   "id": "5ea46b126f47",
-   "nuovo": false
-  },
-  {
-   "ente": "F.LLI CERVI (Limbiate)",
-   "tipo": "Scuola",
-   "titolo": "FIRMATO_timbro_Avviso-di-selezione-alunni-PN estate 2026-2027 -Modulo Mettiamoci in gioco-classi prime e seconde Verga",
-   "pubblicazione": "2026-11-27",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "estate",
-    "selezione"
-   ],
-   "temi": [
-    "Estate e musica"
-   ],
-   "link": "https://www.iccervilimbiate.edu.it/2026/11/27/firmato_timbro_avviso-di-selezione-alunni-pn-estate-2026-2027-modulo-mettiamoci-in-gioco-classi-prime-e-seconde-verga/",
-   "fonti": [
-    {
-     "nome": "sito iccervilimbiate.edu.it",
-     "link": "https://www.iccervilimbiate.edu.it/2026/11/27/firmato_timbro_avviso-di-selezione-alunni-pn-estate-2026-2027-modulo-mettiamoci-in-gioco-classi-prime-e-seconde-verga/"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "91132080150",
-   "id": "96470e69dad1",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Biassono",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.885 DEL 30/11/2026 - SETTORE SERVIZI AL CITTADINO: AVVISO PUBBLICO PER LA RICERCA DI SPONSOR DI NATURA ECONOMICA E TECNICA PER LA REALIZZAZIONE DEL NATALE NEL BORGO EDIZIONE 2026 ACCOGLIMENTO OFFERTE DI SPONSORIZZAZIONE TECNICA ED ACCERTAMENTO IN ENTRATA RETTIFICA ED INTEGRAZIONE DETERMI",
-   "pubblicazione": "2026-11-30",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale",
-    "avviso pubblico"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.biassono.org",
-     "link": "https://servizionline.biassono.org/cmsbiassono/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "02336340159",
-   "id": "49368fc44eda",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Cavenago di Brianza",
-   "tipo": "Comune",
-   "titolo": "Avviso pubblico per l’individuazione di un ente del Terzo settore – Convenzione ex art. 56 D.Lgs. 117/2017 – Contrasto alla povertà e inclusione sociale",
-   "pubblicazione": "2026-11-30",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "Si informa che è indetto concorso pubblico per esami per la copertura di n. 1 posto a tempo indeterminato e a tempo pieno di Istruttore Tecnico, con riserva a favore dei volontari delle Forze Armate."
-    },
-    {
-     "voce": "Attività",
-     "testo": "…01 dic 2026 Natale a Cavenago 2026: il programma completo degli eventi per le festività Dal 21 novembre 2026 al 6 gennaio 2027 Cavenago di Brianza celebra le feste con laboratori, spettacoli, concerti, mercatini, il trenino di Natale e il Corteo dei Magi."
-    },
-    {
-     "voce": "Per chi / quante ore",
-     "testo": "NOVITÀ 30 nov 2026 Avvio lavori di BrianzAcque- Avviso alla cittadinanza Si informa la cittadinanza che, a partire dal 30 novembre 2026, BrianzAcque avvierà due importanti interventi di manutenzione straordinaria della rete acquedottistica e fognaria sul…"
-    },
-    {
-     "voce": "Quando",
-     "testo": "…In occasione della Giornata internazionale per l’eliminazione della violenza contro le donne, il Comune di Cavenago di Brianza propone un calendario di iniziative per ricordare le vittime, ascoltare testimonianze e promuovere una cultura del rispetto."
-    },
-    {
-     "voce": "Compenso",
-     "testo": "Prima ricarica da 500 euro dal 4 novembre."
-    },
-    {
-     "voce": "Come partecipare",
-     "testo": "…Bando per contributi al trasporto scolastico di minori con disabilità Dal 1 dicembre 2026 al 30 gennaio 2027 è possibile presentare domanda di contributo a rimborso delle spese di trasporto scolastico per minori con disabilità residenti a Cavenago di Brianza."
-    }
-   ],
-   "motivi": [
-    "inclusione",
-    "avviso pubblico"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://www.comune.cavenagobrianza.mb.it/novita/",
-   "fonti": [
-    {
-     "nome": "sito comune.cavenagobrianza.mb.it",
-     "link": "https://www.comune.cavenagobrianza.mb.it/novita/"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "01477970154",
-   "id": "d9e800f77c15",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Villasanta",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.565 DEL 30/11/2026 - SETTORE SERVIZI CULTURALI E ICT: DECISIONE A CONTRARRE E CONTESTUALE AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023 PER I SERVIZI DI ANIMAZIONE, INTRATTENIMENTO E ALLESTIMENTO SCENOGRAFICO CIG. - BDF2D1CD61",
-   "pubblicazione": "2026-11-30",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "intrattenimento",
-    "animazione",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Infanzia e famiglie"
-   ],
-   "link": "https://servizionline.comune.villasanta.mb.it/cmsvillasanta/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.villasanta.mb.it",
-     "link": "https://servizionline.comune.villasanta.mb.it/cmsvillasanta/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "03245720150",
-   "id": "cdfacf50878c",
-   "nuovo": true
-  },
-  {
-   "ente": "IC ALBIATE TRIUGGIO",
-   "tipo": "Scuola",
-   "titolo": "AVVISO RECLUTAMENTO ESPERTI E TUTOR- ESPERTI ESTERNI AVVISO_PUBBLICO_AOOGABMI_PROT._N._112894_DELL11052026",
-   "pubblicazione": "2026-11-30",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "esperti esterni",
-    "reclutamento"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/8354/documento/MBIC82900X",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/8354/documento/MBIC82900X"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "83011480155",
-   "id": "2cdf39b1843f",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Renate",
-   "tipo": "Comune",
-   "titolo": "CONCESSIONE DEL PATROCINIO NON ONEROSO ALL’ASSOCIAZIONE CULTURA MUSICALE IN BRIANZA PER LA REALIZZAZIONE DEL CONCERTO DI NATALE PER CORO E ORCHESTRA – 19 DICEMBRE 2026.",
-   "pubblicazione": "2026-12-01",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…2026 Numero di registro 641 Proponente Ufficio Cultura, Sport e Biblioteca Oggetto CONCESSIONE DEL PATROCINIO NON ONEROSO ALL’ASSOCIAZIONE CULTURA MUSICALE IN BRIANZA PER LA REALIZZAZIONE DEL CONCERTO DI NATALE PER CORO E ORCHESTRA – 19 DICEMBRE 2026."
-    },
-    {
-     "voce": "Quando",
-     "testo": "…11/12/2026 Classifica ASSOCIAZIONISMO E PARTECIPAZIONE Periodo Pubblicazione 01/12/2026 - 16/12/2026 Provenienza Interna Stato attivo Numero allegati 3 Titolo Descrizione Scarica Delibera di Giunta n. 00121/2026 Documento principale parere tecnico firma…"
-    }
-   ],
-   "motivi": [
-    "concert",
-    "musical",
-    "orchestra",
-    "musicale",
-    "natale",
-    "patrocinio"
-   ],
-   "temi": [
-    "Estate e musica",
-    "Natale"
-   ],
-   "link": "https://renate.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10683059",
-   "fonti": [
-    {
-     "nome": "sito renate.trasparenza-valutazione-merito.it",
-     "link": "https://renate.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10683059"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "83003560154",
-   "id": "6a996f0bc605",
-   "nuovo": true
-  },
-  {
-   "ente": "IC VIA SAURO VERANO BRIANZA",
-   "tipo": "Scuola",
-   "titolo": "Determina progetto teatro primaria a.s. 2026/27 - Scalas Paola #221/2026",
-   "pubblicazione": "2026-12-01",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://www.portaleargo.it/albopretorio/online/#/SC29272/atti",
-   "fonti": [
-    {
-     "nome": "sito portaleargo.it",
-     "link": "https://www.portaleargo.it/albopretorio/online/#/SC29272/atti"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "",
-   "id": "a66a9a89e6c4",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Monza",
-   "tipo": "Comune",
-   "titolo": "DECISIONE DI CONTRARRE E CONTESTUALE AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, C. 1, LETT. B) DEL D.LGS. N. 36/2023, DEL SERVIZIO TECNICO AUDIO/VIDEO PER L’EVENTO PUBBLICO DI PRESENTAZIONE DEL PIANO DEL VERDE DELLA CITTÃ DI MONZA PRESSO IL TEATRO DI CORTE DELLA REGGIA DI MONZA IN DATA 01/12/2026.",
-   "pubblicazione": "2026-12-02",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…UFFICIO VERDE URBANO, AGRICOLTURA URBANA ED HABITAT Oggetto DECISIONE DI CONTRARRE E CONTESTUALE AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, C. 1, LETT. B) DEL D.LGS. N. 36/2023, DEL SERVIZIO TECNICO AUDIO/VIDEO PER L’EVENTO PUBBLICO DI PRESENTAZIONE…"
-    },
-    {
-     "voce": "Quando",
-     "testo": "…Data esecutività 30/11/2026 Classifica ARCHIVIO GENERALE Periodo Pubblicazione 02/12/2026 - 16/12/2026 Provenienza Interna Stato attivo Numero allegati 3 Titolo Descrizione Scarica determina.pdf.p7m Documento principale allegato/affidamento BE009CED01.pdf…"
-    }
-   ],
-   "motivi": [
-    "teatr",
-    "affidamento"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://monza.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/874195",
-   "fonti": [
-    {
-     "nome": "sito monza.trasparenza-valutazione-merito.it",
-     "link": "https://monza.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/874195"
-    }
-   ],
-   "esito": true,
-   "cig": "BE009CED01",
-   "cf": "02030880153",
-   "id": "0bbb435d7713",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Giussano",
-   "tipo": "Comune",
-   "titolo": "CONCESSIONE SUOLO PUBBLICO E CONSEGUENTE DISCIPLINA DELLA CIRCOLAZIONE STRADALE IN P.ZA ROMA NEI GIORNI 6, 13 E 20 DICEMBRE 2026 PER MERCATINI E INIZIATIVE NATALIZIE DELLA PROLOCO",
-   "pubblicazione": "2026-12-02",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…protocollo 29919 Proponente Ufficiale Sottoufficiale Oggetto CONCESSIONE SUOLO PUBBLICO E CONSEGUENTE DISCIPLINA DELLA CIRCOLAZIONE STRADALE IN P.ZA ROMA NEI GIORNI 6, 13 E 20 DICEMBRE 2026 PER MERCATINI E INIZIATIVE NATALIZIE DELLA PROLOCO Data atto…"
-    }
-   ],
-   "motivi": [
-    "natalizi",
-    "natalizie"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://albo.comune.giussano.mb.it/web/trasparenza/albo-pretorio/-/papca/display/10685473",
-   "fonti": [
-    {
-     "nome": "sito albo.comune.giussano.mb.it",
-     "link": "https://albo.comune.giussano.mb.it/web/trasparenza/albo-pretorio/-/papca/display/10685473"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "01063800153",
-   "id": "334fb0804557",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Villasanta",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.572 DEL 02/12/2026 - SETTORE SERVIZI CULTURALI E ICT: FESTA DI NATALE 2026.IMPEGNO DI SPESA PER PAGAMENTO DIRITTI SIAE",
-   "pubblicazione": "2026-12-02",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://servizionline.comune.villasanta.mb.it/cmsvillasanta/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.comune.villasanta.mb.it",
-     "link": "https://servizionline.comune.villasanta.mb.it/cmsvillasanta/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "03245720150",
-   "id": "7bcb63f65b54",
-   "nuovo": true
-  },
-  {
-   "ente": "Comune di Triuggio",
-   "tipo": "Comune",
-   "titolo": "DETERMINA N.518 DEL 02/12/2026 - SETTORE SOCIO EDUCATIVO: AFFIDAMENTO INCARICO DI ORGANIZZAZIONE FESTA DI NATALE 2026 TRAMITE TRATTATIVA DIRETTA N. 227265778 SULLA PIATTAFORMA E-PROCUREMENT SINTEL DI ARCA - REGIONE LOMBARDIA - CIG BE09D9E791",
-   "pubblicazione": "2026-12-02",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale",
-    "affidamento"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-   "fonti": [
-    {
-     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
-     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-    }
-   ],
-   "esito": false,
-   "cig": "BE09D9E791",
-   "cf": "83007340157",
-   "id": "a5f64af954bf",
-   "nuovo": true
-  },
-  {
    "ente": "IC VIA SAURO VERANO BRIANZA",
    "tipo": "Scuola",
    "titolo": "Avviso reperimento esperti esterni PROGETTO DI TEATRO scuola secondaria a.s. 2026/27 #224/2026",
@@ -2629,40 +393,6 @@
    "cig": null,
    "cf": "",
    "id": "4a097c3ce42c",
-   "nuovo": true
-  },
-  {
-   "ente": "IIS ETTORE MAJORANA (Cesano Maderno)",
-   "tipo": "Scuola",
-   "titolo": "DETERMINA INDIZIONE DI PROCEDURA APERTA TELEMATICA IN ASP SU PIATTAFORMA “ACQUISTI IN RETE PA – MePA” – SUDDIVISA IN N. 4 LOTTI FUNZIONALI PER L’AFFIDAMENTO DEI SERVIZI DI ORGANIZZAZIONE DI VIAGGI DI ISTRUZIONE DI PIÙ GIORNI – A.S. 2026/2027 – PERCORSI DI EDUCAZIONE CIVICA, CITTADINANZA ATTIVA E MEM",
-   "pubblicazione": "2026-12-03",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
-    {
-     "voce": "Cosa chiedono",
-     "testo": "…IN RETE PA – MePA” – SUDDIVISA IN N. 4 LOTTI FUNZIONALI PER L’AFFIDAMENTO DEI SERVIZI DI ORGANIZZAZIONE DI VIAGGI DI ISTRUZIONE DI PIÙ GIORNI – A.S. 2026/2027 – PERCORSI DI EDUCAZIONE CIVICA, CITTADINANZA ATTIVA E MEMORIA STORICA – ART. 71 DEL D. LGS.…"
-    }
-   ],
-   "motivi": [
-    "educazione civica",
-    "affidamento"
-   ],
-   "temi": [
-    "Legalita e temi civici"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/1031/documento/MBIS06200Q",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/1031/documento/MBIS06200Q"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "83006860155",
-   "id": "fe3b05ab8c35",
    "nuovo": true
   },
   {
@@ -2695,103 +425,59 @@
    "nuovo": true
   },
   {
-   "ente": "Comune di Triuggio",
+   "ente": "Comune di Cavenago di Brianza",
    "tipo": "Comune",
-   "titolo": "Avviso manifestazione di interesse per allestimento servizio bar e guardaroba in occasione della Festa di Natale 2026",
-   "pubblicazione": "2026-12-12",
+   "titolo": "Bando Contributo Regionale di Solidarietà 2026 per gli assegnatari SAP",
+   "pubblicazione": "2026-12-22",
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
    "sintesi": [
     {
      "voce": "Cosa chiedono",
-     "testo": "Il Comune ha emanato una manifestazione di interesse alla ricerca di un’associazione o un operatore/esercizio pubblico che si occupa di somministrazione di alimenti e bevande presente sul territorio comunale di Triuggio per allestire un punto bar e un…"
+     "testo": "Si informa che è indetto concorso pubblico per esami per la copertura di n. 1 posto a tempo indeterminato e a tempo pieno di Istruttore Tecnico, con riserva a favore dei volontari delle Forze Armate."
     },
     {
-     "voce": "Requisiti",
-     "testo": "Per informazioni complete su requisiti e condizioni consulta l’Avviso di manifestazione di interesse allegato."
-    }
-   ],
-   "motivi": [
-    "natale",
-    "manifestazione di interesse"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "https://comune.triuggio.mb.it/novita/notizia/avviso-manifestazione-di-interesse-per-allestimento-servizio-bar-e-guardaroba-in-occasione-della-festa-di-natale-2026/",
-   "fonti": [
-    {
-     "nome": "sito comune.triuggio.mb.it",
-     "link": "https://comune.triuggio.mb.it/novita/notizia/avviso-manifestazione-di-interesse-per-allestimento-servizio-bar-e-guardaroba-in-occasione-della-festa-di-natale-2026/"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "83007340157",
-   "id": "f868a3453d57",
-   "nuovo": false
-  },
-  {
-   "ente": "IC A.DIAZ-MEDA",
-   "tipo": "Scuola",
-   "titolo": "Decisione a contrarre per affidamento diretto alla ditta POSTE ITALIANE S.p.A. per spese postali mese di novembre 2025",
-   "pubblicazione": "2026-12-18",
-   "scadenza": null,
-   "importo": "€ 5.000,00",
-   "partecipanti": null,
-   "motivi": [
-    "esperti esterni",
-    "affidamento"
-   ],
-   "temi": [
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://icdiazmeda.edu.it/avcp/decisione-a-contrarre-per-affidamento-diretto-alla-ditta-poste-italiane-s-p-a-per-spese-postali-mese-di-novembre-2025/",
-   "fonti": [
-    {
-     "nome": "sito icdiazmeda.edu.it",
-     "link": "https://icdiazmeda.edu.it/avcp/decisione-a-contrarre-per-affidamento-diretto-alla-ditta-poste-italiane-s-p-a-per-spese-postali-mese-di-novembre-2025/"
-    }
-   ],
-   "esito": true,
-   "cig": "ZDF013B8BB",
-   "cf": "91074020156",
-   "id": "0bc3e03eff79",
-   "nuovo": false
-  },
-  {
-   "ente": "I. C. GIOVANNI XXIII (Besana In Brianza)",
-   "tipo": "Scuola",
-   "titolo": "AVVISO: PRESENTAZIONE SCUOLA DELL'INFANZIA \"PIERO E LUCILLE CORTI\" 14/01/2027",
-   "pubblicazione": "2027-01-14",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [
+     "voce": "Attività",
+     "testo": "…01 dic 2026 Natale a Cavenago 2026: il programma completo degli eventi per le festività Dal 21 novembre 2026 al 6 gennaio 2027 Cavenago di Brianza celebra le feste con laboratori, spettacoli, concerti, mercatini, il trenino di Natale e il Corteo dei Magi."
+    },
     {
      "voce": "Per chi / quante ore",
-     "testo": "…alle ore 17.30, Incontro di presentazione della nostra Scuola dell’Infanzia “Piero e Lucille Corti” Cari genitori, siamo lieti di invitarvi all’incontro di presentazione della nostra Scuola dell’Infanzia “Piero e Lucille Corti”, un momento pensato per…"
+     "testo": "NOVITÀ 30 nov 2026 Avvio lavori di BrianzAcque- Avviso alla cittadinanza Si informa la cittadinanza che, a partire dal 30 novembre 2026, BrianzAcque avvierà due importanti interventi di manutenzione straordinaria della rete acquedottistica e fognaria sul…"
+    },
+    {
+     "voce": "Quando",
+     "testo": "…In occasione della Giornata internazionale per l’eliminazione della violenza contro le donne, il Comune di Cavenago di Brianza propone un calendario di iniziative per ricordare le vittime, ascoltare testimonianze e promuovere una cultura del rispetto."
+    },
+    {
+     "voce": "Compenso",
+     "testo": "Prima ricarica da 500 euro dal 4 novembre."
+    },
+    {
+     "voce": "Come partecipare",
+     "testo": "…Bando per contributi al trasporto scolastico di minori con disabilità Dal 1 dicembre 2026 al 30 gennaio 2027 è possibile presentare domanda di contributo a rimborso delle spese di trasporto scolastico per minori con disabilità residenti a Cavenago di Brianza."
     }
    ],
    "motivi": [
-    "scuola dell'infanzia"
+    "spettacol",
+    "concert"
    ],
    "temi": [
-    "Infanzia e famiglie"
+    "Teatro e spettacoli",
+    "Estate e musica"
    ],
-   "link": "https://www.icbesanainbrianza.edu.it/?p=36934&preview=true&aiEnableCheckShortcode=true",
+   "link": "https://www.comune.cavenagobrianza.mb.it/novita/",
    "fonti": [
     {
-     "nome": "sito icbesanainbrianza.edu.it",
-     "link": "https://www.icbesanainbrianza.edu.it/?p=36934&preview=true&aiEnableCheckShortcode=true"
+     "nome": "sito comune.cavenagobrianza.mb.it",
+     "link": "https://www.comune.cavenagobrianza.mb.it/novita/"
     }
    ],
    "esito": false,
    "cig": null,
-   "cf": "83009720158",
-   "id": "a96e93113682",
-   "nuovo": false
+   "cf": "01477970154",
+   "id": "9f2196533cda",
+   "nuovo": true
   }
  ],
  "copertura": {
@@ -2826,6 +512,28 @@
     "motivo": "senza sito proprio: avvisi sul sito del Comune di Villasanta",
     "pagine": [],
     "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Aldo Moro",
+    "tipo": "Biblioteca",
+    "sito": "https://www.brianzabiblioteche.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 107
+   },
+   {
+    "nome": "Biblioteca comunale Alessandro Manzoni",
+    "tipo": "Biblioteca",
+    "sito": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cogliate/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 98
    },
    {
     "nome": "Biblioteca comunale Dino Buzzati",
@@ -2944,7 +652,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Ronco Briantino",
@@ -2966,7 +674,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Usmate Velate",
@@ -3059,7 +767,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "GIOVANNI XXIII - NOVA MILANESE",
@@ -3080,17 +788,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
-   },
-   {
-    "nome": "IC ALDO MORO/SEREGNO",
-    "tipo": "Scuola",
-    "sito": "https://www.comprensivoaldomoro.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 23
    },
    {
     "nome": "IC ALFREDO SASSI/RENATE (Briosco)",
@@ -3135,6 +832,17 @@
     "secondi": 5
    },
    {
+    "nome": "IC G.RODARI/MACHERIO",
+    "tipo": "Scuola",
+    "sito": "https://www.icrodarimacherio.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
     "nome": "IC GIACOMO PACCINI/SOVICO",
     "tipo": "Scuola",
     "sito": "https://www.icpaccinisovico.gov.it/",
@@ -3154,7 +862,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "IC MONTESSORI/RONCO B/SULBIATE",
@@ -3165,7 +873,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "IC VIA DE GASPERI/SEVESO",
@@ -3187,7 +895,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "IS IRIS VERSARI (Cesano Maderno)",
@@ -3204,17 +912,6 @@
     "nome": "ISTITUTO COMPRENSIVO - GIOVANNI XXIII - NOVA MILANESE",
     "tipo": "Scuola",
     "sito": "https://www.icnova.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - MANZONI'-ORNAGO/BURAGO",
-    "tipo": "Scuola",
-    "sito": "https://www.icornagoburago.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
@@ -3256,20 +953,20 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO SUPERIORE -  MARTIN LUTHER KING",
+    "nome": "ISTITUTO SUPERIORE - M. BIANCHI",
     "tipo": "Scuola",
-    "sito": "https://www.mlkmuggio.edu.it/",
+    "sito": "https://www.iisbianchi.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 214
    },
    {
-    "nome": "ISTITUTO SUPERIORE - M. BIANCHI",
+    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'MARTINO BASSI'",
     "tipo": "Scuola",
-    "sito": "https://www.iisbianchi.edu.it/",
+    "sito": "https://www.iisbassi.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
@@ -3289,22 +986,22 @@
     "secondi": 5
    },
    {
-    "nome": "MARTIN LUTHER KING (Muggio')",
+    "nome": "LICEO CLASSICO E MUSICALE B. ZUCCHI (Monza)",
     "tipo": "Scuola",
-    "sito": "https://www.mlkmuggio.gov.it/",
+    "sito": "https://www.liceozucchi.edu.it/",
     "esito": "non letto",
-    "motivo": "sito irraggiungibile",
+    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
     "secondi": 5
    },
    {
-    "nome": "PAOLO FRISI (Monza)",
+    "nome": "MARTIN LUTHER KING (Muggio')",
     "tipo": "Scuola",
-    "sito": "https://www.frisimonza.edu.it/",
+    "sito": "https://www.mlkmuggio.gov.it/",
     "esito": "non letto",
-    "motivo": "errore 509",
+    "motivo": "sito irraggiungibile",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
@@ -3328,7 +1025,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 17
    },
    {
     "nome": "Consorzio Parco Agricolo Nord Est",
@@ -3348,7 +1045,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "Biblioteca Civica \"Villa del Sole\"",
@@ -3409,7 +1106,7 @@
     ],
     "voci": 162,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 18
    },
    {
     "nome": "Biblioteca comunale",
@@ -3468,38 +1165,6 @@
     "trovati": 0
    },
    {
-    "nome": "Biblioteca comunale Aldo Moro",
-    "tipo": "Biblioteca",
-    "sito": "https://www.brianzabiblioteche.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.brianzabiblioteche.it/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale Alessandro Manzoni",
-    "tipo": "Biblioteca",
-    "sito": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cogliate/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cogliate/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
     "nome": "Comune di Agrate Brianza",
     "tipo": "Comune",
     "sito": "http://www.comune.agratebrianza.mb.it/",
@@ -3512,16 +1177,12 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.agratebrianza.mb.it/novita/"
-     },
-     {
-      "nome": "Notizie",
       "url": "https://comune.agratebrianza.mb.it/novita/notizia/tipologia/notizie/"
      }
     ],
-    "voci": 6,
+    "voci": 5,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 60
    },
    {
     "nome": "Comune di Albiate",
@@ -3557,7 +1218,7 @@
     ],
     "voci": 49,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Arcore",
@@ -3583,13 +1244,17 @@
       "url": "https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
      },
      {
-      "nome": "Trasparenza",
-      "url": "https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
+      "nome": "Bandi/avvisi",
+      "url": "https://comune.arcore.mb.it/novita/notizia/tipologia/avviso/"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://comune.arcore.mb.it/novita/"
      }
     ],
-    "voci": 6,
+    "voci": 5,
     "trovati": 0,
-    "secondi": 154
+    "secondi": 23
    },
    {
     "nome": "Comune di Barlassina",
@@ -3625,7 +1290,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 17
    },
    {
     "nome": "Comune di Bellusco",
@@ -3660,7 +1325,7 @@
      }
     ],
     "voci": 34,
-    "trovati": 3,
+    "trovati": 0,
     "secondi": 15
    },
    {
@@ -3696,8 +1361,8 @@
      }
     ],
     "voci": 86,
-    "trovati": 1,
-    "secondi": 48
+    "trovati": 0,
+    "secondi": 43
    },
    {
     "nome": "Comune di Besana in Brianza",
@@ -3768,7 +1433,7 @@
      }
     ],
     "voci": 121,
-    "trovati": 6,
+    "trovati": 0,
     "secondi": 18
    },
    {
@@ -3805,7 +1470,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 49
    },
    {
     "nome": "Comune di Brugherio",
@@ -3836,8 +1501,8 @@
      }
     ],
     "voci": 76,
-    "trovati": 2,
-    "secondi": 36
+    "trovati": 0,
+    "secondi": 32
    },
    {
     "nome": "Comune di Burago di Molgora",
@@ -3847,25 +1512,17 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c015037/mc/mc_p_ricerca.php"
-     },
-     {
       "nome": "Notizie",
       "url": "https://comune.buragodimolgora.mb.it/novita/"
      },
      {
       "nome": "Notizie",
       "url": "https://comune.buragodimolgora.mb.it/novita/notizia/tipologia/comunicati/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c015037/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 29,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 97
+    "secondi": 61
    },
    {
     "nome": "Comune di Busnago",
@@ -3900,8 +1557,8 @@
      }
     ],
     "voci": 323,
-    "trovati": 1,
-    "secondi": 61
+    "trovati": 0,
+    "secondi": 56
    },
    {
     "nome": "Comune di Camparada",
@@ -3929,7 +1586,7 @@
     ],
     "voci": 59,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 10
    },
    {
     "nome": "Comune di Caponago",
@@ -4000,7 +1657,7 @@
      }
     ],
     "voci": 138,
-    "trovati": 4,
+    "trovati": 0,
     "secondi": 66
    },
    {
@@ -4065,7 +1722,7 @@
     ],
     "voci": 33,
     "trovati": 2,
-    "secondi": 19
+    "secondi": 16
    },
    {
     "nome": "Comune di Ceriano Laghetto",
@@ -4101,7 +1758,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Cesano Maderno",
@@ -4137,7 +1794,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 34
    },
    {
     "nome": "Comune di Concorezzo",
@@ -4165,7 +1822,7 @@
     ],
     "voci": 51,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 22
    },
    {
     "nome": "Comune di Cornate D'Adda",
@@ -4201,7 +1858,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Desio",
@@ -4268,8 +1925,8 @@
      }
     ],
     "voci": 172,
-    "trovati": 1,
-    "secondi": 65
+    "trovati": 0,
+    "secondi": 66
    },
    {
     "nome": "Comune di Lazzate",
@@ -4305,7 +1962,7 @@
     ],
     "voci": 150,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 39
    },
    {
     "nome": "Comune di Lentate sul Seveso",
@@ -4323,9 +1980,9 @@
       "url": "https://comune.lentatesulseveso.mb.it/novita/notizia/tipologia/notizie/"
      }
     ],
-    "voci": 21,
+    "voci": 20,
     "trovati": 0,
-    "secondi": 68
+    "secondi": 50
    },
    {
     "nome": "Comune di Limbiate",
@@ -4345,11 +2002,19 @@
      {
       "nome": "Bandi/avvisi",
       "url": "https://limbiate.trasparenza-valutazione-merito.it/web/albo/menu-trasparenza"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://comune.limbiate.mb.it/novita/"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://comune.limbiate.mb.it/novita/notizia/tipologia/notizie/"
      }
     ],
-    "voci": 65,
+    "voci": 86,
     "trovati": 0,
-    "secondi": 147
+    "secondi": 86
    },
    {
     "nome": "Comune di Meda",
@@ -4379,7 +2044,7 @@
       "url": "https://www.comune.meda.mb.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 45,
+    "voci": 48,
     "trovati": 0,
     "secondi": 23
    },
@@ -4405,7 +2070,7 @@
     ],
     "voci": 131,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Misinto",
@@ -4441,7 +2106,7 @@
     ],
     "voci": 88,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 29
    },
    {
     "nome": "Comune di Monza",
@@ -4476,8 +2141,8 @@
      }
     ],
     "voci": 72,
-    "trovati": 1,
-    "secondi": 33
+    "trovati": 0,
+    "secondi": 30
    },
    {
     "nome": "Comune di Muggio'",
@@ -4548,7 +2213,7 @@
      }
     ],
     "voci": 154,
-    "trovati": 0,
+    "trovati": 1,
     "secondi": 66
    },
    {
@@ -4616,8 +2281,8 @@
      }
     ],
     "voci": 79,
-    "trovati": 1,
-    "secondi": 32
+    "trovati": 0,
+    "secondi": 25
    },
    {
     "nome": "Comune di Seregno",
@@ -4645,7 +2310,7 @@
     ],
     "voci": 160,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 65
    },
    {
     "nome": "Comune di Seveso",
@@ -4680,7 +2345,7 @@
      }
     ],
     "voci": 28,
-    "trovati": 1,
+    "trovati": 0,
     "secondi": 15
    },
    {
@@ -4717,7 +2382,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 20
    },
    {
     "nome": "Comune di Triuggio",
@@ -4751,9 +2416,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=227"
      }
     ],
-    "voci": 72,
-    "trovati": 7,
-    "secondi": 54
+    "voci": 85,
+    "trovati": 0,
+    "secondi": 37
    },
    {
     "nome": "Comune di Vedano al Lambro",
@@ -4777,7 +2442,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 26
    },
    {
     "nome": "Comune di Veduggio Con Colzano",
@@ -4849,7 +2514,7 @@
     ],
     "voci": 45,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "Comune di Villasanta",
@@ -4884,8 +2549,8 @@
      }
     ],
     "voci": 137,
-    "trovati": 4,
-    "secondi": 18
+    "trovati": 0,
+    "secondi": 17
    },
    {
     "nome": "Comune di Vimercate",
@@ -4937,7 +2602,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 5
    },
    {
     "nome": "ACHILLE MAPELLI (Monza)",
@@ -4957,7 +2622,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "ALBERT EINSTEIN (Vimercate)",
@@ -4973,7 +2638,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 27
    },
    {
     "nome": "Centro Provinciale per L'Istruzione Degli Adulti Monza",
@@ -5009,7 +2674,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 69
+    "secondi": 67
    },
    {
     "nome": "E. FERMI (Desio)",
@@ -5025,7 +2690,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 3
    },
    {
     "nome": "ENRICO TOTI (Lentate Sul Seveso)",
@@ -5043,9 +2708,9 @@
       "url": "https://www.iclentate.edu.it/albo-pretorio"
      }
     ],
-    "voci": 177,
+    "voci": 179,
     "trovati": 0,
-    "secondi": 56
+    "secondi": 57
    },
    {
     "nome": "ENZO BONTEMPI (Agrate Brianza)",
@@ -5065,7 +2730,7 @@
     ],
     "voci": 134,
     "trovati": 4,
-    "secondi": 46
+    "secondi": 57
    },
    {
     "nome": "EZIO VANONI (Vimercate)",
@@ -5081,7 +2746,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 4
    },
    {
     "nome": "F.LLI CERVI (Limbiate)",
@@ -5104,8 +2769,8 @@
      }
     ],
     "voci": 188,
-    "trovati": 22,
-    "secondi": 61
+    "trovati": 0,
+    "secondi": 60
    },
    {
     "nome": "G. MERONI (Lissone)",
@@ -5137,7 +2802,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 9
    },
    {
     "nome": "I. C. GIOVANNI XXIII (Besana In Brianza)",
@@ -5168,8 +2833,8 @@
      }
     ],
     "voci": 32,
-    "trovati": 1,
-    "secondi": 16
+    "trovati": 0,
+    "secondi": 15
    },
    {
     "nome": "I.C. I VIA DUCA D'AOSTA (Cesano Maderno)",
@@ -5221,7 +2886,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 11
    },
    {
     "nome": "I.T.C.S.P.A.C.L.E. ELSA MORANTE (Limbiate)",
@@ -5231,21 +2896,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://www.morante-limbiate.edu.it/pagine/albo-online"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.portaleargo.it/albopretorio/online/#/error"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.morante-limbiate.edu.it/amministrazione-trasparente"
+      "nome": "Home",
+      "url": "https://www.morante-limbiate.edu.it/"
      }
     ],
-    "voci": 15,
+    "voci": 5,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 5
    },
    {
     "nome": "IC \"S. ANDREA\" - BIASSONO",
@@ -5281,7 +2938,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "IC A. NEGRI/CAVENAGO B. (Cavenago Di Brianza)",
@@ -5296,8 +2953,8 @@
      }
     ],
     "voci": 16,
-    "trovati": 2,
-    "secondi": 43
+    "trovati": 0,
+    "secondi": 18
    },
    {
     "nome": "IC A.CASATI/MUGGIO'",
@@ -5313,7 +2970,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 20
    },
    {
     "nome": "IC A.DIAZ-MEDA",
@@ -5344,8 +3001,8 @@
      }
     ],
     "voci": 190,
-    "trovati": 4,
-    "secondi": 64
+    "trovati": 0,
+    "secondi": 68
    },
    {
     "nome": "IC A.MORO E M.RI V. FANI VAREDO",
@@ -5361,7 +3018,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 12
    },
    {
     "nome": "IC ALBIATE TRIUGGIO",
@@ -5380,8 +3037,24 @@
      }
     ],
     "voci": 37,
-    "trovati": 2,
-    "secondi": 26
+    "trovati": 1,
+    "secondi": 20
+   },
+   {
+    "nome": "IC ALDO MORO/SEREGNO",
+    "tipo": "Scuola",
+    "sito": "https://www.comprensivoaldomoro.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.comprensivoaldomoro.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "IC ANNA FRANK/ MONZA",
@@ -5417,7 +3090,7 @@
     ],
     "voci": 58,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 32
    },
    {
     "nome": "IC ANTONIO STOPPANI/SEREGNO",
@@ -5433,7 +3106,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 81
+    "secondi": 33
    },
    {
     "nome": "IC BAGATTI VALSECCHI/VAREDO",
@@ -5452,7 +3125,7 @@
      },
      {
       "nome": "Albo",
-      "url": "https://www.portaleargo.it/auth/sso/login/?login_challenge=fc5c53169fec4c139cd533eddf01d5c4"
+      "url": "https://www.portaleargo.it/auth/sso/login/?login_challenge=1228eb695b8c42f7b50f0b947c8af668"
      },
      {
       "nome": "Trasparenza",
@@ -5505,7 +3178,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 8
    },
    {
     "nome": "IC CESARE BATTISTI COGLIATE",
@@ -5529,7 +3202,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 30
    },
    {
     "nome": "IC DI ARCORE",
@@ -5545,7 +3218,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 22
    },
    {
     "nome": "IC DON LORENZO MILANI/ MONZA",
@@ -5565,7 +3238,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "IC DON RINALDO BERETTA/GIUSSAN (Giussano)",
@@ -5581,7 +3254,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "IC FILIPPO DE PISIS/BRUGHERIO",
@@ -5645,23 +3318,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 19
-   },
-   {
-    "nome": "IC G.RODARI/MACHERIO",
-    "tipo": "Scuola",
-    "sito": "https://www.icrodarimacherio.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.icrodarimacherio.edu.it/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 12
+    "secondi": 22
    },
    {
     "nome": "IC GABRIO PIOLA/GIUSSANO",
@@ -5685,7 +3342,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 18
    },
    {
     "nome": "IC GIANNI RODARI/SEREGNO",
@@ -5701,7 +3358,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 75
+    "secondi": 39
    },
    {
     "nome": "IC KOINE'/ MONZA",
@@ -5721,7 +3378,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 20
    },
    {
     "nome": "IC LINA MANDELLI/USMATE VELATE",
@@ -5753,7 +3410,7 @@
     ],
     "voci": 110,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 18
    },
    {
     "nome": "IC MANZONI/BOVISIO MASCIAGO (Bovisio-Masciago)",
@@ -5773,7 +3430,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "IC SALVO D ACQUISTO /MUGGIO'",
@@ -5789,7 +3446,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 29
    },
    {
     "nome": "IC SALVO D'ACQUISTO/ MONZA",
@@ -5809,7 +3466,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 21
    },
    {
     "nome": "IC SAN FRUTTUOSO/MONZA",
@@ -5825,7 +3482,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 27
    },
    {
     "nome": "IC VIA ADUA-SEVESO",
@@ -5849,7 +3506,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 22
    },
    {
     "nome": "IC VIA AGNESI/DESIO",
@@ -5865,7 +3522,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 14
    },
    {
     "nome": "IC VIA CIALDINI/MEDA",
@@ -5893,7 +3550,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 11
    },
    {
     "nome": "IC VIA EUROPA/BERNAREGGIO",
@@ -5909,7 +3566,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 21
    },
    {
     "nome": "IC VIA N.SAURO/BRUGHERIO",
@@ -5929,7 +3586,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 25
    },
    {
     "nome": "IC VIA PRATI/DESIO",
@@ -5949,7 +3606,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 13
    },
    {
     "nome": "IC VIA SAURO VERANO BRIANZA",
@@ -5968,8 +3625,8 @@
      }
     ],
     "voci": 16,
-    "trovati": 2,
-    "secondi": 16
+    "trovati": 1,
+    "secondi": 13
    },
    {
     "nome": "IC VIA TOLSTOJ 1/DESIO",
@@ -5985,7 +3642,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 11
    },
    {
     "nome": "II VIA STELVIO (Cesano Maderno)",
@@ -6004,7 +3661,7 @@
      }
     ],
     "voci": 6,
-    "trovati": 1,
+    "trovati": 0,
     "secondi": 11
    },
    {
@@ -6044,7 +3701,7 @@
      }
     ],
     "voci": 30,
-    "trovati": 3,
+    "trovati": 0,
     "secondi": 20
    },
    {
@@ -6061,7 +3718,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 16
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ALESSANDRO VOLTA",
@@ -6089,7 +3746,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ALFREDO SASSI",
@@ -6104,12 +3761,12 @@
      },
      {
       "nome": "Albo",
-      "url": "https://www.portaleargo.it/auth/sso/login/?login_challenge=a2a88d924c3647e2854db4e24a9b7776"
+      "url": "https://www.portaleargo.it/auth/sso/login/?login_challenge=0367f4a89dad4c45bbb9461ce34045e8"
      }
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 17
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - BELLUSCO E MEZZAGO",
@@ -6137,7 +3794,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - DANTE ALIGHIERI/CORNATE D'ADDA",
@@ -6161,7 +3818,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 18
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - GIACOMO PACCINI-SOVICO",
@@ -6197,7 +3854,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC 'DON CAMAGNI' - BRUGHERIO",
@@ -6229,7 +3886,23 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 19
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - MANZONI'-ORNAGO/BURAGO",
+    "tipo": "Scuola",
+    "sito": "https://www.icornagoburago.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icornagoburago.edu.it/"
+     }
+    ],
+    "voci": 9,
+    "trovati": 0,
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO CARNATE",
@@ -6253,7 +3926,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 21
    },
    {
     "nome": "ISTITUTO COMPRENSIVO LESMO (Camparada)",
@@ -6269,7 +3942,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 16
    },
    {
     "nome": "ISTITUTO COMPRENSIVO VILLASANTA",
@@ -6285,7 +3958,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 23
    },
    {
     "nome": "ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - A. OLIVETTI",
@@ -6301,23 +3974,23 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
-    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'MARTINO BASSI'",
+    "nome": "ISTITUTO SUPERIORE -  MARTIN LUTHER KING",
     "tipo": "Scuola",
-    "sito": "https://www.iisbassi.edu.it/",
+    "sito": "https://www.mlkmuggio.edu.it/",
     "esito": "letto",
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://www.iisbassi.edu.it/albo-online"
+      "nome": "Home",
+      "url": "https://www.mlkmuggio.edu.it/"
      }
     ],
-    "voci": 11,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 224
+    "secondi": 5
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'VIRGILIO FLORIANI'",
@@ -6337,7 +4010,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 11
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - EUROPA UNITA",
@@ -6353,7 +4026,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 10
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - IS IRIS VERSARI",
@@ -6369,7 +4042,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 231
+    "secondi": 225
    },
    {
     "nome": "Istituto Comprensivo Confalonieri di Monza",
@@ -6385,7 +4058,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "L. DA VINCI (Limbiate)",
@@ -6417,7 +4090,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 16
    },
    {
     "nome": "LEONARDO DA VINCI (Carate Brianza)",
@@ -6427,29 +4100,17 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://www.davincicarate.edu.it/albo-online"
+     },
+     {
       "nome": "Trasparenza",
       "url": "https://www.davincicarate.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 48,
+    "voci": 66,
     "trovati": 0,
-    "secondi": 249
-   },
-   {
-    "nome": "LICEO CLASSICO E MUSICALE B. ZUCCHI (Monza)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceozucchi.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.liceozucchi.edu.it/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 5
+    "secondi": 252
    },
    {
     "nome": "LICEO SCIENTIFICO E CLASSICO E. MAJORANA (Desio)",
@@ -6465,7 +4126,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "LICEO STATALE CARLO PORTA MONZA",
@@ -6485,7 +4146,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 15
    },
    {
     "nome": "LICEO STATALE MARIE CURIE (Meda)",
@@ -6509,7 +4170,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 14
    },
    {
     "nome": "Liceo Artistico Statale Monza",
@@ -6549,7 +4210,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 11
    },
    {
     "nome": "MANZONI (Vimercate)",
@@ -6564,8 +4225,8 @@
      }
     ],
     "voci": 11,
-    "trovati": 2,
-    "secondi": 63
+    "trovati": 0,
+    "secondi": 51
    },
    {
     "nome": "MARGHERITA HACK (Nova Milanese)",
@@ -6581,7 +4242,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 12
    },
    {
     "nome": "P.HENSEMBERGER (Monza)",
@@ -6600,6 +4261,22 @@
     "secondi": 2
    },
    {
+    "nome": "PAOLO FRISI (Monza)",
+    "tipo": "Scuola",
+    "sito": "https://www.frisimonza.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.frisimonza.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 6
+   },
+   {
     "nome": "PRIMO LEVI (Seregno)",
     "tipo": "Scuola",
     "sito": "https://www.leviseregno.edu.it/",
@@ -6607,13 +4284,17 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://www.leviseregno.edu.it/albo-online"
+     },
+     {
       "nome": "Trasparenza",
       "url": "https://www.leviseregno.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 11,
-    "trovati": 2,
-    "secondi": 248
+    "voci": 30,
+    "trovati": 0,
+    "secondi": 260
    },
    {
     "nome": "RITA LEVI MONTALCINI-1909-2012 (Lissone)",
@@ -6633,7 +4314,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 27
    },
    {
     "nome": "VIA CORREGGIO (Monza)",
@@ -6657,7 +4338,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 8
    },
    {
     "nome": "VIA FOSCOLO (Monza)",
@@ -6693,7 +4374,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 29
    },
    {
     "nome": "VIA PACE (Limbiate)",
@@ -6725,14 +4406,14 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 10
    }
   ],
   "fonti": [
    {
     "nome": "ANAC pubblicità legale",
     "ok": true,
-    "trovati": 1,
+    "trovati": 0,
     "letti": 3
    },
    {
