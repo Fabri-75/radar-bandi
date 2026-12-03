@@ -1,1136 +1,613 @@
-05:59:27 Milano: 576 enti {'Comune': 132, 'Scuola': 438, 'Altro ente': 6}
-05:59:27   inizio Anci Lombardia https://www.anci.lombardia.it/
-05:59:27   inizio Azienda Sociale Sud Est Milano https://www.incrocicomuni.it/servizi/notizie/notizie_homepage.aspx
-05:59:27   inizio Comune di Abbiategrasso https://www.comune.abbiategrasso.mi.it/
-05:59:27   inizio Comune di Albairate https://www.comune.albairate.mi.it/
-05:59:27   inizio Comune di Arconate https://www.arconate.org/
-05:59:27   inizio Comune di Arese https://www.comune.arese.mi.it/
-05:59:27   inizio Comune di Arluno https://www.comune.arluno.mi.it/
-05:59:27   inizio Comune di Assago https://www.comune.assago.mi.it/
-05:59:27   inizio Comune di Baranzate https://www.comune.baranzate.mi.it/
-05:59:27   inizio Comune di Bareggio https://www.comune.bareggio.mi.it/
-05:59:29   inizio Comune di Basiano https://www.unione.basianomasate.mi.it/
-05:59:29 [1/566] Comune di Arconate                            letto     voci=  0 utili= 0 sezione avvisi non trovata
-05:59:35   inizio Comune di Basiglio https://www.comune.basiglio.mi.it/
-05:59:35 [2/566] Azienda Sociale Sud Est Milano                letto     voci= 17 utili= 0 
-05:59:41   inizio Comune di Bellinzago Lombardo https://www.comune.bellinzagolombardo.mi.it/
-05:59:41 [3/566] Comune di Albairate                           letto     voci= 69 utili= 0 
-05:59:44   inizio Comune di Bernate Ticino https://www.comune.bernateticino.mi.it/
-05:59:44 [4/566] Comune di Bareggio                            letto     voci=  8 utili= 0 
-05:59:46   inizio Comune di Besate https://www.comune.besate.mi.it/
-05:59:46 [5/566] Comune di Baranzate                           letto     voci= 48 utili= 0 
-05:59:47   inizio Comune di Binasco https://www.comune.binasco.mi.it/
-05:59:47 [6/566] Comune di Besate                              non letto voci=  0 utili= 0 bloccato da robots.txt
-05:59:51   inizio Comune di Boffalora Sopra Ticino https://comune.boffalorasopraticino.mi.it/
-05:59:51 [7/566] Anci Lombardia                                letto     voci= 41 utili= 0 
-05:59:52   inizio Comune di Bollate https://www.comune.bollate.mi.it/
-05:59:52 [8/566] Comune di Basiano                             letto     voci= 28 utili= 0 
-05:59:54   inizio Comune di Bresso https://www.bresso.net/
-05:59:54 [9/566] Comune di Bernate Ticino                      letto     voci= 60 utili= 0 
-05:59:54   inizio Comune di Bubbiano https://www.comune.bubbiano.mi.it/
-05:59:54 [10/566] Comune di Boffalora Sopra Ticino              non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 503)
-05:59:55   inizio Comune di Buccinasco https://www.comune.buccinasco.mi.it/
-05:59:55 [11/566] Comune di Arluno                              letto     voci= 29 utili= 0 
-05:59:56   inizio Comune di Buscate https://www.comune.buscate.mi.it/
-05:59:56 [12/566] Comune di Bellinzago Lombardo                 letto     voci= 20 utili= 0 
-06:00:02   inizio Comune di Bussero https://www.comune.bussero.mi.it/
-06:00:02 [13/566] Comune di Arese                               letto     voci=  2 utili= 0 
-06:00:05   inizio Comune di Busto Garolfo https://www.comune.bustogarolfo.mi.it/
-06:00:05 [14/566] Comune di Abbiategrasso                       letto     voci=156 utili= 1 
-06:00:08   inizio Comune di Calvignasco https://www.comune.calvignasco.mi.it/
-06:00:08 [15/566] Comune di Binasco                             letto     voci= 47 utili= 0 
-06:00:12   inizio Comune di Cambiago https://www.comune.cambiago.mi.it/
-06:00:12 [16/566] Comune di Bubbiano                            letto     voci= 28 utili= 0 
-06:00:12   inizio Comune di Canegrate https://www.comune.canegrate.mi.it/
-06:00:12 [17/566] Comune di Bollate                             letto     voci= 47 utili= 0 
-06:00:16   inizio Comune di Carpiano https://www.comune.carpiano.mi.it/
-06:00:16 [18/566] Comune di Assago                              letto     voci=123 utili= 0 
-06:00:17   inizio Comune di Carugate https://www.comune.carugate.mi.it/
-06:00:17 [19/566] Comune di Carpiano                            non letto voci=  0 utili= 0 bloccato da robots.txt
-06:00:18   inizio Comune di Casarile https://www.comune.casarile.mi.it/
-06:00:18 [20/566] Comune di Carugate                            non letto voci=  0 utili= 0 bloccato da robots.txt
-06:00:21   inizio Comune di Casorezzo https://www.comune.casorezzo.mi.it/
-06:00:21 [21/566] Comune di Buscate                             letto     voci=113 utili= 0 
-06:00:21   inizio Comune di Cassano d'Adda https://www.comune.cassanodadda.mi.it/
-06:00:21 [22/566] Comune di Casorezzo                           non letto voci=  0 utili= 0 bloccato da robots.txt
-06:00:25   inizio Comune di Pero https://www.comune.pero.mi.it/
-06:00:25 [23/566] Comune di Cambiago                            letto     voci= 10 utili= 0 
-06:00:31   inizio Comune di Cassina De' Pecchi https://www.comune.cassinadepecchi.mi.it/
-06:00:31 [24/566] Comune di Bussero                             letto     voci= 86 utili= 0 
-06:00:31   inizio Comune di Cassinetta di Lugagnano https://www.comune.cassinettadilugagnano.mi.it/
-06:00:31 [25/566] Comune di Bresso                              letto     voci=250 utili= 6 
-06:00:32   inizio Comune di Castano Primo https://www.comune.castanoprimo.mi.it/
-06:00:32 [26/566] Comune di Cassinetta di Lugagnano             non letto voci=  0 utili= 0 bloccato da robots.txt
-06:00:34   inizio Comune di Cernusco sul Naviglio https://www.comune.cernuscosulnaviglio.mi.it/
-06:00:34 [27/566] Comune di Canegrate                           letto     voci= 44 utili= 0 
-06:00:36   inizio Comune di Cerro al Lambro https://www.comune.cerroallambro.mi.it/
-06:00:36 [28/566] Comune di Calvignasco                         letto     voci= 21 utili= 0 
-06:00:42   inizio Comune di Cerro Maggiore https://www.cerromaggiore.org/
-06:00:42 [29/566] Comune di Casarile                            letto     voci= 21 utili= 0 
-06:00:44   inizio Comune di Cesano Boscone https://www.comune.cesano-boscone.mi.it/
-06:00:44 [30/566] Comune di Cerro Maggiore                      letto     voci=  2 utili= 0 
-06:00:48   inizio Comune di Cesate https://www.comune.cesate.mi.it/
-06:00:48 [31/566] Comune di Cassina De' Pecchi                  letto     voci= 24 utili= 0 
-06:00:56   inizio Comune di Cinisello Balsamo https://www.comune.cinisello-balsamo.mi.it/
-06:00:56 [32/566] Comune di Busto Garolfo                       letto     voci=169 utili= 1 
-06:00:57   inizio Comune di Cisliano https://www.comune.cisliano.mi.it/
-06:00:57 [33/566] Comune di Buccinasco                          letto     voci=195 utili= 2 
-06:00:57   inizio Comune di Cologno Monzese https://www.comune.colognomonzese.mi.it/
-06:00:57 [34/566] Comune di Cerro al Lambro                     letto     voci= 26 utili= 0 
-06:01:02   inizio Comune di Colturano https://comune.colturano.mi.it/
-06:01:02 [35/566] Comune di Cassano d'Adda                      letto     voci= 77 utili= 0 
-06:01:04   inizio Comune di Corbetta https://www.comune.corbetta.mi.it/
-06:01:04 [36/566] Comune di Cesano Boscone                      letto     voci= 22 utili= 0 
-06:01:09   inizio Comune di Cormano https://www.comune.cormano.mi.it/
-06:01:09 [37/566] Comune di Cisliano                            letto     voci= 16 utili= 0 
-06:01:10   inizio Comune di Cornaredo https://www.comune.cornaredo.mi.it/
-06:01:10 [38/566] Comune di Cernusco sul Naviglio               letto     voci=  7 utili= 0 
-06:01:20   inizio Comune di Morimondo https://www.comune.morimondo.mi.it/
-06:01:20 [39/566] Comune di Cesate                              letto     voci= 11 utili= 0 
-06:01:20   inizio Comune di Corsico https://www.comune.corsico.mi.it/
-06:01:20 [40/566] Comune di Corbetta                            letto     voci=156 utili= 4 
-06:01:21   inizio Comune di Cuggiono https://www.comune.cuggiono.mi.it/
-06:01:21 [41/566] Comune di Basiglio                            non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-06:01:27   inizio Comune di Cusago https://www.comune.cusago.mi.it/
-06:01:27 [42/566] Comune di Pero                                letto     voci=152 utili= 0 
-06:01:27   inizio Comune di Cusano Milanino https://www.comune.cusano-milanino.mi.it/
-06:01:27 [43/566] Comune di Cologno Monzese                     letto     voci=131 utili= 0 
-06:01:28   inizio Comune di Dairago https://www.comune.dairago.mi.it/
-06:01:28 [44/566] Comune di Cusago                              non letto voci=  0 utili= 0 bloccato da robots.txt
-06:01:29   inizio Comune di Dresano https://www.comune.dresano.mi.it/
-06:01:29 [45/566] Comune di Cormano                             letto     voci= 35 utili= 0 
-06:01:33 [46/566] Comune di Castano Primo                       letto     voci=153 utili= 0 
-06:01:33   inizio Comune di Gaggiano https://www.comune.gaggiano.mi.it/
-06:01:37   inizio Comune di Garbagnate Milanese https://www.comune.garbagnate-milanese.mi.it/
-06:01:37 [47/566] Comune di Cuggiono                            letto     voci=  8 utili= 0 
-06:01:38   inizio Comune di Gessate https://www.comune.gessate.mi.it/
-06:01:38 [48/566] Comune di Morimondo                           letto     voci= 50 utili= 0 
-06:01:47   inizio Comune di Gorgonzola https://www.comune.gorgonzola.mi.it/
-06:01:47 [49/566] Comune di Gaggiano                            letto     voci= 47 utili= 0 
-06:01:54   inizio Comune di Grezzago https://www.comune.grezzago.mi.it/
-06:01:54 [50/566] Comune di Cornaredo                           letto     voci= 29 utili= 0 
-06:01:58   inizio Comune di Gudo Visconti https://www.comune.gudovisconti.mi.it/
-06:01:58 [51/566] Comune di Gessate                             letto     voci= 47 utili= 0 
-06:01:59   inizio Comune di Inveruno https://comune.inveruno.mi.it/
-06:01:59   inizio Comune di Inzago https://www.comune.inzago.mi.it/
-06:01:59 [52/566] Comune di Colturano                           letto     voci=154 utili= 0 
-06:01:59 [53/566] Comune di Gudo Visconti                       non letto voci=  0 utili= 0 bloccato da robots.txt
-06:02:01   inizio Comune di Lacchiarella https://www.comune.lacchiarella.mi.it/
-06:02:01 [54/566] Comune di Grezzago                            letto     voci= 26 utili= 0 
-06:02:08   inizio Comune di Lainate https://www.comune.lainate.mi.it/
-06:02:08 [55/566] Comune di Gorgonzola                          letto     voci= 13 utili= 0 
-06:02:14   inizio Comune di Legnano https://comune.legnano.mi.it/
-06:02:14 [56/566] Comune di Cusano Milanino                     letto     voci= 21 utili= 1 
-06:02:16   inizio Comune di Liscate https://www.comune.liscate.mi.it/
-06:02:16 [57/566] Comune di Inzago                              letto     voci=102 utili= 0 
-06:02:19   inizio Comune di Locate di Triulzi https://www.comune.locateditriulzi.mi.it/
-06:02:19 [58/566] Comune di Lacchiarella                        letto     voci= 38 utili= 0 
-06:02:20   inizio Comune di Magenta https://www.comune.magenta.mi.it/
-06:02:20 [59/566] Comune di Dresano                             letto     voci=138 utili= 0 
-06:02:27   inizio Comune di Magnago https://www.comune.magnago.mi.it/
-06:02:27 [60/566] Comune di Garbagnate Milanese                 letto     voci=  6 utili= 0 
-06:02:28   inizio Comune di Marcallo con Casone https://www.marcallo.it/
-06:02:28 [61/566] Comune di Locate di Triulzi                   letto     voci=  4 utili= 0 
-06:02:30   inizio Comune di Mediglia https://www.comune.mediglia.mi.it/
-06:02:30 [62/566] Comune di Legnano                             letto     voci= 10 utili= 0 
-06:02:32   inizio Comune di Melegnano https://www.comune.melegnano.mi.it/
-06:02:32 [63/566] Comune di Liscate                             letto     voci= 25 utili= 0 
-06:02:32   inizio Comune di Melzo https://www.comune.melzo.mi.it/
-06:02:32 [64/566] Comune di Inveruno                            letto     voci= 50 utili= 0 
-06:02:34   inizio Comune di Mesero https://www.comune.mesero.mi.it/
-06:02:34 [65/566] Comune di Lainate                             letto     voci= 12 utili= 0 
-06:02:42   inizio Comune di Milano https://www.comune.milano.it/
-06:02:42 [66/566] Comune di Magenta                             letto     voci=  7 utili= 0 
-06:02:42   inizio Comune di Motta Visconti https://comune.mottavisconti.mi.it/
-06:02:42 [67/566] Comune di Cinisello Balsamo                   non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-06:02:44   inizio Comune di Nerviano https://www.comune.nerviano.mi.it/
-06:02:44 [68/566] Comune di Melegnano                           letto     voci= 24 utili= 0 
-06:02:44   inizio Comune di Nosate https://www.comune.nosate.mi.it/
-06:02:44 [69/566] Comune di Marcallo con Casone                 letto     voci=180 utili= 0 
-06:02:45   inizio Comune di Novate Milanese https://www.comune.novate-milanese.mi.it/
-06:02:45 [70/566] Comune di Dairago                             letto     voci= 14 utili= 0 
-06:02:49   inizio Comune di Noviglio https://www.comune.noviglio.mi.it/
-06:02:49 [71/566] Comune di Melzo                               letto     voci= 25 utili= 0 
-06:02:52   inizio Comune di Opera https://www.comune.opera.mi.it/
-06:02:52 [72/566] Comune di Magnago                             letto     voci= 16 utili= 0 
-06:02:52   inizio Comune di Ossona https://www.comune.ossona.mi.it/
-06:02:52 [73/566] Comune di Opera                               non letto voci=  0 utili= 0 bloccato da robots.txt
-06:02:54   inizio Comune di Ozzero https://www.comune.ozzero.mi.it/
-06:02:54 [74/566] Comune di Nosate                              letto     voci= 72 utili= 0 
-06:02:57   inizio Comune di Paderno Dugnano https://www.comune.paderno-dugnano.mi.it/
-06:02:57 [75/566] Comune di Mesero                              letto     voci= 39 utili= 0 
-06:03:02   inizio Comune di Pantigliate https://www.comune.pantigliate.mi.it/
-06:03:02 [76/566] Comune di Motta Visconti                      letto     voci= 72 utili= 1 
-06:03:03   inizio Comune di Parabiago https://www.comune.parabiago.mi.it/
-06:03:03 [77/566] Comune di Ossona                              letto     voci= 74 utili= 2 
-06:03:19   inizio Comune di Paullo https://www.comune.paullo.mi.it/
-06:03:19 [78/566] Comune di Pantigliate                         letto     voci= 12 utili= 0 
-06:03:26   inizio Comune di Peschiera Borromeo https://www.comune.peschieraborromeo.mi.it/
-06:03:26 [79/566] Comune di Noviglio                            letto     voci=173 utili= 1 
-06:03:31   inizio Comune di Pieve Emanuele https://www.comune.pieveemanuele.mi.it/
-06:03:31 [80/566] Comune di Milano                              letto     voci= 11 utili= 0 
-06:03:33   inizio Comune di Pioltello https://www.comune.pioltello.mi.it/
-06:03:33 [81/566] Comune di Ozzero                              letto     voci= 89 utili= 0 
-06:03:41   inizio Comune di Pogliano Milanese https://comune.poglianomilanese.mi.it/
-06:03:41 [82/566] Comune di Paderno Dugnano                     letto     voci= 49 utili= 0 
-06:03:42   inizio Comune di Pozzo D'Adda https://www.comune.pozzodadda.mi.it/
-06:03:42 [83/566] Comune di Novate Milanese                     letto     voci= 72 utili= 0 
-06:03:42   inizio Comune di Pozzuolo Martesana https://www.comune.pozzuolomartesana.mi.it/
-06:03:42 [84/566] Comune di Paullo                              letto     voci= 33 utili= 0 
-06:03:49   inizio Comune di Pregnana Milanese https://www.comune.pregnana.mi.it/
-06:03:49 [85/566] Comune di Pozzuolo Martesana                  letto     voci= 18 utili= 0 
-06:03:55   inizio Comune di Rescaldina https://www.comune.rescaldina.mi.it/
-06:03:55 [86/566] Comune di Pogliano Milanese                   letto     voci= 11 utili= 0 
-06:03:56   inizio Comune di Rho https://www.comune.rho.mi.it/
-06:03:56 [87/566] Comune di Pozzo D'Adda                        letto     voci= 61 utili= 0 
-06:04:07   inizio Comune di Robecchetto con Induno https://www.comune.robecchetto-con-induno.mi.it/
-06:04:07 [88/566] Comune di Pregnana Milanese                   letto     voci= 21 utili= 0 
-06:04:17   inizio Comune di Robecco Sul Naviglio https://www.comune.robeccosulnaviglio.mi.it/
-06:04:17 [89/566] Comune di Mediglia                            non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-06:04:19   inizio Comune di Rodano https://www.comune.rodano.mi.it/
-06:04:19 [90/566] Comune di Pioltello                           letto     voci= 77 utili= 0 
-06:04:20   inizio Comune di Rosate https://www.comune.rosate.mi.it/
-06:04:20 [91/566] Comune di Rodano                              non letto voci=  0 utili= 0 bloccato da robots.txt
-06:04:28   inizio Comune di Rozzano https://www.comune.rozzano.mi.it/
-06:04:28 [92/566] Comune di Corsico                             letto     voci= 58 utili= 0 
-06:04:28   inizio Comune di San Colombano al Lambro https://www.comune.sancolombanoallambro.mi.it/
-06:04:28 [93/566] Comune di Robecco Sul Naviglio                letto     voci= 20 utili= 0 
-06:04:31   inizio Comune di San Donato Milanese https://www.comune.sandonatomilanese.mi.it/
-06:04:31 [94/566] Comune di Nerviano                            non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-06:04:33   inizio Comune di San Giorgio Su Legnano https://www.comune.sangiorgiosulegnano.mi.it/
-06:04:33 [95/566] Comune di Peschiera Borromeo                  letto     voci=327 utili=28 
-06:04:40   inizio Comune di San Giuliano Milanese https://www.comune.sangiulianomilanese.mi.it/
-06:04:40 [96/566] Comune di San Donato Milanese                 letto     voci=  1 utili= 0 
-06:04:43   inizio Comune di Santo Stefano Ticino https://www.comune.santostefanoticino.mi.it/
-06:04:43 [97/566] Comune di Rozzano                             letto     voci= 13 utili= 0 
-06:04:47   inizio Comune di San Vittore Olona https://www.comune.sanvittoreolona.mi.it/
-06:04:47 [98/566] Comune di Pieve Emanuele                      letto     voci=160 utili=14 
-06:04:49   inizio Comune di San Zenone al Lambro https://www.comune.sanzenoneallambro.mi.it/
-06:04:49 [99/566] Comune di San Giorgio Su Legnano              letto     voci= 26 utili= 0 
-06:04:50   inizio Comune di Sedriano https://www.comune.sedriano.mi.it/
-06:04:50 [100/566] Comune di San Colombano al Lambro             letto     voci= 29 utili= 0 
-06:04:50   inizio Comune di Segrate https://www.comune.segrate.mi.it/
-06:04:50 [101/566] Comune di Parabiago                           non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-06:04:53   inizio Comune di Senago https://www.comune.senago.mi.it/
-06:04:53 [102/566] Comune di Rescaldina                          letto     voci=149 utili= 0 
-06:04:56   inizio Comune di Sesto San Giovanni https://www.comune.sestosangiovanni.mi.it/
-06:04:56 [103/566] Comune di Robecchetto con Induno              letto     voci= 50 utili= 3 
-06:04:57   inizio Comune di Settala https://www.comune.settala.mi.it/
-06:04:57 [104/566] Comune di San Vittore Olona                   letto     voci=  5 utili= 0 
-06:04:57   inizio Comune di Settimo Milanese https://www.comune.settimomilanese.mi.it/
-06:04:58 [105/566] Comune di Santo Stefano Ticino                letto     voci=  5 utili= 0 
-06:04:59   inizio Comune di Solaro https://www.comune.solaro.mi.it/
-06:04:59 [106/566] Comune di San Giuliano Milanese               letto     voci=  2 utili= 0 
-06:05:00   inizio Comune di Trezzano Rosa https://www.comune.trezzanorosa.mi.it/
-06:05:00 [107/566] Comune di Solaro                              non letto voci=  0 utili= 0 bloccato da robots.txt
-06:05:12   inizio Comune di Trezzano Sul Naviglio https://www.comune.trezzano-sul-naviglio.mi.it/
-06:05:12 [108/566] Comune di Settala                             letto     voci=631 utili= 0 
-06:05:14   inizio Comune di Trezzo Sull'Adda https://www.comune.trezzosulladda.mi.it/
-06:05:14 [109/566] Comune di Sedriano                            letto     voci= 26 utili= 0 
-06:05:14   inizio Comune di Tribiano https://www.comune.tribiano.mi.it/
-06:05:14 [110/566] Comune di Rosate                              letto     voci=137 utili= 2 
-06:05:15   inizio Comune di Truccazzano https://www.comune.truccazzano.mi.it/
-06:05:15 [111/566] Comune di San Zenone al Lambro                letto     voci= 89 utili= 0 
-06:05:20   inizio Comune di Turbigo https://www.comune.turbigo.mi.it/
-06:05:20 [112/566] Comune di Senago                              letto     voci= 21 utili= 0 
-06:05:23   inizio Comune di Vanzaghello https://www.comune.vanzaghello.mi.it/
-06:05:23 [113/566] Comune di Trezzano Rosa                       letto     voci= 52 utili= 0 
-06:05:24   inizio Comune di Vanzago https://www.comune.vanzago.mi.it/
-06:05:24 [114/566] Comune di Settimo Milanese                    letto     voci= 11 utili= 0 
-06:05:24   inizio Comune di Vaprio d'Adda https://www.comune.vapriodadda.mi.it/
-06:05:24 [115/566] Comune di Tribiano                            letto     voci= 20 utili= 0 
-06:05:34   inizio Comune di Vernate https://www.comune.vernate.mi.it/
-06:05:34 [116/566] Comune di Truccazzano                         letto     voci= 31 utili= 0 
-06:05:35   inizio Comune di Vignate https://www.comune.vignate.mi.it/
-06:05:35 [117/566] Comune di Vanzaghello                         letto     voci= 11 utili= 0 
-06:05:36   inizio Comune di Villa Cortese https://comune.villacortese.mi.it/
-06:05:36 [118/566] Comune di Vanzago                             letto     voci= 64 utili= 1 
-06:05:45   inizio Comune di Vimodrone https://www.comune.vimodrone.mi.it/
-06:05:45 [119/566] Comune di Vernate                             letto     voci=  8 utili= 0 
-06:05:49   inizio Comune di Vittuone https://www.comune.vittuone.mi.it/
-06:05:49 [120/566] Comune di Villa Cortese                       letto     voci=  2 utili= 0 
-06:05:58   inizio Comune di Vizzolo Predabissi https://www.comune.vizzolopredabissi.mi.it/
-06:05:58 [121/566] Comune di Vaprio d'Adda                       letto     voci=151 utili= 0 
-06:05:58   inizio Comune di Zibido San Giacomo https://www.comune.zibidosangiacomo.mi.it/
-06:05:58 [122/566] Comune di Vignate                             letto     voci= 29 utili= 0 
-06:06:00   inizio Comune di Vermezzo Con Zelo https://www.comune.vermezzoconzelo.mi.it/
-06:06:00 [123/566] Comune di Segrate                             letto     voci=  1 utili= 1 
-06:06:03   inizio Comune di Pessano Con Bornago https://www.comune.pessanoconbornago.mi.it/
-06:06:03 [124/566] Comune di Rho                                 letto     voci=708 utili= 1 
-06:06:05   inizio Unione di Comuni Lombarda Adda Martesana http://www.unioneaddamartesana.it/
-06:06:05 [125/566] Comune di Trezzano Sul Naviglio               letto     voci= 81 utili= 0 
-06:06:08   inizio Unione Dei Comuni I Fontanili https://www.unioneifontanili.it/
-06:06:08 [126/566] Comune di Vittuone                            letto     voci=118 utili= 9 
-06:06:10   inizio Unione Lombarda Dei Comuni di Basiano e Masate https://www.unione.basianomasate.mi.it/
-06:06:10 [127/566] Comune di Sesto San Giovanni                  letto     voci=162 utili= 1 
-06:06:10   inizio IC VIA DEI SALICI (Legnano) https://htpp/WWW.ICSVIADEISALICI.IT
-06:06:10 [128/566] Unione Dei Comuni I Fontanili                 letto     voci=  1 utili= 0 
-06:06:10   inizio I.C. TIZIANO TERZANI (Cassinetta Di Lugagnano) https://www.icterzani.edu.it/
-06:06:10 [129/566] Comune di Vizzolo Predabissi                  letto     voci= 22 utili= 0 
-06:06:12   inizio IC DI VIA CAIROLI (Lainate) https://www.icscairoli.edu.it/
-06:06:12 [130/566] Comune di Turbigo                             letto     voci=120 utili= 0 
-06:06:14   inizio IC CAVALIERI (Milano) https://www.iccavalieri.gov.it/
-06:06:14 [131/566] Comune di Trezzo Sull'Adda                    letto     voci=202 utili= 1 
-06:06:16   inizio IC G.PASCOLI (Sesto San Giovanni) https://www.icsestopascoli.gov.it/
-06:06:16 [132/566] IC VIA DEI SALICI (Legnano)                   non letto voci=  0 utili= 0 sito irraggiungibile
-06:06:19   inizio IC ADA NEGRI (Motta Visconti) https://www.icmottavisconti.it/
-06:06:19 [133/566] IC CAVALIERI (Milano)                         non letto voci=  0 utili= 0 sito irraggiungibile
-06:06:21   inizio IC CARLO E. BUSCAGLIA (Cinisello Balsamo) https://www.icbuscaglia.gov.it/
-06:06:21 [134/566] IC G.PASCOLI (Sesto San Giovanni)             non letto voci=  0 utili= 0 sito irraggiungibile
-06:06:23   inizio IC VIA SCIALOIA (Milano) https://www.icscialoia.edu.it/
-06:06:23 [135/566] IC DI VIA CAIROLI (Lainate)                   letto     voci=  2 utili= 0 
-06:06:24   inizio C. VARALLI (Milano) https://www.iisvaralli.edu.it/
-06:06:24 [136/566] Comune di Vermezzo Con Zelo                   letto     voci= 84 utili= 0 
-06:06:24   inizio IC GOBETTI (Trezzano Sul Naviglio) https://www.icsgobetti.edu.it/
-06:06:24 [137/566] IC ADA NEGRI (Motta Visconti)                 non letto voci=  0 utili= 0 sito irraggiungibile
-06:06:26   inizio IC M. GANDHI (Trezzano Rosa) https://www.icsgandhi.edu.it/
-06:06:26 [138/566] Unione di Comuni Lombarda Adda Martesana      letto     voci= 26 utili= 2 
-06:06:26   inizio IC - MORANTE - FILZI (Milano) https://www.icselsamorante.edu.it/
-06:06:26 [139/566] IC CARLO E. BUSCAGLIA (Cinisello Balsamo)     non letto voci=  0 utili= 0 sito irraggiungibile
-06:06:27   inizio L. V. BERTARELLI - FERRARIS (Milano) https://www.bertarelliferraris.edu.it/
-06:06:27 [140/566] I.C. TIZIANO TERZANI (Cassinetta Di Lugagnano letto     voci=  1 utili= 0 
-06:06:28   inizio M. CURIE - P. SRAFFA (Milano) https://www.iiscuriesraffa.it/
-06:06:28 [141/566] Unione Lombarda Dei Comuni di Basiano e Masat letto     voci= 28 utili= 0 
-06:06:31   inizio I.C. ALDA FAIP0' (Cambiago) https://www.icgessate.edu.it/
-06:06:31 [142/566] IC - MORANTE - FILZI (Milano)                 non letto voci=  0 utili= 0 sito irraggiungibile
-06:06:32   inizio IST. OMNICOMPRENSIVO MUSICALE (Milano) https://www.ioms.edu.it/
-06:06:32 [143/566] IC VIA SCIALOIA (Milano)                      letto     voci= 10 utili= 0 
-06:06:38   inizio IC IV E. MONTALE (Cologno Monzese) https://www.icsmontale.it/
-06:06:38 [144/566] L. V. BERTARELLI - FERRARIS (Milano)          letto     voci= 11 utili= 0 
-06:06:41   inizio IC FUTURA (Garbagnate Milanese) https://www.icfutura.edu.it/
-06:06:41 [145/566] Comune di Pessano Con Bornago                 letto     voci=198 utili= 2 
-06:06:43   inizio IC PAOLO FRISI (Melegnano) https://www.icfrisimelegnano.edu.it/
-06:06:43 [146/566] IC IV E. MONTALE (Cologno Monzese)            non letto voci=  0 utili= 0 sito irraggiungibile
-06:06:45   inizio IC MONTESSORI (San Giuliano Milanese) https://www.montessorionline.gov.it/
-06:06:45 [147/566] M. CURIE - P. SRAFFA (Milano)                 letto     voci= 18 utili= 0 
-06:06:47   inizio IC CARLO FONTANA (Magenta) https://icscarlofontana.edu.it/
-06:06:47 [148/566] IC M. GANDHI (Trezzano Rosa)                  letto     voci=  7 utili= 0 
-06:06:50   inizio PAOLO FRISI (Milano) https://www.iisfrisi.edu.it/
-06:06:50 [149/566] C. VARALLI (Milano)                           letto     voci=  5 utili= 0 
-06:06:50   inizio IC SIMONA GIORGI (Milano) https://icsgiorgi.edu.it/
-06:06:50 [150/566] IC MONTESSORI (San Giuliano Milanese)         non letto voci=  0 utili= 0 sito irraggiungibile
-06:06:52   inizio I.C. MARGHERITA HACK (San Donato Milanese) https://www.icsmargheritahacksandonatomi.edu.it/
-06:06:52 [151/566] Comune di Zibido San Giacomo                  letto     voci= 85 utili= 0 
-06:06:53   inizio I.P. - E. FALCK (Cinisello Balsamo) https://www.ipfalck.it/
-06:06:53 [152/566] PAOLO FRISI (Milano)                          non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 403)
-06:06:54   inizio IC G. TARRA (Busto Garolfo) https://www.icstarra.edu.it/
-06:06:54 [153/566] IC CARLO FONTANA (Magenta)                    letto     voci= 14 utili= 0 
-06:06:55   inizio IC A. MANZONI (Cormano) https://www.icmanzonicormano.gov.it/
-06:06:55 [154/566] IC GOBETTI (Trezzano Sul Naviglio)            letto     voci= 17 utili= 0 
-06:06:57   inizio IC R FRANCESCHI (Trezzano Sul Naviglio) https://www.icfranceschi.gov.it/
-06:06:57 [155/566] IST. OMNICOMPRENSIVO MUSICALE (Milano)        letto     voci=  1 utili= 0 
-06:06:58   inizio IC PAOLO NEGLIA (Pogliano Milanese) https://www.icpaoloneglia.edu.it/
-06:06:58 [156/566] Comune di Vimodrone                           letto     voci= 11 utili= 0 
-06:07:00   inizio IC MARTIRI DELLA LIBERTA (Sesto San Giovanni) https://www.ic-martiridellaliberta.edu.it/
-06:07:00 [157/566] IC A. MANZONI (Cormano)                       non letto voci=  0 utili= 0 sito irraggiungibile
-06:07:01   inizio IC FABRIZIO DE ANDRE' (Peschiera Borromeo) https://www.icsdeandre.it/
-06:07:01 [158/566] I.P. - E. FALCK (Cinisello Balsamo)           letto     voci=  5 utili= 0 
-06:07:02   inizio IC L.CADORNA (Milano) https://www.istitutocadorna.it/
-06:07:02 [159/566] IC R FRANCESCHI (Trezzano Sul Naviglio)       non letto voci=  0 utili= 0 sito irraggiungibile
-06:07:05   inizio S. ALLENDE (Milano) https://www.allende-custodi.it/
-06:07:05 [160/566] IC FUTURA (Garbagnate Milanese)               letto     voci= 11 utili= 0 
-06:07:07   inizio IC COPERNICO (Corsico) https://www.icscopernico.it/
-06:07:07 [161/566] S. ALLENDE (Milano)                           letto     voci=  1 utili= 0 
-06:07:08   inizio SEC.I GR S.CARRARO DALLA CHIESA (Milano) https://setticarraro.edu.it/
-06:07:08 [162/566] IC G. TARRA (Busto Garolfo)                   letto     voci=  5 utili= 0 
-06:07:09   inizio IC NOVIGLIO-CASARILE https://www.icnovigliocasarile.edu.it/
-06:07:09 [163/566] IC COPERNICO (Corsico)                        letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:07:10   inizio IC QUINTINO DI VONA (Cassano D'Adda) https://www.icqdivona.edu.it/
-06:07:10 [164/566] IC L.CADORNA (Milano)                         letto     voci=  1 utili= 0 
-06:07:11   inizio E. MONTALE (Cinisello Balsamo) https://www.iismontale.gov.it/
-06:07:11 [165/566] I.C. MARGHERITA HACK (San Donato Milanese)    letto     voci=  5 utili= 0 
-06:07:13   inizio C. DELL'ACQUA (Legnano) https://www.isdellacqua.edu.it/
-06:07:13 [166/566] SEC.I GR S.CARRARO DALLA CHIESA (Milano)      letto     voci=  2 utili= 0 
-06:07:13   inizio IC XXV APRILE (Cormano) https://www.ic25aprilecormano.it/
-06:07:13 [167/566] I.C. ALDA FAIP0' (Cambiago)                   letto     voci=  1 utili= 0 
-06:07:15   inizio IC ANNA FRANK (Sesto San Giovanni) https://www.icsfrank-sestosg.gov.it/
-06:07:15 [168/566] IC PAOLO NEGLIA (Pogliano Milanese)           letto     voci=  7 utili= 0 
-06:07:15   inizio IC G. CAPPONI (Milano) https://www.icscapponi.edu.it/
-06:07:15 [169/566] E. MONTALE (Cinisello Balsamo)                non letto voci=  0 utili= 0 sito irraggiungibile
-06:07:16   inizio IC S.AMBROGIO (Milano) https://www.comprensivosantambrogio.gov.it/
-06:07:16 [170/566] IC SIMONA GIORGI (Milano)                     letto     voci= 12 utili= 1 
-06:07:18   inizio IC VIA LIBERTA' (San Donato Milanese) https://www.icvialiberta.edu.it/
-06:07:18 [171/566] IC XXV APRILE (Cormano)                       non letto voci=  0 utili= 0 sito irraggiungibile
-06:07:20   inizio I.C . "NAZARIO SAURO" (Milano) https://icnazariosauro.edu.it/
-06:07:20 [172/566] IC ANNA FRANK (Sesto San Giovanni)            non letto voci=  0 utili= 0 sito irraggiungibile
-06:07:21   inizio IC CONFALONIERI (Milano) https://www.istitutoconfalonieri.gov.it/
-06:07:21 [173/566] IC S.AMBROGIO (Milano)                        non letto voci=  0 utili= 0 sito irraggiungibile
-06:07:22   inizio IC VIALE LOMBARDIA (Cologno Monzese) https://www.icvialelombardiacologno.edu.it/
-06:07:22 [174/566] IC G. CAPPONI (Milano)                        letto     voci=  1 utili= 0 
-06:07:26   inizio G. GALILEI (Milano) https://www.galilux.edu.it/
-06:07:26 [175/566] IC CONFALONIERI (Milano)                      non letto voci=  0 utili= 0 sito irraggiungibile
-06:07:29   inizio IC DON MILANI (Novate Milanese) https://www.icsnovate.edu.it/
-06:07:29 [176/566] G. GALILEI (Milano)                           letto     voci= 13 utili= 0 
-06:07:29   inizio IC DELLA MARGHERITA (Dresano) https://icdellamargherita.edu.it/
-06:07:29 [177/566] IC PAOLO FRISI (Melegnano)                    letto     voci= 37 utili= 0 
-06:07:30   inizio IC VIA VAL LAGARINA (Milano) https://www.icsviavallagarina.edu.it/
-06:07:30 [178/566] IC QUINTINO DI VONA (Cassano D'Adda)          letto     voci=  3 utili= 0 
-06:07:30   inizio IC P. THOUAR E L. GONZAGA (Milano) https://thouargonzaga.edu.it/
-06:07:30 [179/566] IC MARTIRI DELLA LIBERTA (Sesto San Giovanni) letto     voci= 18 utili= 0 
-06:07:36   inizio IC A. MANZONI (Rescaldina) https://www.manzonirescalda.edu.it/home/plessi/scuola-secondaria-raimondi/
-06:07:36 [180/566] C. DELL'ACQUA (Legnano)                       letto     voci= 32 utili= 0 
-06:07:37   inizio IC MANZONI AD ORDINAM. MUSICALE (Cologno Monzese) https://icmanzoni.edu.it/
-06:07:37 [181/566] IC VIA LIBERTA' (San Donato Milanese)         letto     voci=  6 utili= 1 
-06:07:41   inizio B. ORIANI G. MAZZINI (Milano) https://www.orianimazzini.gov.it/
-06:07:41 [182/566] I.C . "NAZARIO SAURO" (Milano)                letto     voci=  5 utili= 0 
-06:07:41   inizio IC MATTEI - DI VITTORIO (Pioltello) https://www.icmatteidivittorio.gov.it/
-06:07:41 [183/566] IC A. MANZONI (Rescaldina)                    letto     voci=  1 utili= 0 
-06:07:41   inizio ISTITUTO TECNICO E LICEO - E. CONTI (Milano) https://www.ettoreconti.edu.it/
-06:07:41 [184/566] IC FABRIZIO DE ANDRE' (Peschiera Borromeo)    letto     voci= 11 utili= 1 
-06:07:45   inizio IC DON PINO PUGLISI (Bresso) https://www.icb.edu.it/
-06:07:45 [185/566] B. ORIANI G. MAZZINI (Milano)                 non letto voci=  0 utili= 0 sito irraggiungibile
-06:07:46   inizio IC BALILLA PAGANELLI (Cinisello Balsamo) https://isc-paganelli.sitiscuole.it/indirizzo-di-studio/scuola-primaria/
-06:07:46 [186/566] IC MATTEI - DI VITTORIO (Pioltello)           non letto voci=  0 utili= 0 sito irraggiungibile
-06:07:47   inizio I.C. UMBERTO ECO (Milano) https://icsumbertoeco.edu.it/
-06:07:47 [187/566] IC DON MILANI (Novate Milanese)               letto     voci=  6 utili= 0 
-06:07:48   inizio IC TRILUSSA (Milano) https://ictrilussa.edu.it/
-06:07:48 [188/566] IC BALILLA PAGANELLI (Cinisello Balsamo)      letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:07:48   inizio IC R.L. MONTALCINI (Peschiera Borromeo) https://www.icsmontalcini.it/
-06:07:48 [189/566] IC P. THOUAR E L. GONZAGA (Milano)            letto     voci=  4 utili= 0 
-06:07:50   inizio F. BESTA (Milano) https://www.fbesta.edu.it/
-06:07:50 [190/566] IC VIALE LOMBARDIA (Cologno Monzese)          letto     voci=  9 utili= 0 
-06:07:51   inizio I.C. MONTE AMIATA (Rozzano) https://www.icmonteamiata.edu.it/
-06:07:51 [191/566] IC VIA VAL LAGARINA (Milano)                  letto     voci=  2 utili= 0 
-06:07:52   inizio ISTITUTO COMPRENSIVO DI BINASCO https://www.istitutocomprensivobinasco.edu.it/
-06:07:52 [192/566] ISTITUTO TECNICO E LICEO - E. CONTI (Milano)  letto     voci= 22 utili= 0 
-06:07:56   inizio IC MARGHERITA HACK (Cernusco Sul Naviglio) https://www.icscernusco.edu.it/
-06:07:56 [193/566] I.C. MONTE AMIATA (Rozzano)                   non letto voci=  0 utili= 0 sito irraggiungibile
-06:08:00   inizio IC EMANUELA LOI (Mediglia) https://www.ic-emanuelaloi.edu.it/
-06:08:00 [194/566] IC NOVIGLIO-CASARILE                          letto     voci=  1 utili= 0 
-06:08:01   inizio I.C. LUCIANO MANARA (Milano) https://www.isitutolucianomanara.gov.it/
-06:08:01 [195/566] F. BESTA (Milano)                             letto     voci= 18 utili= 0 
-06:08:04   inizio IC VIALE LEGNANO (Parabiago) https://www.icsvialelegnano.edu.it/
-06:08:04 [196/566] IC MARGHERITA HACK (Cernusco Sul Naviglio)    letto     voci=  2 utili= 0 
-06:08:06   inizio I.C. VIA PALESTRO (Abbiategrasso) https://www.icviapalestroabbiategrasso.edu.it/
-06:08:06 [197/566] I.C. LUCIANO MANARA (Milano)                  non letto voci=  0 utili= 0 sito irraggiungibile
-06:08:09   inizio IC A. BENEDETTI MICHELANGELI (Zibido San Giacomo) https://www.iclacchiarella.it/
-06:08:09 [198/566] IC DON PINO PUGLISI (Bresso)                  letto     voci= 15 utili= 0 
-06:08:12   inizio IC LEONARDO DA VINCI (Cesano Boscone) https://www.icsdavinci.edu.it/
-06:08:12 [199/566] IC A. BENEDETTI MICHELANGELI (Zibido San Giac letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:08:12   inizio IC SEDRIANO https://www.icsedriano.edu.it/
-06:08:12 [200/566] I.C. UMBERTO ECO (Milano)                     letto     voci= 15 utili= 0 
-06:08:19   inizio IC G. FALCONE E P. BORSELLINO (Castano Primo) https://www.icscastano.gov.it/
-06:08:19 [201/566] IC TRILUSSA (Milano)                          letto     voci=  3 utili= 0 
-06:08:19   inizio IC FRANCESCHI (Milano) https://www.icsfranceschi.edu.it/
-06:08:19 [202/566] IC MANZONI AD ORDINAM. MUSICALE (Cologno Monz letto     voci=129 utili= 1 
-06:08:23   inizio IC A. DIAZ (Pozzo D'Adda) https://www.icsdiazvaprio.gov.it/
-06:08:23 [203/566] IC G. FALCONE E P. BORSELLINO (Castano Primo) non letto voci=  0 utili= 0 sito irraggiungibile
-06:08:24   inizio SECON. I GR. CONVITTO LONGONE (Milano) https://www.convittolongone.edu.it/
-06:08:24 [204/566] IC SEDRIANO                                   letto     voci=  8 utili= 0 
-06:08:26   inizio IC TOMMASO GROSSI (Milano) https://www.icgrossimilano.edu.it/
-06:08:26 [205/566] ISTITUTO COMPRENSIVO DI BINASCO               letto     voci= 14 utili= 0 
-06:08:26   inizio IC VIA LAMARMORA (Lainate) https://www.iclamarmoralainate.edu.it/
-06:08:26 [206/566] IC FRANCESCHI (Milano)                        letto     voci=  1 utili= 0 
-06:08:28   inizio IC A.B. SABIN (Segrate) https://www.icsabin.gov.it/
-06:08:28 [207/566] IC A. DIAZ (Pozzo D'Adda)                     non letto voci=  0 utili= 0 sito irraggiungibile
-06:08:29   inizio IC S. ALLENDE (Paderno Dugnano) https://www.icsallendepaderno.it/
-06:08:29 [208/566] I.C. VIA PALESTRO (Abbiategrasso)             letto     voci=  4 utili= 0 
-06:08:30   inizio I.C. VIA IV NOVEMBRE (Cornaredo) https://www.icsvia4novembre.gov.it/
-06:08:30 [209/566] IC TOMMASO GROSSI (Milano)                    letto     voci= 12 utili= 0 
-06:08:30   inizio IC E. DE AMICIS (Marcallo Con Casone) https://www.icmarcallo.edu.it/
-06:08:30 [210/566] IC EMANUELA LOI (Mediglia)                    letto     voci=  2 utili= 0 
-06:08:33   inizio I.C. VIA ARCADIA (Milano) https://www.arcadia.gov.it/
-06:08:33 [211/566] IC A.B. SABIN (Segrate)                       non letto voci=  0 utili= 0 sito irraggiungibile
-06:08:34   inizio IST. OMNICOMPRENSIVO EUROPEO (Buscate) https://www.omnicomprensivoeuropeo.edu.it/
-06:08:34 [212/566] IC DELLA MARGHERITA (Dresano)                 letto     voci= 50 utili= 6 
-06:08:35   inizio C. E. GADDA (Paderno Dugnano) https://www.iisgadda.edu.it/
-06:08:35 [213/566] I.C. VIA IV NOVEMBRE (Cornaredo)              non letto voci=  0 utili= 0 sito irraggiungibile
-06:08:38   inizio LICEO - G. AGNESI (Milano) https://www.liceoagnesimilano.edu.it/new_site/
-06:08:38 [214/566] I.C. VIA ARCADIA (Milano)                     non letto voci=  0 utili= 0 sito irraggiungibile
-06:08:39   inizio IC A.MANZONI (Legnano) https://www.icsmanzonilegnano.edu.it/
-06:08:39 [215/566] IST. OMNICOMPRENSIVO EUROPEO (Buscate)        letto     voci=  8 utili= 0 
-06:08:39   inizio IC DANTE ALIGHIERI (Sesto San Giovanni) https://www.comprensivodante.edu.it/
-06:08:39 [216/566] IC E. DE AMICIS (Marcallo Con Casone)         letto     voci=  7 utili= 0 
-06:08:40   inizio IC EUGENIO CURIEL (Paullo) https://www.icecuriel.gov.it/
-06:08:40 [217/566] IC S. ALLENDE (Paderno Dugnano)               letto     voci= 13 utili= 0 
-06:08:41   inizio ARGENTIA-MAJORANA (Melzo) https://www.argentiamajorana.edu.it/
-06:08:41 [218/566] IC LEONARDO DA VINCI (Cesano Boscone)         letto     voci=  5 utili= 0 
-06:08:44   inizio I.C. ALDO MORO (Ozzero) https://www.aldomoroabbiategrasso.it/
-06:08:44 [219/566] IC VIALE LEGNANO (Parabiago)                  letto     voci=  8 utili= 0 
-06:08:44   inizio LICEO E ISTITUTO TECNICO - P. LEVI (Bollate) https://primolevibollate.edu.it/
-06:08:44 [220/566] IC EUGENIO CURIEL (Paullo)                    non letto voci=  0 utili= 0 sito irraggiungibile
-06:08:49   inizio IC REGINA ELENA (Solaro) https://www.icsolaro.edu.it/
-06:08:49 [221/566] ARGENTIA-MAJORANA (Melzo)                     letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:08:50   inizio IC DUCA D'AOSTA (Santo Stefano Ticino) https://www.icossona.edu.it/
-06:08:50 [222/566] SECON. I GR. CONVITTO LONGONE (Milano)        letto     voci= 47 utili= 0 
-06:08:53   inizio I.P. - A. VESPUCCI (Milano) https://www.ipsarvespucci.edu.it/
-06:08:53 [223/566] IC VIA LAMARMORA (Lainate)                    letto     voci= 15 utili= 0 
-06:08:56   inizio G. FALCONE - A. RIGHI (Corsico) https://www.iisfalcone-righi.edu.it/
-06:08:56 [224/566] I.C. ALDO MORO (Ozzero)                       letto     voci= 85 utili= 0 
-06:09:00   inizio IC PASQUALE SOTTOCORNO (Milano) https://icsottocorno.edu.it/
-06:09:00 [225/566] I.P. - A. VESPUCCI (Milano)                   letto     voci=  1 utili= 0 
-06:09:00   inizio IC A. STROBINO (Cerro Maggiore) https://www.scuoledicerro.it/
-06:09:00 [226/566] LICEO E ISTITUTO TECNICO - P. LEVI (Bollate)  letto     voci=  2 utili= 0 
-06:09:02   inizio L. SCIENTIFICO - E. VITTORINI (Milano) https://www.eliovittorini.edu.it/
-06:09:02 [227/566] LICEO - G. AGNESI (Milano)                    letto     voci= 24 utili= 0 
-06:09:03   inizio I.C. "CARLO LEVI" (Vignate) https://www.icsvignate.edu.it/
-06:09:03 [228/566] C. E. GADDA (Paderno Dugnano)                 letto     voci= 17 utili= 0 
-06:09:05   inizio IC GIANNI RODARI (Baranzate) http://www.icrodaribaranzate.edu.it/
-06:09:05 [229/566] IC A.MANZONI (Legnano)                        letto     voci= 16 utili= 0 
-06:09:08   inizio IC E. ALESSANDRINI (Cesano Boscone) https://www.icsalessandrinicesanob.edu.it/
-06:09:08 [230/566] I.C. "CARLO LEVI" (Vignate)                   non letto voci=  0 utili= 0 errore 509
-06:09:11   inizio I.C. LOCATELLI-QUASIMODO (Milano) https://www.icslocatelli-quasimodo.edu.it/
-06:09:11 [231/566] IC DANTE ALIGHIERI (Sesto San Giovanni)       letto     voci=  3 utili= 0 
-06:09:18   inizio IC GALILEI (Corsico) https://www.istitutocomprensivogalilei.it/
-06:09:18 [232/566] I.C. LOCATELLI-QUASIMODO (Milano)             letto     voci=  4 utili= 0 
-06:09:20   inizio IC NARCISI (Milano) https://www.istitutonarcisi.edu.it/
-06:09:20 [233/566] G. FALCONE - A. RIGHI (Corsico)               letto     voci=  2 utili= 0 
-06:09:22   inizio F. SEVERI - C. CORRENTI (Milano) https://www.severi-correnti.gov.it/
-06:09:22 [234/566] IC GALILEI (Corsico)                          non letto voci=  0 utili= 0 sito irraggiungibile
-06:09:23   inizio IC. DI ROSATE (Bubbiano) https://www.istitutocomprensivorosate.edu.it/
-06:09:23 [235/566] IC PASQUALE SOTTOCORNO (Milano)               letto     voci= 10 utili= 0 
-06:09:26   inizio LICEO - TITO LIVIO (Milano) https://www.titolivio.edu.it/
-06:09:26 [236/566] IC DUCA D'AOSTA (Santo Stefano Ticino)        letto     voci= 24 utili= 0 
-06:09:27   inizio G. GIORGI (Milano) https://giorgimi.edu.it/
-06:09:27 [237/566] F. SEVERI - C. CORRENTI (Milano)              non letto voci=  0 utili= 0 sito irraggiungibile
-06:09:28   inizio IIS MARELLI DUDOVICH (Milano) https://www.marellidudovich.edu.it/
-06:09:28 [238/566] IC NARCISI (Milano)                           letto     voci=203 utili= 0 
-06:09:30   inizio I.C. A. SCARPA (Milano) https://www.icscarpa.gov.it/
-06:09:30 [239/566] IC REGINA ELENA (Solaro)                      letto     voci=  7 utili= 0 
-06:09:34   inizio IC CARDARELLI MASSAUA (Milano) https://cardarelli-massaua.edu.it/
-06:09:34 [240/566] IC. DI ROSATE (Bubbiano)                      letto     voci= 21 utili= 1 
-06:09:35   inizio IC GIOVANNI XXIII (Cesate) https://www.scuolacesate.edu.it/
-06:09:35 [241/566] L. SCIENTIFICO - E. VITTORINI (Milano)        letto     voci= 15 utili= 0 
-06:09:35   inizio IC GIUSTI - D'ASSISI (Milano) https://www.icgiusti.edu.it/
-06:09:35 [242/566] I.C. A. SCARPA (Milano)                       non letto voci=  0 utili= 0 sito irraggiungibile
-06:09:35   inizio LEONARDO DA VINCI (Cologno Monzese) https://www.istitutoleonardodavinci.gov.it/
-06:09:35 [243/566] IC R.L. MONTALCINI (Peschiera Borromeo)       non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-06:09:38   inizio IC DON GNOCCHI (Arese) https://www.icaresegelsi.edu.it/
-06:09:38 [244/566] IC GIUSTI - D'ASSISI (Milano)                 letto     voci=  1 utili= 0 
-06:09:40   inizio LICEO - C. CAVALLERI (Parabiago) https://www.liceocavalleri.edu.it/
-06:09:40 [245/566] LEONARDO DA VINCI (Cologno Monzese)           non letto voci=  0 utili= 0 sito irraggiungibile
-06:09:41   inizio IS PIERO DELLA FRANCESCA (San Donato Milanese) https://www.iisdellafra.edu.it/
-06:09:41 [246/566] IC E. ALESSANDRINI (Cesano Boscone)           letto     voci= 14 utili= 0 
-06:09:41   inizio ISTITUTO TECNICO E LICEO - E. MOLINARI (Milano) https://www.istitutomolinari.edu.it/
-06:09:41 [247/566] IIS MARELLI DUDOVICH (Milano)                 letto     voci=  1 utili= 0 
-06:09:44   inizio M. BELLISARIO (Inzago) https://www.iisbellisario.edu.it/
-06:09:44 [248/566] IC GIANNI RODARI (Baranzate)                  letto     voci=  2 utili= 0 
-06:09:44   inizio CPIA 2 MILANO (Cinisello Balsamo) https://www.cpia2.edu.gov/
-06:09:44 [249/566] LICEO - TITO LIVIO (Milano)                   letto     voci= 10 utili= 0 
-06:09:44   inizio E. TORRICELLI (Milano) https://www.torricellimi.gov.it/
-06:09:44 [250/566] IS PIERO DELLA FRANCESCA (San Donato Milanese letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:09:48   inizio J. C. MAXWELL (Milano) https://www.maxwell.edu.it/
-06:09:48 [251/566] CPIA 2 MILANO (Cinisello Balsamo)             non letto voci=  0 utili= 0 sito irraggiungibile
-06:09:49   inizio IC PAOLO E LARISSA PINI (Milano) https://www.icspini.net/
-06:09:49 [252/566] E. TORRICELLI (Milano)                        non letto voci=  0 utili= 0 sito irraggiungibile
-06:09:50   inizio IC DON LORENZO MILANI (Turbigo) https://www.comprensivoturbigo.edu.it/
-06:09:50 [253/566] G. GIORGI (Milano)                            letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:09:50   inizio E. DE NICOLA (Sesto San Giovanni) https://www.iisdenicola.gov.it/
-06:09:50 [254/566] IC PAOLO E LARISSA PINI (Milano)              letto     voci=  1 utili= 0 
-06:09:50   inizio IC ENRICO FERMI (San Giuliano Milanese) https://www.icsfermi.edu.it/
-06:09:50 [255/566] LICEO - C. CAVALLERI (Parabiago)              letto     voci= 15 utili= 1 
-06:09:55   inizio I.C. TOMMASO GROSSI (Rho) https://www.icgrossirho.it/
-06:09:55 [256/566] E. DE NICOLA (Sesto San Giovanni)             non letto voci=  0 utili= 0 sito irraggiungibile
-06:09:58   inizio I.C. VIA DON STURZO (Bresso) https://www.icbressoviadonsturzo.gov.it/
-06:09:58 [257/566] J. C. MAXWELL (Milano)                        letto     voci=  9 utili= 0 
-06:10:00   inizio IC A. RIZZOLI (Pregnana Milanese) https://www.icsrizzoli.it/
-06:10:00 [258/566] I.C. TOMMASO GROSSI (Rho)                     non letto voci=  0 utili= 0 sito irraggiungibile
-06:10:01   inizio ICS GIOVANNI FALCONE (Cassina De' Pecchi) https://iccassina.edu.it/
-06:10:01 [259/566] IC CARDARELLI MASSAUA (Milano)                letto     voci=  1 utili= 0 
-06:10:03   inizio IC BASIGLIO https://www.icbasiglio.edu.it/
-06:10:03 [260/566] I.C. VIA DON STURZO (Bresso)                  non letto voci=  0 utili= 0 sito irraggiungibile
-06:10:05   inizio IC S.GIUSEPPE CALASANZIO (Milano) https://calasanzio.edu.it/
-06:10:05 [261/566] IC GIOVANNI XXIII (Cesate)                    letto     voci=  7 utili= 0 
-06:10:08   inizio IC GIOVANNI TESTORI (Novate Milanese) https://www.ictestori.edu.it/
-06:10:08 [262/566] ICS GIOVANNI FALCONE (Cassina De' Pecchi)     letto     voci=  0 utili= 0 
-06:10:09   inizio L. GALVANI (Milano) https://www.istitutogalvani.gov.it/
-06:10:09 [263/566] IC ENRICO FERMI (San Giuliano Milanese)       letto     voci= 10 utili= 0 
-06:10:09   inizio IC VIA PAPA GIOVANNI PAOLO II (Magenta) https://icsviapapagiovannipaolo2.edu.it/
-06:10:09 [264/566] M. BELLISARIO (Inzago)                        letto     voci=  4 utili= 0 
-06:10:10   inizio IC R. ZANDONAI (Cinisello Balsamo) https://www.icszandonai.edu.it/
-06:10:10 [265/566] IC BASIGLIO                                   letto     voci= 11 utili= 0 
-06:10:14   inizio IC Q.DI VONA-TITO SPERI (Milano) https://www.divonasperi.edu.it/
-06:10:14 [266/566] L. GALVANI (Milano)                           non letto voci=  0 utili= 0 sito irraggiungibile
-06:10:18   inizio I.I.S. DI INVERUNO https://www.iisinveruno.edu.it/
-06:10:18 [267/566] IC VIA PAPA GIOVANNI PAOLO II (Magenta)       letto     voci=  9 utili= 0 
-06:10:18   inizio IC LEONARDO DA VINCI (Settala) https://www.icsettalarodano.gov.it/
-06:10:18 [268/566] IC A. RIZZOLI (Pregnana Milanese)             letto     voci=  1 utili= 0 
-06:10:20   inizio IC R. PEZZANI (Milano) https://www.icpezzani.gov.it/
-06:10:20 [269/566] IC DON GNOCCHI (Arese)                        letto     voci=190 utili= 0 
-06:10:23   inizio I.C. LEONARDO DA VINCI (Senago) https://icleonardodavincisenago.edu.it/
-06:10:23 [270/566] IC LEONARDO DA VINCI (Settala)                non letto voci=  0 utili= 0 sito irraggiungibile
-06:10:24   inizio IC D.ALIGHIERI DI VITTUONE https://www.icsvittuone.edu.it/
-06:10:24 [271/566] IC R. PEZZANI (Milano)                        non letto voci=  0 utili= 0 sito irraggiungibile
-06:10:26   inizio IC AI NOSTRI CADUTI (Trezzo Sull'Adda) https://www.ictrezzo.edu.it/
-06:10:26 [272/566] IC GIOVANNI TESTORI (Novate Milanese)         letto     voci=  1 utili= 0 
-06:10:31   inizio IC A. STOPPANI (Milano) https://www.icstoppani.edu.it/
-06:10:31 [273/566] IC Q.DI VONA-TITO SPERI (Milano)              letto     voci=  4 utili= 0 
-06:10:36   inizio IC VIA VIQUARTERIO (Pieve Emanuele) https://www.icviquarterio.edu.it/
-06:10:36 [274/566] IC A. STOPPANI (Milano)                       non letto voci=  0 utili= 0 errore 509
-06:10:37   inizio IC RITA LEVI MONTALCINI (Gorgonzola) https://www.icmontalcinigorgonzola.edu.it/
-06:10:37 [275/566] I.I.S. DI INVERUNO                            letto     voci=  8 utili= 0 
-06:10:38   inizio IC C. CANTU' (Milano) https://www.icscantu.edu.it/
-06:10:38 [276/566] IC AI NOSTRI CADUTI (Trezzo Sull'Adda)        letto     voci=  8 utili= 0 
-06:10:41   inizio L. SCIENTIFICO - L. DA VINCI (Milano) https://www.liceoleonardomi.edu.it/
-06:10:41 [277/566] IC R. ZANDONAI (Cinisello Balsamo)            letto     voci= 10 utili= 0 
-06:10:42   inizio IC S.PELLICO (Arluno) https://www.icspellico.gov.it/
-06:10:42 [278/566] IC VIA VIQUARTERIO (Pieve Emanuele)           letto     voci= 12 utili= 0 
-06:10:44   inizio IC R0VANI (Sesto San Giovanni) https://www.rovani.edu.it/
-06:10:44 [279/566] IC S.GIUSEPPE CALASANZIO (Milano)             letto     voci=  1 utili= 0 
-06:10:46   inizio IC VILLA CORTESE https://www.icvillacortese.edu.it/
-06:10:46 [280/566] IC S.PELLICO (Arluno)                         non letto voci=  0 utili= 0 sito irraggiungibile
-06:10:48   inizio I.T. ECON. E TECNOL. - A. MAGGIOLINI (Parabiago) https://www.itetmaggiolini.edu.it/
-06:10:48 [281/566] IC A. STROBINO (Cerro Maggiore)               non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-06:10:48   inizio G. CARDANO (Milano) https://www.iiscardano.edu.it/
-06:10:48 [282/566] IC D.ALIGHIERI DI VITTUONE                    letto     voci=  6 utili= 0 
-06:10:49   inizio I.C. VIALE LIGURIA (Rozzano) https://www.icsliguriarozzano.edu.it/
-06:10:49 [283/566] L. SCIENTIFICO - L. DA VINCI (Milano)         letto     voci= 26 utili= 0 
-06:10:51   inizio V. BENINI (Melegnano) https://www.istitutobenini.eu/
-06:10:51 [284/566] I.C. LEONARDO DA VINCI (Senago)               letto     voci= 17 utili= 0 
-06:10:54   inizio V. BACHELET (Abbiategrasso) https://www.iisbachelet.gov.it/
-06:10:54 [285/566] IC R0VANI (Sesto San Giovanni)                letto     voci= 17 utili= 0 
-06:10:57   inizio IC ADA NEGRI (Magnago) https://www.icadanegri.edu.it/
-06:10:57 [286/566] V. BENINI (Melegnano)                         non letto voci=  0 utili= 0 sito irraggiungibile
-06:10:58   inizio SCHIAPARELLI-GRAMSCI (Milano) https://www.schiaparelligramsci.edu.it/
-06:10:58 [287/566] V. BACHELET (Abbiategrasso)                   non letto voci=  0 utili= 0 sito irraggiungibile
-06:10:59   inizio B. RUSSELL (Milano) https://www.iis-russell.edu.it/
-06:10:59 [288/566] IC VILLA CORTESE                              letto     voci=  1 utili= 0 
-06:11:00   inizio GIOVANNI XXIII (Cusano Milanino) https://www.icgio23.edu.it/
-06:11:00 [289/566] I.T. ECON. E TECNOL. - A. MAGGIOLINI (Parabia letto     voci= 34 utili= 0 
-06:11:04   inizio IC ERASMO DA ROTTERDAM (Cisliano) https://icserasmo.edu.it/
-06:11:04 [290/566] IC C. CANTU' (Milano)                         letto     voci= 16 utili= 0 
-06:11:08   inizio I.T. ECONOMICO E TECNOLOGICO- E. MATTEI (Rho) https://www.matteirho.edu.it/
-06:11:08 [291/566] G. CARDANO (Milano)                           letto     voci= 11 utili= 0 
-06:11:13   inizio IC A.MANZONI (Truccazzano) https://www.pozzuoloscuole.it/
-06:11:13 [292/566] IC DON LORENZO MILANI (Turbigo)               letto     voci=523 utili= 2 
-06:11:13   inizio IC GIORGIO PERLASCA (Bareggio) https://www.icsperlasca.gov.it/
-06:11:13 [293/566] I.C. VIALE LIGURIA (Rozzano)                  letto     voci=  3 utili= 0 
-06:11:17   inizio IC G. CAVALCANTI (San Giuliano Milanese) https://www.icscavalcanti.edu.it/
-06:11:17 [294/566] B. RUSSELL (Milano)                           letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:11:17   inizio IC PADRE PINO PUGLISI (Buccinasco) https://www.icspadrepinopuglisi.edu.it/
-06:11:17 [295/566] SCHIAPARELLI-GRAMSCI (Milano)                 letto     voci=  3 utili= 0 
-06:11:18   inizio A. SPINELLI C. MOLASCHI (Cusano Milanino) https://www.iisaltierospinelli.gov.it/
-06:11:18 [296/566] IC GIORGIO PERLASCA (Bareggio)                non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:21   inizio I.C. VIA DE ANDREIS (Milano) https://www.icdeandreismilano.edu.it/
-06:11:21 [297/566] IC G. CAVALCANTI (San Giuliano Milanese)      letto     voci= 14 utili= 0 
-06:11:23   inizio I.C. MARCELLO CANDIA (Milano) https://www.icmarcellocandia.edu.it/
-06:11:23 [298/566] A. SPINELLI C. MOLASCHI (Cusano Milanino)     non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:24   inizio B. RUSSELL (Garbagnate Milanese) https://www.russell-fontana.edu.it/
-06:11:24 [299/566] I.T. ECONOMICO E TECNOLOGICO- E. MATTEI (Rho) letto     voci= 19 utili= 0 
-06:11:26   inizio IC LEONE TOLSTOJ (Milano) https://www.icstolstoj.edu.it/
-06:11:26 [300/566] I.C. MARCELLO CANDIA (Milano)                 letto     voci= 11 utili= 0 
-06:11:28   inizio I.C. MOLINO VECCHIO (Gorgonzola) https://www.scuolamolinovecchio.gov.it/
-06:11:28 [301/566] IC ERASMO DA ROTTERDAM (Cisliano)             letto     voci= 13 utili= 0 
-06:11:30   inizio IC. ILARIA ALPI (Milano) https://ww.icilariaalpi.edu.it/
-06:11:30 [302/566] B. RUSSELL (Garbagnate Milanese)              letto     voci=  2 utili= 0 
-06:11:30   inizio I.C. RITA LEVI-MONTALCINI (Bollate) https://www.icbrianza.it/
-06:11:30 [303/566] IC A.MANZONI (Truccazzano)                    letto     voci= 12 utili= 0 
-06:11:33   inizio IC LUIGI GALVANI (Milano) https://ww.icgalvani.gov.it/
-06:11:33 [304/566] I.C. MOLINO VECCHIO (Gorgonzola)              non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:36   inizio I.C. EZIO FRANCESCHINI (Rho) https://www.icsfranceschini.edu.it/
-06:11:36 [305/566] IC. ILARIA ALPI (Milano)                      non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:36   inizio I.C. SETTIMO MILANESE https://www.icsettimomilanese.gov.it/
-06:11:36 [306/566] I.C. RITA LEVI-MONTALCINI (Bollate)           non letto voci=  0 utili= 0 errore 404
-06:11:37   inizio CPIA 3 MILANO (Rozzano) https://www.cpiamanzi.edu.it/?idpag=1
-06:11:37 [307/566] GIOVANNI XXIII (Cusano Milanino)              letto     voci=101 utili= 1 
-06:11:38   inizio IC M.TERESA DI CALCUTTA (Milano) https://www.mtcalcutta.it/
-06:11:38 [308/566] CPIA 3 MILANO (Rozzano)                       non letto voci=  0 utili= 0 bloccato da robots.txt
-06:11:38   inizio IC MOROSINI MANARA (Milano) https://www.icmorosinimanara.edu.it/
-06:11:38 [309/566] IC LUIGI GALVANI (Milano)                     non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:38   inizio G. PUECHER - A. OLIVETTI (Rho) https://www.puecherolivetti.it/
-06:11:38 [310/566] IC PADRE PINO PUGLISI (Buccinasco)            letto     voci= 28 utili= 0 
-06:11:38   inizio IC ORCHIDEE (Rozzano) https://www.icsorchidee.gov/
-06:11:38 [311/566] IC ADA NEGRI (Magnago)                        letto     voci= 14 utili= 2 
-06:11:40   inizio IC G.UNGARETTI (Melzo) https://www.melzoscuole.edu.it/
-06:11:40 [312/566] IC LEONE TOLSTOJ (Milano)                     letto     voci=  3 utili= 0 
-06:11:40   inizio IC SORELLE AGAZZI (Milano) https://www.icsorelleagazzi.edu.it/
-06:11:40 [313/566] IC RITA LEVI MONTALCINI (Gorgonzola)          letto     voci=157 utili= 3 
-06:11:41   inizio I.C. P.ZZA L. DA VINCI (Milano) https://www.icpiazzaleonardodavinci.edu.it/
-06:11:41 [314/566] I.C. SETTIMO MILANESE                         non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:43   inizio CATERINA DA SIENA (Milano) https://www.iiscaterinadasiena.edu.it/pvw/app/default/pvw_sito.php?sede_codice=MIIP0011
-06:11:43 [315/566] IC ORCHIDEE (Rozzano)                         non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:43   inizio IC BASIANO http://www.www.icbasiano.gov.it/
-06:11:43 [316/566] G. PUECHER - A. OLIVETTI (Rho)                non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:43   inizio IC MONTE GRAPPA (Bussero) https://www.icsbussero.edu.it/
-06:11:43 [317/566] IC M.TERESA DI CALCUTTA (Milano)              letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:11:44   inizio I.C. BONVESIN DE LA RIVA (Legnano) https://www.icsbonvesin.gov.it/
-06:11:44 [318/566] CATERINA DA SIENA (Milano)                    non letto voci=  0 utili= 0 bloccato da robots.txt
-06:11:46   inizio IC E. FERMI (Cusano Milanino) https://www.icfermicusano.gov.it/
-06:11:46 [319/566] I.C. EZIO FRANCESCHINI (Rho)                  letto     voci= 13 utili= 0 
-06:11:46   inizio IC VITTORIO LOCCHI (Milano) https://www.comprensivolocchi.gov.it/
-06:11:46 [320/566] IC BASIANO                                    non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:46   inizio IC MARGHERITA HACK (Assago) https://://httpwww.istitutocomprensivodiassago.gov.it
-06:11:46 [321/566] I.C. VIA DE ANDREIS (Milano)                  letto     voci= 12 utili= 0 
-06:11:49   inizio IC D. ALIGHIERI (Rescaldina) https://www.alighierirescaldina.edu.it/wordpress/
-06:11:49 [322/566] I.C. BONVESIN DE LA RIVA (Legnano)            non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:50   inizio I.C. KAROL WOJTYLA (Garbagnate Milanese) https://www.icwojtylagarbagnate.it/
-06:11:50 [323/566] IC G.UNGARETTI (Melzo)                        letto     voci= 18 utili= 0 
-06:11:50   inizio N. MACHIAVELLI (Pioltello) https://www.iismachiavelli.edu.it/
-06:11:50 [324/566] IC E. FERMI (Cusano Milanino)                 non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:51   inizio I.C. GUIDO GALLI (Milano) https://www.icguidogalli.edu.it/
-06:11:51 [325/566] IC VITTORIO LOCCHI (Milano)                   non letto voci=  0 utili= 0 sito irraggiungibile
-06:11:52   inizio IC RITA LEVI MONTALCINI (Buccinasco) https://www.icrlmontalcini.edu.it/
-06:11:52 [326/566] IC MARGHERITA HACK (Assago)                   non letto voci=  0 utili= 0 errore: InvalidURL
-06:11:53   inizio IC PADERNO DUGNANO VIA MANZONI https://www.icpaderno.edu.it/
-06:11:53 [327/566] IC MOROSINI MANARA (Milano)                   letto     voci=  2 utili= 0 
-06:11:53   inizio IC DANIELA MAURO (Pessano Con Bornago) https://www.icdanielamauro.edu.it/
-06:11:53 [328/566] I.C. KAROL WOJTYLA (Garbagnate Milanese)      non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 403)
-06:11:55   inizio IC NERVIANO https://www.icnerviano.edu.it/
-06:11:55 [329/566] I.C. P.ZZA L. DA VINCI (Milano)               letto     voci= 60 utili= 0 
-06:12:02   inizio IC DANTE ALIGHIERI (Opera) https://www.icopera.edu.it/
-06:12:02 [330/566] N. MACHIAVELLI (Pioltello)                    letto     voci=  7 utili= 0 
-06:12:04   inizio LICEO - G. GALILEI (Legnano) https://www.liceogalileilegnano.edu.it/
-06:12:04 [331/566] I.C. GUIDO GALLI (Milano)                     letto     voci= 61 utili= 3 
-06:12:06   inizio IC A. ROSMINI (Bollate) https://www.icrosmini.gov.it/
-06:12:06 [332/566] LICEO - G. GALILEI (Legnano)                  letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:12:07   inizio IC BRUNO MUNARI (Milano) https://www.icbrunomunari.edu.it/?luogo=scuola-primaria-muggiano
-06:12:07 [333/566] IC D. ALIGHIERI (Rescaldina)                  letto     voci= 13 utili= 0 
-06:12:09   inizio G. TORNO (Castano Primo) https://www.istitutotorno.edu.it/
-06:12:09 [334/566] IC DANTE ALIGHIERI (Opera)                    letto     voci=  8 utili= 0 
-06:12:10   inizio IC DE MARCHI (Paderno Dugnano) http://www.icdemarchi.edu.it/
-06:12:10 [335/566] IC PADERNO DUGNANO VIA MANZONI                letto     voci= 13 utili= 0 
-06:12:10   inizio I.C. VIA L. DA VINCI (Cornaredo) https://www.icsviadavinci.edu.it/
-06:12:10 [336/566] IC A. ROSMINI (Bollate)                       non letto voci=  0 utili= 0 sito irraggiungibile
-06:12:13   inizio IC PIAZZA COSTA (Cinisello Balsamo) https://www.comprensivocosta.edu.it/
-06:12:13 [337/566] G. TORNO (Castano Primo)                      letto     voci=  8 utili= 0 
-06:12:16   inizio IC DON ORIONE (Milano) https://www.icsdonorione.edu.it/
-06:12:16 [338/566] IC NERVIANO                                   letto     voci= 19 utili= 0 
-06:12:16   inizio IC DI CARUGATE https://www.comprensivocarugate.edu.it/
-06:12:16 [339/566] IC SORELLE AGAZZI (Milano)                    letto     voci= 57 utili= 0 
-06:12:21   inizio IC G.DEZZA (Melegnano) https://www.istitutodezza.edu.it/
-06:12:21 [340/566] IC MONTE GRAPPA (Bussero)                     letto     voci= 37 utili= 1 
-06:12:24   inizio I.C. VIA MOISE' LORIA (Milano) https://www.icsmoiseloria.edu.it/
-06:12:24 [341/566] IC DI CARUGATE                                letto     voci=  1 utili= 0 
-06:12:26   inizio ITALO CALVINO (Opera) https://www.icscuocosassi.it/
-06:12:26 [342/566] IC PIAZZA COSTA (Cinisello Balsamo)           letto     voci= 28 utili= 0 
-06:12:26   inizio LICEO - VIRGILIO (Milano) https://www.liceovirgiliomilano.edu.it/
-06:12:26 [343/566] IC BRUNO MUNARI (Milano)                      letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:12:29   inizio V. F. PARETO (Milano) https://www.iispareto.it/
-06:12:29 [344/566] LICEO - VIRGILIO (Milano)                     letto     voci=  4 utili= 0 
-06:12:30   inizio IC ALBERT SCHWEITZER (Segrate) https://www.icschweitzer.edu.it/
-06:12:30 [345/566] IC DE MARCHI (Paderno Dugnano)                letto     voci=  3 utili= 0 
-06:12:30   inizio I.C.BREDA (Sesto San Giovanni) https://www.icbredasesto.edu.it/
-06:12:30 [346/566] IC RITA LEVI MONTALCINI (Buccinasco)          letto     voci= 15 utili= 0 
-06:12:35   inizio IC BUONARROTI (Corsico) https://www.icbuonarroti.gov.it/
-06:12:35 [347/566] IC DON ORIONE (Milano)                        letto     voci=  6 utili= 0 
-06:12:35   inizio IC CARDUCCI (San Vittore Olona) https://www.icscarducci.edu.it/
-06:12:35 [348/566] I.C.BREDA (Sesto San Giovanni)                letto     voci=  8 utili= 0 
-06:12:36   inizio IC ALDO MORO (Corbetta) https://www.icscorbetta.edu.it/
-06:12:36 [349/566] I.C. VIA L. DA VINCI (Cornaredo)              letto     voci= 21 utili= 0 
-06:12:37   inizio IC SANDRO PERTINI (Milano) http://www.icpertinimilano.gov.it/
-06:12:37 [350/566] IC G.DEZZA (Melegnano)                        letto     voci= 33 utili= 0 
-06:12:39   inizio IC DI INZAGO https://www.icinzago.edu.it/
-06:12:39 [351/566] IC ALBERT SCHWEITZER (Segrate)                letto     voci=  6 utili= 0 
-06:12:40   inizio RITA LEVI MONTALCINI (Bernate Ticino) https://www.istitutocomprensivocuggiono.gov.it/
-06:12:40 [352/566] I.C. VIA MOISE' LORIA (Milano)                letto     voci=  9 utili= 0 
-06:12:40   inizio IC ARBE ZARA (Milano) https://www.icarbezara.gov.it/
-06:12:40 [353/566] IC SANDRO PERTINI (Milano)                    non letto voci=  0 utili= 0 sito irraggiungibile
-06:12:40   inizio I.C. VIA MANIAGO (Milano) https://www.icviamaniago.edu.it/italiapa/
-06:12:40 [354/566] IC BUONARROTI (Corsico)                       non letto voci=  0 utili= 0 sito irraggiungibile
-06:12:44   inizio LICEO - P. LEVI (San Giuliano Milanese) https://www.levi.gov.it/
-06:12:44 [355/566] V. F. PARETO (Milano)                         letto     voci= 28 utili= 1 
-06:12:44   inizio IC G.B. PERASSO (Milano) https://www.icperasso.edu.it/
-06:12:44 [356/566] RITA LEVI MONTALCINI (Bernate Ticino)         non letto voci=  0 utili= 0 sito irraggiungibile
-06:12:45   inizio I.C. VIA DELLA COMMENDA (Milano) https://www.icscommenda.edu.it/
-06:12:45 [357/566] IC ARBE ZARA (Milano)                         non letto voci=  0 utili= 0 sito irraggiungibile
-06:12:49   inizio I.C. ERMANNO OLMI (Milano) https://www.icsolmi.edu.it/
-06:12:49 [358/566] LICEO - P. LEVI (San Giuliano Milanese)       non letto voci=  0 utili= 0 sito irraggiungibile
-06:12:49   inizio G. MENDEL (Villa Cortese) https://www.agrariomendel.gov.it/
-06:12:49 [359/566] IC ALDO MORO (Corbetta)                       letto     voci=  3 utili= 0 
-06:12:51   inizio I.C DI VIA PALMIERI (Milano) https://www.icviapalmieri.edu.it/
-06:12:51 [360/566] I.C. VIA MANIAGO (Milano)                     letto     voci= 18 utili= 0 
-06:12:54   inizio L. CLASSICO - G. CARDUCCI (Milano) https://www.liceoclassicocarducci.edu.it/
-06:12:54 [361/566] IC DANIELA MAURO (Pessano Con Bornago)        letto     voci=114 utili= 2 
-06:12:54   inizio L. SCIENTIFICO - A. VOLTA (Milano) https://www.liceovolta.edu.it/
-06:12:54 [362/566] G. MENDEL (Villa Cortese)                     non letto voci=  0 utili= 0 sito irraggiungibile
-06:12:59   inizio ISTITUTO TECNICO E LICEO - E. MATTEI (San Donato M https://www.itismattei.edu.it/
-06:12:59 [363/566] IC CARDUCCI (San Vittore Olona)               letto     voci= 23 utili= 0 
-06:13:00   inizio L. CREMONA (Milano) https://www.iisfloriani.gov.it/
-06:13:00 [364/566] I.C. VIA DELLA COMMENDA (Milano)              letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:13:05   inizio IC MARCO POLO (Senago) https://www.marcopolosenago.edu.it/
-06:13:05 [365/566] L. CREMONA (Milano)                           non letto voci=  0 utili= 0 sito irraggiungibile
-06:13:05   inizio N. MORESCHI (Milano) https://www.istitutomoreschi.edu.it/
-06:13:05 [366/566] I.C DI VIA PALMIERI (Milano)                  letto     voci=  2 utili= 0 
-06:13:08   inizio I.C. IQBAL MASIH (Pioltello) https://www.iciqbalmasihpioltello.edu.it/
-06:13:08 [367/566] ISTITUTO TECNICO E LICEO - E. MATTEI (San Don letto     voci=  7 utili= 0 
-06:13:10   inizio L. SCIENTIFICO - A. EINSTEIN (Milano) https://www.liceoeinsteinmilano.edu.it/
-06:13:10 [368/566] I.C. ERMANNO OLMI (Milano)                    letto     voci=  6 utili= 0 
-06:13:14   inizio LICEO ARTISTICO CARAVAGGIO (Milano) https://www.liceocaravaggio.edu.it/
-06:13:14 [369/566] L. CLASSICO - G. CARDUCCI (Milano)            letto     voci=  7 utili= 0 
-06:13:18   inizio IC ALDO MORO (Canegrate) https://www.icscanegrate.gov.it/
-06:13:18 [370/566] IC G.B. PERASSO (Milano)                      letto     voci= 39 utili= 0 
-06:13:21   inizio A. BERNOCCHI (Legnano) https://www.isisbernocchi.edu.it/
-06:13:21 [371/566] L. SCIENTIFICO - A. EINSTEIN (Milano)         letto     voci= 18 utili= 0 
-06:13:23   inizio IC ROSANNA GALBUSERA (Segrate) https://www.icsanfelice.it/
-06:13:23 [372/566] IC ALDO MORO (Canegrate)                      non letto voci=  0 utili= 0 sito irraggiungibile
-06:13:23   inizio L. EINAUDI - L. DA VINCI (Magenta) https://www.einaudimagenta.edu.it/
-06:13:23 [373/566] LICEO ARTISTICO CARAVAGGIO (Milano)           letto     voci=  5 utili= 0 
-06:13:27   inizio IC PRIMO LEVI (Milano) https://www.icsprimolevi.edu.it/wp/
-06:13:27 [374/566] IC MARCO POLO (Senago)                        letto     voci= 27 utili= 0 
-06:13:32   inizio LICEO - G. BRUNO (Melzo) https://www.liceo-melzocassano.edu.it/
-06:13:32 [375/566] IC ROSANNA GALBUSERA (Segrate)                letto     voci= 16 utili= 0 
-06:13:35   inizio CPIA 4 MILANO (Bollate) https://www.cpialegnano.edu.it/
-06:13:35 [376/566] L. EINAUDI - L. DA VINCI (Magenta)            letto     voci= 21 utili= 1 
-06:13:39   inizio IC EUROPA UNITA (Arese) https://www.iceuropaunita.edu.it/
-06:13:39 [377/566] IC PRIMO LEVI (Milano)                        letto     voci=  9 utili= 0 
-06:13:39   inizio IC "G. PASCOLI" (Milano) https://icspascoli-mi.edu.it/
-06:13:39 [378/566] LICEO - G. BRUNO (Melzo)                      letto     voci=  3 utili= 0 
-06:13:39   inizio I.C. RITA LEVI MONTALCINI (Cernusco Sul Naviglio) https://www.icmontalcinicernusco.edu.it/
-06:13:39 [379/566] N. MORESCHI (Milano)                          letto     voci=  4 utili= 0 
-06:13:42   inizio LICEO - G.MARCONI (Milano) https://www.marconionline.edu.it/
-06:13:42 [380/566] CPIA 4 MILANO (Bollate)                       letto     voci= 11 utili= 0 
-06:13:45   inizio I.C. VIA LINNEO (Milano) https://www.icvialinneo.edu.it/
-06:13:45 [381/566] L. SCIENTIFICO - A. VOLTA (Milano)            letto     voci=  6 utili= 0 
-06:13:49   inizio I. C. CLAUDIO ABBADO (Vimodrone) https://icsclaudioabbado.edu.it/
-06:13:49 [382/566] A. BERNOCCHI (Legnano)                        letto     voci=  4 utili= 0 
-06:13:50   inizio E. ALESSANDRINI (Abbiategrasso) https://iisalessandrini.edu.it/
-06:13:50 [383/566] IC "G. PASCOLI" (Milano)                      letto     voci=  4 utili= 0 
-06:13:53   inizio IC FABRIZIO DE ANDRE' (Rho) https://www.icdeandrerho.edu.it/
-06:13:53 [384/566] I.C. VIA LINNEO (Milano)                      letto     voci= 13 utili= 0 
-06:13:53   inizio IC RICCARDO MASSA (Milano) https://www.icriccardomassa.it/
-06:13:53 [385/566] IC EUROPA UNITA (Arese)                       letto     voci=  2 utili= 0 
-06:13:55   inizio I.P. - C. PORTA (Milano) https://www.carloportamilano.edu.it/
-06:13:55 [386/566] LICEO - G.MARCONI (Milano)                    letto     voci= 12 utili= 0 
-06:14:03   inizio I.T. ECONOMICO E TECNOLOGICO- J. NIZZOLA (Trezzo S https://www.jacoponizzola.edu.it/
-06:14:03 [387/566] I. C. CLAUDIO ABBADO (Vimodrone)              letto     voci= 18 utili= 1 
-06:14:05   inizio L. CLASSICO - A. MANZONI (Milano) https://www.liceoclassicomanzoni.edu.it/
-06:14:05 [388/566] IC FABRIZIO DE ANDRE' (Rho)                   letto     voci= 16 utili= 0 
-06:14:06   inizio IC DI PERO https://www.scuoledipero.edu.it/
-06:14:06 [389/566] E. ALESSANDRINI (Abbiategrasso)               letto     voci= 11 utili= 0 
-06:14:12   inizio IC DON MILANI LOCATE DI TRIULZI https://scuolalocate.edu.it/
-06:14:12 [390/566] ITALO CALVINO (Opera)                         non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-06:14:14   inizio I.C. FRANCESCO CAPPELLI (Milano) https://www.icgiacosa.edu.it/
-06:14:14 [391/566] IC DI INZAGO                                  letto     voci= 10 utili= 1 
-06:14:16   inizio ISTITUTO TECNICO E LICEO - G. MARCONI (Gorgonzola) https://www.marconigorgonzola.edu.it/
-06:14:16 [392/566] IC DI PERO                                    letto     voci=  0 utili= 0 
-06:14:18   inizio IC VIA IV NOVEMBRE (Parabiago) https://www.icmanzoniparabiago.edu.it/
-06:14:18 [393/566] IC DON MILANI LOCATE DI TRIULZI               letto     voci=  6 utili= 0 
-06:14:19   inizio I.C. BAROZZI BELTRAMI (Rozzano) https://www.icbeltramirozzano.edu.it/
-06:14:19 [394/566] I.C. FRANCESCO CAPPELLI (Milano)              non letto voci=  0 utili= 0 sito irraggiungibile
-06:14:20   inizio ISTITUTO TECNICO E LICEO -A. GENTILESCHI (Milano) https://www.gentileschi.edu.it/
-06:14:20 [395/566] IC VIA IV NOVEMBRE (Parabiago)                letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:14:23   inizio IC JACOPO BAROZZI (Milano) https://www.icsbarozzi.gov.it/
-06:14:23 [396/566] ISTITUTO TECNICO E LICEO -A. GENTILESCHI (Mil letto     voci=  2 utili= 0 
-06:14:23   inizio I.C. MONTESSORI (Bollate) https://www.icmontessori.edu.it/
-06:14:23 [397/566] I.C. BAROZZI BELTRAMI (Rozzano)               letto     voci=  6 utili= 0 
-06:14:27   inizio ISTITUTO TECNICO E LICEO -G. FELTRINELLI (Milano) https://www.itisfeltrinelli.edu.it/
-06:14:27 [398/566] I.C. IQBAL MASIH (Pioltello)                  letto     voci=  9 utili= 1 
-06:14:28   inizio I.P. - V. KANDINSKY (Milano) https://www.iskandinsky.edu.it/
-06:14:28 [399/566] IC JACOPO BAROZZI (Milano)                    non letto voci=  0 utili= 0 sito irraggiungibile
-06:14:29   inizio IC IQBAL MASIH (Milano) https://www.icsiqbalmasih.edu.it/
-06:14:29 [400/566] I.P. - C. PORTA (Milano)                      letto     voci=  1 utili= 0 
-06:14:31   inizio IC MILANO SPIGA https://www.iscsmilano.edu.it/
-06:14:31 [401/566] ISTITUTO TECNICO E LICEO -G. FELTRINELLI (Mil letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:14:32   inizio IC A. DIAZ (Milano) https://www.icdiaz.edu.it/
-06:14:32 [402/566] I.C. MONTESSORI (Bollate)                     letto     voci=  1 utili= 0 
-06:14:33   inizio IC ALESSANDRO VOLTA (Cologno Monzese) https://www.scuolavolta.it/
-06:14:33 [403/566] I.P. - V. KANDINSKY (Milano)                  letto     voci=  1 utili= 0 
-06:14:34   inizio IC PIETRO MASCAGNI (Liscate) https://www.scuolamascagni.gov.it/
-06:14:34 [404/566] IC IQBAL MASIH (Milano)                       non letto voci=  0 utili= 0 errore 509
-06:14:35   inizio L. CLASSICO - G PARINI (Milano) https://www.liceoparini.edu.it/
-06:14:35 [405/566] IC MILANO SPIGA                               non letto voci=  0 utili= 0 sito irraggiungibile
-06:14:37   inizio LICEO SCIENTIFICO - VITTORIO VENETO (Milano) https://www.liceovittorioveneto.it/
-06:14:37 [406/566] IC ALESSANDRO VOLTA (Cologno Monzese)         non letto voci=  0 utili= 0 sito irraggiungibile
-06:14:38   inizio IC GIOSUE' CARDUCCI (Legnano) https://www.iccarduccilegnano.edu.it/
-06:14:38 [407/566] ISTITUTO TECNICO E LICEO - G. MARCONI (Gorgon letto     voci= 21 utili= 0 
-06:14:39   inizio IC TEODORO CROCI (Paderno Dugnano) https://www.icscroci.it/
-06:14:39 [408/566] IC PIETRO MASCAGNI (Liscate)                  non letto voci=  0 utili= 0 sito irraggiungibile
-06:14:39   inizio IC LEONARDO DA VINCI (Gaggiano) https://www.comprensivogaggiano.gov.it/
-06:14:39 [409/566] LICEO SCIENTIFICO - VITTORIO VENETO (Milano)  letto     voci=  1 utili= 0 
-06:14:39   inizio E. ALESSANDRINI (Vittuone) https://www.alessandrinimainardi.edu.it/
-06:14:39 [410/566] I.T. ECONOMICO E TECNOLOGICO- J. NIZZOLA (Tre letto     voci=  6 utili= 0 
-06:14:43   inizio LICEO - E. MAJORANA (Rho) https://www.liceomajoranarho.edu.it/
-06:14:43 [411/566] IC GIOSUE' CARDUCCI (Legnano)                 letto     voci=  9 utili= 0 
-06:14:44   inizio L. SCIENTIFICO - R.DONATELLI-B.PASCAL (Milano) https://www.liceodonatellipascal.edu.it/
-06:14:44 [412/566] L. CLASSICO - A. MANZONI (Milano)             letto     voci= 18 utili= 0 
-06:14:44   inizio IC G. RODARI (Vermezzo Con Zelo) https://www.isco-rodari.edu.it/
-06:14:44 [413/566] IC LEONARDO DA VINCI (Gaggiano)               non letto voci=  0 utili= 0 sito irraggiungibile
-06:14:48   inizio IC F. S. CABRINI (Milano) https://www.iscabrinii.edu.it/
-06:14:48 [414/566] E. ALESSANDRINI (Vittuone)                    letto     voci=  8 utili= 0 
-06:14:49   inizio IC RINNOVATA PIZZIGONI (Milano) https://www.scuolarinnovata.it/
-06:14:49 [415/566] LICEO - E. MAJORANA (Rho)                     non letto voci=  0 utili= 0 errore 509
-06:14:50   inizio P. VERRI (Milano) https://www.verri.edu.it/
-06:14:50 [416/566] L. SCIENTIFICO - R.DONATELLI-B.PASCAL (Milano non letto voci=  0 utili= 0 errore 509
-06:14:52   inizio LICEO - G. B. VICO (Corsico) https://www.liceovico.edu.it/
-06:14:52 [417/566] IC RINNOVATA PIZZIGONI (Milano)               letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:14:53   inizio LICEO - C. TENCA (Milano) https://www.liceotenca.edu.it/
-06:14:53 [418/566] IC F. S. CABRINI (Milano)                     non letto voci=  0 utili= 0 sito irraggiungibile
-06:14:54   inizio LICEO - S. QUASIMODO (Magenta) https://liceoquasimodo.gov.it/
-06:14:54 [419/566] L. CLASSICO - G PARINI (Milano)               letto     voci= 17 utili= 0 
-06:14:55   inizio LICEO - G.FALCONE P. BORSELLINO (Arese) https://www.liceofalcbors.edu.it/
-06:14:55 [420/566] IC TEODORO CROCI (Paderno Dugnano)            letto     voci= 31 utili= 2 
-06:14:56   inizio L.CLASSICO - C. BECCARIA (Milano) https://www.liceobeccaria.edu.it/
-06:14:56 [421/566] I.C. RITA LEVI MONTALCINI (Cernusco Sul Navig letto     voci= 18 utili= 2 
-06:14:57   inizio G. L. LAGRANGE (Milano) https://www.iislagrange.edu.it/
-06:14:57 [422/566] P. VERRI (Milano)                             letto     voci=  0 utili= 0 
-06:14:57   inizio IC ALDA MERINI (Milano) https://www.icspareto.gov.it/
-06:14:57 [423/566] IC A. DIAZ (Milano)                           letto     voci= 37 utili= 0 
-06:14:58   inizio IC PISACANE E POERIO (Milano) https://www.icpisacanepoerio.edu.it/
-06:14:58 [424/566] LICEO - G. B. VICO (Corsico)                  letto     voci=  4 utili= 0 
-06:14:59   inizio G. CASIRAGHI (Cinisello Balsamo) https://www.liceocasiraghi.edu.it/
-06:14:59 [425/566] LICEO - S. QUASIMODO (Magenta)                non letto voci=  0 utili= 0 sito irraggiungibile
-06:15:00   inizio C. CATTANEO (Milano) https://www.iiscattaneomilano.edu.it/
-06:15:00 [426/566] ISTITUTO TECNICO E LICEO - E. MOLINARI (Milan letto     voci= 11 utili= 5 
-06:15:02   inizio IC DON CARLO GNOCCHI (San Colombano Al Lambro) https://www.icdongnocchisancolombano.gov.it/
-06:15:02 [427/566] G. CASIRAGHI (Cinisello Balsamo)              non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 403)
-06:15:02   inizio ISTITUTO TECNICO E LICEO - G. NATTA (Milano) https://www.iis-natta-milano.edu.it/
-06:15:02 [428/566] IC ALDA MERINI (Milano)                       non letto voci=  0 utili= 0 sito irraggiungibile
-06:15:04   inizio IC VIA CONSOLE MARCELLO (Milano) http://www.consolemarcello.gov.it/
-06:15:04 [429/566] IC PISACANE E POERIO (Milano)                 letto     voci=  1 utili= 0 
-06:15:07   inizio LICEO ARTISTICO - BRERA (Milano) https://www.liceoartisticodibrera.edu.it/
-06:15:07 [430/566] IC DON CARLO GNOCCHI (San Colombano Al Lambro non letto voci=  0 utili= 0 sito irraggiungibile
-06:15:07   inizio ISTITUTO TECNICO E LICEO - CARTESIO (Cinisello Bal https://www.cartesio.edu.it/
-06:15:07 [431/566] LICEO - G.FALCONE P. BORSELLINO (Arese)       letto     voci= 12 utili= 0 
-06:15:08   inizio I.C. VIA GATTAMELATA (Milano) https://www.icsgattamelata.gov.it/
-06:15:08 [432/566] IC VIA CONSOLE MARCELLO (Milano)              non letto voci=  0 utili= 0 sito irraggiungibile
-06:15:12   inizio I.T. TECNOLOGICO - S. CANNIZZARO (Rho) https://www.itiscannizzaro.edu.it/
-06:15:12 [433/566] I.C. VIA GATTAMELATA (Milano)                 non letto voci=  0 utili= 0 sito irraggiungibile
-06:15:14   inizio L. CLASSICO - G. BERCHET (Milano) https://liceoberchet.edu.it/
-06:15:14 [434/566] C. CATTANEO (Milano)                          letto     voci=  1 utili= 0 
-06:15:15   inizio L. SCIENTIFICO - P. BOTTONI (Milano) https://www.liceobottoni.edu.it/
-06:15:15 [435/566] ISTITUTO TECNICO E LICEO - CARTESIO (Cinisell letto     voci=  1 utili= 0 
-06:15:17   inizio ISTITUTO TECNICO E LICEO - A. STEINER (Milano) https://www.itsosmilano.edu.it/
-06:15:17 [436/566] I.T. TECNOLOGICO - S. CANNIZZARO (Rho)        non letto voci=  0 utili= 0 errore 509
-06:15:18   inizio ISTITUTO TECNICO E LICEO - M. CURIE (Cernusco Sul  https://www.itsos-mariecurie.edu.it/
-06:15:18 [437/566] LICEO ARTISTICO - BRERA (Milano)              letto     voci=  4 utili= 0 
-06:15:18   inizio LICEO CLASSICO - C. REBORA (Rho) https://www.liceorebora.edu.it/
-06:15:18 [438/566] LICEO - C. TENCA (Milano)                     letto     voci= 12 utili= 0 
-06:15:20   inizio LICEO - ERASMO DA ROTTERDAM (Sesto San Giovanni) https://www.erasmosesto.edu.it/
-06:15:20 [439/566] ISTITUTO TECNICO E LICEO - G. NATTA (Milano)  letto     voci=  8 utili= 0 
-06:15:21   inizio SMS VIVAIO "PER CIECHI" (Milano) https://www.scuolavivaio.edu.it/
-06:15:21 [440/566] L. SCIENTIFICO - P. BOTTONI (Milano)          letto     voci=  3 utili= 0 
-06:15:23   inizio ISTITUTO TECNICO E LICEO-P. P. PASOLINI (Milano) https://www.itspasolini.edu.it/
-06:15:23 [441/566] L. CLASSICO - G. BERCHET (Milano)             letto     voci=  3 utili= 0 
-06:15:25   inizio LICEO E ISTITUTO TECNICO-E. DA ROTTERDAM (Bollate) https://www.itcserasmo.it/
-06:15:25 [442/566] LICEO - ERASMO DA ROTTERDAM (Sesto San Giovan non letto voci=  0 utili= 0 errore 509
-06:15:25   inizio L. ARTISTICO - U. BOCCIONI (Milano) https://www.liceoartisticoboccioni.edu.it/
-06:15:25 [443/566] LICEO CLASSICO - C. REBORA (Rho)              letto     voci= 13 utili= 0 
-06:15:26   inizio LICEO - D. BRAMANTE (Magenta) https://www.liceobramante.edu.it/
-06:15:26 [444/566] ISTITUTO TECNICO E LICEO - M. CURIE (Cernusco letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:15:32   inizio Centro Provinciale per l'Istruzione degli adulti 5 https://www.cpia5milanocentrale.edu.it/
-06:15:32 [445/566] SMS VIVAIO "PER CIECHI" (Milano)              letto     voci=  9 utili= 0 
-06:15:33   inizio Cpia 2 Milano https://www.cpia2milano.edu.it/
-06:15:33 [446/566] L. ARTISTICO - U. BOCCIONI (Milano)           letto     voci= 24 utili= 0 
-06:15:35   inizio Istituto Comprensivo Anna Frank https://icsannafrankrho.edu.it/
-06:15:35 [447/566] L.CLASSICO - C. BECCARIA (Milano)             non letto voci=  0 utili= 0 errore 509
-06:15:37   inizio Istituto Comprensivo Croci di Paderno Dugnano https://www.icscroci.edu.it/
-06:15:37 [448/566] LICEO - D. BRAMANTE (Magenta)                 letto     voci= 12 utili= 0 
-06:15:38   inizio ISTITUTO COMPRENSIVO V.DELLE FORZE ARMATE MILANO https://www.icscabrini.edu.it/
-06:15:38 [449/566] ISTITUTO TECNICO E LICEO - A. STEINER (Milano letto     voci=  9 utili= 0 
-06:15:39   inizio Istituto Comprensivo Monte Amiata https://www.icsmonteamiata.edu.it/
-06:15:39 [450/566] IC RICCARDO MASSA (Milano)                    non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-06:15:39   inizio Istituto Comprensivo Statale Arcadia https://www.arcadia.edu.it/
-06:15:39 [451/566] Centro Provinciale per l'Istruzione degli adu letto     voci=  5 utili= 0 
-06:15:39   inizio Istituto Comprensivo Statale di Via Gattamelata 35 https://www.icsgattamelata.edu.it/
-06:15:39 [452/566] ISTITUTO TECNICO E LICEO-P. P. PASOLINI (Mila letto     voci= 10 utili= 0 
-06:15:40   inizio ISTITUTO COMPRENSIVO STATALE ERMANNO OLMI https://www.icmaffucci.edu.it/
-06:15:40 [453/566] IC G. RODARI (Vermezzo Con Zelo)              letto     voci= 35 utili= 5 
-06:15:44   inizio Istituto Comprensivo Tommaso Grossi https://www.icgrossirho.edu.it/
-06:15:44 [454/566] ISTITUTO COMPRENSIVO V.DELLE FORZE ARMATE MIL letto     voci=  1 utili= 0 
-06:15:45   inizio ISTITUTO COMPRENSIVO VIA BIZET - PIOLTELLO https://www.icmatteidivittorio.edu.it/
-06:15:45 [455/566] LICEO E ISTITUTO TECNICO-E. DA ROTTERDAM (Bol letto     voci= 13 utili= 0 
-06:15:47   inizio I.C. Via Don Sturzo Bresso https://www.icbressoviadonsturzo.edu.it/
-06:15:47 [456/566] Istituto Comprensivo Anna Frank               letto     voci= 23 utili= 0 
-06:15:50   inizio Istituto Comprensivo Via IV Novembre Cornaredo https://icsvia4novembre.edu.it/
-06:15:50 [457/566] Istituto Comprensivo Croci di Paderno Dugnano letto     voci= 31 utili= 2 
-06:16:00   inizio Istituto Comprensivo Molino Vecchio - Gorgonzola http://icmolinovecchio.edu.it/
-06:16:00 [458/566] I.C. Via Don Sturzo Bresso                    letto     voci= 16 utili= 3 
-06:16:01   inizio Istituto Comprensivo Statale - Morante Filzi https://www.icsmorantefilzi.edu.it/
-06:16:01 [459/566] Istituto Comprensivo Via IV Novembre Cornared letto     voci= 14 utili= 0 
-06:16:05   inizio ISTITUTO COMPRENSIVO - A. RIZZOLI https://www.icsrizzoli.edu.it/
-06:16:05 [460/566] Cpia 2 Milano                                 letto     voci=  8 utili= 0 
-06:16:14   inizio ISTITUTO COMPRENSIVO - D.GNOCCHI-S.COLOMBANO AL LA https://www.icsancolombano.edu.it/
-06:16:14 [461/566] Istituto Comprensivo Monte Amiata             letto     voci=  9 utili= 0 
-06:16:15   inizio ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO CAVALI https://www.iccavalieri.edu.it/
-06:16:15 [462/566] ISTITUTO COMPRENSIVO STATALE ERMANNO OLMI     letto     voci=  6 utili= 0 
-06:16:16   inizio ISTITUTO COMPRENSIVO - I.CALVINO-MILANO https://www.icsitalocalvino.edu.it/
-06:16:16 [463/566] Istituto Comprensivo Statale - Morante Filzi  letto     voci= 19 utili= 0 
-06:16:17   inizio ISTITUTO COMPRENSIVO - I.C.'BALILLA PAGANELLI' CIN https://www.isc-paganelli.edu.it/
-06:16:17 [464/566] Istituto Comprensivo Statale Arcadia          letto     voci=  2 utili= 0 
-06:16:18   inizio Istituto Comprensivo Statale Di Settimo Milanese https://www.icsettimomilanese.edu.it/
-06:16:18 [465/566] Istituto Comprensivo Tommaso Grossi           letto     voci=  6 utili= 0 
-06:16:20   inizio ISTITUTO COMPRENSIVO - FALCONE E BORSELLINO-CASTAN https://www.icscastano.edu.it/
-06:16:20 [466/566] ISTITUTO COMPRENSIVO - D.GNOCCHI-S.COLOMBANO  letto     voci=  1 utili= 0 
-06:16:23   inizio ISTITUTO COMPRENSIVO - I. C. ' VIA CAVOUR ' https://istitutocomprensivocuggiono.edu.it/
-06:16:23 [467/566] ISTITUTO COMPRENSIVO VIA BIZET - PIOLTELLO    letto     voci=  5 utili= 0 
-06:16:23   inizio ISTITUTO COMPRENSIVO - 'ALDO MORO'-CANEGRATE https://icscanegrate.edu.it/
-06:16:23 [468/566] ISTITUTO COMPRENSIVO - A. RIZZOLI             letto     voci=  1 utili= 0 
-06:16:24   inizio ISTITUTO COMPRENSIVO - IC A STROBINO https://www.scuoledicerro.edu.it/
-06:16:24 [469/566] ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO C letto     voci=  8 utili= 0 
-06:16:28   inizio ISTITUTO COMPRENSIVO - IC VIA DEI SALICI https://www.icsviadeisalici.edu.it/
-06:16:28 [470/566] Istituto Comprensivo Molino Vecchio - Gorgonz letto     voci= 15 utili= 0 
-06:16:29   inizio ISTITUTO COMPRENSIVO - IC S.PELLICO/ARLUNO https://www.icspellico.edu.it/
-06:16:29 [471/566] ISTITUTO COMPRENSIVO - IC A STROBINO          non letto voci=  0 utili= 0 errore 509
-06:16:33   inizio ISTITUTO COMPRENSIVO - IC GIORGIO PERLASCA/BAREGGI https://www.icsperlasca.edu.it/
-06:16:33 [472/566] ISTITUTO COMPRENSIVO - 'ALDO MORO'-CANEGRATE  letto     voci= 19 utili= 0 
-06:16:34   inizio ISTITUTO COMPRENSIVO - IST. COMPRENS. 'A. NEGRI' https://www.icmottavisconti.edu.it/
-06:16:34 [473/566] Istituto Comprensivo Statale di Via Gattamela letto     voci=483 utili= 5 
-06:16:35   inizio ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO GAGGIA https://www.comprensivogaggiano.edu.it/
-06:16:35 [474/566] Istituto Comprensivo Statale Di Settimo Milan letto     voci=  8 utili= 0 
-06:16:35   inizio Istituto Comprensivo Orchidee https://www.icorchidee.edu.it/
-06:16:35 [475/566] ISTITUTO COMPRENSIVO - FALCONE E BORSELLINO-C letto     voci= 21 utili= 1 
-06:16:38   inizio ISTITUTO COMPRENSIVO - IST.TO COMPR.VO LACCHIARELL https://www.iclacchiarella.edu.it/
-06:16:38 [476/566] ISTITUTO COMPRENSIVO - IC VIA DEI SALICI      letto     voci= 11 utili= 0 
-06:16:41   inizio Istituto Comprensivo Margherita Hack https://www.icmargheritahackassago.edu.it/
-06:16:41 [477/566] ISTITUTO COMPRENSIVO - IC S.PELLICO/ARLUNO    letto     voci=  4 utili= 0 
-06:16:41   inizio ISTITUTO COMPRENSIVO - GALILEI-CORSICO https://www.icgalileicorsico.gov.it/
-06:16:41 [478/566] ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO G letto     voci= 22 utili= 0 
-06:16:44   inizio ISTITUTO COMPRENSIVO - I.C. BUONARROTI-CORSICO https://icbuonarroticorsico.edu.it/
-06:16:44 [479/566] ISTITUTO COMPRENSIVO - IST. COMPRENS. 'A. NEG letto     voci= 92 utili= 0 
-06:16:46   inizio ISTITUTO COMPRENSIVO - 'COPERNICO' CORSICO https://www.icscopernico.edu.it/
-06:16:46 [480/566] ISTITUTO COMPRENSIVO - GALILEI-CORSICO        non letto voci=  0 utili= 0 sito irraggiungibile
-06:16:48   inizio ISTITUTO COMPRENSIVO - FRANCESCHI/TREZZANO S/N https://www.icfranceschi.edu.it/
-06:16:48 [481/566] ISTITUTO COMPRENSIVO - IC GIORGIO PERLASCA/BA letto     voci= 16 utili= 0 
-06:16:49   inizio ISTITUTO COMPRENSIVO - MONTESSORI-SAN GIULIANO M.S https://www.montessorionline.edu.it/
-06:16:49 [482/566] ISTITUTO COMPRENSIVO - I. C. ' VIA CAVOUR '   letto     voci=  2 utili= 0 
-06:16:51   inizio ISTITUTO COMPRENSIVO - RITA LEVI MONTALCINI https://www.icsmontalcini.edu.it/pvw/app/MIME0087/pvw_sito.php
-06:16:51 [483/566] ISTITUTO COMPRENSIVO - IST.TO COMPR.VO LACCHI letto     voci= 17 utili= 0 
-06:16:52   inizio ISTITUTO COMPRENSIVO - G.PASCOLI- SESTO S.GIOVANNI https://www.icsestopascoli.edu.it/
-06:16:52 [484/566] ISTITUTO COMPRENSIVO - RITA LEVI MONTALCINI   non letto voci=  0 utili= 0 bloccato da robots.txt
-06:16:54   inizio Istituto Comprensivo A.Frank https://www.icsfrank-sestosg.edu.it/
-06:16:54 [485/566] ISTITUTO COMPRENSIVO - MONTESSORI-SAN GIULIAN letto     voci=  9 utili= 0 
-06:16:56   inizio ISTITUTO COMPRENSIVO - EUGENIO CURIEL/PAULLO https://www.icecuriel.edu.it/
-06:16:56 [486/566] Istituto Comprensivo Orchidee                 letto     voci= 13 utili= 0 
-06:17:06   inizio IC RITA LEVI-MONTALCINI https://iclevi-montalcini.edu.it/
-06:17:06 [487/566] ISTITUTO COMPRENSIVO - I.C.'BALILLA PAGANELLI letto     voci= 99 utili= 1 
-06:17:08   inizio ISTITUTO COMPRENSIVO - FABRIZIO DE ANDRE' https://www.icsdeandre.edu.it/
-06:17:08 [488/566] ISTITUTO COMPRENSIVO - FRANCESCHI/TREZZANO S/ letto     voci=  7 utili= 0 
-06:17:12   inizio ISTITUTO COMPRENSIVO - MADRE TERESA DI CALCUTTA https://www.mtcalcutta.eu/
-06:17:12 [489/566] ISTITUTO COMPRENSIVO - EUGENIO CURIEL/PAULLO  letto     voci= 12 utili= 0 
-06:17:13   inizio ISTITUTO COMPRENSIVO - GARIBALDI - CINISELLO B. https://iscgaribaldi.gov.it/
-06:17:13 [490/566] ISTITUTO COMPRENSIVO - I.CALVINO-MILANO       letto     voci= 12 utili= 1 
-06:17:13   inizio ISTITUTO COMPRENSIVO - IV/E. MONTALE - COLOGNO M. https://www.icsmontale.edu.it/
-06:17:13 [491/566] ISTITUTO COMPRENSIVO - MADRE TERESA DI CALCUT letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:17:14   inizio ISTITUTO COMPRENSIVO - I.C. A.MANZONI - CORMANO https://www.icmanzonicormano.edu.it/
-06:17:14 [492/566] Istituto Comprensivo Margherita Hack          letto     voci=  9 utili= 0 
-06:17:18   inizio ISTITUTO COMPRENSIVO - 'E.FERMI' - CUSANO M. https://icfermicusano.edu.it/
-06:17:18 [493/566] ISTITUTO COMPRENSIVO - I.C. BUONARROTI-CORSIC letto     voci=  5 utili= 0 
-06:17:18   inizio ISTITUTO COMPRENSIVO - IC A.DIAZ - VAPRIO D'ADDA https://www.icsdiazvaprio.edu.it/
-06:17:18 [494/566] ISTITUTO COMPRENSIVO - GARIBALDI - CINISELLO  non letto voci=  0 utili= 0 sito irraggiungibile
-06:17:20   inizio ISTITUTO COMPRENSIVO - I.C. LUIGI GALVANI - MILANO https://www.icgalvani.edu.it/agid
-06:17:20 [495/566] Istituto Comprensivo A.Frank                  letto     voci=  3 utili= 0 
-06:17:22   inizio ISTITUTO COMPRENSIVO - ALESSANDRO MANZONI https://www.pozzuoloscuole.edu.it/
-06:17:22 [496/566] ISTITUTO COMPRENSIVO - I.C. LUIGI GALVANI - M letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:17:32   inizio ISTITUTO COMPRENSIVO - MILANO - SPIGA https://www.iscsmilanospiga.edu.it/
-06:17:32 [497/566] ISTITUTO COMPRENSIVO - G.PASCOLI- SESTO S.GIO letto     voci= 14 utili= 0 
-06:17:36   inizio ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO A.B. S https://www.icsabin.edu.it/
-06:17:36 [498/566] ISTITUTO COMPRENSIVO - MILANO - SPIGA         letto     voci=  6 utili= 0 
-06:17:38   inizio ISTITUTO COMPRENSIVO - MASCAGNI -MELZO https://www.scuolamascagni.edu.it/
-06:17:38 [499/566] ISTITUTO COMPRENSIVO - FABRIZIO DE ANDRE'     letto     voci= 11 utili= 1 
-06:17:39   inizio ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO L.DA V https://www.icsettalarodano.edu.it/
-06:17:39 [500/566] IC RITA LEVI-MONTALCINI                       letto     voci=  4 utili= 0 
-06:17:43   inizio ISTITUTO COMPRENSIVO - ICS BORSI - MILANO https://www.istitutocomprensivoborsi.edu.it/
-06:17:43 [501/566] ISTITUTO COMPRENSIVO - MASCAGNI -MELZO        letto     voci= 20 utili= 0 
-06:17:44   inizio ISTITUTO COMPRENSIVO - RICCARDO MASSA https://www.icriccardomassa.edu.it/
-06:17:44 [502/566] ISTITUTO COMPRENSIVO - IV/E. MONTALE - COLOGN letto     voci=  7 utili= 0 
-06:17:45   inizio ISTITUTO COMPRENSIVO ALDA MERINI https://www.icsaldamerini.edu.it/
-06:17:45 [503/566] ISTITUTO COMPRENSIVO - ICS BORSI - MILANO     letto     voci=  1 utili= 0 
-06:17:46   inizio ISTITUTO COMPRENSIVO - L. MANARA - MILANO https://istitutolucianomanara.edu.it/
-06:17:46 [504/566] ISTITUTO COMPRENSIVO - I.C. A.MANZONI - CORMA letto     voci=  0 utili= 0 
-06:17:47   inizio ISTITUTO COMPRENSIVO - I.BAROZZI - MILANO https://www.icsbarozzi.edu.it/
-06:17:47 [505/566] ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO A letto     voci=  1 utili= 0 
-06:17:48   inizio ISTITUTO COMPRENSIVO - CONFALONIERI-MILANO https://istitutoconfalonieri.edu.it/
-06:17:48 [506/566] ISTITUTO COMPRENSIVO - ALESSANDRO MANZONI     letto     voci= 12 utili= 0 
-06:17:52   inizio ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO BASIAN https://www.icbasiano.edu.it/
-06:17:52 [507/566] ISTITUTO COMPRENSIVO - I.BAROZZI - MILANO     non letto voci=  0 utili= 0 errore 509
-06:17:53   inizio ISTITUTO COMPRENSIVO - VITTORIO LOCCHI - MILANO https://www.comprensivolocchi.edu.it/
-06:17:53 [508/566] ISTITUTO COMPRENSIVO - 'E.FERMI' - CUSANO M.  letto     voci=  1 utili= 0 
-06:17:53   inizio ISTITUTO COMPRENSIVO - I.C. RINNOVATA PIZZIGONI https://www.scuolarinnovata.edu.it/
-06:17:53 [509/566] ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO L letto     voci=  5 utili= 0 
-06:18:01   inizio ISTITUTO COMPRENSIVO - VIA CONSOLE MARCELLO - MILA https://www.consolemarcello.edu.it/
-06:18:01 [510/566] ISTITUTO COMPRENSIVO - L. MANARA - MILANO     letto     voci=  6 utili= 0 
-06:18:01   inizio ISTITUTO COMPRENSIVO - A.SCARPA - MILANO https://www.icscarpa.edu.it/
-06:18:01 [511/566] ISTITUTO COMPRENSIVO - 'COPERNICO' CORSICO    letto     voci=107 utili= 6 
-06:18:06   inizio ISTITUTO COMPRENSIVO - VIA VIQUARTERIO https://www.icviquarterio.it/
-06:18:06 [512/566] ISTITUTO COMPRENSIVO - RICCARDO MASSA         letto     voci= 26 utili= 0 
-06:18:07   inizio ISTITUTO COMPRENSIVO - B.DE LA RIVA-LEGNANO https://www.icsbonvesin.edu.it/
-06:18:07 [513/566] ISTITUTO COMPRENSIVO ALDA MERINI              letto     voci= 10 utili= 0 
-06:18:10   inizio ISTITUTO COMPRENSIVO - MI/GIACOSA AGGR. S.M.S.- MI https://iccappelli.edu.it/
-06:18:10 [514/566] ISTITUTO COMPRENSIVO - IC A.DIAZ - VAPRIO D'A letto     voci= 27 utili= 1 
-06:18:11   inizio ISTITUTO COMPRENSIVO - SANDRO PERTINI https://www.icspertinimilano.edu.it/
-06:18:11 [515/566] ISTITUTO COMPRENSIVO - A.SCARPA - MILANO      letto     voci= 16 utili= 0 
-06:18:14   inizio Istituto Comprensivo Locatelli - Quasimodo https://www.icslocatelli-quasimodo.gov.it/
-06:18:14 [516/566] ISTITUTO COMPRENSIVO - VIA VIQUARTERIO        letto     voci= 12 utili= 0 
-06:18:16   inizio ISTITUTO COMPRENSIVO - R.PEZZANI - MILANO https://www.icpezzani.edu.it/
-06:18:16 [517/566] ISTITUTO COMPRENSIVO - MI/GIACOSA AGGR. S.M.S letto     voci= 19 utili= 0 
-06:18:17   inizio ISTITUTO COMPRENSIVO - CINQUE GIORNATE - MILANO https://www.iccinquegiornate.edu.it/
-06:18:17 [518/566] ISTITUTO COMPRENSIVO - CONFALONIERI-MILANO    letto     voci=  4 utili= 0 
-06:18:19   inizio ISTITUTO COMPRENSIVO - S. AMBROGIO https://www.comprensivosantambrogio.edu.it/
-06:18:19 [519/566] Istituto Comprensivo Locatelli - Quasimodo    non letto voci=  0 utili= 0 sito irraggiungibile
-06:18:19   inizio ISTITUTO COMPRENSIVO - 'ILARIA ALPI' https://www.icilariaalpi.edu.it/
-06:18:19 [520/566] ISTITUTO COMPRENSIVO - SANDRO PERTINI         letto     voci=  5 utili= 0 
-06:18:26   inizio ISTITUTO COMPRENSIVO - 'ROSMINI' https://www.icr.edu.it/
-06:18:26 [521/566] ISTITUTO COMPRENSIVO - I.C. RINNOVATA PIZZIGO letto     voci= 11 utili= 0 
-06:18:26   inizio ISTITUTO COMPRENSIVO - I.C. MONTESSORI BOLLATE https://www.icmontessori.gov.it/
-06:18:26 [522/566] ISTITUTO COMPRENSIVO - R.PEZZANI - MILANO     letto     voci=  1 utili= 0 
-06:18:26   inizio ISTITUTO COMPRENSIVO - IC' ALESSANDRO VOLTA'/COLOG https://www.scuolavolta.edu.it/
-06:18:26 [523/566] ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO B letto     voci= 18 utili= 1 
-06:18:29   inizio ISTITUTO COMPRENSIVO - SCUOLA PRIMARIA 'KAROL WOJT https://www.icwojtylagarbagnate.edu.it/
-06:18:29 [524/566] ISTITUTO COMPRENSIVO - 'ILARIA ALPI'          letto     voci=  4 utili= 0 
-06:18:30   inizio ISTITUTO COMPRENSIVO - 25 APRILE - CORMANO https://ic25aprilecormano.edu.it/
-06:18:30 [525/566] ISTITUTO COMPRENSIVO - VITTORIO LOCCHI - MILA letto     voci=  6 utili= 0 
-06:18:31   inizio ISTITUTO SUPERIORE - VITTORIO BACHELET https://www.iisbachelet.it/
-06:18:31 [526/566] ISTITUTO COMPRENSIVO - I.C. MONTESSORI BOLLAT non letto voci=  0 utili= 0 sito irraggiungibile
-06:18:32   inizio ISTRUZIONE SECONDARIA SUPERIORE - CARLO CATTANEO https://www.iiscattaneomilano.it/
-06:18:32 [527/566] ISTITUTO COMPRENSIVO - B.DE LA RIVA-LEGNANO   letto     voci=  7 utili= 0 
-06:18:34   inizio ISTRUZIONE SECONDARIA SUPERIORE - ALTIERO SPINELLI https://www.iisaltierospinelli.it/
-06:18:34 [528/566] ISTITUTO COMPRENSIVO - IC' ALESSANDRO VOLTA'/ letto     voci=  3 utili= 0 
-06:18:37   inizio ISTRUZIONE SECONDARIA SUPERIORE - E.ALESSANDRINI https://www.iisalessandrini.it/
-06:18:37 [529/566] ISTRUZIONE SECONDARIA SUPERIORE - CARLO CATTA non letto voci=  0 utili= 0 sito irraggiungibile
-06:18:46   inizio ISTRUZIONE SECONDARIA SUPERIORE - ITALO CALVINO https://www.istitutocalvino.edu.it/
-06:18:46 [530/566] G. L. LAGRANGE (Milano)                       letto     voci= 10 utili= 0 
-06:18:47   inizio ISTRUZIONE SECONDARIA SUPERIORE - VINCENZO BENINI https://www.istitutobenini.edu.it/
-06:18:47 [531/566] ISTITUTO COMPRENSIVO - VIA CONSOLE MARCELLO - letto     voci= 16 utili= 2 
-06:18:55   inizio ISTRUZIONE SECONDARIA SUPERIORE - SALVADOR ALLENDE https://www.allendecustodi.edu.it/
-06:18:55 [532/566] ISTITUTO COMPRENSIVO - 25 APRILE - CORMANO    letto     voci=111 utili= 3 
-06:18:59   inizio ISTRUZIONE SECONDARIA SUPERIORE - CREMONA https://www.iiscremona.edu.it/
-06:18:59 [533/566] ISTITUTO COMPRENSIVO - 'ROSMINI'              letto     voci=  1 utili= 0 
-06:19:00   inizio ISTRUZIONE SECONDARIA SUPERIORE - LEONARDO DA VINC https://www.istitutoleonardodavinci.edu.it/
-06:19:00 [534/566] ISTITUTO COMPRENSIVO - CINQUE GIORNATE - MILA letto     voci= 69 utili= 0 
-06:19:00   inizio ISTRUZIONE SECONDARIA SUPERIORE - EUGENIO MONTALE https://www.iismontale.edu.it/
-06:19:00 [535/566] ISTITUTO COMPRENSIVO - S. AMBROGIO            letto     voci= 32 utili= 0 
-06:19:04   inizio ISTRUZIONE SECONDARIA SUPERIORE - ENRICO DE NICOLA https://www.iisdenicola.edu.it/
-06:19:04 [536/566] ISTRUZIONE SECONDARIA SUPERIORE - CREMONA     letto     voci=  2 utili= 0 
-06:19:08   inizio ISTRUZIONE SECONDARIA SUPERIORE - GALVANI https://www.iisgalvanimi.edu.it/
-06:19:08 [537/566] ISTRUZIONE SECONDARIA SUPERIORE - EUGENIO MON letto     voci=  9 utili= 0 
-06:19:09   inizio ISTRUZIONE SECONDARIA SUPERIORE - FRISI https://www.ipsfrisi.it/
-06:19:09 [538/566] ISTRUZIONE SECONDARIA SUPERIORE - SALVADOR AL letto     voci= 72 utili= 0 
-06:19:12   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'ORIANI-MAZZINI' https://www.orianimazzini.edu.it/
-06:19:12 [539/566] ISTRUZIONE SECONDARIA SUPERIORE - ENRICO DE N letto     voci=  7 utili= 0 
-06:19:15   inizio ISTRUZIONE SECONDARIA SUPERIORE - SEVERI - CORRENT https://www.severi-correnti.edu.it/
-06:19:15 [540/566] ISTRUZIONE SECONDARIA SUPERIORE - ALTIERO SPI letto     voci=  5 utili= 0 
-06:19:15   inizio ISTITUTO SUPERIORE - GREGORIO MENDEL https://agrariomendel.edu.it/
-06:19:15 [541/566] ISTRUZIONE SECONDARIA SUPERIORE - 'ORIANI-MAZ letto     voci=  1 utili= 0 
-06:19:16   inizio ISTITUTO SUPERIORE - PUECHER - OLIVETTI https://www.puecherolivetti.edu.it/
-06:19:16 [542/566] ISTITUTO SUPERIORE - VITTORIO BACHELET        letto     voci= 33 utili= 1 
-06:19:19   inizio ISTITUTO SUPERIORE - E.ALESSANDRINI https://www.alessandrinimainardi.it/
-06:19:19 [543/566] ISTRUZIONE SECONDARIA SUPERIORE - E.ALESSANDR letto     voci= 11 utili= 0 
-06:19:19   inizio LICEO CLASSICO - SALVATORE QUASIMODO https://liceoquasimodo.edu.it/
-06:19:19 [544/566] ISTITUTO COMPRENSIVO - SCUOLA PRIMARIA 'KAROL letto     voci= 13 utili= 1 
-06:19:24   inizio LICEO SCIENTIFICO - VITTORIO VENETO http://www.liceovittorioveneto.edu.it/
-06:19:24 [545/566] ISTITUTO SUPERIORE - E.ALESSANDRINI           letto     voci=  8 utili= 0 
-06:19:27   inizio LICEO SCIENTIFICO - VOLTA https://www.liceovolta.it/
-06:19:27 [546/566] ISTITUTO SUPERIORE - GREGORIO MENDEL          letto     voci= 17 utili= 1 
-06:19:28   inizio LICEO SCIENTIFICO - PRIMO LEVI https://www.levi.edu.it/
-06:19:28 [547/566] LICEO CLASSICO - SALVATORE QUASIMODO          letto     voci= 15 utili= 0 
-06:19:29   inizio LICEO SCIENTIFICO - 'P. BOTTONI' https://www.liceobottoni.gov.it/
-06:19:29 [548/566] LICEO SCIENTIFICO - VOLTA                     letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:19:29   inizio ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E https://www.ipfalck.edu.it/
-06:19:29 [549/566] ISTRUZIONE SECONDARIA SUPERIORE - LEONARDO DA letto     voci= 19 utili= 0 
-06:19:29   inizio ISTITUTO PROFESSIONALE INDUSTRIA E ARTIGIANATO - C https://www.ipsiacernusco.gov.it/
-06:19:29 [550/566] LICEO SCIENTIFICO - VITTORIO VENETO           letto     voci=  7 utili= 0 
-06:19:30   inizio ISTITUTO TECNICO COMMERCIALE - IST. TEC. STAT. AD  https://www.itsos-mariecurie.it/
-06:19:30 [551/566] ISTRUZIONE SECONDARIA SUPERIORE - ITALO CALVI letto     voci= 18 utili= 0 
-06:19:34   inizio ISTITUTO TECNICO PER ATTIVITA' SOCIALI - 'GIULIO N https://www.itasnatta.gov.it/
-06:19:34 [552/566] LICEO SCIENTIFICO - 'P. BOTTONI'              non letto voci=  0 utili= 0 sito irraggiungibile
-06:19:34   inizio ISTITUTO TECNICO INDUSTRIALE - CARTESIO https://www.itiscartesio.edu.it/
-06:19:34 [553/566] ISTITUTO PROFESSIONALE INDUSTRIA E ARTIGIANAT non letto voci=  0 utili= 0 sito irraggiungibile
-06:19:34   inizio IIS EVANGELISTA TORRICELLI https://www.torricellimi.edu.it/
-06:19:34 [554/566] ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCI letto     voci=  5 utili= 0 
-06:19:35   inizio CONVITTO NAZIONALE - L. LONGONE https://www.convittolongone.it/
-06:19:35 [555/566] ISTITUTO TECNICO COMMERCIALE - IST. TEC. STAT letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:19:37   inizio IIS "B.Cavalieri - D.Marignoni" https://www.cavalierimarignoni.it/
-06:19:37 [556/566] ISTITUTO SUPERIORE - PUECHER - OLIVETTI       letto     voci=  0 utili= 0 
-06:19:38 [557/566] ISTRUZIONE SECONDARIA SUPERIORE - VINCENZO BE letto     voci= 11 utili= 0 
-06:19:38 [558/566] ISTITUTO TECNICO PER ATTIVITA' SOCIALI - 'GIU non letto voci=  0 utili= 0 sito irraggiungibile
-06:19:39 [559/566] ISTITUTO TECNICO INDUSTRIALE - CARTESIO       non letto voci=  0 utili= 0 sito irraggiungibile
-06:19:39 [560/566] IIS EVANGELISTA TORRICELLI                    non letto voci=  0 utili= 0 errore 509
-06:19:41 [561/566] ISTRUZIONE SECONDARIA SUPERIORE - GALVANI     letto     voci=  8 utili= 0 
-06:19:42 [562/566] CONVITTO NAZIONALE - L. LONGONE               letto     voci=  0 utili= 0 sezione avvisi non trovata
-06:19:44 [563/566] IIS "B.Cavalieri - D.Marignoni"               letto     voci= 11 utili= 0 
-06:19:47 [564/566] LICEO SCIENTIFICO - PRIMO LEVI                letto     voci= 24 utili= 0 
-06:19:58 [565/566] ISTRUZIONE SECONDARIA SUPERIORE - SEVERI - CO letto     voci= 53 utili= 6 
-06:20:55 [566/566] ISTRUZIONE SECONDARIA SUPERIORE - FRISI       non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-06:21:22 ANAC pubblicità legale: 3 avvisi letti, 0 utili
-06:21:29 Sintel Lombardia: 361 avvisi letti, 63 utili
-06:21:30 FINE: 216 avvisi utili, 444/576 siti letti, 4578 richieste, 25 min
+13:22:16 Milano: 641 enti {'Biblioteca': 65, 'Scuola': 438, 'Altro ente': 6, 'Comune': 132}
+13:22:16   inizio Anci Lombardia https://www.anci.lombardia.it/
+13:22:16   inizio Azienda Sociale Sud Est Milano https://www.incrocicomuni.it/servizi/notizie/notizie_homepage.aspx
+13:22:16   inizio Comune di Abbiategrasso https://www.comune.abbiategrasso.mi.it/
+13:22:16   inizio Comune di Albairate https://www.comune.albairate.mi.it/
+13:22:16   inizio Comune di Arconate https://www.arconate.org/
+13:22:16   inizio Comune di Arese https://www.comune.arese.mi.it/
+13:22:16   inizio Comune di Arluno https://www.comune.arluno.mi.it/
+13:22:16   inizio Comune di Assago https://www.comune.assago.mi.it/
+13:22:16   inizio Comune di Baranzate https://www.comune.baranzate.mi.it/
+13:22:16   inizio Comune di Bareggio https://www.comune.bareggio.mi.it/
+13:22:18   inizio Comune di Basiano https://www.unione.basianomasate.mi.it/
+13:22:18 [1/602] Comune di Arconate                            letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:22:24   inizio Comune di Basiglio https://www.comune.basiglio.mi.it/
+13:22:24 [2/602] Azienda Sociale Sud Est Milano                letto     voci= 17 utili= 0 
+13:22:34   inizio Comune di Bellinzago Lombardo https://www.comune.bellinzagolombardo.mi.it/
+13:22:34 [3/602] Comune di Albairate                           letto     voci= 61 utili= 0 
+13:22:34   inizio Comune di Bernate Ticino https://www.comune.bernateticino.mi.it/
+13:22:34 [4/602] Comune di Bareggio                            letto     voci= 10 utili= 0 
+13:22:37   inizio Comune di Besate https://www.comune.besate.mi.it/
+13:22:37 [5/602] Comune di Baranzate                           letto     voci= 49 utili= 0 
+13:22:37   inizio Comune di Binasco https://www.comune.binasco.mi.it/
+13:22:37 [6/602] Comune di Basiglio                            letto     voci= 21 utili= 0 
+13:22:38   inizio Comune di Boffalora Sopra Ticino https://comune.boffalorasopraticino.mi.it/
+13:22:38 [7/602] Comune di Besate                              non letto voci=  0 utili= 0 bloccato da robots.txt
+13:22:41   inizio Comune di Bollate https://www.comune.bollate.mi.it/
+13:22:41 [8/602] Comune di Boffalora Sopra Ticino              non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 503)
+13:22:41   inizio Comune di Bresso https://www.bresso.net/
+13:22:41 [9/602] Comune di Arluno                              letto     voci= 29 utili= 0 
+13:22:43   inizio Comune di Bubbiano https://www.comune.bubbiano.mi.it/
+13:22:43 [10/602] Comune di Basiano                             letto     voci= 28 utili= 0 
+13:22:46   inizio Comune di Buccinasco https://www.comune.buccinasco.mi.it/
+13:22:46 [11/602] Comune di Bernate Ticino                      letto     voci= 57 utili= 0 
+13:22:52   inizio Comune di Buscate https://www.comune.buscate.mi.it/
+13:22:52 [12/602] Comune di Arese                               letto     voci= 48 utili= 0 
+13:22:52   inizio Comune di Bussero https://www.comune.bussero.mi.it/
+13:22:52 [13/602] Comune di Bellinzago Lombardo                 letto     voci= 20 utili= 0 
+13:22:57   inizio Comune di Busto Garolfo https://www.comune.bustogarolfo.mi.it/
+13:22:57 [14/602] Comune di Abbiategrasso                       letto     voci=155 utili= 1 
+13:23:01   inizio Comune di Calvignasco https://www.comune.calvignasco.mi.it/
+13:23:01 [15/602] Comune di Bollate                             letto     voci= 46 utili= 0 
+13:23:04   inizio Comune di Cambiago https://www.comune.cambiago.mi.it/
+13:23:04 [16/602] Comune di Binasco                             letto     voci= 47 utili= 0 
+13:23:04   inizio Comune di Canegrate https://www.comune.canegrate.mi.it/
+13:23:04 [17/602] Comune di Assago                              letto     voci=123 utili= 0 
+13:23:18   inizio Comune di Carpiano https://www.comune.carpiano.mi.it/
+13:23:18 [18/602] Comune di Cambiago                            letto     voci= 10 utili= 0 
+13:23:19   inizio Comune di Carugate https://www.comune.carugate.mi.it/
+13:23:19 [19/602] Comune di Carpiano                            non letto voci=  0 utili= 0 bloccato da robots.txt
+13:23:19   inizio Comune di Casarile https://www.comune.casarile.mi.it/
+13:23:19 [20/602] Comune di Buscate                             letto     voci=121 utili= 0 
+13:23:20   inizio Comune di Casorezzo https://www.comune.casorezzo.mi.it/
+13:23:20 [21/602] Comune di Carugate                            non letto voci=  0 utili= 0 bloccato da robots.txt
+13:23:20   inizio Comune di Cassano d'Adda https://www.comune.cassanodadda.mi.it/
+13:23:20 [22/602] Comune di Casorezzo                           non letto voci=  0 utili= 0 bloccato da robots.txt
+13:23:27   inizio Comune di Pero https://www.comune.pero.mi.it/
+13:23:27 [23/602] Comune di Canegrate                           letto     voci= 43 utili= 0 
+13:23:28   inizio Comune di Cassina De' Pecchi https://www.comune.cassinadepecchi.mi.it/
+13:23:28 [24/602] Comune di Bussero                             letto     voci= 90 utili= 0 
+13:23:39   inizio Comune di Cassinetta di Lugagnano https://www.comune.cassinettadilugagnano.mi.it/
+13:23:39 [25/602] Comune di Casarile                            letto     voci= 21 utili= 1 
+13:23:40   inizio Comune di Castano Primo https://www.comune.castanoprimo.mi.it/
+13:23:40 [26/602] Comune di Buccinasco                          letto     voci=192 utili= 1 
+13:23:40   inizio Comune di Cernusco sul Naviglio https://www.comune.cernuscosulnaviglio.mi.it/
+13:23:40 [27/602] Comune di Cassinetta di Lugagnano             non letto voci=  0 utili= 0 bloccato da robots.txt
+13:23:45   inizio Comune di Cerro al Lambro https://www.comune.cerroallambro.mi.it/
+13:23:45 [28/602] Comune di Cassina De' Pecchi                  letto     voci= 24 utili= 0 
+13:23:47   inizio Comune di Cerro Maggiore https://www.cerromaggiore.org/
+13:23:47 [29/602] Comune di Calvignasco                         letto     voci= 25 utili= 4 
+13:23:48   inizio Comune di Cesano Boscone https://www.comune.cesano-boscone.mi.it/
+13:23:48 [30/602] Comune di Bresso                              letto     voci=263 utili= 8 
+13:23:49   inizio Comune di Cesate https://www.comune.cesate.mi.it/
+13:23:49 [31/602] Comune di Busto Garolfo                       letto     voci=178 utili= 0 
+13:23:53   inizio Comune di Cinisello Balsamo https://www.comune.cinisello-balsamo.mi.it/
+13:23:53 [32/602] Comune di Cerro Maggiore                      letto     voci=  2 utili= 0 
+13:23:56   inizio Comune di Cisliano https://www.comune.cisliano.mi.it/
+13:23:56 [33/602] Comune di Cernusco sul Naviglio               letto     voci=  7 utili= 0 
+13:24:02   inizio Comune di Cologno Monzese https://www.comune.colognomonzese.mi.it/
+13:24:02 [34/602] Comune di Castano Primo                       letto     voci= 24 utili= 0 
+13:24:05   inizio Comune di Colturano https://comune.colturano.mi.it/
+13:24:05 [35/602] Comune di Cerro al Lambro                     letto     voci= 24 utili= 0 
+13:24:05   inizio Comune di Corbetta https://www.comune.corbetta.mi.it/
+13:24:05 [36/602] Comune di Cisliano                            letto     voci= 14 utili= 0 
+13:24:05   inizio Comune di Cormano https://www.comune.cormano.mi.it/
+13:24:05 [37/602] Comune di Cesano Boscone                      letto     voci= 24 utili= 0 
+13:24:11   inizio Comune di Cornaredo https://www.comune.cornaredo.mi.it/
+13:24:11 [38/602] Comune di Cassano d'Adda                      letto     voci= 73 utili= 0 
+13:24:11   inizio Comune di Morimondo https://www.comune.morimondo.mi.it/
+13:24:11 [39/602] Comune di Cesate                              letto     voci= 10 utili= 0 
+13:24:12   inizio Comune di Corsico https://www.comune.corsico.mi.it/
+13:24:12 [40/602] Anci Lombardia                                letto     voci= 42 utili= 0 
+13:24:22   inizio Comune di Cuggiono https://www.comune.cuggiono.mi.it/
+13:24:22 [41/602] Comune di Corbetta                            letto     voci=228 utili=19 
+13:24:24   inizio Comune di Cusago https://www.comune.cusago.mi.it/
+13:24:24 [42/602] Comune di Cormano                             letto     voci= 34 utili= 0 
+13:24:24   inizio Comune di Cusano Milanino https://www.comune.cusano-milanino.mi.it/
+13:24:24 [43/602] Comune di Cusago                              non letto voci=  0 utili= 0 bloccato da robots.txt
+13:24:27   inizio Comune di Dairago https://www.comune.dairago.mi.it/
+13:24:27 [44/602] Comune di Pero                                letto     voci=152 utili= 0 
+13:24:35   inizio Comune di Dresano https://www.comune.dresano.mi.it/
+13:24:35 [45/602] Comune di Cinisello Balsamo                   letto     voci= 58 utili= 1 
+13:24:37   inizio Comune di Gaggiano https://www.comune.gaggiano.mi.it/
+13:24:37 [46/602] Comune di Cornaredo                           letto     voci= 28 utili= 0 
+13:24:38   inizio Comune di Garbagnate Milanese https://www.comune.garbagnate-milanese.mi.it/
+13:24:38 [47/602] Comune di Cuggiono                            letto     voci=  9 utili= 0 
+13:24:43   inizio Comune di Gessate https://www.comune.gessate.mi.it/
+13:24:43 [48/602] Comune di Morimondo                           letto     voci= 60 utili= 0 
+13:24:49   inizio Comune di Gorgonzola https://www.comune.gorgonzola.mi.it/
+13:24:49 [49/602] Comune di Gaggiano                            letto     voci= 48 utili= 0 
+13:24:51   inizio Comune di Grezzago https://www.comune.grezzago.mi.it/
+13:24:51 [50/602] Comune di Garbagnate Milanese                 letto     voci=  6 utili= 0 
+13:24:53   inizio Comune di Gudo Visconti https://www.comune.gudovisconti.mi.it/
+13:24:53 [51/602] Comune di Cologno Monzese                     letto     voci=131 utili= 0 
+13:24:54   inizio Comune di Inveruno https://comune.inveruno.mi.it/
+13:24:54 [52/602] Comune di Gudo Visconti                       non letto voci=  0 utili= 0 bloccato da robots.txt
+13:24:57   inizio Comune di Inzago https://www.comune.inzago.mi.it/
+13:24:57 [53/602] Comune di Grezzago                            letto     voci= 26 utili= 0 
+13:25:00   inizio Comune di Lacchiarella https://www.comune.lacchiarella.mi.it/
+13:25:00 [54/602] Comune di Cusano Milanino                     letto     voci= 17 utili= 0 
+13:25:07   inizio Comune di Lainate https://www.comune.lainate.mi.it/
+13:25:07 [55/602] Comune di Colturano                           letto     voci=154 utili= 0 
+13:25:12   inizio Comune di Legnano https://comune.legnano.mi.it/
+13:25:12 [56/602] Comune di Lacchiarella                        letto     voci= 32 utili= 0 
+13:25:12   inizio Comune di Liscate https://www.comune.liscate.mi.it/
+13:25:12 [57/602] Comune di Inzago                              letto     voci=109 utili= 0 
+13:25:19   inizio Comune di Locate di Triulzi https://www.comune.locateditriulzi.mi.it/
+13:25:19 [58/602] Comune di Gorgonzola                          letto     voci= 14 utili= 0 
+13:25:26   inizio Comune di Magenta https://www.comune.magenta.mi.it/
+13:25:26 [59/602] Comune di Legnano                             letto     voci= 10 utili= 0 
+13:25:26   inizio Comune di Magnago https://www.comune.magnago.mi.it/
+13:25:26 [60/602] Comune di Inveruno                            letto     voci= 41 utili= 0 
+13:25:27   inizio Comune di Marcallo con Casone https://www.marcallo.it/
+13:25:27 [61/602] Comune di Locate di Triulzi                   letto     voci=  6 utili= 0 
+13:25:29   inizio Comune di Mediglia https://www.comune.mediglia.mi.it/
+13:25:29 [62/602] Comune di Dresano                             letto     voci=143 utili= 0 
+13:25:30   inizio Comune di Melegnano https://www.comune.melegnano.mi.it/
+13:25:30 [63/602] Comune di Liscate                             letto     voci= 24 utili= 0 
+13:25:37   inizio Comune di Melzo https://www.comune.melzo.mi.it/
+13:25:37 [64/602] Comune di Bubbiano                            letto     voci= 16 utili= 0 
+13:25:41   inizio Comune di Mesero https://www.comune.mesero.mi.it/
+13:25:41 [65/602] Comune di Corsico                             letto     voci= 62 utili= 1 
+13:25:42   inizio Comune di Milano https://www.comune.milano.it/
+13:25:42 [66/602] Comune di Melegnano                           letto     voci= 23 utili= 0 
+13:25:44   inizio Comune di Motta Visconti https://comune.mottavisconti.mi.it/
+13:25:44 [67/602] Comune di Marcallo con Casone                 letto     voci=180 utili= 0 
+13:25:49   inizio Comune di Nerviano https://www.comune.nerviano.mi.it/
+13:25:49 [68/602] Comune di Gessate                             letto     voci=130 utili= 0 
+13:25:53   inizio Comune di Nosate https://www.comune.nosate.mi.it/
+13:25:53 [69/602] Comune di Magenta                             letto     voci= 18 utili= 0 
+13:25:54   inizio Comune di Novate Milanese https://www.comune.novate-milanese.mi.it/
+13:25:54 [70/602] Comune di Magnago                             letto     voci= 20 utili= 2 
+13:25:55   inizio Comune di Noviglio https://www.comune.noviglio.mi.it/
+13:25:55 [71/602] Comune di Melzo                               letto     voci= 25 utili= 0 
+13:26:03   inizio Comune di Opera https://www.comune.opera.mi.it/
+13:26:03 [72/602] Comune di Motta Visconti                      letto     voci= 81 utili= 1 
+13:26:03   inizio Comune di Ossona https://www.comune.ossona.mi.it/
+13:26:03 [73/602] Comune di Nosate                              letto     voci= 72 utili= 0 
+13:26:04   inizio Comune di Ozzero https://www.comune.ozzero.mi.it/
+13:26:04 [74/602] Comune di Opera                               non letto voci=  0 utili= 0 bloccato da robots.txt
+13:26:04   inizio Comune di Paderno Dugnano https://www.comune.paderno-dugnano.mi.it/
+13:26:04 [75/602] Comune di Nerviano                            letto     voci= 12 utili= 0 
+13:26:06   inizio Comune di Pantigliate https://www.comune.pantigliate.mi.it/
+13:26:06 [76/602] Comune di Lainate                             letto     voci=  2 utili= 0 
+13:26:07   inizio Comune di Parabiago https://www.comune.parabiago.mi.it/
+13:26:07 [77/602] Comune di Mesero                              letto     voci= 38 utili= 1 
+13:26:16   inizio Comune di Paullo https://www.comune.paullo.mi.it/
+13:26:16 [78/602] Comune di Ossona                              letto     voci=108 utili= 4 
+13:26:22   inizio Comune di Peschiera Borromeo https://www.comune.peschieraborromeo.mi.it/
+13:26:22 [79/602] Comune di Pantigliate                         letto     voci= 12 utili= 0 
+13:26:28   inizio Comune di Pieve Emanuele https://www.comune.pieveemanuele.mi.it/
+13:26:28 [80/602] Comune di Parabiago                           letto     voci= 20 utili= 0 
+13:26:30   inizio Comune di Pioltello https://www.comune.pioltello.mi.it/
+13:26:30 [81/602] Comune di Dairago                             letto     voci= 16 utili= 0 
+13:26:31   inizio Comune di Pogliano Milanese https://comune.poglianomilanese.mi.it/
+13:26:31 [82/602] Comune di Noviglio                            letto     voci=194 utili= 2 
+13:26:32   inizio Comune di Pozzo D'Adda https://www.comune.pozzodadda.mi.it/
+13:26:32 [83/602] Comune di Ozzero                              letto     voci= 93 utili= 0 
+13:26:40   inizio Comune di Pozzuolo Martesana https://www.comune.pozzuolomartesana.mi.it/
+13:26:40 [84/602] Comune di Paullo                              letto     voci= 33 utili= 0 
+13:26:41   inizio Comune di Pregnana Milanese https://www.comune.pregnana.mi.it/
+13:26:41 [85/602] Comune di Mediglia                            letto     voci= 42 utili= 0 
+13:26:45   inizio Comune di Rescaldina https://www.comune.rescaldina.mi.it/
+13:26:45 [86/602] Comune di Milano                              letto     voci= 29 utili= 1 
+13:26:48   inizio Comune di Rho https://www.comune.rho.mi.it/
+13:26:48 [87/602] Comune di Pozzuolo Martesana                  letto     voci= 18 utili= 0 
+13:26:51   inizio Comune di Robecchetto con Induno https://www.comune.robecchetto-con-induno.mi.it/
+13:26:51 [88/602] Comune di Paderno Dugnano                     letto     voci= 49 utili= 2 
+13:26:52   inizio Comune di Robecco Sul Naviglio https://www.comune.robeccosulnaviglio.mi.it/
+13:26:52 [89/602] Comune di Novate Milanese                     letto     voci= 68 utili= 1 
+13:26:52   inizio Comune di Rodano https://www.comune.rodano.mi.it/
+13:26:52 [90/602] Comune di Pozzo D'Adda                        letto     voci= 62 utili= 0 
+13:26:53   inizio Comune di Rosate https://www.comune.rosate.mi.it/
+13:26:53 [91/602] Comune di Rodano                              non letto voci=  0 utili= 0 bloccato da robots.txt
+13:27:02   inizio Comune di Rozzano https://www.comune.rozzano.mi.it/
+13:27:02 [92/602] Comune di Robecco Sul Naviglio                letto     voci= 20 utili= 0 
+13:27:02   inizio Comune di San Colombano al Lambro https://www.comune.sancolombanoallambro.mi.it/
+13:27:02 [93/602] Comune di Rescaldina                          letto     voci= 23 utili= 0 
+13:27:13   inizio Comune di San Donato Milanese https://www.comune.sandonatomilanese.mi.it/
+13:27:13 [94/602] Comune di Pogliano Milanese                   letto     voci= 14 utili= 0 
+13:27:13   inizio Comune di San Giorgio Su Legnano https://www.comune.sangiorgiosulegnano.mi.it/
+13:27:13 [95/602] Comune di Pregnana Milanese                   letto     voci= 48 utili= 0 
+13:27:17   inizio Comune di San Giuliano Milanese https://www.comune.sangiulianomilanese.mi.it/
+13:27:17 [96/602] Comune di Rozzano                             letto     voci= 13 utili= 0 
+13:27:20   inizio Comune di Santo Stefano Ticino https://www.comune.santostefanoticino.mi.it/
+13:27:20 [97/602] Comune di San Colombano al Lambro             letto     voci= 28 utili= 0 
+13:27:22   inizio Comune di San Vittore Olona https://www.comune.sanvittoreolona.mi.it/
+13:27:22 [98/602] Comune di San Donato Milanese                 letto     voci=  1 utili= 0 
+13:27:22   inizio Comune di San Zenone al Lambro https://www.comune.sanzenoneallambro.mi.it/
+13:27:22 [99/602] Comune di Pioltello                           letto     voci= 78 utili= 2 
+13:27:29   inizio Comune di Sedriano https://www.comune.sedriano.mi.it/
+13:27:29 [100/602] Comune di San Giorgio Su Legnano              letto     voci= 26 utili= 0 
+13:27:33   inizio Comune di Segrate https://www.comune.segrate.mi.it/
+13:27:33 [101/602] Comune di Robecchetto con Induno              letto     voci= 50 utili= 3 
+13:27:35   inizio Comune di Senago https://www.comune.senago.mi.it/
+13:27:35 [102/602] Comune di Peschiera Borromeo                  letto     voci=336 utili=28 
+13:27:44   inizio Comune di Sesto San Giovanni https://www.comune.sestosangiovanni.mi.it/
+13:27:44 [103/602] Comune di Rosate                              letto     voci=138 utili= 2 
+13:27:46   inizio Comune di Settala https://www.comune.settala.mi.it/
+13:27:46 [104/602] Comune di San Vittore Olona                   letto     voci=  6 utili= 0 
+13:27:50   inizio Comune di Settimo Milanese https://www.comune.settimomilanese.mi.it/
+13:27:50 [105/602] Comune di San Giuliano Milanese               letto     voci=  1 utili= 0 
+13:27:55   inizio Comune di Solaro https://www.comune.solaro.mi.it/
+13:27:55 [106/602] Comune di Pieve Emanuele                      letto     voci=160 utili= 0 
+13:27:56   inizio Comune di Trezzano Rosa https://www.comune.trezzanorosa.mi.it/
+13:27:56 [107/602] Comune di Solaro                              non letto voci=  0 utili= 0 bloccato da robots.txt
+13:27:59   inizio Comune di Trezzano Sul Naviglio https://www.comune.trezzano-sul-naviglio.mi.it/
+13:27:59 [108/602] Comune di San Zenone al Lambro                letto     voci=112 utili= 1 
+13:27:59   inizio Comune di Trezzo Sull'Adda https://www.comune.trezzosulladda.mi.it/
+13:27:59 [109/602] Comune di Santo Stefano Ticino                letto     voci=  5 utili= 0 
+13:27:59   inizio Comune di Tribiano https://www.comune.tribiano.mi.it/
+13:27:59 [110/602] Comune di Sedriano                            letto     voci= 30 utili= 0 
+13:28:04   inizio Comune di Truccazzano https://www.comune.truccazzano.mi.it/
+13:28:04 [111/602] Comune di Senago                              letto     voci= 25 utili= 0 
+13:28:05   inizio Comune di Turbigo https://www.comune.turbigo.mi.it/
+13:28:05 [112/602] Comune di Settala                             letto     voci=631 utili= 0 
+13:28:06   inizio Comune di Vanzaghello https://www.comune.vanzaghello.mi.it/
+13:28:06 [113/602] Comune di Settimo Milanese                    letto     voci= 12 utili= 0 
+13:28:08   inizio Comune di Vanzago https://www.comune.vanzago.mi.it/
+13:28:08 [114/602] Comune di Tribiano                            letto     voci= 20 utili= 0 
+13:28:17   inizio Comune di Vaprio d'Adda https://www.comune.vapriodadda.mi.it/
+13:28:17 [115/602] Comune di Truccazzano                         letto     voci= 22 utili= 0 
+13:28:20   inizio Comune di Vernate https://www.comune.vernate.mi.it/
+13:28:20 [116/602] Comune di Trezzo Sull'Adda                    letto     voci= 46 utili= 1 
+13:28:23   inizio Comune di Vignate https://www.comune.vignate.mi.it/
+13:28:23 [117/602] Comune di Vanzago                             letto     voci= 78 utili= 2 
+13:28:23   inizio Comune di Villa Cortese https://comune.villacortese.mi.it/
+13:28:23 [118/602] Comune di Vanzaghello                         letto     voci= 11 utili= 0 
+13:28:26   inizio Comune di Vimodrone https://www.comune.vimodrone.mi.it/
+13:28:26 [119/602] Comune di Trezzano Rosa                       letto     voci= 49 utili= 0 
+13:28:30   inizio Comune di Vittuone https://www.comune.vittuone.mi.it/
+13:28:30 [120/602] Comune di Turbigo                             letto     voci=123 utili= 0 
+13:28:32   inizio Comune di Vizzolo Predabissi https://www.comune.vizzolopredabissi.mi.it/
+13:28:32 [121/602] Comune di Vernate                             letto     voci=  8 utili= 0 
+13:28:40   inizio Comune di Zibido San Giacomo https://www.comune.zibidosangiacomo.mi.it/
+13:28:40 [122/602] Comune di Villa Cortese                       letto     voci=  2 utili= 0 
+13:28:42   inizio Comune di Vermezzo Con Zelo https://www.comune.vermezzoconzelo.mi.it/
+13:28:42 [123/602] Comune di Trezzano Sul Naviglio               letto     voci= 82 utili= 0 
+13:28:47   inizio Comune di Pessano Con Bornago https://www.comune.pessanoconbornago.mi.it/
+13:28:47 [124/602] Comune di Vignate                             letto     voci= 25 utili= 0 
+13:28:47   inizio Unione di Comuni Lombarda Adda Martesana http://www.unioneaddamartesana.it/
+13:28:47 [125/602] Comune di Vittuone                            letto     voci=127 utili= 8 
+13:28:53   inizio Unione Dei Comuni I Fontanili https://www.unioneifontanili.it/
+13:28:53 [126/602] Comune di Vaprio d'Adda                       letto     voci=151 utili= 0 
+13:28:54   inizio Unione Lombarda Dei Comuni di Basiano e Masate https://www.unione.basianomasate.mi.it/
+13:28:54 [127/602] Comune di Segrate                             letto     voci=  3 utili= 1 
+13:28:55   inizio IC VIA DEI SALICI (Legnano) https://htpp/WWW.ICSVIADEISALICI.IT
+13:28:55 [128/602] Unione Dei Comuni I Fontanili                 letto     voci=  1 utili= 0 
+13:28:55   inizio I.C. TIZIANO TERZANI (Cassinetta Di Lugagnano) https://www.icterzani.edu.it/
+13:28:55 [129/602] Comune di Vizzolo Predabissi                  letto     voci= 23 utili= 0 
+13:29:00   inizio IC DI VIA CAIROLI (Lainate) https://www.icscairoli.edu.it/
+13:29:00 [130/602] Unione di Comuni Lombarda Adda Martesana      letto     voci= 26 utili= 0 
+13:29:01   inizio IC CAVALIERI (Milano) https://www.iccavalieri.gov.it/
+13:29:01 [131/602] IC VIA DEI SALICI (Legnano)                   non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:02   inizio IC G.PASCOLI (Sesto San Giovanni) https://www.icsestopascoli.gov.it/
+13:29:02 [132/602] Comune di Sesto San Giovanni                  letto     voci=161 utili= 5 
+13:29:06   inizio IC ADA NEGRI (Motta Visconti) https://www.icmottavisconti.it/
+13:29:06 [133/602] IC CAVALIERI (Milano)                         non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:06   inizio IC CARLO E. BUSCAGLIA (Cinisello Balsamo) https://www.icbuscaglia.gov.it/
+13:29:06 [134/602] Comune di Rho                                 letto     voci=718 utili= 2 
+13:29:06   inizio IC VIA SCIALOIA (Milano) https://www.icscialoia.edu.it/
+13:29:06 [135/602] Comune di Vermezzo Con Zelo                   letto     voci= 85 utili= 0 
+13:29:07   inizio C. VARALLI (Milano) https://www.iisvaralli.edu.it/
+13:29:07 [136/602] IC G.PASCOLI (Sesto San Giovanni)             non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:11   inizio IC GOBETTI (Trezzano Sul Naviglio) https://www.icsgobetti.edu.it/
+13:29:11 [137/602] IC ADA NEGRI (Motta Visconti)                 non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:11   inizio IC M. GANDHI (Trezzano Rosa) https://www.icsgandhi.edu.it/
+13:29:11 [138/602] Unione Lombarda Dei Comuni di Basiano e Masat letto     voci= 28 utili= 0 
+13:29:11   inizio IC - MORANTE - FILZI (Milano) https://www.icselsamorante.edu.it/
+13:29:11 [139/602] I.C. TIZIANO TERZANI (Cassinetta Di Lugagnano letto     voci=  0 utili= 0 
+13:29:11   inizio L. V. BERTARELLI - FERRARIS (Milano) https://www.bertarelliferraris.edu.it/
+13:29:11 [140/602] IC CARLO E. BUSCAGLIA (Cinisello Balsamo)     non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:12   inizio M. CURIE - P. SRAFFA (Milano) https://www.iiscuriesraffa.it/
+13:29:12 [141/602] IC DI VIA CAIROLI (Lainate)                   letto     voci=  2 utili= 0 
+13:29:17   inizio I.C. ALDA FAIP0' (Cambiago) https://www.icgessate.edu.it/
+13:29:17 [142/602] IC - MORANTE - FILZI (Milano)                 non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:22   inizio IST. OMNICOMPRENSIVO MUSICALE (Milano) https://www.ioms.edu.it/
+13:29:22 [143/602] IC VIA SCIALOIA (Milano)                      letto     voci= 10 utili= 0 
+13:29:22   inizio IC IV E. MONTALE (Cologno Monzese) https://www.icsmontale.it/
+13:29:22 [144/602] C. VARALLI (Milano)                           letto     voci=  5 utili= 0 
+13:29:23   inizio IC FUTURA (Garbagnate Milanese) https://www.icfutura.edu.it/
+13:29:23 [145/602] L. V. BERTARELLI - FERRARIS (Milano)          letto     voci= 11 utili= 0 
+13:29:24   inizio IC PAOLO FRISI (Melegnano) https://www.icfrisimelegnano.edu.it/
+13:29:24 [146/602] Comune di Pessano Con Bornago                 letto     voci=211 utili= 3 
+13:29:25   inizio IC MONTESSORI (San Giuliano Milanese) https://www.montessorionline.gov.it/
+13:29:25 [147/602] Comune di Zibido San Giacomo                  letto     voci= 88 utili= 0 
+13:29:27   inizio IC CARLO FONTANA (Magenta) https://icscarlofontana.edu.it/
+13:29:27 [148/602] IC IV E. MONTALE (Cologno Monzese)            non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:27   inizio PAOLO FRISI (Milano) https://www.iisfrisi.edu.it/
+13:29:27 [149/602] I.C. ALDA FAIP0' (Cambiago)                   letto     voci= 14 utili= 0 
+13:29:29   inizio IC SIMONA GIORGI (Milano) https://icsgiorgi.edu.it/
+13:29:29 [150/602] M. CURIE - P. SRAFFA (Milano)                 letto     voci= 18 utili= 0 
+13:29:30   inizio I.C. MARGHERITA HACK (San Donato Milanese) https://www.icsmargheritahacksandonatomi.edu.it/
+13:29:30 [151/602] IC MONTESSORI (San Giuliano Milanese)         non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:31   inizio I.P. - E. FALCK (Cinisello Balsamo) https://www.ipfalck.it/
+13:29:31 [152/602] PAOLO FRISI (Milano)                          non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 403)
+13:29:33   inizio IC G. TARRA (Busto Garolfo) https://www.icstarra.edu.it/
+13:29:33 [153/602] IC M. GANDHI (Trezzano Rosa)                  letto     voci=  7 utili= 0 
+13:29:34   inizio IC A. MANZONI (Cormano) https://www.icmanzonicormano.gov.it/
+13:29:34 [154/602] IC CARLO FONTANA (Magenta)                    letto     voci= 14 utili= 0 
+13:29:36   inizio IC R FRANCESCHI (Trezzano Sul Naviglio) https://www.icfranceschi.gov.it/
+13:29:36 [155/602] IC PAOLO FRISI (Melegnano)                    letto     voci= 45 utili= 0 
+13:29:36   inizio IC PAOLO NEGLIA (Pogliano Milanese) https://www.icpaoloneglia.edu.it/
+13:29:36 [156/602] I.P. - E. FALCK (Cinisello Balsamo)           letto     voci=  2 utili= 0 
+13:29:37   inizio IC MARTIRI DELLA LIBERTA (Sesto San Giovanni) https://www.ic-martiridellaliberta.edu.it/
+13:29:37 [157/602] IC GOBETTI (Trezzano Sul Naviglio)            letto     voci= 17 utili= 0 
+13:29:39   inizio IC FABRIZIO DE ANDRE' (Peschiera Borromeo) https://www.icsdeandre.it/
+13:29:39 [158/602] IC A. MANZONI (Cormano)                       non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:40   inizio IC L.CADORNA (Milano) https://www.istitutocadorna.it/
+13:29:40 [159/602] IC SIMONA GIORGI (Milano)                     letto     voci= 11 utili= 1 
+13:29:41   inizio S. ALLENDE (Milano) https://www.allende-custodi.it/
+13:29:41 [160/602] IC R FRANCESCHI (Trezzano Sul Naviglio)       non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:45   inizio IC COPERNICO (Corsico) https://www.icscopernico.it/
+13:29:45 [161/602] S. ALLENDE (Milano)                           letto     voci=  1 utili= 0 
+13:29:47   inizio SEC.I GR S.CARRARO DALLA CHIESA (Milano) https://setticarraro.edu.it/
+13:29:47 [162/602] IC G. TARRA (Busto Garolfo)                   letto     voci=  5 utili= 0 
+13:29:47   inizio IC NOVIGLIO-CASARILE https://www.icnovigliocasarile.edu.it/
+13:29:47 [163/602] IC COPERNICO (Corsico)                        letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:29:47   inizio IC QUINTINO DI VONA (Cassano D'Adda) https://www.icqdivona.edu.it/
+13:29:47 [164/602] IC L.CADORNA (Milano)                         letto     voci=  1 utili= 0 
+13:29:49   inizio E. MONTALE (Cinisello Balsamo) https://www.iismontale.gov.it/
+13:29:49 [165/602] Comune di Vimodrone                           letto     voci= 19 utili= 0 
+13:29:53   inizio C. DELL'ACQUA (Legnano) https://www.isdellacqua.edu.it/
+13:29:53 [166/602] SEC.I GR S.CARRARO DALLA CHIESA (Milano)      letto     voci=  2 utili= 0 
+13:29:53   inizio IC XXV APRILE (Cormano) https://www.ic25aprilecormano.it/
+13:29:53 [167/602] IC FUTURA (Garbagnate Milanese)               letto     voci= 11 utili= 0 
+13:29:54   inizio IC ANNA FRANK (Sesto San Giovanni) https://www.icsfrank-sestosg.gov.it/
+13:29:54 [168/602] E. MONTALE (Cinisello Balsamo)                non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:54   inizio IC G. CAPPONI (Milano) https://www.icscapponi.edu.it/
+13:29:54 [169/602] IST. OMNICOMPRENSIVO MUSICALE (Milano)        letto     voci=  0 utili= 0 
+13:29:55   inizio IC S.AMBROGIO (Milano) https://www.comprensivosantambrogio.gov.it/
+13:29:55 [170/602] I.C. MARGHERITA HACK (San Donato Milanese)    letto     voci=  5 utili= 0 
+13:29:58   inizio IC VIA LIBERTA' (San Donato Milanese) https://www.icvialiberta.edu.it/
+13:29:58 [171/602] IC XXV APRILE (Cormano)                       non letto voci=  0 utili= 0 sito irraggiungibile
+13:29:58   inizio I.C . "NAZARIO SAURO" (Milano) https://icnazariosauro.edu.it/
+13:29:58 [172/602] IC ANNA FRANK (Sesto San Giovanni)            non letto voci=  0 utili= 0 sito irraggiungibile
+13:30:00   inizio IC CONFALONIERI (Milano) https://www.istitutoconfalonieri.gov.it/
+13:30:00 [173/602] IC G. CAPPONI (Milano)                        letto     voci=  1 utili= 0 
+13:30:00   inizio IC VIALE LOMBARDIA (Cologno Monzese) https://www.icvialelombardiacologno.edu.it/
+13:30:00 [174/602] IC S.AMBROGIO (Milano)                        non letto voci=  0 utili= 0 sito irraggiungibile
+13:30:05   inizio G. GALILEI (Milano) https://www.galilux.edu.it/
+13:30:05 [175/602] IC CONFALONIERI (Milano)                      non letto voci=  0 utili= 0 sito irraggiungibile
+13:30:08   inizio IC DON MILANI (Novate Milanese) https://www.icsnovate.edu.it/
+13:30:08 [176/602] IC PAOLO NEGLIA (Pogliano Milanese)           letto     voci=  7 utili= 0 
+13:30:08   inizio IC DELLA MARGHERITA (Dresano) https://icdellamargherita.edu.it/
+13:30:08 [177/602] G. GALILEI (Milano)                           letto     voci= 13 utili= 0 
+13:30:11   inizio IC VIA VAL LAGARINA (Milano) https://www.icsviavallagarina.edu.it/
+13:30:11 [178/602] IC VIA LIBERTA' (San Donato Milanese)         letto     voci=  6 utili= 1 
+13:30:21   inizio IC P. THOUAR E L. GONZAGA (Milano) https://thouargonzaga.edu.it/
+13:30:21 [179/602] IC QUINTINO DI VONA (Cassano D'Adda)          letto     voci=  3 utili= 0 
+13:30:24   inizio IC A. MANZONI (Rescaldina) https://www.manzonirescalda.edu.it/home/plessi/scuola-secondaria-raimondi/
+13:30:24 [180/602] IC NOVIGLIO-CASARILE                          letto     voci=  2 utili= 0 
+13:30:26   inizio IC MANZONI AD ORDINAM. MUSICALE (Cologno Monzese) https://icmanzoni.edu.it/
+13:30:26 [181/602] IC MARTIRI DELLA LIBERTA (Sesto San Giovanni) letto     voci= 18 utili= 0 
+13:30:29   inizio B. ORIANI G. MAZZINI (Milano) https://www.orianimazzini.gov.it/
+13:30:29 [182/602] C. DELL'ACQUA (Legnano)                       letto     voci= 30 utili= 0 
+13:30:29   inizio IC MATTEI - DI VITTORIO (Pioltello) https://www.icmatteidivittorio.gov.it/
+13:30:29 [183/602] IC A. MANZONI (Rescaldina)                    letto     voci=  1 utili= 0 
+13:30:30   inizio ISTITUTO TECNICO E LICEO - E. CONTI (Milano) https://www.ettoreconti.edu.it/
+13:30:30 [184/602] IC P. THOUAR E L. GONZAGA (Milano)            letto     voci=  4 utili= 0 
+13:30:32   inizio IC DON PINO PUGLISI (Bresso) https://www.icb.edu.it/
+13:30:32 [185/602] I.C . "NAZARIO SAURO" (Milano)                letto     voci=  5 utili= 0 
+13:30:32   inizio IC BALILLA PAGANELLI (Cinisello Balsamo) https://isc-paganelli.sitiscuole.it/indirizzo-di-studio/scuola-primaria/
+13:30:32 [186/602] IC FABRIZIO DE ANDRE' (Peschiera Borromeo)    letto     voci= 11 utili= 1 
+13:30:34   inizio I.C. UMBERTO ECO (Milano) https://icsumbertoeco.edu.it/
+13:30:34 [187/602] IC BALILLA PAGANELLI (Cinisello Balsamo)      letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:30:34   inizio IC TRILUSSA (Milano) https://ictrilussa.edu.it/
+13:30:34 [188/602] IC MATTEI - DI VITTORIO (Pioltello)           non letto voci=  0 utili= 0 sito irraggiungibile
+13:30:35   inizio IC R.L. MONTALCINI (Peschiera Borromeo) https://www.icsmontalcini.it/
+13:30:35 [189/602] IC DELLA MARGHERITA (Dresano)                 letto     voci= 48 utili= 3 
+13:30:35   inizio F. BESTA (Milano) https://www.fbesta.edu.it/
+13:30:35 [190/602] B. ORIANI G. MAZZINI (Milano)                 non letto voci=  0 utili= 0 sito irraggiungibile
+13:30:36   inizio I.C. MONTE AMIATA (Rozzano) https://www.icmonteamiata.edu.it/
+13:30:36 [191/602] IC VIA VAL LAGARINA (Milano)                  letto     voci=  2 utili= 0 
+13:30:38   inizio ISTITUTO COMPRENSIVO DI BINASCO https://www.istitutocomprensivobinasco.edu.it/
+13:30:38 [192/602] IC VIALE LOMBARDIA (Cologno Monzese)          letto     voci=  9 utili= 0 
+13:30:41   inizio IC MARGHERITA HACK (Cernusco Sul Naviglio) https://www.icscernusco.edu.it/
+13:30:41 [193/602] ISTITUTO TECNICO E LICEO - E. CONTI (Milano)  letto     voci= 22 utili= 0 
+13:30:41   inizio IC EMANUELA LOI (Mediglia) https://www.ic-emanuelaloi.edu.it/
+13:30:41 [194/602] I.C. MONTE AMIATA (Rozzano)                   non letto voci=  0 utili= 0 sito irraggiungibile
+13:30:42   inizio I.C. LUCIANO MANARA (Milano) https://www.isitutolucianomanara.gov.it/
+13:30:42 [195/602] IC MANZONI AD ORDINAM. MUSICALE (Cologno Monz letto     voci=123 utili= 1 
+13:30:44   inizio IC VIALE LEGNANO (Parabiago) https://www.icsvialelegnano.edu.it/
+13:30:44 [196/602] F. BESTA (Milano)                             letto     voci= 20 utili= 1 
+13:30:47   inizio I.C. VIA PALESTRO (Abbiategrasso) https://www.icviapalestroabbiategrasso.edu.it/
+13:30:47 [197/602] I.C. LUCIANO MANARA (Milano)                  non letto voci=  0 utili= 0 sito irraggiungibile
+13:30:49   inizio IC A. BENEDETTI MICHELANGELI (Zibido San Giacomo) https://www.iclacchiarella.it/
+13:30:49 [198/602] IC MARGHERITA HACK (Cernusco Sul Naviglio)    letto     voci=  2 utili= 0 
+13:30:50   inizio IC LEONARDO DA VINCI (Cesano Boscone) https://www.icsdavinci.edu.it/
+13:30:50 [199/602] I.C. UMBERTO ECO (Milano)                     letto     voci= 15 utili= 0 
+13:30:51   inizio IC SEDRIANO https://www.icsedriano.edu.it/
+13:30:51 [200/602] IC A. BENEDETTI MICHELANGELI (Zibido San Giac letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:30:53   inizio IC G. FALCONE E P. BORSELLINO (Castano Primo) https://www.icscastano.gov.it/
+13:30:53 [201/602] IC DON PINO PUGLISI (Bresso)                  letto     voci= 15 utili= 0 
+13:30:58   inizio IC FRANCESCHI (Milano) https://www.icsfranceschi.edu.it/
+13:30:58 [202/602] IC G. FALCONE E P. BORSELLINO (Castano Primo) non letto voci=  0 utili= 0 sito irraggiungibile
+13:30:59   inizio IC A. DIAZ (Pozzo D'Adda) https://www.icsdiazvaprio.gov.it/
+13:30:59 [203/602] IC TRILUSSA (Milano)                          letto     voci=  2 utili= 0 
+13:31:03   inizio SECON. I GR. CONVITTO LONGONE (Milano) https://www.convittolongone.edu.it/
+13:31:03 [204/602] IC A. DIAZ (Pozzo D'Adda)                     non letto voci=  0 utili= 0 sito irraggiungibile
+13:31:04   inizio IC TOMMASO GROSSI (Milano) https://www.icgrossimilano.edu.it/
+13:31:04 [205/602] IC SEDRIANO                                   letto     voci=  8 utili= 0 
+13:31:05   inizio IC VIA LAMARMORA (Lainate) https://www.iclamarmoralainate.edu.it/
+13:31:05 [206/602] IC FRANCESCHI (Milano)                        letto     voci=  1 utili= 0 
+13:31:08   inizio IC A.B. SABIN (Segrate) https://www.icsabin.gov.it/
+13:31:08 [207/602] IC TOMMASO GROSSI (Milano)                    letto     voci= 12 utili= 0 
+13:31:10   inizio IC S. ALLENDE (Paderno Dugnano) https://www.icsallendepaderno.it/
+13:31:10 [208/602] I.C. VIA PALESTRO (Abbiategrasso)             letto     voci=  4 utili= 0 
+13:31:11   inizio I.C. VIA IV NOVEMBRE (Cornaredo) https://www.icsvia4novembre.gov.it/
+13:31:11 [209/602] ISTITUTO COMPRENSIVO DI BINASCO               letto     voci= 14 utili= 0 
+13:31:14   inizio IC E. DE AMICIS (Marcallo Con Casone) https://www.icmarcallo.edu.it/
+13:31:14 [210/602] IC EMANUELA LOI (Mediglia)                    letto     voci=  2 utili= 0 
+13:31:14   inizio I.C. VIA ARCADIA (Milano) https://www.arcadia.gov.it/
+13:31:14 [211/602] IC A.B. SABIN (Segrate)                       non letto voci=  0 utili= 0 sito irraggiungibile
+13:31:15   inizio IST. OMNICOMPRENSIVO EUROPEO (Buscate) https://www.omnicomprensivoeuropeo.edu.it/
+13:31:15 [212/602] I.C. VIA IV NOVEMBRE (Cornaredo)              non letto voci=  0 utili= 0 sito irraggiungibile
+13:31:17   inizio C. E. GADDA (Paderno Dugnano) https://www.iisgadda.edu.it/
+13:31:17 [213/602] IC DON MILANI (Novate Milanese)               letto     voci=  5 utili= 0 
+13:31:19   inizio LICEO - G. AGNESI (Milano) https://www.liceoagnesimilano.edu.it/new_site/
+13:31:19 [214/602] I.C. VIA ARCADIA (Milano)                     non letto voci=  0 utili= 0 sito irraggiungibile
+13:31:22   inizio IC A.MANZONI (Legnano) https://www.icsmanzonilegnano.edu.it/
+13:31:22 [215/602] IC E. DE AMICIS (Marcallo Con Casone)         letto     voci=  7 utili= 0 
+13:31:23   inizio IC DANTE ALIGHIERI (Sesto San Giovanni) https://www.comprensivodante.edu.it/
+13:31:23 [216/602] IC S. ALLENDE (Paderno Dugnano)               letto     voci= 13 utili= 0 
+13:31:24   inizio IC EUGENIO CURIEL (Paullo) https://www.icecuriel.gov.it/
+13:31:24 [217/602] IC LEONARDO DA VINCI (Cesano Boscone)         letto     voci=  5 utili= 0 
+13:31:29   inizio ARGENTIA-MAJORANA (Melzo) https://www.argentiamajorana.edu.it/
+13:31:29 [218/602] SECON. I GR. CONVITTO LONGONE (Milano)        letto     voci= 45 utili= 0 
+13:31:29   inizio I.C. ALDO MORO (Ozzero) https://www.aldomoroabbiategrasso.it/
+13:31:29 [219/602] IC EUGENIO CURIEL (Paullo)                    non letto voci=  0 utili= 0 sito irraggiungibile
+13:31:32   inizio LICEO E ISTITUTO TECNICO - P. LEVI (Bollate) https://primolevibollate.edu.it/
+13:31:32 [220/602] ARGENTIA-MAJORANA (Melzo)                     letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:31:33   inizio IC REGINA ELENA (Solaro) https://www.icsolaro.edu.it/
+13:31:33 [221/602] IC VIALE LEGNANO (Parabiago)                  letto     voci=  8 utili= 0 
+13:31:39   inizio IC DUCA D'AOSTA (Santo Stefano Ticino) https://www.icossona.edu.it/
+13:31:39 [222/602] IC VIA LAMARMORA (Lainate)                    letto     voci= 16 utili= 0 
+13:31:40   inizio I.P. - A. VESPUCCI (Milano) https://www.ipsarvespucci.edu.it/
+13:31:40 [223/602] I.C. ALDO MORO (Ozzero)                       letto     voci= 84 utili= 0 
+13:31:40   inizio G. FALCONE - A. RIGHI (Corsico) https://www.iisfalcone-righi.edu.it/
+13:31:40 [224/602] IST. OMNICOMPRENSIVO EUROPEO (Buscate)        letto     voci=  9 utili= 0 
+13:31:45   inizio IC PASQUALE SOTTOCORNO (Milano) https://icsottocorno.edu.it/
+13:31:45 [225/602] I.P. - A. VESPUCCI (Milano)                   non letto voci=  0 utili= 0 errore 509
+13:31:48   inizio IC A. STROBINO (Cerro Maggiore) https://www.scuoledicerro.it/
+13:31:48 [226/602] IC A.MANZONI (Legnano)                        letto     voci= 16 utili= 0 
+13:31:49   inizio L. SCIENTIFICO - E. VITTORINI (Milano) https://www.eliovittorini.edu.it/
+13:31:49 [227/602] LICEO - G. AGNESI (Milano)                    letto     voci= 24 utili= 0 
+13:31:49   inizio I.C. "CARLO LEVI" (Vignate) https://www.icsvignate.edu.it/
+13:31:49 [228/602] LICEO E ISTITUTO TECNICO - P. LEVI (Bollate)  letto     voci=  2 utili= 0 
+13:31:51   inizio IC GIANNI RODARI (Baranzate) http://www.icrodaribaranzate.edu.it/
+13:31:51 [229/602] IC DANTE ALIGHIERI (Sesto San Giovanni)       letto     voci=  3 utili= 0 
+13:31:54   inizio IC E. ALESSANDRINI (Cesano Boscone) https://www.icsalessandrinicesanob.edu.it/
+13:31:54 [230/602] I.C. "CARLO LEVI" (Vignate)                   non letto voci=  0 utili= 0 errore 509
+13:31:56   inizio I.C. LOCATELLI-QUASIMODO (Milano) https://www.icslocatelli-quasimodo.edu.it/
+13:31:56 [231/602] C. E. GADDA (Paderno Dugnano)                 letto     voci= 17 utili= 0 
+13:32:00   inizio IC GALILEI (Corsico) https://www.istitutocomprensivogalilei.it/
+13:32:00 [232/602] G. FALCONE - A. RIGHI (Corsico)               letto     voci=  2 utili= 0 
+13:32:04   inizio IC NARCISI (Milano) https://www.istitutonarcisi.edu.it/
+13:32:04 [233/602] I.C. LOCATELLI-QUASIMODO (Milano)             letto     voci=  4 utili= 0 
+13:32:05   inizio F. SEVERI - C. CORRENTI (Milano) https://www.severi-correnti.gov.it/
+13:32:05 [234/602] IC PASQUALE SOTTOCORNO (Milano)               letto     voci= 12 utili= 0 
+13:32:05   inizio IC. DI ROSATE (Bubbiano) https://www.istitutocomprensivorosate.edu.it/
+13:32:05 [235/602] IC GALILEI (Corsico)                          non letto voci=  0 utili= 0 sito irraggiungibile
+13:32:08   inizio LICEO - TITO LIVIO (Milano) https://www.titolivio.edu.it/
+13:32:08 [236/602] IC REGINA ELENA (Solaro)                      letto     voci=  8 utili= 0 
+13:32:09   inizio G. GIORGI (Milano) https://giorgimi.edu.it/
+13:32:09 [237/602] F. SEVERI - C. CORRENTI (Milano)              non letto voci=  0 utili= 0 sito irraggiungibile
+13:32:12   inizio IIS MARELLI DUDOVICH (Milano) https://www.marellidudovich.edu.it/
+13:32:12 [238/602] IC NARCISI (Milano)                           letto     voci=205 utili= 0 
+13:32:17   inizio I.C. A. SCARPA (Milano) https://www.icscarpa.gov.it/
+13:32:17 [239/602] IC DUCA D'AOSTA (Santo Stefano Ticino)        letto     voci= 24 utili= 0 
+13:32:20   inizio IC CARDARELLI MASSAUA (Milano) https://cardarelli-massaua.edu.it/
+13:32:20 [240/602] L. SCIENTIFICO - E. VITTORINI (Milano)        letto     voci= 16 utili= 0 
+13:32:20   inizio IC GIOVANNI XXIII (Cesate) https://www.scuolacesate.edu.it/
+13:32:20 [241/602] IC. DI ROSATE (Bubbiano)                      letto     voci= 23 utili= 1 
+13:32:21   inizio IC GIUSTI - D'ASSISI (Milano) https://www.icgiusti.edu.it/
+13:32:21 [242/602] IC R.L. MONTALCINI (Peschiera Borromeo)       non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
+13:32:21   inizio LEONARDO DA VINCI (Cologno Monzese) https://www.istitutoleonardodavinci.gov.it/
+13:32:21 [243/602] I.C. A. SCARPA (Milano)                       non letto voci=  0 utili= 0 sito irraggiungibile
+13:32:25   inizio IC DON GNOCCHI (Arese) https://www.icaresegelsi.edu.it/
+13:32:25 [244/602] IIS MARELLI DUDOVICH (Milano)                 letto     voci=  1 utili= 0 
+13:32:26   inizio LICEO - C. CAVALLERI (Parabiago) https://www.liceocavalleri.edu.it/
+13:32:26 [245/602] IC GIANNI RODARI (Baranzate)                  letto     voci=  3 utili= 0 
+13:32:26   inizio IS PIERO DELLA FRANCESCA (San Donato Milanese) https://www.iisdellafra.edu.it/
+13:32:26 [246/602] LEONARDO DA VINCI (Cologno Monzese)           non letto voci=  0 utili= 0 sito irraggiungibile
+13:32:27   inizio ISTITUTO TECNICO E LICEO - E. MOLINARI (Milano) https://www.istitutomolinari.edu.it/
+13:32:27 [247/602] IC E. ALESSANDRINI (Cesano Boscone)           letto     voci= 14 utili= 0 
+13:32:30   inizio M. BELLISARIO (Inzago) https://www.iisbellisario.edu.it/
+13:32:30 [248/602] IS PIERO DELLA FRANCESCA (San Donato Milanese letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:32:33   inizio CPIA 2 MILANO (Cinisello Balsamo) https://www.cpia2.edu.gov/
+13:32:33 [249/602] LICEO - TITO LIVIO (Milano)                   letto     voci=  7 utili= 1 
+13:32:35   inizio E. TORRICELLI (Milano) https://www.torricellimi.gov.it/
+13:32:35 [250/602] G. GIORGI (Milano)                            letto     voci=  0 utili= 0 sezione avvisi non trovata
+13:32:37   inizio J. C. MAXWELL (Milano) https://www.maxwell.edu.it/
+13:32:37 [251/602] LICEO - C. CAVALLERI (Parabiago)              letto     voci= 15 utili= 1 
+13:32:38   inizio IC PAOLO E LARISSA PINI (Milano) https://www.icspini.net/
+13:32:38 [252/602] CPIA 2 MILANO (Cinisello Balsamo)             non letto voci=  0 utili= 0 sito irraggiungibile
+13:32:39   inizio IC DON LORENZO MILANI (Turbigo) https://www.comprensivoturbigo.edu.it/
+13:32:39 [253/602] IC GIUSTI - D'ASSISI (Milano)                 letto     voci= 11 utili= 0 
+13:32:39   inizio E. DE NICOLA (Sesto San Giovanni) https://www.iisdenicola.gov.it/
+13:32:39 [254/602] IC PAOLO E LARISSA PINI (Milano)              letto     voci=  1 utili= 0 
+13:32:40   inizio IC ENRICO FERMI (San Giuliano Milanese) https://www.icsfermi.edu.it/
+13:32:40 [255/602] E. TORRICELLI (Milano)                        non letto voci=  0 utili= 0 sito irraggiungibile
+13:32:44   inizio I.C. TOMMASO GROSSI (Rho) https://www.icgrossirho.it/
+13:32:44 [256/602] E. DE NICOLA (Sesto San Giovanni)             non letto voci=  0 utili= 0 sito irraggiungibile
+13:32:45   inizio I.C. VIA DON STURZO (Bresso) https://www.icbressoviadonsturzo.gov.it/
+13:32:45 [257/602] IC CARDARELLI MASSAUA (Milano)                letto     voci=  2 utili= 0 
+13:32:47   inizio IC A. RIZZOLI (Pregnana Milanese) https://www.icsrizzoli.it/
+13:32:47 [258/602] IC GIOVANNI XXIII (Cesate)                    letto     voci=  7 utili= 0 
+13:32:47   inizio ICS GIOVANNI FALCONE (Cassina De' Pecchi) https://iccassina.edu.it/
+13:32:47 [259/602] J. C. MAXWELL (Milano)                        letto     voci=  9 utili= 0 
+13:32:50   inizio IC BASIGLIO https://www.icbasiglio.edu.it/
+13:32:50 [260/602] M. BELLISARIO (Inzago)                        letto     voci=  4 utili= 0 
+13:32:50   inizio IC S.GIUSEPPE CALASANZIO (Milano) https://calasanzio.edu.it/
+13:32:50 [261/602] I.C. TOMMASO GROSSI (Rho)                     non letto voci=  0 utili= 0 sito irraggiungibile
+13:32:50   inizio IC GIOVANNI TESTORI (Novate Milanese) https://www.ictestori.edu.it/
+13:32:50 [262/602] I.C. VIA DON STURZO (Bresso)                  non letto voci=  0 utili= 0 sito irraggiungibile
+13:32:53   inizio L. GALVANI (Milano) https://www.istitutogalvani.gov.it/
+13:32:53 [263/602] ICS GIOVANNI FALCONE (Cassina De' Pecchi)     letto     voci=  0 utili= 0 
+13:32:57   inizio IC VIA PAPA GIOVANNI PAOLO II (Magenta) https://icsviapapagiovannipaolo2.edu.it/
+13:32:57 [264/602] IC BASIGLIO                                   letto     voci= 11 utili= 0 
+13:32:57   inizio IC R. ZANDONAI (Cinisello Balsamo) https://www.icszandonai.edu.it/
+13:32:57 [265/602] IC ENRICO FERMI (San Giuliano Milanese)       letto     voci=  9 utili= 0 
+13:32:58   inizio IC Q.DI VONA-TITO SPERI (Milano) https://www.divonasperi.edu.it/
+13:32:58 [266/602] L. GALVANI (Milano)                           non letto voci=  0 utili= 0 sito irraggiungibile
+13:33:03   inizio I.I.S. DI INVERUNO https://www.iisinveruno.edu.it/
+13:33:03 [267/602] IC A. RIZZOLI (Pregnana Milanese)             letto     voci=  1 utili= 0 
+13:33:06   inizio IC LEONARDO DA VINCI (Settala) https://www.icsettalarodano.gov.it/
+13:33:06 [268/602] IC GIOVANNI TESTORI (Novate Milanese)         letto     voci=  0 utili= 0 
+13:33:09   inizio IC R. PEZZANI (Milano) https://www.icpezzani.gov.it/
+13:33:09 [269/602] IC DON GNOCCHI (Arese)                        letto     voci=193 utili= 0 
+13:33:12   inizio I.C. LEONARDO DA VINCI (Senago) https://icleonardodavincisenago.edu.it/
+13:33:12 [270/602] IC LEONARDO DA VINCI (Settala)                non letto voci=  0 utili= 0 sito irraggiungibile
+13:33:13   inizio IC D.ALIGHIERI DI VITTUONE https://www.icsvittuone.edu.it/
+13:33:13 [271/602] IC Q.DI VONA-TITO SPERI (Milano)              letto     voci=  4 utili= 0 
+13:33:14   inizio IC AI NOSTRI CADUTI (Trezzo Sull'Adda) https://www.ictrezzo.edu.it/
+13:33:14 [272/602] IC R. PEZZANI (Milano)                        non letto voci=  0 utili= 0 sito irraggiungibile
+13:33:15   inizio IC A. STOPPANI (Milano) https://www.icstoppani.edu.it/
+13:33:15 [273/602] IC VIA PAPA GIOVANNI PAOLO II (Magenta)       letto     voci= 10 utili= 0 
+13:33:20   inizio IC VIA VIQUARTERIO (Pieve Emanuele) https://www.icviquarterio.edu.it/
+13:33:20 [274/602] IC A. STOPPANI (Milano)                       non letto voci=  0 utili= 0 errore 509
+13:33:20   inizio IC RITA LEVI MONTALCINI (Gorgonzola) https://www.icmontalcinigorgonzola.edu.it/
+13:33:20 [275/602] I.I.S. DI INVERUNO                            letto     voci=  8 utili= 0 
+13:33:24   inizio IC C. CANTU' (Milano) https://www.icscantu.edu.it/
+13:33:24 [276/602] IC R. ZANDONAI (Cinisello Balsamo)            letto     voci= 10 utili= 0 
+13:33:25   inizio L. SCIENTIFICO - L. DA VINCI (Milano) https://www.liceoleonardomi.edu.it/
+13:33:25 [277/602] IC VIA VIQUARTERIO (Pieve Emanuele)           letto     voci= 12 utili= 0 
+13:33:26   inizio IC S.PELLICO (Arluno) https://www.icspellico.gov.it/
+13:33:26 [278/602] IC S.GIUSEPPE CALASANZIO (Milano)             letto     voci=  1 utili= 0 
+13:33:27   inizio IC R0VANI (Sesto San Giovanni) https://www.rovani.edu.it/
+13:33:27 [279/602] IC AI NOSTRI CADUTI (Trezzo Sull'Adda)        letto     voci=  8 utili= 0 
+13:33:31   inizio IC VILLA CORTESE https://www.icvillacortese.edu.it/
+13:33:31 [280/602] IC S.PELLICO (Arluno)                         non letto voci=  0 utili= 0 sito irraggiungibile
+13:33:33   inizio I.T. ECON. E TECNOL. - A. MAGGIOLINI (Parabiago) https://www.itetmaggiolini.edu.it/
+13:33:33 [281/602] L. SCIENTIFICO - L. DA VINCI (Milano)         letto     voci= 27 utili= 0 
+13:33:33   inizio G. CARDANO (Milano) https://www.iiscardano.edu.it/
+13:33:33 [282/602] IC D.ALIGHIERI DI VITTUONE                    letto     voci=  6 utili= 0 
+13:33:36   inizio I.C. VIALE LIGURIA (Rozzano) https://www.icsliguriarozzano.edu.it/
+13:33:36 [283/602] IC A. STROBINO (Cerro Maggiore)               non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
+13:33:36   inizio V. BENINI (Melegnano) https://www.istitutobenini.eu/
+13:33:36 [284/602] IC R0VANI (Sesto San Giovanni)                letto     voci= 17 utili= 0 
+13:33:37   inizio V. BACHELET (Abbiategrasso) https://www.iisbachelet.gov.it/
+13:33:37 [285/602] G. CARDANO (Milano)                           letto     voci=  1 utili= 0 
+13:33:39   inizio IC ADA NEGRI (Magnago) https://www.icadanegri.edu.it/
+13:33:39 [286/602] I.C. LEONARDO DA VINCI (Senago)               letto     voci= 19 utili= 0 
+13:33:41   inizio SCHIAPARELLI-GRAMSCI (Milano) https://www.schiaparelligramsci.edu.it/
+13:33:41 [287/602] V. BENINI (Melegnano)                         non letto voci=  0 utili= 0 sito irraggiungibile
+13:33:41   inizio B. RUSSELL (Milano) https://www.iis-russell.edu.it/
+13:33:41 [288/602] V. BACHELET (Abbiategrasso)                   non letto voci=  0 utili= 0 sito irraggiungibile
+13:33:42   inizio GIOVANNI XXIII (Cusano Milanino) https://www.icgio23.edu.it/
+13:33:42 [289/602] IC VILLA CORTESE                              letto     voci=  1 utili= 0 
+13:33:48   inizio IC ERASMO DA ROTTERDAM (Cisliano) https://icserasmo.edu.it/
+13:33:48 [290/602] I.T. ECON. E TECNOL. - A. MAGGIOLINI (Parabia letto     voci= 34 utili= 0 
+13:33:55   inizio I.T. ECONOMICO E TECNOLOGICO- E. MATTEI (Rho) https://www.matteirho.edu.it/
+13:33:55 [291/602] SCHIAPARELLI-GRAMSCI (Milano)                 letto     voci=  0 utili= 0 
+13:33:58   inizio IC A.MANZONI (Truccazzano) https://www.pozzuoloscuole.it/
+13:33:58 [292/602] IC DON LORENZO MILANI (Turbigo)               letto     voci=513 utili= 2 
+13:33:59   inizio IC GIORGIO PERLASCA (Bareggio) https://www.icsperlasca.gov.it/
+13:33:59 [293/602] B. RUSSELL (Milano)                           letto     voci=  1 utili= 0 
+13:34:04   inizio IC G. CAVALCANTI (San Giuliano Milanese) https://www.icscavalcanti.edu.it/
+13:34:04 [294/602] IC GIORGIO PERLASCA (Bareggio)                non letto voci=  0 utili= 0 sito irraggiungibile
+13:34:05   inizio IC PADRE PINO PUGLISI (Buccinasco) https://www.icspadrepinopuglisi.edu.it/
+13:34:05 [295/602] IC C. CANTU' (Milano)                         letto     voci= 16 utili= 0 
+13:34:05   inizio A. SPINELLI C. MOLASCHI (Cusano Milanino) https://www.iisaltierospinelli.gov.it/
+13:34:05 [296/602] I.C. VIALE LIGURIA (Rozzano)                  letto     voci=  2 utili= 0 
+13:34:09   inizio I.C. VIA DE ANDREIS (Milano) https://www.icdeandreismilano.edu.it/
+13:34:09 [297/602] IC G. CAVALCANTI (San Giuliano Milanese)      letto     voci= 14 utili= 0 
+13:34:11   inizio I.C. MARCELLO CANDIA (Milano) https://www.icmarcellocandia.edu.it/
+13:34:11 [298/602] A. SPINELLI C. MOLASCHI (Cusano Milanino)     non letto voci=  0 utili= 0 sito irraggiungibile
+13:34:11   inizio B. RUSSELL (Garbagnate Milanese) https://www.russell-fontana.edu.it/
+13:34:11 [299/602] I.T. ECONOMICO E TECNOLOGICO- E. MATTEI (Rho) letto     voci= 22 utili= 0 
+13:34:14   inizio IC LEONE TOLSTOJ (Milano) https://www.icstolstoj.edu.it/
+13:34:14 [300/602] IC ERASMO DA ROTTERDAM (Cisliano)             letto     voci= 13 utili= 0 
+13:34:15   inizio I.C. MOLINO VECCHIO (Gorgonzola) https://www.scuolamolinovecchio.gov.it/
+13:34:15 [301/602] I.C. MARCELLO CANDIA (Milano)                 letto     voci= 11 utili= 0 

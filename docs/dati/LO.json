@@ -3,10 +3,10 @@
   "sigla": "LO",
   "nome": "Lodi"
  },
- "aggiornato": "2026-11-30T05:57:14.297207+00:00",
+ "aggiornato": "2026-12-03T13:21:14.580112+00:00",
  "giorni": 60,
- "durata_minuti": 7,
- "richieste": 776,
+ "durata_minuti": 5,
+ "richieste": 848,
  "righe": [
   {
    "ente": "Comune di Codogno",
@@ -16,6 +16,7 @@
    "scadenza": "2026-10-18",
    "importo": "€ 10.000,00",
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "spettacol",
     "affidamento",
@@ -35,35 +36,6 @@
    "cig": "BD6925A76F",
    "cf": "02031600154",
    "id": "95b002d3ac79",
-   "nuovo": false
-  },
-  {
-   "ente": "Comune di Mulazzano",
-   "tipo": "Comune",
-   "titolo": "AVVISO PUBBLICO concessione di contributi straordinari comunali a copertura delle spese di iscrizione agli asili nido per le famiglie residenti - anno 2026",
-   "pubblicazione": "2026-11-12",
-   "scadenza": "2026-12-18",
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "per le famiglie",
-    "avviso pubblico",
-    "contributi"
-   ],
-   "temi": [
-    "Infanzia e famiglie"
-   ],
-   "link": "https://www.comune.mulazzano.lo.it/it/news?type=3",
-   "fonti": [
-    {
-     "nome": "sito comune.mulazzano.lo.it",
-     "link": "https://www.comune.mulazzano.lo.it/it/news?type=3"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "84504300157",
-   "id": "0d8e96ccb87f",
    "nuovo": false
   },
   {
@@ -178,6 +150,120 @@
    "nuovo": false
   },
   {
+   "ente": "Comune di Codogno",
+   "tipo": "Comune",
+   "titolo": "Delibera: Giunta Comunale N.293 DEL 09/11/2026: CONCESSIONE CONTRIBUTO STRAORDINARIO AL CONI CR LOMBARDIA PER L'ORGANIZZAZIONE DELL'INIZIATIVA 'GIORNATA OLIMPICA 2026' IN PROGRAMMA IL 28 NOVEMBRE 2026 PRESSO LA SALA TEATRALE DEL POLO FIERISTICO G. VEZZULLI",
+   "pubblicazione": "2026-11-09",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "teatr"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
+   "fonti": [
+    {
+     "nome": "sito servizionline.comune.codogno.lo.it",
+     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "02031600154",
+   "id": "d9721795f9a1",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Codogno",
+   "tipo": "Comune",
+   "titolo": "Delibera: Giunta Comunale N.292 DEL 09/11/2026: CONCESSIONE CONTRIBUTO STRAORDINARIO AL CLUB ALPINO ITALIANO SEZIONE DI CODOGNO PER L'ORGANIZZAZIONE DELL'INIZIATIVA 'ANGELIKA RAINER, SOGNI VERTICALI' IN PROGRAMMA IL 19 NOVEMBRE 2026 PRESSO LA SALA TEATRALE DEL POLO FIERISTICO G. VEZZULLI",
+   "pubblicazione": "2026-11-09",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "teatr"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
+   "fonti": [
+    {
+     "nome": "sito servizionline.comune.codogno.lo.it",
+     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "02031600154",
+   "id": "9cf988124834",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Codogno",
+   "tipo": "Comune",
+   "titolo": "Delibera: Giunta Comunale N.289 DEL 09/11/2026: CONCESSIONE PATROCINIO COMUNALE ALL'ASSOCIAZIONE MOTO CLUB CODOGNO ASD PER LO SPETTACOLO DI GUIDA ACROBATICA A BORDO DI MOTOCICLETTE DENOMINATO 'FEARLESS DEVID WALL OF DEATH MOTODROME' CHE SI SVOLGERA' IN VIA A. DUCA D'AOSTA NEI GIORNI 17-18 NOVEMBRE 2",
+   "pubblicazione": "2026-11-09",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "spettacol",
+    "patrocinio"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
+   "fonti": [
+    {
+     "nome": "sito servizionline.comune.codogno.lo.it",
+     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "02031600154",
+   "id": "310286eb3a8a",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Codogno",
+   "tipo": "Comune",
+   "titolo": "Delibera: Giunta Comunale N.288 DEL 09/11/2026: CONCESSIONE PATROCINIO COMUNALE ALL’ASS.CABRINIANA OGGI DI CODOGNO PER IL CONCERTO DI PIANOFORTE DENOMINATO 'DOVE LE PAROLE NON ARRIVANO LA MUSICA PARLA PER DIRIGERE I NOSTRI PASSI SULLA VIA DELLA PACE ... I PASSI DI FRANCESCO' FISSATO IL GIORNO 14.11.",
+   "pubblicazione": "2026-11-09",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "concert",
+    "patrocinio"
+   ],
+   "temi": [
+    "Estate e musica"
+   ],
+   "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
+   "fonti": [
+    {
+     "nome": "sito servizionline.comune.codogno.lo.it",
+     "link": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "02031600154",
+   "id": "1ddfac11d1bb",
+   "nuovo": true
+  },
+  {
    "ente": "Centro Provinciale per L'Istruzione Degli Adulti - Lodi",
    "tipo": "Scuola",
    "titolo": "Decreto di rettifica in autotutela grad. provv. e graduatoria definitiva per selezione per il conferimento di incarichi individuali aventi ad oggetto la realizzazione di percorsi di alfabetizzazione per l’A.S. 2026/2027 FAMI PROG-181",
@@ -203,6 +289,36 @@
    "cig": null,
    "cf": "92561110153",
    "id": "432f7a19c046",
+   "nuovo": false
+  },
+  {
+   "ente": "Comune di Mulazzano",
+   "tipo": "Comune",
+   "titolo": "AVVISO PUBBLICO concessione di contributi straordinari comunali a copertura delle spese di iscrizione agli asili nido per le famiglie residenti - anno 2026",
+   "pubblicazione": "2026-11-12",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "per le famiglie",
+    "avviso pubblico",
+    "contributi"
+   ],
+   "temi": [
+    "Infanzia e famiglie"
+   ],
+   "link": "https://www.comune.mulazzano.lo.it/it/news?type=3",
+   "fonti": [
+    {
+     "nome": "sito comune.mulazzano.lo.it",
+     "link": "https://www.comune.mulazzano.lo.it/it/news?type=3"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "84504300157",
+   "id": "0d8e96ccb87f",
    "nuovo": false
   },
   {
@@ -389,6 +505,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "natale",
     "patrocinio"
@@ -415,7 +532,7 @@
    "cig": null,
    "cf": "01507990156",
    "id": "c31f69ec07f1",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "Consorzio per La Formazione Professionale e per L'Educazione Permanente",
@@ -425,6 +542,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "natale",
     "patrocinio"
@@ -447,7 +565,7 @@
    "cig": null,
    "cf": "06273760154",
    "id": "d14e9f90184e",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "Comune di Codogno",
@@ -457,6 +575,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "intrattenimento",
     "musical",
@@ -488,6 +607,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "teatr",
     "spettacol"
@@ -516,6 +636,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "concert",
     "natale",
@@ -544,6 +665,62 @@
    "cig": null,
    "cf": "01507990156",
    "id": "7ec19ab3f1a6",
+   "nuovo": false
+  },
+  {
+   "ente": "Comune di Lodi Vecchio",
+   "tipo": "Comune",
+   "titolo": "DETERMINA N.762 DEL 24/11/2026 - SETTORE VIGILANZA E COMMERCIO: IMPEGNO DI SPESA E LIQUIDAZIONE PER INCARICO PERSONALE ESTERNO POLIZIA LOCALE PER SAGRA RINGRAZIAMENTO 2026.",
+   "pubblicazione": "2026-11-24",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "sagra"
+   ],
+   "temi": [
+    "Estate e musica"
+   ],
+   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmslodivecchio/portale/albopretorio/albopretorioconsultazione.aspx?&P=400&S=200&U=1",
+   "fonti": [
+    {
+     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
+     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmslodivecchio/portale/albopretorio/albopretorioconsultazione.aspx?&P=400&S=200&U=1"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "84502880150",
+   "id": "7009b57bc2b0",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Tavazzano con Villavesco",
+   "tipo": "Comune",
+   "titolo": "DELIBERA: GIUNTA COMUNALE N.114 DEL 24/11/2026: CONVENZIONE FRA IL COMUNE DI TAVAZZANO CON VILLAVESCO E LA SCUOLA DELL'INFANZIA PARROCCHIALE APPROVAZIONE",
+   "pubblicazione": "2026-11-24",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "scuola dell'infanzia"
+   ],
+   "temi": [
+    "Infanzia e famiglie"
+   ],
+   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+   "fonti": [
+    {
+     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
+     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "84503320156",
+   "id": "bbf043cf992e",
    "nuovo": true
   },
   {
@@ -554,6 +731,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "concert",
     "natale",
@@ -578,7 +756,7 @@
    "cig": null,
    "cf": "06273760154",
    "id": "23da3d5e8ee9",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "IC DI CASALPUSTERLENGO",
@@ -588,6 +766,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "piano estate",
     "estate"
@@ -617,6 +796,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "…della scuola ALBO PRETORIO DETERMINA N. 107 DEL 24-11-2026 SPETTACOLO DEL 14-12-2026 PRESSO TEATRO GIOCO VITA -PIACENZA Torna indietro Data pubblicazione 24/11/2026 Data archiviazione 09/12/2026 Titolario VI.2 - Uscite e piani di spesa Ufficio responsabile…"
+    }
+   ],
    "motivi": [
     "teatr",
     "spettacol"
@@ -645,6 +830,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "…della scuola ALBO PRETORIO DETERMINA N. 106 DEL 24-11-2026 SPETTACOLO DEL 02-12-2026 PRESSO TEATRO GIOCO VITA-PIACENZA Torna indietro Data pubblicazione 24/11/2026 Data archiviazione 09/12/2026 Titolario VI.2 - Uscite e piani di spesa Ufficio responsabile…"
+    }
+   ],
    "motivi": [
     "teatr",
     "spettacol"
@@ -703,6 +894,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "eventi culturali",
     "concert",
@@ -724,7 +916,7 @@
    "cig": null,
    "cf": "02031600154",
    "id": "1e32e92fa5c7",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "Comune di Codogno",
@@ -734,6 +926,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "spettacol"
    ],
@@ -754,6 +947,34 @@
    "nuovo": false
   },
   {
+   "ente": "Comune di Lodi Vecchio",
+   "tipo": "Comune",
+   "titolo": "Delibera: Giunta Comunale N.146 DEL 25/11/2026: ESAME E APPROVAZIONE SCHEMA CONVENZIONE TIROCINIO DI ORIENTAMENTO, FORMAZIONE E INSERIMENTO/REINSERIMENTO FINALIZZATO A INCLUSIONE SOCIALE, AUTONOMIA DELLE PERSONE E RIABILITAZIONE",
+   "pubblicazione": "2026-11-25",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "inclusione"
+   ],
+   "temi": [
+    "Laboratori nelle scuole"
+   ],
+   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmslodivecchio/portale/albopretorio/albopretorioconsultazione.aspx?&P=400&S=200&U=1",
+   "fonti": [
+    {
+     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
+     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmslodivecchio/portale/albopretorio/albopretorioconsultazione.aspx?&P=400&S=200&U=1"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "84502880150",
+   "id": "e67312d60bc7",
+   "nuovo": true
+  },
+  {
    "ente": "Comune di Tavazzano con Villavesco",
    "tipo": "Comune",
    "titolo": "DETERMINA N.435 DEL 25/11/2026 - SERVIZIO SEGRETERIA GENERALE - CONTRATTI - CULTURA: FONDO PER LA LEGALITÀ E PER LA TUTELA DEGLI AMMINISTRATORI LOCALI VITTIME DI ATTI INTIMIDATORI EX LEGE 30 DICEMBRE 2021, N.234. ORGANIZZAZIONE SPETTACOLO TEATRALE FINALIZZATO ALLA PROMOZIONE DELLA LEGALITÀ (CIG.BDF7",
@@ -761,6 +982,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "teatr",
     "spettacol",
@@ -791,6 +1013,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "centri estivi",
     "estiv",
@@ -811,6 +1034,176 @@
    "cig": null,
    "cf": "02031600154",
    "id": "273a08fbadaa",
+   "nuovo": false
+  },
+  {
+   "ente": "Comune di Casalpusterlengo",
+   "tipo": "Biblioteca",
+   "titolo": "DELIBERA: GIUNTA COMUNALE N.254 DEL 27/11/2026: APPROVAZIONE CONVENZIONE CON ASSOCIAZIONE PRO LOCO CITTA’ DI CASALPUSTERLENGO PER ATTIVITA’ DI SUPPORTO ALLO STUDIO PRESSO LA BIBLIOTECA COMUNALE ANNO 2027",
+   "pubblicazione": "2026-11-27",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "bibliotec"
+   ],
+   "temi": [
+    "Lettura e biblioteche"
+   ],
+   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
+   "fonti": [
+    {
+     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
+     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
+    },
+    {
+     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
+     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+    },
+    {
+     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
+     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?IDNODE=1230"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "01507990156",
+   "id": "16952a3254e4",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Casalpusterlengo",
+   "tipo": "Comune",
+   "titolo": "DELIBERA: GIUNTA COMUNALE N.253 DEL 27/11/2026: PATROCINIO COMUNALE E CONCESSIONE CONTRIBUTO ECONOMICO ALLA PARROCCHIA MARIA MADRE DEL SALVATORE DEI CAPPUCCINI PER LA REALIZZAZIONE DELLO SPETTACOLO TEATRALE FRANCESCO: LE CREATURE E LA SOGLIA. PRESA D'ATTO DELLA MANCATA REALIZZAZIONE DELL'INIZIATIVA ",
+   "pubblicazione": "2026-11-27",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "teatr",
+    "spettacol",
+    "patrocinio"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
+   "fonti": [
+    {
+     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
+     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
+    },
+    {
+     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
+     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+    },
+    {
+     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
+     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?IDNODE=1230"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "01507990156",
+   "id": "c292622637f4",
+   "nuovo": true
+  },
+  {
+   "ente": "Consorzio per La Formazione Professionale e per L'Educazione Permanente",
+   "tipo": "Altro ente",
+   "titolo": "DELIBERA: GIUNTA COMUNALE N.254 DEL 27/11/2026: APPROVAZIONE CONVENZIONE CON ASSOCIAZIONE PRO LOCO CITTA’ DI CASALPUSTERLENGO PER ATTIVITA’ DI SUPPORTO ALLO STUDIO PRESSO LA BIBLIOTECA COMUNALE ANNO 2027",
+   "pubblicazione": "2026-11-27",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "bibliotec"
+   ],
+   "temi": [
+    "Lettura e biblioteche"
+   ],
+   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+   "fonti": [
+    {
+     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
+     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+    },
+    {
+     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
+     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "06273760154",
+   "id": "b5b110ad2dc5",
+   "nuovo": true
+  },
+  {
+   "ente": "Consorzio per La Formazione Professionale e per L'Educazione Permanente",
+   "tipo": "Altro ente",
+   "titolo": "DELIBERA: GIUNTA COMUNALE N.253 DEL 27/11/2026: PATROCINIO COMUNALE E CONCESSIONE CONTRIBUTO ECONOMICO ALLA PARROCCHIA MARIA MADRE DEL SALVATORE DEI CAPPUCCINI PER LA REALIZZAZIONE DELLO SPETTACOLO TEATRALE FRANCESCO: LE CREATURE E LA SOGLIA. PRESA D'ATTO DELLA MANCATA REALIZZAZIONE DELL'INIZIATIVA ",
+   "pubblicazione": "2026-11-27",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "teatr",
+    "spettacol",
+    "patrocinio"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+   "fonti": [
+    {
+     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
+     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+    },
+    {
+     "nome": "sito servizionline.comune.casalpusterlengo.lo.it",
+     "link": "https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "06273760154",
+   "id": "0792db4952e0",
+   "nuovo": true
+  },
+  {
+   "ente": "IC DI CASALPUSTERLENGO",
+   "tipo": "Scuola",
+   "titolo": "Decreto conferimento incarichi moduli Piano Estate 3",
+   "pubblicazione": "2026-11-30",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "piano estate",
+    "estate"
+   ],
+   "temi": [
+    "Laboratori nelle scuole",
+    "Estate e musica"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/11404/documento/LOIC80900D",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/11404/documento/LOIC80900D"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "90518620159",
+   "id": "d98639824429",
    "nuovo": true
   },
   {
@@ -866,10 +1259,164 @@
    "cf": "03946020157",
    "id": "02ddae5a5599",
    "nuovo": false
+  },
+  {
+   "ente": "IC DI LODI III",
+   "tipo": "Scuola",
+   "titolo": "Determina 124-2026 - CARTA PACCHI SCENOGRAFIA NATALE DID. POTENZIATA",
+   "pubblicazione": "2026-12-02",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "natale"
+   ],
+   "temi": [
+    "Natale"
+   ],
+   "link": "https://web.spaggiari.eu/sdg2/Documenti/LOME0013/4lqmndfgeb",
+   "fonti": [
+    {
+     "nome": "sito web.spaggiari.eu",
+     "link": "https://web.spaggiari.eu/sdg2/Documenti/LOME0013/4lqmndfgeb"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "92559860157",
+   "id": "d11300db016f",
+   "nuovo": true
+  },
+  {
+   "ente": "IC DI LODI III",
+   "tipo": "Scuola",
+   "titolo": "Determina 123-2026 - LUMINI PER LANTERNE - CAMMININATA LUMINOSA DI NATALE",
+   "pubblicazione": "2026-12-02",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "natale"
+   ],
+   "temi": [
+    "Natale"
+   ],
+   "link": "https://web.spaggiari.eu/sdg2/Documenti/LOME0013/m8561aja4b",
+   "fonti": [
+    {
+     "nome": "sito web.spaggiari.eu",
+     "link": "https://web.spaggiari.eu/sdg2/Documenti/LOME0013/m8561aja4b"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "92559860157",
+   "id": "59835313ea5d",
+   "nuovo": true
   }
  ],
  "copertura": {
   "enti": [
+   {
+    "nome": "BIBLIOTECA CASA CIRCONDARIALE DI LODI",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Lodi",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Comunale Dante Alighieri",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Cervignano d'Adda",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Casalmaiocco",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "http://www.comunedicomazzo.it/hh/index.php",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Biblioteca comunale 'maestro Alberto Manzi'",
+    "tipo": "Biblioteca",
+    "sito": "http://www.bibliotechelodi.it/site/elenco-biblioteche/biblioteca-comunale-di-pieve-fissiraga/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale - Agnese Corbellini",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Crespiatica",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Giacomo Dott Cavuoti",
+    "tipo": "Biblioteca",
+    "sito": "https://webopac.bibliotechelodi.it/library/Bertonico/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale Giorgio La Pira",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Ospedaletto Lodigiano",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Oriana Fallaci",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Borghetto Lodigiano",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Zelo Buon Persico",
+    "tipo": "Biblioteca",
+    "sito": "https://www.cubinrete.it/zelo-buon-persico",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
    {
     "nome": "Comune di Castelnuovo Bocca D'Adda",
     "tipo": "Comune",
@@ -879,7 +1426,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 27
    },
    {
     "nome": "Comune di Comazzo",
@@ -912,7 +1459,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 27
    },
    {
     "nome": "Comune di Livraga",
@@ -923,7 +1470,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 27
    },
    {
     "nome": "Comune di Lodi",
@@ -935,17 +1482,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 3
-   },
-   {
-    "nome": "Comune di Lodi Vecchio",
-    "tipo": "Comune",
-    "sito": "https://www.comune.lodivecchio.lo.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 107
    },
    {
     "nome": "Comune di Maccastorna",
@@ -967,7 +1503,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 27
    },
    {
     "nome": "Comune di Meleti",
@@ -978,7 +1514,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 27
+   },
+   {
+    "nome": "Comune di Santo Stefano Lodigiano",
+    "tipo": "Comune",
+    "sito": "https://www.comune.santostefanolodigiano.lo.it/",
+    "esito": "non letto",
+    "motivo": "bloccato da robots.txt",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 1
    },
    {
     "nome": "Comune di Turano Lodigiano",
@@ -989,7 +1536,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Villanova del Sillaro",
@@ -1138,9 +1685,9 @@
       "url": "https://at.cfpcons.lodi.it/"
      }
     ],
-    "voci": 195,
-    "trovati": 4,
-    "secondi": 11
+    "voci": 247,
+    "trovati": 8,
+    "secondi": 12
    },
    {
     "nome": "Unione Lodigiana Grifone",
@@ -1156,9 +1703,13 @@
      {
       "nome": "Albo",
       "url": "https://unionelodigianagrifone.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://unionelodigianagrifone.trasparenza-valutazione-merito.it/"
      }
     ],
-    "voci": 4,
+    "voci": 8,
     "trovati": 0,
     "secondi": 8
    },
@@ -1180,7 +1731,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "Unione di Comuni Lombarda Oltre Adda Lodigiano",
@@ -1202,9 +1753,141 @@
       "url": "https://www.unioneoltreaddalodigiano.it/novita/1-news"
      }
     ],
-    "voci": 1,
+    "voci": 3,
     "trovati": 0,
     "secondi": 8
+   },
+   {
+    "nome": "Biblioteca \"Popolare Luigi Ricca\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Codogno (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cavenago D'Adda (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Massalengo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di San Rocco al Porto (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Santo Stefano Lodigiano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Sordio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale 'Luciano Giannini'",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Montanaso Lombardo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Carlo Cattaneo",
+    "tipo": "Biblioteca",
+    "sito": "https://www.centrocultura.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Notizie",
+      "url": "https://www.centrocultura.it/Eventi/tabid/63/CategoryID/6/Default.aspx"
+     },
+     {
+      "nome": "Cultura",
+      "url": "https://www.centrocultura.it/Cultura.aspx"
+     },
+     {
+      "nome": "Cultura",
+      "url": "https://www.centrocultura.it/Eventi.aspx"
+     }
+    ],
+    "voci": 27,
+    "trovati": 0,
+    "secondi": 29
+   },
+   {
+    "nome": "Biblioteca comunale G. Dragoni",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Orio Litta (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Primo Levi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Mulazzano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Villanova del Sillaro",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Villanova del Sillaro (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale don Lorenzo Milani",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di San Martino In Strada (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Civica Biblioteca Laus",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Lodi Vecchio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
    },
    {
     "nome": "Comune di Abbadia Cerreto",
@@ -1228,7 +1911,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 12
    },
    {
     "nome": "Comune di Bertonico",
@@ -1288,7 +1971,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "Comune di Borghetto Lodigiano",
@@ -1360,7 +2043,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Brembio",
@@ -1396,7 +2079,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 17
    },
    {
     "nome": "Comune di Casaletto Lodigiano",
@@ -1432,7 +2115,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 29
    },
    {
     "nome": "Comune di Casalmaiocco",
@@ -1446,25 +2129,29 @@
       "url": "https://casalmaiocco.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
      },
      {
+      "nome": "Albo",
+      "url": "https://casalmaiocco.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=33257"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://casalmaiocco.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=33256"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://casalmaiocco.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=33257"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://casalmaiocco.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=33256"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.casalmaiocco.lo.it/it/news?type=3"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.casalmaiocco.lo.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.casalmaiocco.lo.it/it/news?type=1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://casalmaiocco.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza;jsessionid=D13E00925E0B500AE9C20B82F91040C0"
      }
     ],
-    "voci": 33,
+    "voci": 19,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 13
    },
    {
     "nome": "Comune di Casalpusterlengo",
@@ -1498,9 +2185,9 @@
       "url": "https://www.comune.casalpusterlengo.lo.it/it/news?type=3"
      }
     ],
-    "voci": 309,
-    "trovati": 6,
-    "secondi": 13
+    "voci": 387,
+    "trovati": 12,
+    "secondi": 14
    },
    {
     "nome": "Comune di Caselle Landi",
@@ -1519,20 +2206,24 @@
      },
      {
       "nome": "Albo",
+      "url": "https://casellelandi.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=59074"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://casellelandi.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=59073"
+     },
+     {
+      "nome": "Albo",
       "url": "https://casellelandi.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
      },
      {
       "nome": "Albo",
       "url": "https://casellelandi.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=59074"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.casellelandi.lo.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
      }
     ],
-    "voci": 8,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 37
    },
    {
     "nome": "Comune di Caselle Lurani",
@@ -1562,9 +2253,9 @@
       "url": "https://www.comune.casellelurani.lo.it/avvisi-pubblici-scaduti"
      }
     ],
-    "voci": 7,
+    "voci": 10,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 37
    },
    {
     "nome": "Comune di Castelgerundo",
@@ -1614,7 +2305,7 @@
       "url": "https://comune.castiglionedadda.lo.it/novita/"
      }
     ],
-    "voci": 4,
+    "voci": 3,
     "trovati": 0,
     "secondi": 19
    },
@@ -1639,16 +2330,16 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.castiragavidardo.lo.it/it/news?type=2"
+      "url": "https://www.comune.castiragavidardo.lo.it/it/news?type=1"
      },
      {
       "nome": "Trasparenza",
       "url": "https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 34,
+    "voci": 48,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 29
    },
    {
     "nome": "Comune di Cavenago D'Adda",
@@ -1684,7 +2375,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 19
    },
    {
     "nome": "Comune di Cervignano d'Adda",
@@ -1720,7 +2411,7 @@
     ],
     "voci": 44,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 24
    },
    {
     "nome": "Comune di Codogno",
@@ -1754,9 +2445,9 @@
       "url": "https://comune.codogno.lo.it/novita/"
      }
     ],
-    "voci": 271,
-    "trovati": 4,
-    "secondi": 43
+    "voci": 291,
+    "trovati": 8,
+    "secondi": 37
    },
    {
     "nome": "Comune di Corno Giovine",
@@ -1770,25 +2461,29 @@
       "url": "https://cornogiovine.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio;jsessionid=5C4A3C8E7EF6794BFDD8E1AC2C24A4D1"
      },
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.cornogiovine.lo.it/it/news?type=3"
+      "nome": "Albo",
+      "url": "https://cornogiovine.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=55772"
      },
      {
-      "nome": "Notizie",
-      "url": "https://www.comune.cornogiovine.lo.it/it/menu/news"
+      "nome": "Albo",
+      "url": "https://cornogiovine.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=55772"
      },
      {
-      "nome": "Notizie",
-      "url": "https://www.comune.cornogiovine.lo.it/it/news?type=1"
+      "nome": "Albo",
+      "url": "https://cornogiovine.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=55771"
      },
      {
-      "nome": "Trasparenza",
-      "url": "https://cornogiovine.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
+      "nome": "Albo",
+      "url": "https://cornogiovine.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://cornogiovine.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=55771"
      }
     ],
-    "voci": 94,
+    "voci": 9,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 14
    },
    {
     "nome": "Comune di Corte Palasio",
@@ -1812,7 +2507,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 10
    },
    {
     "nome": "Comune di Crespiatica",
@@ -1836,7 +2531,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 9
    },
    {
     "nome": "Comune di Fombio",
@@ -1850,6 +2545,14 @@
       "url": "https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
      },
      {
+      "nome": "Albo",
+      "url": "https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=34941"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=34941"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.fombio.lo.it/it/news?type=3"
      },
@@ -1860,15 +2563,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.fombio.lo.it/it/news?type=1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
      }
     ],
-    "voci": 41,
+    "voci": 42,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 14
    },
    {
     "nome": "Comune di Galgagnano",
@@ -1914,25 +2613,29 @@
       "url": "https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
      },
      {
+      "nome": "Albo",
+      "url": "https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=49599"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=49600"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=49599"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=49600"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.graffignana.lo.it/it/news?type=3"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.graffignana.lo.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.graffignana.lo.it/it/news?type=1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
      }
     ],
-    "voci": 37,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Guardamiglio",
@@ -1966,9 +2669,37 @@
       "url": "https://www.comune.guardamiglio.lo.it/it/news?type=3"
      }
     ],
-    "voci": 20,
+    "voci": 17,
     "trovati": 0,
     "secondi": 11
+   },
+   {
+    "nome": "Comune di Lodi Vecchio",
+    "tipo": "Comune",
+    "sito": "https://www.comune.lodivecchio.lo.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmslodivecchio/portale/albopretorio/albopretorioconsultazione.aspx?&P=400&S=200&U=1"
+     },
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.comune.lodivecchio.lo.it/pagina133704_avvisi.html"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.lodivecchio.lo.it/pagina133689_novit.html"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.lodivecchio.lo.it/area_letturaNotizia/pagsistema.html"
+     }
+    ],
+    "voci": 88,
+    "trovati": 2,
+    "secondi": 13
    },
    {
     "nome": "Comune di Maleo",
@@ -2004,7 +2735,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Marudo",
@@ -2018,25 +2749,29 @@
       "url": "https://marudo.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
      },
      {
+      "nome": "Albo",
+      "url": "https://marudo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=34542"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://marudo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=34541"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://marudo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=34542"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://marudo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=34541"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.marudo.lo.it/it/news?type=3"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.marudo.lo.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.marudo.lo.it/it/news?type=1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://marudo.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
      }
     ],
-    "voci": 43,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 11
    },
    {
     "nome": "Comune di Massalengo",
@@ -2072,7 +2807,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 18
    },
    {
     "nome": "Comune di Merlino",
@@ -2096,7 +2831,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 24
    },
    {
     "nome": "Comune di Montanaso Lombardo",
@@ -2130,9 +2865,9 @@
       "url": "https://www.comune.montanaso.lo.it/it/menu/news"
      }
     ],
-    "voci": 89,
+    "voci": 88,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 31
    },
    {
     "nome": "Comune di Mulazzano",
@@ -2166,9 +2901,9 @@
       "url": "https://www.comune.mulazzano.lo.it/it/page/amministrazione-trasparente"
      }
     ],
-    "voci": 32,
+    "voci": 33,
     "trovati": 3,
-    "secondi": 31
+    "secondi": 27
    },
    {
     "nome": "Comune di Orio Litta",
@@ -2190,7 +2925,7 @@
       "url": "https://www.comune.oriolitta.lo.it/tipi_notizia/comunicati/"
      }
     ],
-    "voci": 5,
+    "voci": 3,
     "trovati": 0,
     "secondi": 7
    },
@@ -2226,9 +2961,9 @@
       "url": "https://www.comune.ospedalettolodigiano.lo.it/it/news?type=1"
      }
     ],
-    "voci": 23,
+    "voci": 34,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 29
    },
    {
     "nome": "Comune di Ossago Lodigiano",
@@ -2294,9 +3029,9 @@
       "url": "https://www.comune.pieve-fissiraga.lo.it/it-it/novita"
      }
     ],
-    "voci": 19,
+    "voci": 20,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 15
    },
    {
     "nome": "Comune di Salerano Sul Lambro",
@@ -2330,9 +3065,9 @@
       "url": "https://www.comune.saleranosullambro.lo.it/it/news?type=2"
      }
     ],
-    "voci": 137,
+    "voci": 143,
     "trovati": 0,
-    "secondi": 54
+    "secondi": 56
    },
    {
     "nome": "Comune di San Fiorano",
@@ -2354,9 +3089,9 @@
       "url": "https://comune.sanfiorano.lo.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 103,
+    "voci": 104,
     "trovati": 0,
-    "secondi": 54
+    "secondi": 34
    },
    {
     "nome": "Comune di San Martino In Strada",
@@ -2392,7 +3127,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di San Rocco al Porto",
@@ -2406,6 +3141,14 @@
       "url": "https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
      },
      {
+      "nome": "Albo",
+      "url": "https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=48198"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=48198"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.sanroccoalporto.lo.it/it/news?type=3"
      },
@@ -2415,16 +3158,12 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.sanroccoalporto.lo.it/it/news?type=2"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
+      "url": "https://www.comune.sanroccoalporto.lo.it/it/news?type=1"
      }
     ],
-    "voci": 45,
+    "voci": 36,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Sant'Angelo Lodigiano",
@@ -2458,33 +3197,9 @@
       "url": "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 251,
+    "voci": 290,
     "trovati": 0,
-    "secondi": 65
-   },
-   {
-    "nome": "Comune di Santo Stefano Lodigiano",
-    "tipo": "Comune",
-    "sito": "https://www.comune.santostefanolodigiano.lo.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.santostefanolodigiano.lo.it/it/news?type=3"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.santostefanolodigiano.lo.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.santostefanolodigiano.lo.it/it/news?type=1"
-     }
-    ],
-    "voci": 38,
-    "trovati": 0,
-    "secondi": 9
+    "secondi": 66
    },
    {
     "nome": "Comune di Secugnago",
@@ -2508,7 +3223,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Senna Lodigiana",
@@ -2578,7 +3293,7 @@
       "url": "https://www.comune.somaglia.lo.it/it/news?type=3"
      }
     ],
-    "voci": 134,
+    "voci": 146,
     "trovati": 0,
     "secondi": 13
    },
@@ -2606,7 +3321,7 @@
       "url": "https://comune.sordio.lo.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 96,
+    "voci": 91,
     "trovati": 0,
     "secondi": 11
    },
@@ -2639,12 +3354,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=81"
      }
     ],
-    "voci": 114,
-    "trovati": 1,
-    "secondi": 25
+    "voci": 207,
+    "trovati": 2,
+    "secondi": 42
    },
    {
     "nome": "Comune di Terranova Dei Passerini",
@@ -2674,7 +3389,7 @@
       "url": "https://www.comune.terranovadeipasserini.lo.it/Menu?IDVoceMenu=216914"
      }
     ],
-    "voci": 46,
+    "voci": 48,
     "trovati": 0,
     "secondi": 19
    },
@@ -2706,9 +3421,9 @@
       "url": "https://valerafratta.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 40,
+    "voci": 65,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 26
    },
    {
     "nome": "Comune di Zelo Buon Persico",
@@ -2722,13 +3437,21 @@
       "url": "https://zelobuonpersico.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
      },
      {
+      "nome": "Albo",
+      "url": "https://zelobuonpersico.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16172"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://zelobuonpersico.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16172"
+     },
+     {
       "nome": "Trasparenza",
       "url": "https://zelobuonpersico.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 8,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Centro Provinciale per L'Istruzione Degli Adulti - Lodi",
@@ -2748,7 +3471,7 @@
     ],
     "voci": 96,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "I.I.S. ALESSANDRO VOLTA DI LODI",
@@ -2806,7 +3529,7 @@
       "url": "https://trasparenza-pa.net/?codcli=SG19194"
      }
     ],
-    "voci": 11,
+    "voci": 12,
     "trovati": 0,
     "secondi": 7
    },
@@ -2830,7 +3553,7 @@
       "url": "https://ipseinaudilodi.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 12,
+    "voci": 16,
     "trovati": 0,
     "secondi": 12
    },
@@ -2850,9 +3573,9 @@
       "url": "https://www.bassi.edu.it/albo-online/"
      }
     ],
-    "voci": 8,
+    "voci": 6,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 12
    },
    {
     "nome": "I.T. ANTONIO TOSI DI CODOGNO",
@@ -2876,7 +3599,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 20
    },
    {
     "nome": "IC - BORGHETTO LODIGIANO (Villanova Del Sillaro)",
@@ -2902,9 +3625,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LOIC80400A/3/IN_PUBBLICAZIONE/b12f17a7-2257-413e-ab6f-f86b73c64f48/show"
      }
     ],
-    "voci": 96,
+    "voci": 94,
     "trovati": 2,
-    "secondi": 21
+    "secondi": 18
    },
    {
     "nome": "IC ANTONIO GRAMSCI DI MULAZZANO",
@@ -2920,7 +3643,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 24
    },
    {
     "nome": "IC DI CASALPUSTERLENGO",
@@ -2942,9 +3665,9 @@
       "url": "https://iccasalpusterlengo.edu.it/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 101,
-    "trovati": 1,
-    "secondi": 25
+    "voci": 102,
+    "trovati": 2,
+    "secondi": 26
    },
    {
     "nome": "IC DI CODOGNO (San Fiorano)",
@@ -2958,9 +3681,9 @@
       "url": "https://www.iccodogno.edu.it/tipologia-documento/albo-online/"
      }
     ],
-    "voci": 12,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 13
    },
    {
     "nome": "IC DI LODI I",
@@ -2982,9 +3705,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SC29215"
      }
     ],
-    "voci": 97,
+    "voci": 98,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "IC DI LODI III",
@@ -2999,8 +3722,8 @@
      }
     ],
     "voci": 11,
-    "trovati": 0,
-    "secondi": 6
+    "trovati": 2,
+    "secondi": 81
    },
    {
     "nome": "IC DI LODI V",
@@ -3020,7 +3743,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 17
    },
    {
     "nome": "IC DI SOMAGLIA (San Rocco Al Porto)",
@@ -3036,7 +3759,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 3
    },
    {
     "nome": "IC FEDERICO FELLINI - TAVAZZANO (Sordio)",
@@ -3052,7 +3775,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 45
    },
    {
     "nome": "IC MARIA SCOGLIO DI LIVRAGA (Senna Lodigiana)",
@@ -3076,7 +3799,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 12
    },
    {
     "nome": "IC ROMEO FUSARI DI CASTIGLIONE (Castiglione D'Adda)",
@@ -3090,9 +3813,9 @@
       "url": "https://www.iccastiglione.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 7,
+    "voci": 6,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 14
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - GRAMSCI - LODI VECCHIO",
@@ -3116,7 +3839,7 @@
     ],
     "voci": 69,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO COMPLETO",
@@ -3140,7 +3863,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO COMPRENSIVO DI CODOGNO",
@@ -3178,9 +3901,9 @@
       "url": "https://www.iczelobp.edu.it/neo/servizio/amministrazione-trasparente/"
      }
     ],
-    "voci": 23,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 31
    },
    {
     "nome": "Istituto Comprensivo Carlo Collodi",
@@ -3196,7 +3919,7 @@
     ],
     "voci": 9,
     "trovati": 1,
-    "secondi": 51
+    "secondi": 55
    },
    {
     "nome": "Istituto Comprensivo Ic Riccardo Morzenti",
@@ -3210,9 +3933,9 @@
       "url": "http://www.icmorzenti.edu.it/"
      }
     ],
-    "voci": 3,
+    "voci": 2,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 44
    },
    {
     "nome": "Istituto Comprensivo Iv Circolo Lodi",
@@ -3236,7 +3959,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 6
    },
    {
     "nome": "Istituto Comprensivo di Lodi 2",
@@ -3252,7 +3975,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 45
    },
    {
     "nome": "Istituto Comprensivo di Somaglia",
@@ -3268,7 +3991,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 68
    },
    {
     "nome": "LICEO GIOVANNI GANDINI DI LODI",
@@ -3288,7 +4011,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 46
    },
    {
     "nome": "LICEO GIUSEPPE NOVELLO DI CODOGNO",
@@ -3312,7 +4035,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 8
    },
    {
     "nome": "LICEO MAFFEO VEGIO DI LODI",
@@ -3328,7 +4051,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 11
    }
   ],
   "fonti": [
@@ -3342,11 +4065,9 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 1,
-    "letti": 30
+    "letti": 34
    }
   ],
-  "note": [
-   "Anagrafe biblioteche ICCU non raggiungibile (sito troppo lento (tempo scaduto))"
-  ]
+  "note": []
  }
 }

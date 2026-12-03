@@ -3,10 +3,10 @@
   "sigla": "LC",
   "nome": "Lecco"
  },
- "aggiornato": "2026-11-30T05:59:43.665315+00:00",
+ "aggiornato": "2026-12-03T13:22:35.953767+00:00",
  "giorni": 60,
- "durata_minuti": 12,
- "richieste": 1049,
+ "durata_minuti": 9,
+ "richieste": 1064,
  "righe": [
   {
    "ente": "ISTITUTO COMPRENSIVO - IST. COMPRENSIVO BOSISIO PARINI",
@@ -44,6 +44,7 @@
    "scadenza": "2026-11-27",
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "bibliotec",
     "CPV 92511000-6"
@@ -72,6 +73,28 @@
    "scadenza": "2026-11-27",
    "importo": "€ 99.960,00",
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "OGGETTO: Avviso rivolto agli alunni per iscrizione ai laboratori pomeridiani – moduli Agenda Nord 2026-2027 – SCUOLA SECONDARIA L.B. VASSENA - VALMADRERA Fondi Strutturali Europei – Programma Nazionale “Scuola e competenze” 2021-2027."
+    },
+    {
+     "voce": "Attività",
+     "testo": "…30 ore 6 Matematica “Logicamente 1” Classi prime Martedì 30 ore Da Dicembre laboratorio STEM Lunedì 13:45 - Da Febbraio a 7 Scienze “Stem academy” 30 ore Classi prime 15:45 Maggio Lingua madre “officina di parole – 8 Tutte le classi da definire 30 ore Latino”"
+    },
+    {
+     "voce": "Per chi / quante ore",
+     "testo": "Ai genitori degli alunni Scuola Secondaria I° Grado Sito Web Atti"
+    },
+    {
+     "voce": "Quando",
+     "testo": "EROGAZIONE E ARTICOLAZIONE DEI MODULI Ciascun modulo ha una durata di 30 ore extracurricolari e si svolgerà nel periodo compreso tra Dicembre 2026 e Agosto 2027 secondo la seguente articolazione territoriale e oraria (indicazioni di massima):"
+    },
+    {
+     "voce": "Compenso",
+     "testo": "…del Programma nazionale “Scuola e competenze” 2021-2027: Codice Sotto Importo Stato del identificativo Titolo Progetto azione finanziato progetto progetto Approvato con nota ESO4.6.A1.B- Prot. ESO4.6.A FSEPNLO-2026- Officina Futuro € 99.960,00 AOOGABMI."
+    }
+   ],
    "motivi": [
     "piano estate",
     "estate",
@@ -153,6 +176,35 @@
    "nuovo": false
   },
   {
+   "ente": "Comune di Castello di Brianza",
+   "tipo": "Biblioteca",
+   "titolo": "APPALTO SERVIZI DI GESTIONE BIBLIOTECA E DI ALCUNI S ERVIZI PARASCOLASTICI ANNI 2027 E 2028",
+   "pubblicazione": "2026-11-30",
+   "scadenza": "2026-12-14",
+   "importo": "€ 56.280,00",
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "bibliotec",
+    "CPV 92511000-6"
+   ],
+   "temi": [
+    "Lettura e biblioteche"
+   ],
+   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227278484",
+   "fonti": [
+    {
+     "nome": "Sintel",
+     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227278484"
+    }
+   ],
+   "esito": false,
+   "cig": "BE0A5B32F7",
+   "cf": "83007650134",
+   "id": "722d6be4f567",
+   "nuovo": true
+  },
+  {
    "ente": "Comune di Lomagna",
    "tipo": "Biblioteca",
    "titolo": "Avviso Pubblico - Procedura comparativa (D.Lgs. n. 117/2017) per la realizzazione del progetto \"Biblioteca Aperta\" (Anni 2027-2029)",
@@ -160,6 +212,7 @@
    "scadenza": "2026-12-15",
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "bibliotec",
     "avviso pubblico"
@@ -178,6 +231,35 @@
    "cig": null,
    "cf": "00504810136",
    "id": "a6043429033d",
+   "nuovo": false
+  },
+  {
+   "ente": "Comune di Lecco",
+   "tipo": "Biblioteca",
+   "titolo": "APPALTO SERVIZI BIBLIOTECARI PER IL SISTEMA BIBLIOTECARIO LECCHESE",
+   "pubblicazione": "2026-12-02",
+   "scadenza": "2027-01-18",
+   "importo": "€ 160.000,00",
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "bibliotec",
+    "CPV 92511000-6"
+   ],
+   "temi": [
+    "Lettura e biblioteche"
+   ],
+   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227521882",
+   "fonti": [
+    {
+     "nome": "Sintel",
+     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227521882"
+    }
+   ],
+   "esito": false,
+   "cig": "BE1A5B7847",
+   "cf": "00623530136",
+   "id": "b660cad17f8b",
    "nuovo": true
   },
   {
@@ -205,34 +287,6 @@
    "cig": null,
    "cf": "85001650135",
    "id": "249ca97193f8",
-   "nuovo": false
-  },
-  {
-   "ente": "Istituto Istruzione Superiore Medardo Rosso",
-   "tipo": "Scuola",
-   "titolo": "POC ORIENTATI ATTIVAMENTE -AVVISO DI SELEZIONE PER TUTOR INTERNI A VALERE SUL PROGETTO PER L'AVVIO DEL CORSO TALENTI IN SCENA - ORIENTAMENTO ALLE PROFESSIONI DELLO SPETTACOLO",
-   "pubblicazione": "2026-10-02",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "spettacol",
-    "selezione"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/5400/documento/LCIS01300G",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/5400/documento/LCIS01300G"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "92072640136",
-   "id": "5006530ba93d",
    "nuovo": false
   },
   {
@@ -270,6 +324,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Per chi / quante ore",
+     "testo": "…140-26 Contratto esperto esterno con A.S.D. Oggiono Rugby Club per il progetto “Rugby a scuola” scuola secondaria di Calco Torna indietro Data pubblicazione 13/10/2026 Allegati Determina 140-26 contratto esperto esterno progetto rugby a scuola.pdf ATTENZIONE"
+    }
+   ],
    "motivi": [
     "esperto esterno"
    ],
@@ -297,6 +357,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Compenso",
+     "testo": "Descrizione IL PROGETTO CENTRO ESTIVO – CRES 2026 CHE SI E’ SVOLTO DAL 15 GIUGNO 2026 AL 10 LUGLIO 2026 E’ STATO FINANZIATO PER € 2.329,46= CON CONTRIBUTO STATALE di cui all’art.1, comma 222, della legge 30 dicembre 2025, n. 199 ."
+    }
+   ],
    "motivi": [
     "centro estivo",
     "estiv"
@@ -326,6 +392,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "teatr",
     "affidamento"
@@ -354,6 +421,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Quando",
+     "testo": "…DEI GRUPPI DI LAVORO OPERATIVI PER L’INCLUSIONE (GLO) – A.S. 2026/2027 Torna indietro Data pubblicazione 20/10/2026 Data archiviazione 31/08/2027 Titolario II.11 - Commissioni e gruppi di lavoro Ufficio responsabile Nessun ufficio responsabile specificato…"
+    }
+   ],
    "motivi": [
     "inclusione"
    ],
@@ -381,6 +454,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "piano estate",
     "estate"
@@ -414,6 +488,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Quando",
+     "testo": "ALBO PRETORIO Decreto di Costituzione e Disciplina del Funzionamento dei Gruppi di Lavoro Operativo per l’Inclusione (GLO) per l’A.S. 2026/2027 – Adeguamento al D.L. 30 settembre 2026, n. 170."
+    }
+   ],
    "motivi": [
     "inclusione"
    ],
@@ -469,6 +549,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "musical"
    ],
@@ -524,6 +605,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "ALBO PRETORIO Decisione a contrarre progetto laboratorio musicale_CORPO MUISCALE A. MANZONI Torna indietro Data pubblicazione 05/11/2026 Data archiviazione 05/12/2026 Titolario II.5 - Dirigente scolastico DS Ufficio responsabile Nessun ufficio responsabile…"
+    }
+   ],
    "motivi": [
     "musical",
     "musicale"
@@ -552,6 +639,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "ALBO PRETORIO Decisione a contrarre per l’affidamento esperto esterno incarico di supervisione classi MONTESSORI_13-11-2026_COLUCCELLI SONIA Torna indietro Data pubblicazione 11/11/2026 Data archiviazione 11/12/2026 Titolario II.5 - Dirigente scolastico DS…"
+    }
+   ],
    "motivi": [
     "esperto esterno",
     "affidamento"
@@ -607,6 +700,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Quando",
+     "testo": "…graduatoria provvisoria progetto \"E-state e oltre\" piano estate 2026-2027 - AA e CS Torna indietro Data pubblicazione 12/11/2026 Data archiviazione 12/11/2027 Titolario IV.2 - Attività extracurricolari Ufficio responsabile UFFICIO SEGRETERIA Utente…"
+    }
+   ],
    "motivi": [
     "piano estate",
     "estate"
@@ -644,6 +743,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "ALBO PRETORIO Decisione a contrarre per l’affidamento esperto esterno progetto CORSO di BADMINTON Torna indietro Data pubblicazione 13/11/2026 Data archiviazione 13/12/2026 Titolario II.5 - Dirigente scolastico DS Ufficio responsabile Nessun ufficio…"
+    }
+   ],
    "motivi": [
     "esperto esterno",
     "affidamento"
@@ -672,6 +777,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "ALBO PRETORIO Decisione a contrarre per l’affidamento esperto esterno progetto laboratorio ARTE TERAPIA Torna indietro Data pubblicazione 12/11/2026 Data archiviazione 12/12/2026 Titolario II.5 - Dirigente scolastico DS Ufficio responsabile Nessun ufficio…"
+    }
+   ],
    "motivi": [
     "esperto esterno",
     "affidamento"
@@ -700,6 +811,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "ALBO PRETORIO Decisione a contrarre per l’affidamento esperto esterno progetto CORSO di RUGBY Torna indietro Data pubblicazione 12/11/2026 Data archiviazione 12/12/2026 Titolario II.5 - Dirigente scolastico DS Ufficio responsabile Nessun ufficio responsabile…"
+    }
+   ],
    "motivi": [
     "esperto esterno",
     "affidamento"
@@ -756,6 +873,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "ALBO PRETORIO Decisione a contrarre per l’affidamento diretto incarico esperto esterno per il progetto “SPAZIO FORMATIVO- ATTIVITA’ MOTORIA Torna indietro Data pubblicazione 13/11/2026 Data archiviazione 13/12/2026 Titolario II.5 - Dirigente scolastico DS…"
+    }
+   ],
    "motivi": [
     "esperto esterno",
     "affidamento"
@@ -978,6 +1101,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Quando",
+     "testo": "…E PERSONALE DI QUESTA ISTITUZIONE SCOLASTICA PER L’A.S. 2026-27 Torna indietro Data pubblicazione 17/11/2026 Data archiviazione 12/11/2027 Titolario II.5 - Dirigente scolastico DS Ufficio responsabile Nessun ufficio responsabile specificato Utente…"
+    }
+   ],
    "motivi": [
     "esperto esterno",
     "selezione",
@@ -1007,6 +1136,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "piano estate",
     "estate",
@@ -1031,6 +1161,53 @@
    "cig": null,
    "cf": "83007760131",
    "id": "c494072cbebe",
+   "nuovo": false
+  },
+  {
+   "ente": "LICEO SCIENTIFICO E MUSICALE G.B. GRASSI (Lecco)",
+   "tipo": "Scuola",
+   "titolo": "Decreto pubblicazione graduatoria definitiva progetto \"E-state e oltre\" piano estate 2026-2027 - AA e CS",
+   "pubblicazione": "2026-11-18",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Quando",
+     "testo": "…graduatoria definitiva progetto \"E-state e oltre\" piano estate 2026-2027 - AA e CS Torna indietro Data pubblicazione 18/11/2026 Data archiviazione 18/11/2027 Titolario IV.2 - Attività extracurricolari Ufficio responsabile UFFICIO SEGRETERIA Utente…"
+    }
+   ],
+   "motivi": [
+    "piano estate",
+    "estate"
+   ],
+   "temi": [
+    "Laboratori nelle scuole",
+    "Estate e musica"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/17260/documento/LCPS01000D",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/17260/documento/LCPS01000D"
+    },
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/17239/documento/LCPS01000D"
+    },
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/17261/documento/LCPS01000D/1"
+    },
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/17240/documento/LCPS01000D/1"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "83007760131",
+   "id": "e7a758e870a6",
    "nuovo": false
   },
   {
@@ -1089,47 +1266,6 @@
    "cig": null,
    "cf": "92058790137",
    "id": "c75fa6eb3e0a",
-   "nuovo": false
-  },
-  {
-   "ente": "LICEO SCIENTIFICO E MUSICALE G.B. GRASSI (Lecco)",
-   "tipo": "Scuola",
-   "titolo": "Decreto pubblicazione graduatoria definitiva progetto \"E-state e oltre\" piano estate 2026-2027 - AA e CS",
-   "pubblicazione": "2026-11-18",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "piano estate",
-    "estate"
-   ],
-   "temi": [
-    "Laboratori nelle scuole",
-    "Estate e musica"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/17260/documento/LCPS01000D",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/17260/documento/LCPS01000D"
-    },
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/17239/documento/LCPS01000D"
-    },
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/17261/documento/LCPS01000D/1"
-    },
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/17240/documento/LCPS01000D/1"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "83007760131",
-   "id": "e7a758e870a6",
    "nuovo": false
   },
   {
@@ -1201,6 +1337,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "ALBO PRETORIO DECISIONE A CONTRARRE ACQUISTO BIGLIETTI N. 4 SPETTACOLI PRESSO TEATRO DELL’ELFO Torna indietro Data pubblicazione 19/11/2026 Data archiviazione 04/12/2026 Titolario VI.2 - Uscite e piani di spesa Ufficio responsabile Nessun ufficio responsabile…"
+    }
+   ],
    "motivi": [
     "teatr",
     "spettacol"
@@ -1229,6 +1371,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "ALBO PRETORIO Determina per l’affidamento diretto, del noleggio della Sala Cineteatro Artesfera di Valmadrera per la rappresentazione dello spettacolo natalizio del 17/12/2026 a conclusione del progetto “Musica per tutti” della scuola primaria di Civate Torna…"
+    }
+   ],
    "motivi": [
     "spettacol",
     "natalizi",
@@ -1259,6 +1407,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "natalizi"
    ],
@@ -1317,6 +1466,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "teatr"
    ],
@@ -1334,7 +1484,7 @@
    "cig": null,
    "cf": "94018810138",
    "id": "6c4fb5b3a66a",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "I.C. OLGIATE MOLGORA",
@@ -1344,6 +1494,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "…Determina n. 169-2026 Contratto per esperti progetto \"laboratorio teatrale\" EE Olgiate Molgora TRAMM APS Torna indietro Data pubblicazione 26/11/2026 Data archiviazione 11/12/2026 Titolario VI.10 - Beni mobili e servizi Ufficio responsabile AREA…"
+    }
+   ],
    "motivi": [
     "teatr",
     "laboratorio teatrale"
@@ -1363,7 +1519,123 @@
    "cig": null,
    "cf": "94018810138",
    "id": "184bf2774980",
-   "nuovo": true
+   "nuovo": false
+  },
+  {
+   "ente": "M.G. AGNESI (Merate)",
+   "tipo": "Scuola",
+   "titolo": "Avviso di selezione per Progetto CLIL “Together for a green world” Scuole Primarie IC MOLTENO",
+   "pubblicazione": "2026-11-24",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "…(che implica l’uso di oggetti concreti come risorse e che intende promuovere esperienze autentiche) • attivo (attraverso il processo di utilizzo e scoperta, facendo e scoprendo le cose da soli per mezzo di una varietà di strumenti, risolvendo problemi e…"
+    },
+    {
+     "voce": "Attività",
+     "testo": "TOGETHER FOR A GREEN WORLD percorso di apprendimento integrato tra contenuti disciplinari e lingua inglese (secondo la metodologia CLIL) come ampliamento dell’offerta formativa in tutte le classi della Scuola Primaria"
+    },
+    {
+     "voce": "Per chi / quante ore",
+     "testo": "…indicativamente fine gennaio/inizio febbraio, per le classi quinte, in cui sarà chiamata ad operare una docente esterna madrelingua - ad inizio anno scolastico, una volta conosciute le assegnazioni delle insegnanti specialiste e specializzate…"
+    },
+    {
+     "voce": "Quando",
+     "testo": "PIANO OFFFERTA FORMATIVA anno scolastico 2026/2027"
+    },
+    {
+     "voce": "Requisiti",
+     "testo": "Allegati: preventivi, curricula esperti, richieste di utilizzo spazi esterni, o altre informazioni essenziali per l’attuazione del progetto NO"
+    },
+    {
+     "voce": "Compenso",
+     "testo": "DOCENTE ATTIVITÀ ORE X 19,50 euro TOTALE indicare ruolo (attività non didattica) e/o nominativo"
+    }
+   ],
+   "motivi": [
+    "drammatizzazione",
+    "esperto esterno",
+    "selezione"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Laboratori nelle scuole"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/783/documento/LCPS020004",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/783/documento/LCPS020004"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "94004460138",
+   "id": "9df40d6ee65e",
+   "nuovo": false
+  },
+  {
+   "ente": "ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - GRAZIELLA FUMAGALLI",
+   "tipo": "Scuola",
+   "titolo": "Avviso di selezione per Progetto CLIL “Together for a green world” Scuole Primarie IC MOLTENO",
+   "pubblicazione": "2026-11-24",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "…(che implica l’uso di oggetti concreti come risorse e che intende promuovere esperienze autentiche) • attivo (attraverso il processo di utilizzo e scoperta, facendo e scoprendo le cose da soli per mezzo di una varietà di strumenti, risolvendo problemi e…"
+    },
+    {
+     "voce": "Attività",
+     "testo": "TOGETHER FOR A GREEN WORLD percorso di apprendimento integrato tra contenuti disciplinari e lingua inglese (secondo la metodologia CLIL) come ampliamento dell’offerta formativa in tutte le classi della Scuola Primaria"
+    },
+    {
+     "voce": "Per chi / quante ore",
+     "testo": "…indicativamente fine gennaio/inizio febbraio, per le classi quinte, in cui sarà chiamata ad operare una docente esterna madrelingua - ad inizio anno scolastico, una volta conosciute le assegnazioni delle insegnanti specialiste e specializzate…"
+    },
+    {
+     "voce": "Quando",
+     "testo": "PIANO OFFFERTA FORMATIVA anno scolastico 2026/2027"
+    },
+    {
+     "voce": "Requisiti",
+     "testo": "LCRC02000L - A55A511 - REGISTRO PROTOCOLLO - 0022930 - 24/11/2026 - IV.5 - E Allegati: preventivi, curricula esperti, richieste di utilizzo spazi esterni, o altre informazioni essenziali per l’attuazione del progetto NO"
+    },
+    {
+     "voce": "Compenso",
+     "testo": "DOCENTE ATTIVITÀ ORE X 19,50 euro TOTALE indicare ruolo (attività non didattica) e/o nominativo"
+    },
+    {
+     "voce": "Come partecipare",
+     "testo": "indirizzo posta elettronica certificata (PEC) ________________________________________________________"
+    }
+   ],
+   "motivi": [
+    "drammatizzazione",
+    "esperto esterno",
+    "selezione"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Laboratori nelle scuole"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/2475/documento/LCRC02000L",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/2475/documento/LCRC02000L"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "94024420138",
+   "id": "cdd31c7b2c14",
+   "nuovo": false
   },
   {
    "ente": "ISTITUTO COMPRENSIVO - DI MERATE",
@@ -1424,66 +1696,6 @@
    "nuovo": false
   },
   {
-   "ente": "M.G. AGNESI (Merate)",
-   "tipo": "Scuola",
-   "titolo": "Avviso di selezione per Progetto CLIL “Together for a green world” Scuole Primarie IC MOLTENO",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "drammatizzazione",
-    "esperto esterno",
-    "selezione"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/783/documento/LCPS020004",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/783/documento/LCPS020004"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "94004460138",
-   "id": "9df40d6ee65e",
-   "nuovo": false
-  },
-  {
-   "ente": "ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - GRAZIELLA FUMAGALLI",
-   "tipo": "Scuola",
-   "titolo": "Avviso di selezione per Progetto CLIL “Together for a green world” Scuole Primarie IC MOLTENO",
-   "pubblicazione": "2026-11-24",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "drammatizzazione",
-    "esperto esterno",
-    "selezione"
-   ],
-   "temi": [
-    "Teatro e spettacoli",
-    "Laboratori nelle scuole"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/2475/documento/LCRC02000L",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/2475/documento/LCRC02000L"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "94024420138",
-   "id": "cdd31c7b2c14",
-   "nuovo": false
-  },
-  {
    "ente": "ISTITUTO COMPRENSIVO \"FALCONE E BORSELLINO\" LECCO 1",
    "tipo": "Scuola",
    "titolo": "Decisione a contrarre per l’affidamento diretto del servizio/attività progettuale relativo al progetto “SCACCHI: IL GIOCO SENZA ETÀ” per la scuola Secondaria di I grado GIOVANNI XXIII",
@@ -1509,6 +1721,76 @@
    "cig": null,
    "cf": "92061400138",
    "id": "686edc3ab41f",
+   "nuovo": false
+  },
+  {
+   "ente": "M.G. AGNESI (Merate)",
+   "tipo": "Scuola",
+   "titolo": "Fwd: Avviso di selezione per il conferimento di nr. 4 incarichi individuali (nr. 2 docenti Esperti e nr. 2 docenti Tutor) per la per la realizzazione del progetto “S.O.S. SCUOLA: percorsi per lo sviluppo e il potenziamento delle competenze di base”. – Agenda Nord – Anno scolastico 2025-2026 e 2026-2",
+   "pubblicazione": "2026-11-25",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "2 docenti Tutor) per la per la realizzazione del progetto “S.O.S. SCUOLA: percorsi per lo sviluppo e il potenziamento delle competenze di base”. – Agenda Nord – Anno scolastico 2025-2026 e 2026-2027."
+    },
+    {
+     "voce": "Per chi / quante ore",
+     "testo": "8 Lab. teatrale scuola secondaria di 1°di Merate Torna indietro Data pubblicazione 25/11/2026 Data archiviazione 09/12/2026 Titolario A1 – ALTRO Ufficio responsabile Nessun ufficio responsabile specificato Utente responsabile Nessun utente responsabile…"
+    }
+   ],
+   "motivi": [
+    "teatr",
+    "selezione"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/791/documento/LCPS020004",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/791/documento/LCPS020004"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "94004460138",
+   "id": "1ea76e5855ea",
+   "nuovo": false
+  },
+  {
+   "ente": "LICEO SCIENTIFICO E MUSICALE G.B. GRASSI (Lecco)",
+   "tipo": "Scuola",
+   "titolo": "Decisione a contrarre Teatro Carcano 09/12/26",
+   "pubblicazione": "2026-11-25",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "teatr"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/17331/documento/LCPS01000D",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/17331/documento/LCPS01000D"
+    },
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/17332/documento/LCPS01000D/1"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "83007760131",
+   "id": "620eef22ae3b",
    "nuovo": false
   },
   {
@@ -1540,65 +1822,6 @@
    "cf": "00706280138",
    "id": "58b1b195f4f6",
    "nuovo": false
-  },
-  {
-   "ente": "M.G. AGNESI (Merate)",
-   "tipo": "Scuola",
-   "titolo": "Fwd: Avviso di selezione per il conferimento di nr. 4 incarichi individuali (nr. 2 docenti Esperti e nr. 2 docenti Tutor) per la per la realizzazione del progetto “S.O.S. SCUOLA: percorsi per lo sviluppo e il potenziamento delle competenze di base”. – Agenda Nord – Anno scolastico 2025-2026 e 2026-2",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr",
-    "selezione"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/791/documento/LCPS020004",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/791/documento/LCPS020004"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "94004460138",
-   "id": "1ea76e5855ea",
-   "nuovo": false
-  },
-  {
-   "ente": "LICEO SCIENTIFICO E MUSICALE G.B. GRASSI (Lecco)",
-   "tipo": "Scuola",
-   "titolo": "Decisione a contrarre Teatro Carcano 09/12/26",
-   "pubblicazione": "2026-11-25",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "motivi": [
-    "teatr"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/17331/documento/LCPS01000D",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/17331/documento/LCPS01000D"
-    },
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/17332/documento/LCPS01000D/1"
-    }
-   ],
-   "esito": true,
-   "cig": null,
-   "cf": "83007760131",
-   "id": "620eef22ae3b",
-   "nuovo": true
   },
   {
    "ente": "ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - GRAZIELLA FUMAGALLI",
@@ -1636,6 +1859,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "estate",
     "selezione"
@@ -1654,6 +1878,40 @@
    "cig": null,
    "cf": "92038240138",
    "id": "24a3cc88fd4b",
+   "nuovo": false
+  },
+  {
+   "ente": "I.C. CASATENOVO",
+   "tipo": "Scuola",
+   "titolo": "YOGA BIMBI DECRETO DI AFFIDAMENTO INCARICO DI ESPERTO ESTERNO",
+   "pubblicazione": "2026-11-27",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "…Data archiviazione 15/12/2026 Titolario VII.8 - Collaboratori esterni - Docenti e Genitori volontari Ufficio responsabile La Dirigente Scolastica Utente responsabile Dott.ssa Ansaldi Alessandra Allegati YOGA BIMBI Decreto di affidamento incarico di…"
+    }
+   ],
+   "motivi": [
+    "esperto esterno",
+    "affidamento"
+   ],
+   "temi": [
+    "Laboratori nelle scuole"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/8921/documento/LCIC830005",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/8921/documento/LCIC830005"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "94033460133",
+   "id": "3ccc11097701",
    "nuovo": true
   },
   {
@@ -1664,6 +1922,7 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [],
    "motivi": [
     "estate",
     "selezione"
@@ -1682,7 +1941,7 @@
    "cig": null,
    "cf": "92038240138",
    "id": "63f127acfcdc",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "LICEO SCIENTIFICO E MUSICALE G.B. GRASSI (Lecco)",
@@ -1692,6 +1951,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Quando",
+     "testo": "…nell’ambito dell’avviso - 112894, 11/05/2026 - PIANO ESTATE 2026-2027 \"E-state e Oltre\" Torna indietro Data pubblicazione 28/11/2026 Data archiviazione 28/11/2027 Titolario IV.2 - Attività extracurricolari Ufficio responsabile UFFICIO SEGRETERIA Utente…"
+    }
+   ],
    "motivi": [
     "piano estate",
     "estate",
@@ -1712,6 +1977,317 @@
    "cig": null,
    "cf": "83007760131",
    "id": "7848a7b73254",
+   "nuovo": false
+  },
+  {
+   "ente": "Comune di Galbiate",
+   "tipo": "Comune",
+   "titolo": "Delibera: Giunta Comunale N.312 DEL 30/11/2026: CONCESSIONE PATROCINIO NON ONEROSO AL GRUPPO PODISTICO LIBERTA’ DI GALBIATE PER IL TRADIZIONALE SCAMBIO DI AUGURI NATALIZI PRESSO L’EREMO DI MONTE BARRO",
+   "pubblicazione": "2026-11-30",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "natalizi",
+    "patrocinio"
+   ],
+   "temi": [
+    "Natale"
+   ],
+   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgalbiate/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
+   "fonti": [
+    {
+     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
+     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgalbiate/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "00426650131",
+   "id": "36c46b164a3f",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Galbiate",
+   "tipo": "Comune",
+   "titolo": "Delibera: Giunta Comunale N.309 DEL 30/11/2026: CONCESSIONE PATROCINIO NON ONEROSO A ENSEMBLE FEMMINILE CUM CORDE GALBIATE PER ELEVAZIONE MUSICALE COME UNA STELLA DEL 7 DICEMBRE 2026 PRESSO LA CHIESA PARROCCHIALE DI GALBIATE",
+   "pubblicazione": "2026-11-30",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "musical",
+    "musicale",
+    "patrocinio"
+   ],
+   "temi": [
+    "Estate e musica"
+   ],
+   "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgalbiate/portale/albopretorio/albopretorioconsultazione.aspx?P=6500",
+   "fonti": [
+    {
+     "nome": "sito servizionline.hspromilaprod.hypersicapp.net",
+     "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgalbiate/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "00426650131",
+   "id": "5b56adab9cb2",
+   "nuovo": true
+  },
+  {
+   "ente": "IST. ISTR.SUP. S.TEN. VASC. A. BADONI (Lecco)",
+   "tipo": "Scuola",
+   "titolo": "Decisione a contrarre per l’acquisto dei “lunch box”- Percorsi per l'inclusione contro la dispersione scolastica CUP: F14D26002740007",
+   "pubblicazione": "2026-11-30",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "dispersione scolastica",
+    "inclusione"
+   ],
+   "temi": [
+    "Laboratori nelle scuole"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/9530/documento/LCIS00900X",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/9530/documento/LCIS00900X"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "83007840131",
+   "id": "1bbae247d375",
+   "nuovo": true
+  },
+  {
+   "ente": "ALESSANDRO MANZONI (Lecco)",
+   "tipo": "Scuola",
+   "titolo": "DECISIONE A CONTRARRE PER L' AFFIDAMENTO DIRETTO SOCIETA' SMART-IT- SPETTACOLO TEATRALE - \"APOLOGIA DI SOCRATE\" DI PANZERI STEFANO DEL 16-12-2026",
+   "pubblicazione": "2026-11-30",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "…A CONTRARRE PER L' AFFIDAMENTO DIRETTO SOCIETA' SMART-IT- SPETTACOLO TEATRALE - \"APOLOGIA DI SOCRATE\" DI PANZERI STEFANO DEL 16-12-2026 Torna indietro Data pubblicazione 30/11/2026 Data archiviazione 15/12/2026 Titolario VII.8 - Collaboratori esterni…"
+    }
+   ],
+   "motivi": [
+    "teatr",
+    "spettacol",
+    "affidamento"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/11913/documento/LCPC01000A",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/11913/documento/LCPC01000A"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "83005080136",
+   "id": "a7a97e934cc9",
+   "nuovo": true
+  },
+  {
+   "ente": "ALESSANDRO MANZONI (Lecco)",
+   "tipo": "Scuola",
+   "titolo": "AGGIUDICAZIONE AFFIDO INCARICO ESPERTO ESTERNO PER CORSI IN LINGUA SPAGNOLA - DELE B2 DELE C1",
+   "pubblicazione": "2026-11-30",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "esperto esterno"
+   ],
+   "temi": [
+    "Laboratori nelle scuole"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/11911/documento/LCPC01000A",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/11911/documento/LCPC01000A"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "83005080136",
+   "id": "83611070ab7d",
+   "nuovo": true
+  },
+  {
+   "ente": "I.C.S. DON G. TICOZZI - LECCO 2",
+   "tipo": "Scuola",
+   "titolo": "AVVISO PUBBLICO PER LA SELEZIONE DI UN ESPERTO TEATRALE PER IL PROGETTO \"PICCOLI ATTORI, GRANDI EMOZIONI\" PER LA SCUOLA DELL'INFANZIA AQUILONI LECCO A.S. 2026-2027",
+   "pubblicazione": "2026-11-30",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Per chi / quante ore",
+     "testo": "…PER IL PROGETTO \"PICCOLI ATTORI, GRANDI EMOZIONI\" PER LA SCUOLA DELL'INFANZIA AQUILONI LECCO A.S. 2026-2027 Torna indietro Data pubblicazione 30/11/2026 Data archiviazione 15/12/2026 Titolario VI.2 - Uscite e piani di spesa Ufficio responsabile FINANZIARIA…"
+    }
+   ],
+   "motivi": [
+    "teatr",
+    "scuola dell'infanzia",
+    "avviso pubblico",
+    "selezione"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Infanzia e famiglie"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/5399/documento/LCIC82400T",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/5399/documento/LCIC82400T"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "92061410137",
+   "id": "2619e0f196ff",
+   "nuovo": true
+  },
+  {
+   "ente": "I.C.S. DON G. TICOZZI - LECCO 2",
+   "tipo": "Scuola",
+   "titolo": "DETERMINA DI AGGIUDICAZIONE ESPERTO TEATRALE-EMBLEMATICO MAGGIORE PROGETTO MUSICAL",
+   "pubblicazione": "2026-11-30",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "teatr",
+    "musical"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Estate e musica"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/5390/documento/LCIC82400T",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/5390/documento/LCIC82400T"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "92061410137",
+   "id": "835351e3a650",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Cernusco Lombardone",
+   "tipo": "Comune",
+   "titolo": "Manda le foto del tuo albero di Natale e una giuria di esperti premierà le tre migliori opere più raffinate e creative.",
+   "pubblicazione": "2026-12-01",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "natale"
+   ],
+   "temi": [
+    "Natale"
+   ],
+   "link": "https://www.comune.cernuscolombardone.lc.it/c097020/po/elenco_news.php?x=&area=&tags=47",
+   "fonti": [
+    {
+     "nome": "sito comune.cernuscolombardone.lc.it",
+     "link": "https://www.comune.cernuscolombardone.lc.it/c097020/po/elenco_news.php?x=&area=&tags=47"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "85001410134",
+   "id": "baaf6c3ecb24",
+   "nuovo": true
+  },
+  {
+   "ente": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO LECCO 3",
+   "tipo": "Scuola",
+   "titolo": "Graduatoria Provvisoria Esperti e Tutor Modulo LEL e INGLISH at the middle school - Piano Estate 2026 - Codice Progetto: ESO4.6.A4.A-FSEPN-LO-2026-1547 - E-state insieme 2.0",
+   "pubblicazione": "2026-12-02",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Quando",
+     "testo": "…e Tutor Modulo LEL e INGLISH at the middle school - Piano Estate 2026 - Codice Progetto: ESO4.6.A4.A-FSEPN-LO-2026-1547 - E-state insieme 2.0 Torna indietro Data pubblicazione 02/12/2026 Data archiviazione 17/12/2026 Titolario IV.2 - Attività…"
+    }
+   ],
+   "motivi": [
+    "piano estate",
+    "estate",
+    "fse"
+   ],
+   "temi": [
+    "Laboratori nelle scuole",
+    "Estate e musica"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/8018/documento/LCIC82600D",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/8018/documento/LCIC82600D"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "92061380132",
+   "id": "43f16d0a8ae0",
+   "nuovo": true
+  },
+  {
+   "ente": "MARCO POLO COLICO",
+   "tipo": "Scuola",
+   "titolo": "GRADUATORIA DEFINITIVA Avviso di selezione per individuare esperto e tutor e da impiegare nella progettazione e realizzazione di un Modulo Piano Scuola Estate “Alfabetizzazione in lingua italiana” #333/2026",
+   "pubblicazione": "2026-12-03",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "estate",
+    "selezione"
+   ],
+   "temi": [
+    "Estate e musica"
+   ],
+   "link": "https://www.portaleargo.it/albopretorio/online/#/SG21046/atti",
+   "fonti": [
+    {
+     "nome": "sito portaleargo.it",
+     "link": "https://www.portaleargo.it/albopretorio/online/#/SG21046/atti"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "92038240138",
+   "id": "33add6cd7990",
    "nuovo": true
   },
   {
@@ -1743,11 +2319,89 @@
    "cig": null,
    "cf": "85000710138",
    "id": "d5a3d9b3cb44",
-   "nuovo": true
+   "nuovo": false
   }
  ],
  "copertura": {
   "enti": [
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Annone di Brianza",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.monticellobrianza.lc.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale \"Ilaria Alpi\"",
+    "tipo": "Biblioteca",
+    "sito": "https://www.facebook.com/biblioteca-comunale-ilaria-alpi-di-robbiate-304786819729084/",
+    "esito": "non letto",
+    "motivo": "bloccato da robots.txt",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 0
+   },
+   {
+    "nome": "Biblioteca comunale - Punto prestito",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Pasturo",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale G. Bontadini",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Carenno",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Giovanni Paolo II°",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Bulciago",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Primo Levi",
+    "tipo": "Biblioteca",
+    "sito": "http://www.osnago.net/comune/uffici/biblioteca/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 39
+   },
+   {
+    "nome": "Biblioteca del Museo civico di storia naturale Michelangelo Ambrosioni",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Merate",
+    "pagine": [],
+    "trovati": 0
+   },
    {
     "nome": "Comune di Airuno",
     "tipo": "Comune",
@@ -1835,17 +2489,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
-   },
-   {
-    "nome": "Comune di Calco",
-    "tipo": "Comune",
-    "sito": "https://www.comune.calco.lc.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 107
    },
    {
     "nome": "Comune di Cassago  Brianza",
@@ -1977,7 +2620,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 3
    },
    {
     "nome": "Comune di Garlate",
@@ -2076,7 +2719,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Premana",
@@ -2120,7 +2763,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Valvarrone",
@@ -2131,7 +2774,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 5
    },
    {
     "nome": "Comune di Varenna",
@@ -2316,7 +2959,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "VITTORIO BACHELET OGGIONO",
@@ -2346,16 +2989,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/villagreppi/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
       "url": "https://www.halleyweb.com/villagreppi/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 23,
+    "voci": 20,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 29
    },
    {
     "nome": "Unione Dei Comuni Lombarda della Valletta",
@@ -2383,7 +3022,347 @@
     ],
     "voci": 83,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 8
+   },
+   {
+    "nome": "Biblioteca \"Jella Lepman\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cremella (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica \"Fortunata Valsecchi\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Erve (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica Giuseppe Panzeri",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Galbiate (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica Martino Fattarelli",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Colico (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica Uberto Pozzoli",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Lecco (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica di Santa Maria Hoè",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Santa Maria Hoe' (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Barzano' (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cesana Brianza (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Civate (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Ello (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Paderno D'Adda (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Perledo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Primaluna (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Sirone (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.bibliotecabarzio.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Cultura",
+      "url": "https://www.bibliotecabarzio.it/index.php/eventi/"
+     }
+    ],
+    "voci": 34,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "http://www.lierna.net/pages/indirizzi%20utili/biblioteca/info%20biblioteca.html",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.lierna.net/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale \"Alda Merini\"",
+    "tipo": "Biblioteca",
+    "sito": "https://bibliotecadipescate.wordpress.com/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://bibliotecadipescate.wordpress.com/"
+     }
+    ],
+    "voci": 9,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale \"Giuseppe Parini\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Bosisio Parini (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Nando Maggioni\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Nibionno (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale 'Italo Calvino'",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Barzago (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale 'Piera De Gradi'",
+    "tipo": "Biblioteca",
+    "sito": "https://bibliotecagarlate.jimdofree.com/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://bibliotecagarlate.jimdofree.com/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 2
+   },
+   {
+    "nome": "Biblioteca comunale Alessandro Manzoni",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Merate (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Benedetto De Angelis",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Dervio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Francesco Cherubini",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Missaglia (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Gianni Rodari",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Ballabio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Maestro Giovanni Marcucci",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Rogeno (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Monte Marenzo",
+    "tipo": "Biblioteca",
+    "sito": "https://lecco.biblioteche.it/library/monte-marenzo/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://lecco.biblioteche.it/library/monte-marenzo/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale di Sirtori",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Sirtori (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca dei Musei civici",
+    "tipo": "Biblioteca",
+    "sito": "http://www.museilecco.org/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://simulecco.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Biblioteca della Casa circondariale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.giustizia.it/giustizia/it/mg_data_view.wp?liveUid=2014DAPCARD&amp;Nome=UFF57083",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://www.giustizia.it/giustizia/page/it/pubblicita_legale"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://www.giustizia.it/giustizia/page/it/bandi_di_gara_e_contratti"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://www.giustizia.it/giustizia/page/it/gare_contratti_dal_1_gennaio_2024"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.giustizia.it/giustizia/page/it/amministrazione_trasparente"
+     }
+    ],
+    "voci": 6,
+    "trovati": 0,
+    "secondi": 8
+   },
+   {
+    "nome": "Biblioteca di Indovero Casargo",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Casargo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
    },
    {
     "nome": "Comune di Abbadia Lariana",
@@ -2406,18 +3385,18 @@
      },
      {
       "nome": "Albo",
-      "url": "https://abbadialariana.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/wiki/Main/recent_changes"
+      "url": "https://abbadialariana.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7497"
      },
      {
       "nome": "Albo",
-      "url": "https://abbadialariana.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/wiki/Main/FrontPage"
+      "url": "https://abbadialariana.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7497"
      },
      {
       "nome": "Notizie",
       "url": "https://www.comune.abbadia-lariana.lc.it/it/menu/news"
      }
     ],
-    "voci": 32,
+    "voci": 30,
     "trovati": 0,
     "secondi": 18
    },
@@ -2453,7 +3432,7 @@
       "url": "https://www.comune.annone-di-brianza.lc.it/Novita/Avvisi"
      }
     ],
-    "voci": 27,
+    "voci": 29,
     "trovati": 0,
     "secondi": 12
    },
@@ -2491,7 +3470,31 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
+   },
+   {
+    "nome": "Comune di Calco",
+    "tipo": "Comune",
+    "sito": "https://www.comune.calco.lc.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://comune.calco.lc.it/tipi_notizia/avviso/"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://comune.calco.lc.it/novita/"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://comune.calco.lc.it/tipi_notizia/news/"
+     }
+    ],
+    "voci": 222,
+    "trovati": 0,
+    "secondi": 61
    },
    {
     "nome": "Comune di Calolziocorte",
@@ -2500,6 +3503,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.comune.calolziocorte.lc.it/Novita/Avvisi"
+     },
      {
       "nome": "Notizie",
       "url": "https://www.comune.calolziocorte.lc.it/Novita"
@@ -2513,9 +3520,9 @@
       "url": "https://www.comune.calolziocorte.lc.it/Amministrazione-Trasparente"
      }
     ],
-    "voci": 31,
+    "voci": 55,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 12
    },
    {
     "nome": "Comune di Carenno",
@@ -2537,9 +3544,9 @@
       "url": "https://www.comune.carenno.lc.it/Novita/Notizie"
      }
     ],
-    "voci": 40,
+    "voci": 38,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 9
    },
    {
     "nome": "Comune di Casargo",
@@ -2567,7 +3574,7 @@
     ],
     "voci": 39,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Casatenovo",
@@ -2601,9 +3608,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasatenovo/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700"
      }
     ],
-    "voci": 11,
+    "voci": 10,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 22
    },
    {
     "nome": "Comune di Cernusco Lombardone",
@@ -2626,15 +3633,11 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.cernuscolombardone.lc.it/c097020/zf/index.php/atti-generali/index/dettaglio-atto/atto/72"
-     },
-     {
-      "nome": "Trasparenza",
       "url": "https://www.comune.cernuscolombardone.lc.it/c097020/zf/index.php/bandi-di-gara/bandi-di-gara/bando/page/21/cigBando/ZEC3CE7F54"
      }
     ],
-    "voci": 38,
-    "trovati": 0,
+    "voci": 16,
+    "trovati": 1,
     "secondi": 19
    },
    {
@@ -2669,9 +3672,9 @@
       "url": "https://www.comune.collebrianza.lc.it/zf/index.php/trasparenza/index/index/categoria/198"
      }
     ],
-    "voci": 59,
+    "voci": 57,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 20
    },
    {
     "nome": "Comune di Cortenova",
@@ -2705,9 +3708,9 @@
       "url": "https://www.halleyweb.com/c097025/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 48,
+    "voci": 47,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 49
    },
    {
     "nome": "Comune di Costa Masnaga",
@@ -2733,9 +3736,9 @@
       "url": "https://www.halleyweb.com/c097026/zf/index.php/trasparenza/"
      }
     ],
-    "voci": 16,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 31
    },
    {
     "nome": "Comune di Dervio",
@@ -2749,6 +3752,14 @@
       "url": "https://dervio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=33941"
      },
      {
+      "nome": "Albo",
+      "url": "https://dervio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=33941"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://dervio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.dervio.lc.it/it/news?type=3"
      },
@@ -2759,15 +3770,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.dervio.lc.it/it/news?type=1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://dervio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 64,
+    "voci": 67,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 35
    },
    {
     "nome": "Comune di Dorio",
@@ -2817,9 +3824,9 @@
       "url": "https://halleyweb.com/c097034/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 60,
+    "voci": 62,
     "trovati": 0,
-    "secondi": 52
+    "secondi": 56
    },
    {
     "nome": "Comune di Esino Lario",
@@ -2877,9 +3884,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgalbiate/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 154,
-    "trovati": 1,
-    "secondi": 13
+    "voci": 180,
+    "trovati": 2,
+    "secondi": 22
    },
    {
     "nome": "Comune di Imbersago",
@@ -2898,12 +3905,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.imbersago.lc.it/zf/index.php/trasparenza/index/index"
+      "url": "https://www.comune.imbersago.lc.it/c097039/zf/index.php/trasparenza/index/index"
      }
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Introbio",
@@ -2915,6 +3922,10 @@
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.halleyweb.com/c097040/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
+     },
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.halleyweb.com/c097040/zf/index.php/trasparenza/index/index/categoria/211"
      },
      {
       "nome": "Bandi/avvisi",
@@ -2931,15 +3942,11 @@
      {
       "nome": "Trasparenza",
       "url": "https://www.halleyweb.com/c097040/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c097040/zf/index.php/bandi-gara/bandi-gara/bandi"
      }
     ],
-    "voci": 187,
+    "voci": 189,
     "trovati": 0,
-    "secondi": 71
+    "secondi": 77
    },
    {
     "nome": "Comune di La Valletta Brianza",
@@ -2954,12 +3961,16 @@
      },
      {
       "nome": "Notizie",
+      "url": "https://www.comune.lavallettabrianza.lc.it/Novita"
+     },
+     {
+      "nome": "Notizie",
       "url": "https://www.comune.lavallettabrianza.lc.it/Novita/Notizie"
      }
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 12
    },
    {
     "nome": "Comune di Lecco",
@@ -2993,9 +4004,9 @@
       "url": "https://www.comune.lecco.it/Novita/Notizie"
      }
     ],
-    "voci": 266,
+    "voci": 268,
     "trovati": 0,
-    "secondi": 104
+    "secondi": 74
    },
    {
     "nome": "Comune di Lierna",
@@ -3017,7 +4028,7 @@
       "url": "https://www.comune.lierna.lc.it/Novita/Notizie"
      }
     ],
-    "voci": 32,
+    "voci": 34,
     "trovati": 1,
     "secondi": 8
    },
@@ -3054,8 +4065,8 @@
      }
     ],
     "voci": 55,
-    "trovati": 3,
-    "secondi": 23
+    "trovati": 1,
+    "secondi": 31
    },
    {
     "nome": "Comune di Malgrate",
@@ -3089,9 +4100,9 @@
       "url": "https://www.comune.malgrate.lc.it/it/menu/news"
      }
     ],
-    "voci": 50,
+    "voci": 53,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 30
    },
    {
     "nome": "Comune di Mandello del Lario",
@@ -3103,10 +4114,6 @@
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.mandello.lc.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.mandello.lc.it/it-it/amministrazione/bandi-di-gara"
      },
      {
       "nome": "Notizie",
@@ -3125,9 +4132,9 @@
       "url": "https://www.comune.mandello.lc.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 119,
+    "voci": 109,
     "trovati": 0,
-    "secondi": 53
+    "secondi": 77
    },
    {
     "nome": "Comune di Margno",
@@ -3161,9 +4168,9 @@
       "url": "https://www.halleyweb.com/c097047/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 37,
+    "voci": 38,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 42
    },
    {
     "nome": "Comune di Monte Marenzo",
@@ -3185,9 +4192,9 @@
       "url": "https://www.comune.monte-marenzo.lc.it/Novita/Notizie"
      }
     ],
-    "voci": 49,
+    "voci": 50,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 12
    },
    {
     "nome": "Comune di Montevecchia",
@@ -3213,9 +4220,9 @@
       "url": "https://www.halleyweb.com/c097053/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 48,
+    "voci": 50,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 24
    },
    {
     "nome": "Comune di Monticello Brianza",
@@ -3306,11 +4313,11 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.olgiatemolgora.lc.it/Novita/Comunicati"
+      "url": "https://www.comune.olgiatemolgora.lc.it/Novita/Notizie"
      }
     ],
-    "voci": 36,
-    "trovati": 1,
+    "voci": 50,
+    "trovati": 0,
     "secondi": 13
    },
    {
@@ -3342,12 +4349,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.olivetolario.lc.it/c097060/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/scaduti/page/2"
+      "url": "https://www.comune.olivetolario.lc.it/c097060/zf/index.php/trasparenza/index/index/categoria/84"
      }
     ],
-    "voci": 71,
+    "voci": 67,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 23
    },
    {
     "nome": "Comune di Osnago",
@@ -3383,7 +4390,7 @@
     ],
     "voci": 155,
     "trovati": 2,
-    "secondi": 42
+    "secondi": 65
    },
    {
     "nome": "Comune di Paderno D'Adda",
@@ -3405,9 +4412,9 @@
       "url": "https://comune.padernodadda.lc.it/tipi_notizia/news/"
      }
     ],
-    "voci": 46,
-    "trovati": 1,
-    "secondi": 21
+    "voci": 48,
+    "trovati": 0,
+    "secondi": 19
    },
    {
     "nome": "Comune di Parlasco",
@@ -3445,7 +4452,7 @@
       "url": "https://www.comune.pasturo.lc.it/Novita/Notizie"
      }
     ],
-    "voci": 32,
+    "voci": 33,
     "trovati": 0,
     "secondi": 6
    },
@@ -3469,7 +4476,7 @@
       "url": "https://comune.perledo.lc.it/tipi_notizia/news/"
      }
     ],
-    "voci": 49,
+    "voci": 48,
     "trovati": 0,
     "secondi": 12
    },
@@ -3507,7 +4514,7 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 57
+    "secondi": 58
    },
    {
     "nome": "Comune di Primaluna",
@@ -3529,9 +4536,9 @@
       "url": "https://www.comune.primaluna.lc.it/Novita/Notizie"
      }
     ],
-    "voci": 48,
+    "voci": 51,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "Comune di Robbiate",
@@ -3553,9 +4560,9 @@
       "url": "https://comune.robbiate.lc.it/tipi_notizia/news/"
      }
     ],
-    "voci": 143,
+    "voci": 142,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 18
    },
    {
     "nome": "Comune di Rogeno",
@@ -3569,9 +4576,9 @@
       "url": "https://www.comune.rogeno.lc.it/it/novita"
      }
     ],
-    "voci": 3,
-    "trovati": 1,
-    "secondi": 11
+    "voci": 2,
+    "trovati": 0,
+    "secondi": 12
    },
    {
     "nome": "Comune di Santa Maria Hoe'",
@@ -3597,9 +4604,9 @@
       "url": "https://comune.santamariahoe.lc.it/amministrazione/amministrazione-trasparente/"
      }
     ],
-    "voci": 66,
+    "voci": 61,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 16
    },
    {
     "nome": "Comune di Sueglio",
@@ -3622,12 +4629,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.sueglio.lc.it/zf/index.php/trasparenza/index/index/categoria/8/page/1"
+      "url": "https://www.comune.sueglio.lc.it/zf/index.php/bandi-gara/bandi-gara/dettaglio-bando/table-bandi-gara-page/3/bando/52"
      }
     ],
-    "voci": 26,
+    "voci": 20,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Suello",
@@ -3651,7 +4658,7 @@
     ],
     "voci": 51,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 10
    },
    {
     "nome": "Comune di Taceno",
@@ -3711,7 +4718,7 @@
     ],
     "voci": 128,
     "trovati": 0,
-    "secondi": 57
+    "secondi": 58
    },
    {
     "nome": "Comune di Vercurago",
@@ -3726,12 +4733,16 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.vercurago.lc.it/Novita/Comunicati"
+      "url": "https://www.comune.vercurago.lc.it/Novita"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.vercurago.lc.it/Novita/Notizie"
      }
     ],
-    "voci": 14,
+    "voci": 28,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 6
    },
    {
     "nome": "Comune di Verderio",
@@ -3761,9 +4772,9 @@
       "url": "https://www.halleyweb.com/verderio/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 15,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 24
    },
    {
     "nome": "Comune di Vigano'",
@@ -3787,7 +4798,7 @@
     ],
     "voci": 41,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 9
    },
    {
     "nome": "ALESSANDRO GREPPI MONTICELLO (Monticello Brianza)",
@@ -3807,7 +4818,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "ALESSANDRO MANZONI (Lecco)",
@@ -3830,8 +4841,8 @@
      }
     ],
     "voci": 78,
-    "trovati": 1,
-    "secondi": 115
+    "trovati": 3,
+    "secondi": 93
    },
    {
     "nome": "CPIA FABRIZIO DE ANDRE' (Lecco)",
@@ -3855,7 +4866,7 @@
     ],
     "voci": 38,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "DI COSTA MASNAGA",
@@ -3871,7 +4882,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 24
    },
    {
     "nome": "FRANCESCO VIGANO MERATE",
@@ -3893,9 +4904,9 @@
       "url": "https://www.issvigano.edu.it/argomento/notizie/"
      }
     ],
-    "voci": 2,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 10
    },
    {
     "nome": "I.C. A. VOLTA MANDELLO D. L. (Abbadia Lariana)",
@@ -3993,9 +5004,9 @@
       "url": "https://comprensivocasatenovo.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 52,
-    "trovati": 1,
-    "secondi": 137
+    "voci": 54,
+    "trovati": 2,
+    "secondi": 149
    },
    {
     "nome": "I.C. CERNUSCO LOMBARDONE (Lomagna)",
@@ -4023,7 +5034,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 24
    },
    {
     "nome": "I.C. CIVATE (Suello)",
@@ -4041,9 +5052,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCIC828005/8"
      }
     ],
-    "voci": 76,
+    "voci": 79,
     "trovati": 1,
-    "secondi": 103
+    "secondi": 83
    },
    {
     "nome": "I.C. GALBIATE",
@@ -4065,9 +5076,9 @@
       "url": "https://icsgalbiate.edu.it/novita/amministrazione-trasparente-portal/"
      }
     ],
-    "voci": 91,
+    "voci": 90,
     "trovati": 1,
-    "secondi": 101
+    "secondi": 98
    },
    {
     "nome": "I.C. MOLTENO (Rogeno)",
@@ -4086,16 +5097,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://icsmolteno.edu.it/amministrazione-trasparente/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://icsmolteno.edu.it/amministrazione-trasparente/bandi-di-gara-e-contratti/"
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCIC822006/4/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 26,
-    "trovati": 3,
-    "secondi": 98
+    "voci": 30,
+    "trovati": 0,
+    "secondi": 44
    },
    {
     "nome": "I.C. OLGIATE MOLGORA",
@@ -4121,9 +5128,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCIC81700P/7/IN_PUBBLICAZIONE/b9d583db-5802-4ca8-9fde-108b138d760d/show"
      }
     ],
-    "voci": 92,
+    "voci": 86,
     "trovati": 3,
-    "secondi": 150
+    "secondi": 73
    },
    {
     "nome": "I.C. ROBBIATE",
@@ -4143,7 +5150,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "I.C. S. GIOV. BOSCO CREMENO (Cortenova)",
@@ -4167,7 +5174,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "I.C. VALMADRERA",
@@ -4191,7 +5198,7 @@
     ],
     "voci": 158,
     "trovati": 1,
-    "secondi": 24
+    "secondi": 26
    },
    {
     "nome": "I.C.S. DON G. TICOZZI - LECCO 2",
@@ -4217,9 +5224,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCIC82400T/8/IN_PUBBLICAZIONE/1cedb3d1-2d16-41cb-a58f-678f9731e86e/show"
      }
     ],
-    "voci": 28,
-    "trovati": 0,
-    "secondi": 71
+    "voci": 42,
+    "trovati": 2,
+    "secondi": 208
    },
    {
     "nome": "I.I.S. \"GIOVANNI BERTACCHI\" LECCO",
@@ -4241,9 +5248,9 @@
       "url": "https://bertacchi.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 46,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 15
    },
    {
     "nome": "ICS Cassago Brianza Agostino di Ippona",
@@ -4265,9 +5272,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCIC807004/3"
      }
     ],
-    "voci": 43,
+    "voci": 42,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 46
    },
    {
     "nome": "IST. ISTR.SUP. S.TEN. VASC. A. BADONI (Lecco)",
@@ -4289,9 +5296,9 @@
       "url": "https://iisbadoni.edu.it/novita/amministrazione-trasparente-portal/"
      }
     ],
-    "voci": 19,
-    "trovati": 0,
-    "secondi": 62
+    "voci": 21,
+    "trovati": 1,
+    "secondi": 75
    },
    {
     "nome": "ISTITUTO COMPRENSIVO \"FALCONE E BORSELLINO\" LECCO 1",
@@ -4315,7 +5322,7 @@
     ],
     "voci": 171,
     "trovati": 6,
-    "secondi": 209
+    "secondi": 184
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - DI CALOLZIOCORTE",
@@ -4331,7 +5338,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - DI COLICO",
@@ -4361,9 +5368,9 @@
       "url": "https://www.comprensivomerate.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 17,
-    "trovati": 2,
-    "secondi": 20
+    "voci": 18,
+    "trovati": 0,
+    "secondi": 16
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. M. D'OGGIONO - OGGIONO",
@@ -4383,7 +5390,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C.S. 'GIOVANNI 23' PREMANA",
@@ -4405,9 +5412,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCIC802001/3"
      }
     ],
-    "voci": 63,
+    "voci": 60,
     "trovati": 0,
-    "secondi": 125
+    "secondi": 121
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C.S. G.CARDUCCI - OLGINATE",
@@ -4433,9 +5440,9 @@
       "url": "https://icolginate.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 25,
-    "trovati": 4,
-    "secondi": 169
+    "voci": 26,
+    "trovati": 1,
+    "secondi": 121
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC BELLANO",
@@ -4463,7 +5470,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 48
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IST. COMPRENSIVO BOSISIO PARINI",
@@ -4485,9 +5492,9 @@
       "url": "https://www.comprensivobosisio.edu.it/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 27,
-    "trovati": 1,
-    "secondi": 19
+    "voci": 10,
+    "trovati": 0,
+    "secondi": 8
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO LECCO 3",
@@ -4513,9 +5520,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCIC82600D/8/0/e05f3c96-729d-4726-adb7-2f05e50b58cb/show"
      }
     ],
-    "voci": 19,
-    "trovati": 0,
-    "secondi": 53
+    "voci": 20,
+    "trovati": 1,
+    "secondi": 79
    },
    {
     "nome": "ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - GRAZIELLA FUMAGALLI",
@@ -4537,9 +5544,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCRC02000L/7"
      }
     ],
-    "voci": 34,
+    "voci": 35,
     "trovati": 1,
-    "secondi": 129
+    "secondi": 114
    },
    {
     "nome": "ISTITUTO SUPERIORE P. A. FIOCCHI (Lecco)",
@@ -4559,7 +5566,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 19
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - G.PARINI",
@@ -4577,9 +5584,9 @@
       "url": "https://isgparinilecco.edu.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 24,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 117
+    "secondi": 124
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - I.S. DI CALOLZIOCORTE",
@@ -4601,9 +5608,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCIS008004/3"
      }
     ],
-    "voci": 8,
+    "voci": 6,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 56
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - VITTORIO BACHELET OGGIONO",
@@ -4623,7 +5630,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 17
    },
    {
     "nome": "Ic Rita Levi - Montalcini",
@@ -4645,9 +5652,9 @@
       "url": "https://iclevimontalcini-lc.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 18,
+    "voci": 20,
     "trovati": 0,
-    "secondi": 124
+    "secondi": 108
    },
    {
     "nome": "Istituto Comprensivo Statale di La Valletta Brianza",
@@ -4669,9 +5676,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCIC80900Q/7"
      }
     ],
-    "voci": 52,
+    "voci": 57,
     "trovati": 0,
-    "secondi": 247
+    "secondi": 233
    },
    {
     "nome": "Istituto Istruzione Superiore Medardo Rosso",
@@ -4698,8 +5705,8 @@
      }
     ],
     "voci": 294,
-    "trovati": 4,
-    "secondi": 209
+    "trovati": 2,
+    "secondi": 182
    },
    {
     "nome": "LICEO SCIENTIFICO E MUSICALE G.B. GRASSI (Lecco)",
@@ -4725,9 +5732,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCPS01000D/3/0/0/show"
      }
     ],
-    "voci": 191,
+    "voci": 190,
     "trovati": 14,
-    "secondi": 322
+    "secondi": 292
    },
    {
     "nome": "M.G. AGNESI (Merate)",
@@ -4745,9 +5752,9 @@
       "url": "https://www.liceoagnesi.edu.it/argomento/notizie/"
      }
     ],
-    "voci": 22,
-    "trovati": 3,
-    "secondi": 203
+    "voci": 17,
+    "trovati": 2,
+    "secondi": 128
    },
    {
     "nome": "MARCO POLO COLICO",
@@ -4765,8 +5772,8 @@
       "url": "https://www.marcopolocolico.edu.it/amministrazione-trasparente-3/"
      }
     ],
-    "voci": 10,
-    "trovati": 2,
+    "voci": 12,
+    "trovati": 3,
     "secondi": 10
    }
   ],
@@ -4780,12 +5787,10 @@
    {
     "nome": "Sintel Lombardia",
     "ok": true,
-    "trovati": 1,
-    "letti": 20
+    "trovati": 3,
+    "letti": 21
    }
   ],
-  "note": [
-   "Anagrafe biblioteche ICCU non raggiungibile (sito troppo lento (tempo scaduto))"
-  ]
+  "note": []
  }
 }
