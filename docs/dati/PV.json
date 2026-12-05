@@ -3,10 +3,10 @@
   "sigla": "PV",
   "nome": "Pavia"
  },
- "aggiornato": "2026-12-03T14:04:57.771721+00:00",
+ "aggiornato": "2026-12-05T10:46:17.924733+00:00",
  "giorni": 60,
- "durata_minuti": 10,
- "richieste": 2052,
+ "durata_minuti": 9,
+ "richieste": 2031,
  "righe": [
   {
    "ente": "Biblioteca comunale Benedetta Ferrari Dagrada",
@@ -37,6 +37,36 @@
    "sintesi": []
   },
   {
+   "ente": "Comune di Gropello Cairoli",
+   "tipo": "Comune",
+   "titolo": "IMPEGNO DI SPESA NEI CONFRONTI DI MENTI PENSANTI S.R.L. PER LA REALIZZAZIONE DI UN PROGRAMMA DI INIZIATIVE CULTURALI E DI SPETTACOLO SUL TERRITORIO COMUNALE - CODICE CIG BE1EC6189E E CODICE CUP I39I26002020001.",
+   "pubblicazione": "2026-12-03",
+   "scadenza": "2026-12-10",
+   "importo": "€ 29.318,38",
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "spettacol",
+    "iniziative culturali",
+    "CPV 79952100-3"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227583432",
+   "fonti": [
+    {
+     "nome": "Sintel",
+     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227583432"
+    }
+   ],
+   "esito": true,
+   "cig": "BE1EC6189E",
+   "cf": "00464180181",
+   "id": "31c62c7783b7",
+   "nuovo": true
+  },
+  {
    "ente": "ISTITUTO COMPRENSIVO DI VIA DANTE",
    "tipo": "Scuola",
    "titolo": "AVVISO PUBBLICO PER IL RECLUTAMENTO DI ESPERTI PER LA REALIZZAZIONE DEL PROGETTO TEATRO MUSICA E DANZA SCUOLA PRIMARIA A.S. 2026/27 #311/2026",
@@ -64,7 +94,7 @@
    "cig": null,
    "cf": "95032790180",
    "id": "57fc9295168c",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "ISTITUTO COMPRENSIVO - IC A. MANZONI CAVA MANARA",
@@ -93,6 +123,35 @@
    "cig": null,
    "cf": "96038970180",
    "id": "4592caa879a5",
+   "nuovo": false
+  },
+  {
+   "ente": "ISTITUTO COMPRENSIVO - IC A. MANZONI CAVA MANARA",
+   "tipo": "Scuola",
+   "titolo": "Rettifica avviso di selezione prot. n. 12251 del 02-12-2026 selezione n.1 esperto per attività di lettura animata plesso scuola primaria Carbonara al T. #45/2026",
+   "pubblicazione": "2026-12-04",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "lettura animata",
+    "selezione"
+   ],
+   "temi": [
+    "Lettura e biblioteche"
+   ],
+   "link": "https://www.portaleargo.it/albopretorio/online/#/SC10311/atti",
+   "fonti": [
+    {
+     "nome": "sito portaleargo.it",
+     "link": "https://www.portaleargo.it/albopretorio/online/#/SC10311/atti"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "96038970180",
+   "id": "731287b8eac1",
    "nuovo": true
   }
  ],
@@ -127,7 +186,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 18
    },
    {
     "nome": "UNIONE DEI COMUNI LOMBARDI ALTO PAVESE - TERRE DEI VISCONTI E DEGLI SFORZA",
@@ -322,7 +381,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 8
    },
    {
     "nome": "Biblioteca comunale Anna Del Bo Boffino",
@@ -585,7 +644,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 1
    },
    {
     "nome": "Comune di Bornasco",
@@ -662,7 +721,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Cornale e Bastida",
@@ -739,7 +798,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 3
+   },
+   {
+    "nome": "Comune di Gambolo'",
+    "tipo": "Comune",
+    "sito": "https://www.comune.gambolo.pv.it/",
+    "esito": "non letto",
+    "motivo": "errore 504",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "Comune di Giussago",
@@ -926,7 +996,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 27
    },
    {
     "nome": "Comune di San Martino Siccomario",
@@ -948,7 +1018,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 3
    },
    {
     "nome": "Comune di Santa Cristina e Bissone",
@@ -970,7 +1040,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 1
    },
    {
     "nome": "Comune di Sommo",
@@ -981,7 +1051,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 1
    },
    {
     "nome": "Comune di Spessa",
@@ -1336,7 +1406,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Unione Dei Comuni Lombarda Borghi e Valli D'Oltrepo'",
@@ -1364,7 +1434,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "Unione Lombarda Dei Comuni Oltrepadani",
@@ -1392,7 +1462,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "Unione Micropolis",
@@ -1428,7 +1498,7 @@
     ],
     "voci": 37,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 14
    },
    {
     "nome": "Unione dei Comuni Lombarda Verrua Po e Rea",
@@ -1524,7 +1594,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "Unione di Comuni Lombarda Terre Dei Malaspina",
@@ -1591,9 +1661,9 @@
       "url": "https://sanmatteo.org/amministrazione-trasparente"
      }
     ],
-    "voci": 282,
+    "voci": 281,
     "trovati": 0,
-    "secondi": 119
+    "secondi": 107
    },
    {
     "nome": "Biblioteca A. Frank",
@@ -1668,9 +1738,9 @@
       "url": "https://biblioteche.comune.pavia.it/eventi"
      }
     ],
-    "voci": 2,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 4
    },
    {
     "nome": "Biblioteca civica Carlo Tacconi",
@@ -1864,7 +1934,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 4
    },
    {
     "nome": "Biblioteca comunale \"C. Collodi\"",
@@ -1985,12 +2055,12 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://siviaggia.it/notizie/"
+      "url": "https://www.virgilio.it/motori/notizie/"
      }
     ],
-    "voci": 2,
+    "voci": 3,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 12
    },
    {
     "nome": "Biblioteca comunale CIVICA",
@@ -2051,7 +2121,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 4
    },
    {
     "nome": "Biblioteca comunale G. Marucchi",
@@ -2146,7 +2216,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 7
    },
    {
     "nome": "Biblioteca comunale Peppe Ubicini",
@@ -2243,7 +2313,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 11
    },
    {
     "nome": "Biblioteca comunale di Mezzanino A. M. Milanesi",
@@ -2405,9 +2475,9 @@
       "url": "https://www.comune.campospinoso.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 49,
+    "voci": 50,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 21
    },
    {
     "nome": "Comune di Alagna",
@@ -2437,9 +2507,9 @@
       "url": "https://www.comune.alagna.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 26,
+    "voci": 37,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 18
    },
    {
     "nome": "Comune di Albonese",
@@ -2465,9 +2535,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsalbonese/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=80"
      }
     ],
-    "voci": 31,
+    "voci": 29,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 7
    },
    {
     "nome": "Comune di Arena Po",
@@ -2501,9 +2571,9 @@
       "url": "https://www.comune.arenapo.pv.it/it-it/amministrazione/Atti-Albo-Pretorio"
      }
     ],
-    "voci": 78,
-    "trovati": 2,
-    "secondi": 12
+    "voci": 75,
+    "trovati": 0,
+    "secondi": 13
    },
    {
     "nome": "Comune di Badia Pavese",
@@ -2533,7 +2603,7 @@
       "url": "https://www.comune.badiapavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 27,
+    "voci": 26,
     "trovati": 0,
     "secondi": 19
    },
@@ -2571,7 +2641,7 @@
     ],
     "voci": 44,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 29
    },
    {
     "nome": "Comune di Barbianello",
@@ -2601,9 +2671,9 @@
       "url": "https://www.comune.barbianello.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 18,
+    "voci": 19,
     "trovati": 0,
-    "secondi": 53
+    "secondi": 27
    },
    {
     "nome": "Comune di Bascape'",
@@ -2619,7 +2689,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 77
+    "secondi": 70
    },
    {
     "nome": "Comune di Borgo Priolo",
@@ -2655,7 +2725,7 @@
     ],
     "voci": 113,
     "trovati": 0,
-    "secondi": 62
+    "secondi": 35
    },
    {
     "nome": "Comune di Borgo San Siro",
@@ -2691,7 +2761,7 @@
     ],
     "voci": 88,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 23
    },
    {
     "nome": "Comune di Borgoratto Mormorolo",
@@ -2700,6 +2770,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=brgrttmrmrl906"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.borgoratto-mormorolo.pv.it/it-it/novita/avvisi"
@@ -2721,9 +2795,9 @@
       "url": "https://www.comune.borgoratto-mormorolo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 54,
+    "voci": 57,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 12
    },
    {
     "nome": "Comune di Bosnasco",
@@ -2757,9 +2831,9 @@
       "url": "https://www.comune.bosnasco.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 61,
+    "voci": 70,
     "trovati": 0,
-    "secondi": 63
+    "secondi": 23
    },
    {
     "nome": "Comune di Brallo di Pregola",
@@ -2795,7 +2869,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "Comune di Bressana Bottarone",
@@ -2825,7 +2899,7 @@
       "url": "https://www.comune.bressanabottarone.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 44,
+    "voci": 42,
     "trovati": 0,
     "secondi": 14
    },
@@ -2861,9 +2935,9 @@
       "url": "https://www.comune.broni.pv.it/it/news?type=3"
      }
     ],
-    "voci": 18,
+    "voci": 19,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 17
    },
    {
     "nome": "Comune di Calvignano",
@@ -2872,6 +2946,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?ce=clvgnn1192"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.calvignano.pv.it/it-it/novita/avvisi"
@@ -2891,15 +2969,11 @@
      {
       "nome": "Trasparenza",
       "url": "https://www.comune.calvignano.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.calvignano.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 10
    },
    {
     "nome": "Comune di Candia Lomellina",
@@ -2923,7 +2997,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 23
    },
    {
     "nome": "Comune di Canneto Pavese",
@@ -2959,7 +3033,7 @@
     ],
     "voci": 38,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 17
    },
    {
     "nome": "Comune di Carbonara al Ticino",
@@ -2993,9 +3067,9 @@
       "url": "https://comune.carbonaraalticino.pv.it/trasparenza/bandi-di-gara/"
      }
     ],
-    "voci": 70,
+    "voci": 74,
     "trovati": 0,
-    "secondi": 50
+    "secondi": 44
    },
    {
     "nome": "Comune di Casanova Lonati",
@@ -3029,9 +3103,9 @@
       "url": "https://www.comune.casanovalonati.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 40,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 11
    },
    {
     "nome": "Comune di Casatisma",
@@ -3061,9 +3135,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasatisma/listaservizi.aspx?U=1&S=500"
      }
     ],
-    "voci": 27,
+    "voci": 28,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 8
    },
    {
     "nome": "Comune di Casei Gerola",
@@ -3099,7 +3173,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 14
    },
    {
     "nome": "Comune di Casorate Primo",
@@ -3133,9 +3207,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasorateprimo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 87,
+    "voci": 95,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 13
    },
    {
     "nome": "Comune di Cassolnovo",
@@ -3155,7 +3229,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 30
    },
    {
     "nome": "Comune di Castana",
@@ -3191,7 +3265,7 @@
     ],
     "voci": 49,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Casteggio",
@@ -3225,9 +3299,9 @@
       "url": "https://www.comune.casteggio.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 123,
+    "voci": 106,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 20
    },
    {
     "nome": "Comune di Cava Manara",
@@ -3259,7 +3333,7 @@
     ],
     "voci": 133,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 41
    },
    {
     "nome": "Comune di Cecima",
@@ -3331,7 +3405,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 19
    },
    {
     "nome": "Comune di Cergnago",
@@ -3365,9 +3439,9 @@
       "url": "https://www.comune.cergnago.pv.it/Menu?IDVoceMenu=357732"
      }
     ],
-    "voci": 46,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 20
    },
    {
     "nome": "Comune di Certosa di Pavia",
@@ -3405,10 +3479,6 @@
       "url": "https://www.comune.cervesina.pv.it/it/menu/news"
      },
      {
-      "nome": "Notizie",
-      "url": "https://www.comune.cervesina.pv.it/it/news?type=1"
-     },
-     {
       "nome": "Trasparenza",
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscervesina/portale/trasparenza/trasparenzaamministrativa.aspx"
      },
@@ -3417,9 +3487,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscervesina/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 49,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 37
    },
    {
     "nome": "Comune di Chignolo Po",
@@ -3453,9 +3523,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmschignolopo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 98,
+    "voci": 95,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 20
    },
    {
     "nome": "Comune di Cilavegna",
@@ -3527,7 +3597,7 @@
     ],
     "voci": 35,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 30
    },
    {
     "nome": "Comune di Colli Verdi",
@@ -3597,9 +3667,9 @@
       "url": "https://www.comune.confienza.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 95,
+    "voci": 78,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 30
    },
    {
     "nome": "Comune di Copiano",
@@ -3619,7 +3689,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "Comune di Corana",
@@ -3653,7 +3723,7 @@
       "url": "https://www.comune.corana.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 14,
+    "voci": 24,
     "trovati": 0,
     "secondi": 9
    },
@@ -3675,7 +3745,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Costa de' Nobili",
@@ -3709,9 +3779,9 @@
       "url": "https://www.comune.costadenobili.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 103,
+    "voci": 104,
     "trovati": 0,
-    "secondi": 56
+    "secondi": 48
    },
    {
     "nome": "Comune di Dorno",
@@ -3747,7 +3817,7 @@
     ],
     "voci": 113,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 31
    },
    {
     "nome": "Comune di Fortunago",
@@ -3850,30 +3920,6 @@
     "secondi": 44
    },
    {
-    "nome": "Comune di Gambolo'",
-    "tipo": "Comune",
-    "sito": "https://www.comune.gambolo.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.gambolo.pv.it/it/news?type=3"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.gambolo.pv.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.gambolo.pv.it/it/news?type=2"
-     }
-    ],
-    "voci": 142,
-    "trovati": 0,
-    "secondi": 39
-   },
-   {
     "nome": "Comune di Garlasco",
     "tipo": "Comune",
     "sito": "https://www.comune.garlasco.pv.it/",
@@ -3901,9 +3947,9 @@
       "url": "https://www.comune.garlasco.pv.it/it/page/nuova-piattaforma-amministrazione-trasparente"
      }
     ],
-    "voci": 36,
+    "voci": 35,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 16
    },
    {
     "nome": "Comune di Gerenzago",
@@ -3939,7 +3985,7 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 56
+    "secondi": 45
    },
    {
     "nome": "Comune di Godiasco Salice Terme",
@@ -4009,9 +4055,9 @@
       "url": "https://www.comune.golferenzo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 40,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 11
    },
    {
     "nome": "Comune di Gravellona Lomellina",
@@ -4045,9 +4091,9 @@
       "url": "https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 86,
+    "voci": 74,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 12
    },
    {
     "nome": "Comune di Gropello Cairoli",
@@ -4135,7 +4181,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 31
    },
    {
     "nome": "Comune di Linarolo",
@@ -4199,7 +4245,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "Comune di Lungavilla",
@@ -4233,9 +4279,9 @@
       "url": "https://www.comune.lungavilla.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 44,
+    "voci": 46,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 40
    },
    {
     "nome": "Comune di Magherno",
@@ -4255,7 +4301,7 @@
     ],
     "voci": 135,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 18
    },
    {
     "nome": "Comune di Menconico",
@@ -4291,7 +4337,7 @@
     ],
     "voci": 80,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 17
    },
    {
     "nome": "Comune di Mezzana Bigli",
@@ -4325,9 +4371,9 @@
       "url": "https://www.comune.mezzanabigli.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 21,
+    "voci": 20,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "Comune di Mezzana Rabattone",
@@ -4361,9 +4407,9 @@
       "url": "https://www.comune.mezzanarabattone.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 58,
+    "voci": 57,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 12
    },
    {
     "nome": "Comune di Miradolo Terme",
@@ -4387,7 +4433,7 @@
     ],
     "voci": 57,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 22
    },
    {
     "nome": "Comune di Montalto Pavese",
@@ -4423,7 +4469,7 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Montebello della Battaglia",
@@ -4457,7 +4503,7 @@
       "url": "https://www.comune.montebellodellabattaglia.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 36,
+    "voci": 38,
     "trovati": 0,
     "secondi": 17
    },
@@ -4489,9 +4535,9 @@
       "url": "https://www.comune.montecalvo.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 40,
+    "voci": 38,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 11
    },
    {
     "nome": "Comune di Montescano",
@@ -4527,7 +4573,7 @@
     ],
     "voci": 47,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 18
    },
    {
     "nome": "Comune di Montesegale",
@@ -4561,7 +4607,7 @@
       "url": "https://www.comune.montesegale.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 34,
+    "voci": 33,
     "trovati": 0,
     "secondi": 14
    },
@@ -4593,9 +4639,9 @@
       "url": "https://www.comune.monticellipavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 43,
+    "voci": 42,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 28
    },
    {
     "nome": "Comune di Mornico Losana",
@@ -4613,7 +4659,7 @@
       "url": "https://www.comunemornicolosana.pv.it/it-it/novita"
      }
     ],
-    "voci": 16,
+    "voci": 18,
     "trovati": 0,
     "secondi": 13
    },
@@ -4651,7 +4697,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Pancarana",
@@ -4682,12 +4728,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmspancarana/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmspancarana/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=81"
      }
     ],
     "voci": 44,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 45
    },
    {
     "nome": "Comune di Parona",
@@ -4715,7 +4761,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 15
    },
    {
     "nome": "Comune di Pavia",
@@ -4749,9 +4795,9 @@
       "url": "https://www.comune.pavia.it/novita"
      }
     ],
-    "voci": 121,
+    "voci": 123,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 42
    },
    {
     "nome": "Comune di Pietra De' Giorgi",
@@ -4821,9 +4867,9 @@
       "url": "https://www.comune.pievealbignola.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 42,
+    "voci": 26,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 9
    },
    {
     "nome": "Comune di Pieve del Cairo",
@@ -4853,9 +4899,9 @@
       "url": "https://www.comune.pievedelcairo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 25,
+    "voci": 26,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 24
    },
    {
     "nome": "Comune di Pinarolo Po",
@@ -4889,7 +4935,7 @@
       "url": "https://www.comune.pinarolopo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 80,
+    "voci": 82,
     "trovati": 0,
     "secondi": 14
    },
@@ -4925,9 +4971,9 @@
       "url": "https://www.comune.pizzale.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 43,
+    "voci": 44,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "Comune di Ponte Nizza",
@@ -4993,9 +5039,9 @@
       "url": "https://www.comune.portalbera.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 62,
+    "voci": 63,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 12
    },
    {
     "nome": "Comune di Rea",
@@ -5025,9 +5071,9 @@
       "url": "https://www.comune.rea.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 12,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 16
    },
    {
     "nome": "Comune di Redavalle",
@@ -5061,7 +5107,7 @@
       "url": "https://www.comune.redavalle.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 55,
+    "voci": 53,
     "trovati": 0,
     "secondi": 14
    },
@@ -5094,12 +5140,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsretorbido/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=292"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsretorbido/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=292"
      }
     ],
-    "voci": 56,
+    "voci": 54,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 21
    },
    {
     "nome": "Comune di Rivanazzano Terme",
@@ -5130,12 +5176,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsrivanazzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsrivanazzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=81"
      }
     ],
-    "voci": 79,
+    "voci": 87,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 20
    },
    {
     "nome": "Comune di Robbio",
@@ -5163,7 +5209,7 @@
     ],
     "voci": 184,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 41
    },
    {
     "nome": "Comune di Robecco Pavese",
@@ -5197,7 +5243,7 @@
       "url": "https://www.comune.robeccopavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 29,
+    "voci": 32,
     "trovati": 0,
     "secondi": 9
    },
@@ -5235,7 +5281,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "Comune di Romagnese",
@@ -5271,7 +5317,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 9
    },
    {
     "nome": "Comune di Rosasco",
@@ -5337,7 +5383,7 @@
       "url": "https://www.comune.rovescala.pv.it/it/news?type=3"
      }
     ],
-    "voci": 95,
+    "voci": 87,
     "trovati": 0,
     "secondi": 11
    },
@@ -5375,7 +5421,7 @@
     ],
     "voci": 81,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 17
    },
    {
     "nome": "Comune di San Damiano al Colle",
@@ -5409,9 +5455,9 @@
       "url": "https://www.comune.sandamianoalcolle.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 41,
+    "voci": 40,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 9
    },
    {
     "nome": "Comune di San Giorgio di Lomellina",
@@ -5443,7 +5489,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 38
    },
    {
     "nome": "Comune di San Zenone al Po",
@@ -5477,9 +5523,9 @@
       "url": "https://www.comune.sanzenonealpo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 45,
+    "voci": 44,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 27
    },
    {
     "nome": "Comune di Sannazzaro De' Burgondi",
@@ -5513,9 +5559,9 @@
       "url": "https://www.comune.sannazzarodeburgondi.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 157,
+    "voci": 159,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 24
    },
    {
     "nome": "Comune di Sant' Alessio con Vialone",
@@ -5581,9 +5627,9 @@
       "url": "https://www.comune.santagiuletta.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 78,
+    "voci": 79,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 13
    },
    {
     "nome": "Comune di Santa Margherita di Staffora",
@@ -5655,7 +5701,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di Scaldasole",
@@ -5689,9 +5735,9 @@
       "url": "https://www.comune.scaldasole.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 12,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 14
    },
    {
     "nome": "Comune di Semiana",
@@ -5727,7 +5773,7 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 17
    },
    {
     "nome": "Comune di Silvano Pietra",
@@ -5761,9 +5807,9 @@
       "url": "https://www.comune.silvanopietra.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 36,
+    "voci": 40,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 17
    },
    {
     "nome": "Comune di Siziano",
@@ -5797,9 +5843,9 @@
       "url": "https://comune.siziano.pv.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 586,
-    "trovati": 1,
-    "secondi": 49
+    "voci": 571,
+    "trovati": 0,
+    "secondi": 39
    },
    {
     "nome": "Comune di Stradella",
@@ -5889,7 +5935,7 @@
       "url": "https://www.comune.torrazzacoste.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 50,
+    "voci": 38,
     "trovati": 0,
     "secondi": 14
    },
@@ -5906,28 +5952,28 @@
      },
      {
       "nome": "Bandi/avvisi",
+      "url": "https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione/bandi-di-gara"
+     },
+     {
+      "nome": "Bandi/avvisi",
       "url": "https://comune.torreberettiecastellaro.pv.it/it-it/novita/avvisi"
      },
      {
-      "nome": "Notizie",
-      "url": "https://comune.torreberettiecastellaro.pv.it/it-it/novita"
+      "nome": "Bandi/avvisi",
+      "url": "https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione/documenti-albo-pretorio"
      },
      {
-      "nome": "Trasparenza",
-      "url": "https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione-trasparente"
+      "nome": "Bandi/avvisi",
+      "url": "https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-fino-al-26-11-2025-92989"
      },
      {
-      "nome": "Trasparenza",
-      "url": "https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
+      "nome": "Bandi/avvisi",
+      "url": "https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-98115"
      }
     ],
-    "voci": 26,
+    "voci": 29,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 48
    },
    {
     "nome": "Comune di Torre D'Arese",
@@ -5943,7 +5989,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Torre d'Isola",
@@ -5965,21 +6011,21 @@
       "url": "https://www.comune.torredisola.pv.it/it/menu/news"
      },
      {
+      "nome": "Notizie",
+      "url": "https://www.comune.torredisola.pv.it/it/news?type=1"
+     },
+     {
       "nome": "Trasparenza",
       "url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10190"
      },
      {
       "nome": "Trasparenza",
       "url": "https://www.servizipubblicaamministrazione.it:443/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222055&Portale=10190"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.servizipubblicaamministrazione.it:443/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=246196&Portale=10190"
      }
     ],
-    "voci": 67,
+    "voci": 75,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 14
    },
    {
     "nome": "Comune di Torre de' Negri",
@@ -6013,7 +6059,7 @@
       "url": "https://www.comune.torredenegri.pv.it/it-it/novita/avvisi"
      }
     ],
-    "voci": 73,
+    "voci": 72,
     "trovati": 0,
     "secondi": 12
    },
@@ -6051,7 +6097,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 16
    },
    {
     "nome": "Comune di Travaco' Siccomario",
@@ -6087,7 +6133,7 @@
     ],
     "voci": 60,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 35
    },
    {
     "nome": "Comune di Val di Nizza",
@@ -6121,9 +6167,9 @@
       "url": "https://www.comune.valdinizza.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 46,
+    "voci": 47,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 25
    },
    {
     "nome": "Comune di Valeggio",
@@ -6138,20 +6184,20 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://comune.valeggio.pv.it/it/news?type=3"
+      "url": "https://www.comune.valeggio.pv.it/it/news?type=3"
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.valeggio.pv.it/it/menu/news"
+      "url": "https://www.comune.valeggio.pv.it/it/menu/news"
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.valeggio.pv.it/it/news?type=1"
+      "url": "https://www.comune.valeggio.pv.it/it/news?type=1"
      }
     ],
-    "voci": 33,
+    "voci": 34,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 13
    },
    {
     "nome": "Comune di Valle Lomellina",
@@ -6185,9 +6231,9 @@
       "url": "https://www.comune.vallelomellina.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 44,
+    "voci": 37,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 18
    },
    {
     "nome": "Comune di Valle Salimbene",
@@ -6223,7 +6269,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Comune di Varzi",
@@ -6238,20 +6284,28 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://comune.varzi.pv.it/it/news?type=3"
+      "url": "https://www.comune.varzi.pv.it/it/news?type=3"
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.varzi.pv.it/it/menu/news"
+      "url": "https://www.comune.varzi.pv.it/it/menu/news"
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.varzi.pv.it/it/news?type=1"
+      "url": "https://www.comune.varzi.pv.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://trasparenza.comune.varzi.pv.it/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://trasparenza.comune.varzi.pv.it/index.php/bandi-di-gara-e-contratti/"
      }
     ],
     "voci": 74,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 18
    },
    {
     "nome": "Comune di Verretto",
@@ -6315,7 +6369,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Vidigulfo",
@@ -6347,7 +6401,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 14
    },
    {
     "nome": "Comune di Vigevano",
@@ -6373,9 +6427,9 @@
       "url": "https://comune.vigevano.pv.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 118,
+    "voci": 108,
     "trovati": 0,
-    "secondi": 50
+    "secondi": 46
    },
    {
     "nome": "Comune di Villa Biscossi",
@@ -6421,9 +6475,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsardenghi/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=141"
      }
     ],
-    "voci": 54,
+    "voci": 55,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Voghera",
@@ -6459,7 +6513,7 @@
     ],
     "voci": 60,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 34
    },
    {
     "nome": "Comune di Volpara",
@@ -6481,7 +6535,7 @@
       "url": "https://www.comune.volpara.pv.it/it-it/amministrazione/amministrazione-trasparente"
      }
     ],
-    "voci": 8,
+    "voci": 9,
     "trovati": 0,
     "secondi": 5
    },
@@ -6513,7 +6567,7 @@
       "url": "https://www.comune.zavattarello.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 20,
+    "voci": 22,
     "trovati": 0,
     "secondi": 9
    },
@@ -6551,7 +6605,7 @@
     ],
     "voci": 53,
     "trovati": 0,
-    "secondi": 43
+    "secondi": 44
    },
    {
     "nome": "Comune di Zerbolo'",
@@ -6587,7 +6641,7 @@
     ],
     "voci": 37,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 17
    },
    {
     "nome": "Comune di Zinasco",
@@ -6623,7 +6677,7 @@
     ],
     "voci": 62,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 20
    },
    {
     "nome": "C. GALLINI (Voghera)",
@@ -6661,9 +6715,9 @@
       "url": "https://www.trasparenza-pa.net/?codcli=SM28088"
      }
     ],
-    "voci": 34,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 17
    },
    {
     "nome": "I.P. INDUSTRIA E ARTIGIANATO - VARZI",
@@ -6703,7 +6757,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "IC BEREGUARDO",
@@ -6735,7 +6789,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "IC CASTEGGIO",
@@ -6805,7 +6859,7 @@
       "url": "https://trasparenza-pa.net/?codcli=SC10313"
      }
     ],
-    "voci": 45,
+    "voci": 47,
     "trovati": 0,
     "secondi": 15
    },
@@ -6831,7 +6885,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 22
    },
    {
     "nome": "IC GARLASCO",
@@ -6845,9 +6899,9 @@
       "url": "https://www.istitutocomprensivogarlasco.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 10,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "IC MEDE (Pieve Del Cairo)",
@@ -6875,7 +6929,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 9
    },
    {
     "nome": "IC MINO MILANI PAVIA",
@@ -6895,7 +6949,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "IC PAVIA VIA ACERBI",
@@ -6917,9 +6971,9 @@
       "url": "https://icacerbi.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 42,
+    "voci": 43,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 19
    },
    {
     "nome": "IC ROBBIO",
@@ -6977,9 +7031,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SC25939"
      }
     ],
-    "voci": 18,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 8
    },
    {
     "nome": "IC SANTA MARIA DELLA VERSA (Canneto Pavese)",
@@ -6999,7 +7053,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "IC VIDIGULFO (Roncaro)",
@@ -7029,9 +7083,9 @@
       "url": "https://www.icpiazzavittorioveneto.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 6,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 5
    },
    {
     "nome": "IC VIGEVANO V.VALLETTA FOGLIANO",
@@ -7055,7 +7109,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 11
    },
    {
     "nome": "IC VIGEVANO VIA BOTTO",
@@ -7075,7 +7129,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 9
    },
    {
     "nome": "IC VIGEVANO VIALE LIBERTA'",
@@ -7123,7 +7177,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 20
    },
    {
     "nome": "IIS COSSA - PAVIA",
@@ -7143,7 +7197,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "IIS FARAVELLI - STRADELLA",
@@ -7179,7 +7233,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 25
    },
    {
     "nome": "IIS GALILEI VOGHERA",
@@ -7211,7 +7265,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "IIS MASERATI - VOGHERA",
@@ -7243,7 +7297,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 18
    },
    {
     "nome": "IIS SANNAZZARO DE' BURGONDI",
@@ -7275,7 +7329,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "IIS TARAMELLI-FOSCOLO PAVIA",
@@ -7305,9 +7359,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SG28155"
      }
     ],
-    "voci": 22,
+    "voci": 21,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 16
    },
    {
     "nome": "IPA POLLINI - MORTARA",
@@ -7327,7 +7381,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 4
    },
    {
     "nome": "IST. MAG. ADELAIDE CAIROLI - PAVIA",
@@ -7351,7 +7405,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 7
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - CARLO DEL PRETE",
@@ -7375,7 +7429,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 12
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - EMANUELE F.DI SAVOIA-CASORATE I",
@@ -7401,9 +7455,9 @@
       "url": "https://iccasorateprimo.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 10,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 23
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. VIA PAVIA - SIZIANO",
@@ -7433,9 +7487,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SC25545"
      }
     ],
-    "voci": 9,
+    "voci": 10,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC A. MANZONI CAVA MANARA",
@@ -7454,7 +7508,7 @@
      }
     ],
     "voci": 17,
-    "trovati": 1,
+    "trovati": 2,
     "secondi": 16
    },
    {
@@ -7491,7 +7545,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IST. COMPR. SANTA MARIA VERSA",
@@ -7511,7 +7565,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IST. COMPRENSIVO RIVANAZZANO",
@@ -7531,7 +7585,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO BRESSANA B",
@@ -7557,9 +7611,9 @@
       "url": "https://trasparenza-pa.net//?codcli=sc26985"
      }
     ],
-    "voci": 16,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO BRONI",
@@ -7583,7 +7637,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO MORTARA",
@@ -7615,7 +7669,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO STRADELLA",
@@ -7639,7 +7693,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "ISTITUTO COMPRENSIVO DI LANDRIANO",
@@ -7663,7 +7717,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO COMPRENSIVO DI VIA DANTE",
@@ -7682,8 +7736,8 @@
      }
     ],
     "voci": 14,
-    "trovati": 1,
-    "secondi": 14
+    "trovati": 0,
+    "secondi": 12
    },
    {
     "nome": "ISTITUTO COMPRENSIVO SANDRO PERTINI",
@@ -7699,7 +7753,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 18
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - ALESSANDRO VOLTA - PAVIA",
@@ -7727,7 +7781,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - IS A. OMODEO - MORTARA",
@@ -7737,11 +7791,11 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Trasparenza",
-      "url": "https://iisomodeo.it/amministrazione-trasparente"
+      "nome": "Albo",
+      "url": "https://iisomodeo.it/albo-online"
      }
     ],
-    "voci": 11,
+    "voci": 12,
     "trovati": 0,
     "secondi": 12
    },
@@ -7767,7 +7821,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 6
    },
    {
     "nome": "ITCG CASALE - VIGEVANO",
@@ -7783,7 +7837,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 12
    },
    {
     "nome": "ITE BORDONI - PAVIA",
@@ -7805,9 +7859,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SG17626"
      }
     ],
-    "voci": 8,
+    "voci": 10,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "ITI CARDANO - PAVIA",
@@ -7823,7 +7877,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "Istituto Comprensivo di Corso Cavour",
@@ -7843,7 +7897,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "Istituto Comprensivo di Varzi",
@@ -7863,7 +7917,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 14
    },
    {
     "nome": "Istituto Comprensivo di Via Angelini",
@@ -7919,7 +7973,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "LICEO BENEDETTO CAIROLI - VIGEVANO",
@@ -7935,7 +7989,7 @@
     ],
     "voci": 52,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "LICEO SCIENTIFICO COPERNICO - PAVIA",
@@ -7953,9 +8007,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SS16570"
      }
     ],
-    "voci": 20,
+    "voci": 19,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 17
    }
   ],
   "fonti": [
@@ -7969,7 +8023,7 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 1,
-    "letti": 68
+    "letti": 71
    }
   ],
   "note": []

@@ -3,10 +3,10 @@
   "sigla": "CO",
   "nome": "Como"
  },
- "aggiornato": "2026-12-03T13:44:47.475178+00:00",
+ "aggiornato": "2026-12-05T10:27:38.754498+00:00",
  "giorni": 60,
- "durata_minuti": 10,
- "richieste": 1237,
+ "durata_minuti": 8,
+ "richieste": 1296,
  "righe": [
   {
    "ente": "Comune di Cernobbio",
@@ -33,7 +33,7 @@
    "cig": "BDB2F2C908",
    "cf": "00432060135",
    "id": "6dc9fb6c4b89",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "Comune di Casnate Con Bernate",
@@ -151,7 +151,7 @@
    "cig": "XXXXXXXXXX",
    "cf": "80005370137",
    "id": "c473de01a714",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "I.C.CERMENATE",
@@ -180,7 +180,7 @@
     },
     {
      "voce": "Requisiti",
-     "testo": "…Rubino, risulta pienamente idoneo a ricoprire l’incarico di RUP per l’affidamento in oggetto, in quanto soddisfa i requisiti richiesti, dall’ art. 15 del D. Lgs. 36/2023, avendo competenze professionali adeguate rispetto ai compiti al medesimo affidati;"
+     "testo": "CURRICULUM VITAE EUROPASS Rosy Sorce Assistente Amministrativa c/o I.C. Cermenate"
     }
    ],
    "motivi": [
@@ -244,10 +244,6 @@
    "partecipanti": null,
    "sintesi": [
     {
-     "voce": "Attività",
-     "testo": "…Data archiviazione 16/12/2026 Titolario VII.8 - Collaboratori esterni Ufficio responsabile Nessun ufficio responsabile specificato Utente responsabile Nessun utente responsabile specificato Allegati Allegato_A_Teatro_Consiglio_di_Rumo.docx…"
-    },
-    {
      "voce": "Per chi / quante ore",
      "testo": "…scuola ALBO PRETORIO Avviso unico di selezione a fasi progressive per il conferimento di n. 1 incarico individuale di esperto in teatro educativo ed espressione corporea per il progetto “Teatro” – Scuola dell’infanzia di Consiglio di Rumo – a.s. 2026/2027."
     }
@@ -275,7 +271,7 @@
    "cig": null,
    "cf": "93006970136",
    "id": "92dc40219715",
-   "nuovo": true
+   "nuovo": false
   }
  ],
  "copertura": {
@@ -289,7 +285,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Consorzio Depurazione Acque Reflue Comprensorio Torrente Livescia",
@@ -321,6 +317,137 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 31
+   },
+   {
+    "nome": "Biblioteca civica L. Santucci",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Bellagio",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica di Dongo",
+    "tipo": "Biblioteca",
+    "sito": "https://opac.provincia.como.it/library/dongo/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Binago",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "http://tecuting.halleylombardia.it/c013011/zf/index.php/servizi-aggiuntivi/index/index/idtesto/54",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 16
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.opac.ovestcomobiblioteche.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "http://www.halleyweb.com/c013111/zf/index.php/servizi-aggiuntivi/index/index/idtesto/15",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 19
+   },
+   {
+    "nome": "Biblioteca comunale Andrea Alciato",
+    "tipo": "Biblioteca",
+    "sito": "https://como.biblioteche.it/library/alzate-brianza/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale Ugo Bernasconi",
+    "tipo": "Biblioteca",
+    "sito": "https://www.brianzacomascabibliotecahe.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale di Lezzeno",
+    "tipo": "Biblioteca",
+    "sito": "https://www.sistbibliotecacomo.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale di Rezzago",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Rezzago",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca della Casa Circondariale di Como",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Como",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca di Laglio",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Laglio",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteche riunite Annibale Cressoni, Luigi Frisio",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Como",
+    "pagine": [],
+    "trovati": 0
    },
    {
     "nome": "Comune di Albavilla",
@@ -496,7 +623,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 28
    },
    {
     "nome": "Comune di Bulgarograsso",
@@ -529,7 +656,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 28
    },
    {
     "nome": "Comune di Campione d'Italia",
@@ -540,7 +667,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Cantu'",
@@ -551,7 +678,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Canzo",
@@ -694,7 +821,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 30
    },
    {
     "nome": "Comune di Cremia",
@@ -782,7 +909,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 1
    },
    {
     "nome": "Comune di Fenegro'",
@@ -837,7 +964,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Inverigo",
@@ -848,7 +975,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 1
    },
    {
     "nome": "Comune di Laglio",
@@ -859,7 +986,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 74
+    "secondi": 75
    },
    {
     "nome": "Comune di Laino",
@@ -870,7 +997,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 28
    },
    {
     "nome": "Comune di Lambrugo",
@@ -881,7 +1008,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 4
    },
    {
     "nome": "Comune di Lasnigo",
@@ -914,7 +1041,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 1
    },
    {
     "nome": "Comune di Lipomo",
@@ -925,7 +1052,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Livo (CO)",
@@ -936,7 +1063,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 3
    },
    {
     "nome": "Comune di Locate Varesino",
@@ -958,7 +1085,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 1
    },
    {
     "nome": "Comune di Longone al Segrino",
@@ -969,7 +1096,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 28
    },
    {
     "nome": "Comune di Lurago Marinone",
@@ -991,7 +1118,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 28
    },
    {
     "nome": "Comune di Menaggio",
@@ -1002,7 +1129,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 1
    },
    {
     "nome": "Comune di Merone",
@@ -1024,7 +1151,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Monguzzo",
@@ -1046,7 +1173,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 7
    },
    {
     "nome": "Comune di Montorfano",
@@ -1090,7 +1217,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 28
    },
    {
     "nome": "Comune di Orsenigo",
@@ -1112,7 +1239,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Pianello del Lario",
@@ -1134,7 +1261,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 7
    },
    {
     "nome": "Comune di Plesio",
@@ -1145,7 +1272,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 5
    },
    {
     "nome": "Comune di Pognana Lario",
@@ -1200,7 +1327,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 4
    },
    {
     "nome": "Comune di Rovellasca",
@@ -1233,7 +1360,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 33
    },
    {
     "nome": "Comune di San Fermo della Battaglia",
@@ -1288,7 +1415,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 3
    },
    {
     "nome": "Comune di Torno",
@@ -1332,7 +1459,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 28
    },
    {
     "nome": "Comune di Veniano",
@@ -1343,7 +1470,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 5
    },
    {
     "nome": "Comune di Vercana",
@@ -1365,18 +1492,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
-   },
-   {
-    "nome": "CAIO PLINIO SECONDO (Como)",
-    "tipo": "Scuola",
-    "sito": "https://www.caioplinio.edu.it/",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 4
+    "secondi": 1
    },
    {
     "nome": "I.C. ASSO (Bellagio)",
@@ -1442,7 +1558,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 4
    },
    {
     "nome": "I.C. FENEGRO'",
@@ -1542,17 +1658,6 @@
     "trovati": 0
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO DI TURATE",
-    "tipo": "Scuola",
-    "sito": "https://icturate.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "LICEO CLASSICO - ALESSANDRO VOLTA",
     "tipo": "Scuola",
     "sito": "https://www.liceovoltacomo.gov.it/",
@@ -1571,13 +1676,335 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.consorzioimpegnosociale.it/"
+      "nome": "Trasparenza",
+      "url": "https://www.consorzioimpegnosociale.it/amministrazione-trasparente/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.consorzioimpegnosociale.it/amministrazione-trasparente/bandi-di-gara-e-contratti/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.consorzioimpegnosociale.it/amministrazione-trasparente/avvisi/"
      }
     ],
-    "voci": 7,
+    "voci": 9,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 10
+   },
+   {
+    "nome": "Biblioteca civica",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Magreglio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Carbonate (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Carlazzo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Locate Varesino (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Montorfano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Rodero (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Turate (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Valbrona (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.comunecarimate.it/it/page/biblioteca-9e7b4d07-d377-46f0-adf5-45953ffd3b7b",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.comunecarimate.it/cgi-sys/suspendedpage.cgi"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 2
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "http://anagrafe.iccu.sbn.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Notizie",
+      "url": "https://anagrafe.iccu.sbn.it/it/news/"
+     }
+    ],
+    "voci": 11,
+    "trovati": 0,
+    "secondi": 12
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.ovestcomobiblioteche.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Cultura",
+      "url": "https://ovestcomobiblioteche.it/eventi"
+     }
+    ],
+    "voci": 37,
+    "trovati": 0,
+    "secondi": 35
+   },
+   {
+    "nome": "Biblioteca comunale 'Ettore Bianchi'",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Capiago Intimiano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Antonio Fogazzaro",
+    "tipo": "Biblioteca",
+    "sito": "http://www.prolocovalsolda.info/biblioteca/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "http://www.prolocovalsolda.info/biblioteca/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 2
+   },
+   {
+    "nome": "Biblioteca comunale Don Carlo Giussani",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Albese con Cassano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Enrico Caronti",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Como (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Flavio Colombo",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Griante (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale L. Metlicovitz",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Ponte Lambro (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Libero Locatelli",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di San Siro (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Luigi M. Gaffuri",
+    "tipo": "Biblioteca",
+    "sito": "https://www.brianzacomascabiblioteche.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.brianzacomascabiblioteche.it/index.php/tutte-le-news/avvisi"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.brianzacomascabiblioteche.it/index.php/news"
+     }
+    ],
+    "voci": 19,
+    "trovati": 0,
+    "secondi": 26
+   },
+   {
+    "nome": "Biblioteca comunale Maestro Lino Quaglia",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Rovello Porro (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Maria Corti",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Alta Valle Intelvi (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Pietro Conti",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Laino (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Pietro Maldini",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Bene Lario (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Rosa Maria Picotti",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Lurago D'erba (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Castelmarte",
+    "tipo": "Biblioteca",
+    "sito": "https://www.brianzabiblioteche.it/library/castelmarte/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.brianzabiblioteche.it/library/castelmarte/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale di Lambrugo",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Lambrugo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Monguzzo",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Monguzzo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca dell'Unione di Comuni Terre di Frontiera",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Faloppio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Punto Libri Liala",
+    "tipo": "Biblioteca",
+    "sito": "https://www.sblo.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.sblo.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 2
    },
    {
     "nome": "Comune di Albiolo",
@@ -1601,7 +2028,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 33
    },
    {
     "nome": "Comune di Appiano Gentile",
@@ -1625,7 +2052,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 14
    },
    {
     "nome": "Comune di Bene Lario",
@@ -1649,7 +2076,7 @@
     ],
     "voci": 96,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 12
    },
    {
     "nome": "Comune di Beregazzo Con Figliaro",
@@ -1731,9 +2158,9 @@
       "url": "https://comune.bizzarone.co.it/amministrazione-trasparente"
      }
     ],
-    "voci": 43,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 10
    },
    {
     "nome": "Comune di Brunate",
@@ -1792,16 +2219,16 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.cabiate.co.it/Novita/Notizie"
+      "url": "https://www.comune.cabiate.co.it/Novita/Comunicati"
      },
      {
       "nome": "Trasparenza",
       "url": "https://cabiate.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
      }
     ],
-    "voci": 49,
+    "voci": 60,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 30
    },
    {
     "nome": "Comune di Carimate",
@@ -1837,7 +2264,7 @@
     ],
     "voci": 45,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 23
    },
    {
     "nome": "Comune di Carugo",
@@ -1873,7 +2300,7 @@
     ],
     "voci": 47,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 23
    },
    {
     "nome": "Comune di Cassina Rizzardi",
@@ -1907,9 +2334,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscassinarizzardi/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
      }
     ],
-    "voci": 90,
+    "voci": 98,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 16
    },
    {
     "nome": "Comune di Castelnuovo Bozzente",
@@ -1939,9 +2366,9 @@
       "url": "https://www.comune.castelnuovobozzente.co.it/Menu?IDDettaglio=298003"
      }
     ],
-    "voci": 35,
+    "voci": 37,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 27
    },
    {
     "nome": "Comune di Cavargna",
@@ -2029,7 +2456,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 16
    },
    {
     "nome": "Comune di Colonno",
@@ -2060,12 +2487,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscolonno/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=220"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscolonno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=220"
      }
     ],
-    "voci": 81,
+    "voci": 88,
     "trovati": 0,
-    "secondi": 52
+    "secondi": 50
    },
    {
     "nome": "Comune di Colverde",
@@ -2087,7 +2514,7 @@
       "url": "https://www.comune.colverde.co.it/amministrazione-trasparente"
      }
     ],
-    "voci": 231,
+    "voci": 237,
     "trovati": 0,
     "secondi": 57
    },
@@ -2119,7 +2546,7 @@
       "url": "https://www.comune.como.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 26,
+    "voci": 27,
     "trovati": 0,
     "secondi": 27
    },
@@ -2143,9 +2570,9 @@
       "url": "https://comune.cucciago.co.it/novita/1-news"
      }
     ],
-    "voci": 26,
+    "voci": 23,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 23
    },
    {
     "nome": "Comune di Erba",
@@ -2215,9 +2642,9 @@
       "url": "https://www.comune.faloppio.co.it/amministrazione-trasparente/sezioni/3072505-avvisi-pubblici-erogazione-contributi"
      }
     ],
-    "voci": 69,
+    "voci": 49,
     "trovati": 0,
-    "secondi": 59
+    "secondi": 51
    },
    {
     "nome": "Comune di Figino Serenza",
@@ -2253,7 +2680,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "Comune di Garzeno",
@@ -2339,9 +2766,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgriante/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 103,
+    "voci": 97,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 15
    },
    {
     "nome": "Comune di Guanzate",
@@ -2365,7 +2792,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 21
    },
    {
     "nome": "Comune di Luisago",
@@ -2429,7 +2856,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 26
    },
    {
     "nome": "Comune di Lurate Caccivio",
@@ -2465,7 +2892,7 @@
     ],
     "voci": 204,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 60
    },
    {
     "nome": "Comune di Magreglio",
@@ -2565,7 +2992,7 @@
     ],
     "voci": 103,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 32
    },
    {
     "nome": "Comune di Nesso",
@@ -2589,7 +3016,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 21
    },
    {
     "nome": "Comune di Novedrate",
@@ -2625,7 +3052,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 17
    },
    {
     "nome": "Comune di Olgiate Comasco",
@@ -2640,7 +3067,7 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://olgiate-comasco.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html"
+      "url": "http://www.google.com"
      },
      {
       "nome": "Bandi/avvisi",
@@ -2656,12 +3083,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://olgiate-comasco.portaletrasparenza.net/"
+      "url": "http://www.google.com"
      }
     ],
-    "voci": 77,
+    "voci": 62,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 16
    },
    {
     "nome": "Comune di Ponte Lambro",
@@ -2725,7 +3152,7 @@
     ],
     "voci": 135,
     "trovati": 0,
-    "secondi": 49
+    "secondi": 36
    },
    {
     "nome": "Comune di Pusiano",
@@ -2748,8 +3175,8 @@
      }
     ],
     "voci": 144,
-    "trovati": 1,
-    "secondi": 40
+    "trovati": 0,
+    "secondi": 31
    },
    {
     "nome": "Comune di San Bartolomeo Val Cavargna",
@@ -2771,9 +3198,9 @@
       "url": "https://www.comune.sanbartolomeovalcavargna.co.it/trasparenza/"
      }
     ],
-    "voci": 84,
+    "voci": 85,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 34
    },
    {
     "nome": "Comune di San Nazzaro Val Cavargna",
@@ -2797,7 +3224,7 @@
     ],
     "voci": 62,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "Comune di San Siro",
@@ -2813,7 +3240,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 17
    },
    {
     "nome": "Comune di Schignano",
@@ -2853,7 +3280,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 20
    },
    {
     "nome": "Comune di Solbiate Con Cagno",
@@ -2887,9 +3314,9 @@
       "url": "https://www.comune.solbiateconcagno.co.it/Menu?IDVoceMenu=108988"
      }
     ],
-    "voci": 66,
+    "voci": 64,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 19
    },
    {
     "nome": "Comune di Turate",
@@ -2923,9 +3350,9 @@
       "url": "https://www.comune.turate.co.it/it/news?type=3"
      }
     ],
-    "voci": 21,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Uggiate con Ronago",
@@ -2959,9 +3386,9 @@
       "url": "https://comune.uggiateconronago.co.it/amministrazione-trasparente"
      }
     ],
-    "voci": 92,
+    "voci": 88,
     "trovati": 0,
-    "secondi": 48
+    "secondi": 45
    },
    {
     "nome": "Comune di Val Rezzo",
@@ -3012,16 +3439,16 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://comune.valmorea.co.it/it/news?type=3"
+      "url": "https://www.comune.valmorea.co.it/it/news?type=3"
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.valmorea.co.it/it/menu/news"
+      "url": "https://www.comune.valmorea.co.it/it/menu/news"
      }
     ],
     "voci": 140,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 58
    },
    {
     "nome": "Comune di Valsolda",
@@ -3047,9 +3474,9 @@
       "url": "https://www.comune.valsolda.co.it/trasparenza/"
      }
     ],
-    "voci": 107,
+    "voci": 104,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 30
    },
    {
     "nome": "Comune di Veleso",
@@ -3073,7 +3500,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 19
    },
    {
     "nome": "Comune di Villa Guardia",
@@ -3133,7 +3560,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 19
    },
    {
     "nome": "A.SANT'ELIA (Cantu')",
@@ -3168,6 +3595,26 @@
     "secondi": 37
    },
    {
+    "nome": "CAIO PLINIO SECONDO (Como)",
+    "tipo": "Scuola",
+    "sito": "https://www.caioplinio.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/COTD01000G/1/IN_PUBBLICAZIONE/0/show"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/COTD01000G/3/IN_PUBBLICAZIONE/0/show"
+     }
+    ],
+    "voci": 66,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
     "nome": "CPIA 1 COMO (Lomazzo)",
     "tipo": "Scuola",
     "sito": "https://www.cpia1como.edu.it/",
@@ -3181,7 +3628,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 29
    },
    {
     "nome": "ENRICO FERMI (Cantu')",
@@ -3197,7 +3644,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 36
    },
    {
     "nome": "G.PESSINA (Como)",
@@ -3233,7 +3680,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 24
    },
    {
     "nome": "I.C. \"DON ROBERTO MALGESINI\" (Peglio)",
@@ -3261,7 +3708,7 @@
     ],
     "voci": 131,
     "trovati": 2,
-    "secondi": 63
+    "secondi": 67
    },
    {
     "nome": "I.C. ALBAVILLA",
@@ -3277,7 +3724,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 16
    },
    {
     "nome": "I.C. APPIANO GENTILE",
@@ -3309,7 +3756,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 16
    },
    {
     "nome": "I.C. CADORAGO (Guanzate)",
@@ -3339,7 +3786,7 @@
       "url": "https://iccantu2.edu.it/argomento/notizie/"
      }
     ],
-    "voci": 3,
+    "voci": 2,
     "trovati": 0,
     "secondi": 11
    },
@@ -3379,9 +3826,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/COIC845005/3"
      }
     ],
-    "voci": 31,
+    "voci": 30,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 16
    },
    {
     "nome": "I.C. COMO LAGO",
@@ -3399,9 +3846,9 @@
       "url": "https://icscomolago.edu.it/argomento/notizie/"
      }
     ],
-    "voci": 2,
+    "voci": 3,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 35
    },
    {
     "nome": "I.C. COMO LORA-LIPOMO",
@@ -3433,7 +3880,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 29
    },
    {
     "nome": "I.C. FIGINO SERENZA (Carimate)",
@@ -3481,7 +3928,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 14
    },
    {
     "nome": "I.C. G. PUECHER DI ERBA",
@@ -3503,9 +3950,9 @@
       "url": "https://icspuechererba.edu.it/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 49,
+    "voci": 46,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 19
    },
    {
     "nome": "I.C. LURAGO D'ERBA (Alserio)",
@@ -3521,7 +3968,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 41
    },
    {
     "nome": "I.C. LURATE CACCIVIO",
@@ -3553,7 +4000,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 12
    },
    {
     "nome": "I.C. MENAGGIO",
@@ -3573,7 +4020,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 17
    },
    {
     "nome": "I.C. MONS. A. PIROVANO (Merone)",
@@ -3589,7 +4036,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 29
    },
    {
     "nome": "I.C. MOZZATE (Carbonate)",
@@ -3611,9 +4058,9 @@
       "url": "https://icmozzate.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 23,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 17
    },
    {
     "nome": "I.C. OLGIATE COMASCO",
@@ -3635,7 +4082,7 @@
       "url": "https://icolgiatecomasco.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 14,
+    "voci": 17,
     "trovati": 0,
     "secondi": 11
    },
@@ -3655,9 +4102,9 @@
       "url": "https://comprensivoporlezza.edu.it/argomento/notizie/"
      }
     ],
-    "voci": 5,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 24
    },
    {
     "nome": "I.C. ROVELLASCA",
@@ -3673,7 +4120,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 19
    },
    {
     "nome": "I.C. TAVERNERIO",
@@ -3689,7 +4136,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 38
    },
    {
     "nome": "I.C. UGGIATE CON RONAGO",
@@ -3713,7 +4160,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "I.C.CANTU' 1^",
@@ -3727,9 +4174,9 @@
       "url": "https://comprensivocantu.edu.it/argomento/notizie/"
      }
     ],
-    "voci": 0,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 33
    },
    {
     "nome": "I.C.CERMENATE",
@@ -3747,9 +4194,9 @@
       "url": "https://www.iccermenate.edu.it/albo-pretorio"
      }
     ],
-    "voci": 35,
+    "voci": 50,
     "trovati": 2,
-    "secondi": 44
+    "secondi": 47
    },
    {
     "nome": "I.I.S. JEAN MONNET (Mariano Comense)",
@@ -3769,7 +4216,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 43
    },
    {
     "nome": "IC CAPIAGO INTIMIANO (Senna Comasco)",
@@ -3795,9 +4242,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/COIC811002/3"
      }
     ],
-    "voci": 19,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 28
    },
    {
     "nome": "IC COMO NORD",
@@ -3817,7 +4264,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 39
    },
    {
     "nome": "IC Cucciago - Grandate - Casnate",
@@ -3847,9 +4294,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/COIC84200N/3/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 16,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 35
    },
    {
     "nome": "IC FALOPPIO",
@@ -3865,7 +4312,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 2
    },
    {
     "nome": "ISIS G.D. ROMAGNOSI (Longone Al Segrino)",
@@ -3879,9 +4326,9 @@
       "url": "https://www.gdromagnosi.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 10,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 5
    },
    {
     "nome": "IST. COMP. \"DON MILANI\" (Mariano Comense)",
@@ -3901,7 +4348,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 14
    },
    {
     "nome": "IST.COMPR. \"A.ROSMINI\" (Eupilio)",
@@ -3945,7 +4392,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 35
    },
    {
     "nome": "ISTITUTO COMPRENSIVO \"IV NOVEMB (Mariano Comense)",
@@ -3969,7 +4416,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 17
    },
    {
     "nome": "ISTITUTO COMPRENSIVO 'IV NOVEMBRE' di Mariano Comense (Co)",
@@ -3993,7 +4440,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. ASSO",
@@ -4007,9 +4454,9 @@
       "url": "https://www.scuoleasso.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 10,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. BELLAGIO",
@@ -4029,7 +4476,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 35
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. CANTU' 3",
@@ -4049,7 +4496,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 38
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. CERNOBBIO",
@@ -4081,7 +4528,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 33
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. COMO PRESTINO/BRECCIA",
@@ -4095,9 +4542,9 @@
       "url": "https://iccomoprestino.edu.it/tipologia-articolo/notizie/"
      }
     ],
-    "voci": 28,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 40
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. COMO REBBIO",
@@ -4115,7 +4562,7 @@
       "url": "https://iccomorebbio.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 19,
+    "voci": 18,
     "trovati": 0,
     "secondi": 14
    },
@@ -4143,9 +4590,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/COIC82200C/4/IN_PUBBLICAZIONE/9663a427-f02e-4a25-adbd-9d5203e16565/show"
      }
     ],
-    "voci": 31,
+    "voci": 30,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 27
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. INVERIGO",
@@ -4169,7 +4616,7 @@
     ],
     "voci": 105,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 55
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. LOMAZZO",
@@ -4191,9 +4638,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/COIC83500E/4/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 92,
+    "voci": 91,
     "trovati": 0,
-    "secondi": 50
+    "secondi": 14
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. VALMOREA",
@@ -4243,9 +4690,9 @@
       "url": "https://icpontelambro.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 19,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 21
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IST. COMP. COMO CENTRO CITTA'",
@@ -4269,7 +4716,23 @@
     ],
     "voci": 54,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 37
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO DI TURATE",
+    "tipo": "Scuola",
+    "sito": "https://icturate.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.icturate.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 11,
+    "trovati": 0,
+    "secondi": 32
    },
    {
     "nome": "ISTITUTO MAGISTRALE - LICEO TERESA CICERI",
@@ -4293,7 +4756,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - A.SANT'ELIA",
@@ -4309,7 +4772,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 15
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - G.D.ROMAGNOSI",
@@ -4323,9 +4786,9 @@
       "url": "https://www.gdromagnosi.it/amministrazione-trasparente"
      }
     ],
-    "voci": 10,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 5
    },
    {
     "nome": "Istituto Comprensivo Vertemate con Minoprio - Bregnano",
@@ -4341,7 +4804,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 7
    },
    {
     "nome": "LEONARDO DA VINCI - RIPAMONTI (Como)",
@@ -4363,9 +4826,9 @@
       "url": "https://davinciripamonti.edu.it/argomento/amministrazione-trasparente/"
      }
     ],
-    "voci": 12,
+    "voci": 10,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 22
    },
    {
     "nome": "LICEO ARTISTICO \"F. MELOTTI\" (Cantu')",
@@ -4379,9 +4842,9 @@
       "url": "https://www.liceoartisticomelotti.edu.it/argomento/notizie/"
      }
     ],
-    "voci": 42,
+    "voci": 41,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 52
    },
    {
     "nome": "LICEO STATALE \" CARLO PORTA \" ERBA",
@@ -4437,7 +4900,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 33
    },
    {
     "nome": "MAGISTRI CUMACINI (Como)",
@@ -4459,7 +4922,7 @@
       "url": "https://www.magistricumacini.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 20,
+    "voci": 22,
     "trovati": 0,
     "secondi": 7
    },
@@ -4481,7 +4944,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "PAOLO CARCANO (Como)",
@@ -4497,7 +4960,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 9
    },
    {
     "nome": "PAOLO GIOVIO (Como)",
@@ -4525,7 +4988,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 21
    }
   ],
   "fonti": [
@@ -4539,11 +5002,9 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 5,
-    "letti": 54
+    "letti": 61
    }
   ],
-  "note": [
-   "Anagrafe biblioteche ICCU non raggiungibile (errore 504)"
-  ]
+  "note": []
  }
 }

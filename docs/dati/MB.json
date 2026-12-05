@@ -3,10 +3,10 @@
   "sigla": "MB",
   "nome": "Monza e della Brianza"
  },
- "aggiornato": "2026-12-03T14:01:29.697100+00:00",
+ "aggiornato": "2026-12-05T10:43:35.148772+00:00",
  "giorni": 60,
- "durata_minuti": 10,
- "richieste": 1609,
+ "durata_minuti": 9,
+ "richieste": 1575,
  "righe": [
   {
    "ente": "Comune di Nova Milanese",
@@ -46,7 +46,7 @@
    "cig": null,
    "cf": "01731060156",
    "id": "0d5e86d7600b",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "Comune di Brugherio",
@@ -103,7 +103,7 @@
    "cig": "BDBCBA591D",
    "cf": "03243880154",
    "id": "4f8d9654b445",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "Comune di Cornate D'Adda",
@@ -231,6 +231,69 @@
    "sintesi": []
   },
   {
+   "ente": "Comune di Brugherio",
+   "tipo": "Comune",
+   "titolo": "SERVIZIO DI REALIZZAZIONE DELLO SPETTACOLO TEATRALE OCCHIO PER OCCHIO, DENTIERA PER DENTIERA",
+   "pubblicazione": "2026-12-01",
+   "scadenza": "2026-12-01",
+   "importo": "€ 1.750,00",
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "teatr",
+    "spettacol",
+    "CPV 79952100-3"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227021289",
+   "fonti": [
+    {
+     "nome": "Sintel",
+     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227021289"
+    },
+    {
+     "nome": "Sintel",
+     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227022251"
+    }
+   ],
+   "esito": false,
+   "cig": "XXXXXXXXXX",
+   "cf": "03243880154",
+   "id": "ce1dbb7389ac",
+   "nuovo": true
+  },
+  {
+   "ente": "ENZO BONTEMPI (Agrate Brianza)",
+   "tipo": "Scuola",
+   "titolo": "DECRETO AVVIO SELEZIONE ESPERTO LAB TEATRALE",
+   "pubblicazione": "2026-11-20",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "teatr",
+    "selezione"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/15953/documento/MBIC8EY00R/1",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/15953/documento/MBIC8EY00R/1"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "87005370157",
+   "id": "d0eb2d5179b2",
+   "nuovo": false
+  },
+  {
    "ente": "ENZO BONTEMPI (Agrate Brianza)",
    "tipo": "Scuola",
    "titolo": "AVVISO SELEZIONE ESPERTO LABORATORIO TEATRALE",
@@ -266,39 +329,6 @@
    "nuovo": false
   },
   {
-   "ente": "ENZO BONTEMPI (Agrate Brianza)",
-   "tipo": "Scuola",
-   "titolo": "DECRETO AVVIO SELEZIONE ESPERTO LAB TEATRALE",
-   "pubblicazione": "2026-11-20",
-   "scadenza": null,
-   "importo": null,
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "teatr",
-    "selezione"
-   ],
-   "temi": [
-    "Teatro e spettacoli"
-   ],
-   "link": "https://nuvola.madisoft.it/bacheca-digitale/15952/documento/MBIC8EY00R",
-   "fonti": [
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/15952/documento/MBIC8EY00R"
-    },
-    {
-     "nome": "sito nuvola.madisoft.it",
-     "link": "https://nuvola.madisoft.it/bacheca-digitale/15953/documento/MBIC8EY00R/1"
-    }
-   ],
-   "esito": false,
-   "cig": null,
-   "cf": "87005370157",
-   "id": "d0eb2d5179b2",
-   "nuovo": false
-  },
-  {
    "ente": "IC VIA SAURO VERANO BRIANZA",
    "tipo": "Scuola",
    "titolo": "Avviso reperimento esperti esterni PROGETTO DI TEATRO scuola secondaria a.s. 2026/27 #224/2026",
@@ -326,7 +356,7 @@
    "cig": null,
    "cf": "",
    "id": "4a097c3ce42c",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "IC ALBIATE TRIUGGIO",
@@ -355,7 +385,7 @@
    "cig": null,
    "cf": "83011480155",
    "id": "da17b42d68e1",
-   "nuovo": true
+   "nuovo": false
   }
  ],
  "copertura": {
@@ -390,28 +420,6 @@
     "motivo": "senza sito proprio: avvisi sul sito del Comune di Villasanta",
     "pagine": [],
     "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Aldo Moro",
-    "tipo": "Biblioteca",
-    "sito": "https://www.brianzabiblioteche.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 107
-   },
-   {
-    "nome": "Biblioteca comunale Alessandro Manzoni",
-    "tipo": "Biblioteca",
-    "sito": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cogliate/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 98
    },
    {
     "nome": "Biblioteca comunale Dino Buzzati",
@@ -552,7 +560,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Usmate Velate",
@@ -637,17 +645,6 @@
     "secondi": 5
    },
    {
-    "nome": "GANDHI MOHANDAS KARAMCHAND (Besana In Brianza)",
-    "tipo": "Scuola",
-    "sito": "https://www.mkgandhi.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "GIOVANNI XXIII - NOVA MILANESE",
     "tipo": "Scuola",
     "sito": "",
@@ -655,6 +652,17 @@
     "motivo": "nessun sito indicato negli open data",
     "pagine": [],
     "trovati": 0
+   },
+   {
+    "nome": "GIUSEPPE PARINI (Seregno)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceopariniseregno.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "I.C.\" A. VOLTA\"/ LAZZATE",
@@ -718,7 +726,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "IC GIACOMO PACCINI/SOVICO",
@@ -740,7 +748,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "IC MONTESSORI/RONCO B/SULBIATE",
@@ -751,7 +759,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "IC VIA DE GASPERI/SEVESO",
@@ -773,7 +781,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "IS IRIS VERSARI (Cesano Maderno)",
@@ -787,9 +795,9 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO - GIOVANNI XXIII - NOVA MILANESE",
+    "nome": "ISTITUTO COMPRENSIVO - MANZONI'-ORNAGO/BURAGO",
     "tipo": "Scuola",
-    "sito": "https://www.icnova.edu.it/",
+    "sito": "https://www.icornagoburago.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
@@ -820,9 +828,9 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - ISTITUTO P.S.S.C.T.S. 'L. MILANI'",
+    "nome": "ISTITUTO SUPERIORE -  MARTIN LUTHER KING",
     "tipo": "Scuola",
-    "sito": "https://www.ipcmeda.edu.it/",
+    "sito": "https://www.mlkmuggio.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
@@ -834,17 +842,6 @@
     "nome": "ISTITUTO SUPERIORE - M. BIANCHI",
     "tipo": "Scuola",
     "sito": "https://www.iisbianchi.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 214
-   },
-   {
-    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'MARTINO BASSI'",
-    "tipo": "Scuola",
-    "sito": "https://www.iisbassi.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
@@ -886,6 +883,17 @@
     "secondi": 5
    },
    {
+    "nome": "PAOLO FRISI (Monza)",
+    "tipo": "Scuola",
+    "sito": "https://www.frisimonza.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
     "nome": "Consorzio Desio Brianza A.S.C.",
     "tipo": "Altro ente",
     "sito": "https://www.consorziodesiobrianza.it/",
@@ -903,7 +911,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 15
    },
    {
     "nome": "Consorzio Parco Agricolo Nord Est",
@@ -923,7 +931,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "Biblioteca Civica \"Villa del Sole\"",
@@ -984,7 +992,7 @@
     ],
     "voci": 162,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 20
    },
    {
     "nome": "Biblioteca comunale",
@@ -1043,6 +1051,38 @@
     "trovati": 0
    },
    {
+    "nome": "Biblioteca comunale Aldo Moro",
+    "tipo": "Biblioteca",
+    "sito": "https://www.brianzabiblioteche.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.brianzabiblioteche.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale Alessandro Manzoni",
+    "tipo": "Biblioteca",
+    "sito": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cogliate/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://retebibliotecaria.provincia.va.it/le-biblioteche-della-rete-provinciale-di-varese/Cogliate/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 7
+   },
+   {
     "nome": "Comune di Agrate Brianza",
     "tipo": "Comune",
     "sito": "http://www.comune.agratebrianza.mb.it/",
@@ -1055,12 +1095,16 @@
      },
      {
       "nome": "Notizie",
+      "url": "https://comune.agratebrianza.mb.it/novita/"
+     },
+     {
+      "nome": "Notizie",
       "url": "https://comune.agratebrianza.mb.it/novita/notizia/tipologia/notizie/"
      }
     ],
-    "voci": 5,
+    "voci": 6,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 56
    },
    {
     "nome": "Comune di Albiate",
@@ -1096,7 +1140,7 @@
     ],
     "voci": 49,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Arcore",
@@ -1132,7 +1176,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 25
    },
    {
     "nome": "Comune di Barlassina",
@@ -1168,7 +1212,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 26
    },
    {
     "nome": "Comune di Bellusco",
@@ -1204,7 +1248,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 17
    },
    {
     "nome": "Comune di Bernareggio",
@@ -1238,9 +1282,9 @@
       "url": "https://www.comune.bernareggio.mb.it/it/news?type=1"
      }
     ],
-    "voci": 86,
+    "voci": 87,
     "trovati": 0,
-    "secondi": 43
+    "secondi": 41
    },
    {
     "nome": "Comune di Besana in Brianza",
@@ -1348,7 +1392,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 49
+    "secondi": 24
    },
    {
     "nome": "Comune di Brugherio",
@@ -1378,7 +1422,7 @@
       "url": "https://brugherio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 76,
+    "voci": 78,
     "trovati": 0,
     "secondi": 32
    },
@@ -1392,15 +1436,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.buragodimolgora.mb.it/novita/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.buragodimolgora.mb.it/novita/notizia/tipologia/comunicati/"
      }
     ],
-    "voci": 11,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 61
+    "secondi": 99
    },
    {
     "nome": "Comune di Busnago",
@@ -1434,9 +1474,9 @@
       "url": "https://www.comune.busnago.mb.it/it/page/bandi-di-gara-e-contratti-4"
      }
     ],
-    "voci": 323,
+    "voci": 330,
     "trovati": 0,
-    "secondi": 56
+    "secondi": 58
    },
    {
     "nome": "Comune di Camparada",
@@ -1462,9 +1502,9 @@
       "url": "https://comune.camparada.mb.it/amministrazione/amministrazione-trasparente/"
      }
     ],
-    "voci": 59,
+    "voci": 58,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Caponago",
@@ -1500,7 +1540,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 15
    },
    {
     "nome": "Comune di Carate Brianza",
@@ -1536,7 +1576,7 @@
     ],
     "voci": 138,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 59
    },
    {
     "nome": "Comune di Carnate",
@@ -1572,7 +1612,7 @@
     ],
     "voci": 39,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 19
    },
    {
     "nome": "Comune di Cavenago di Brianza",
@@ -1598,9 +1638,9 @@
       "url": "https://www.comune.cavenagobrianza.mb.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 33,
-    "trovati": 2,
-    "secondi": 16
+    "voci": 32,
+    "trovati": 0,
+    "secondi": 13
    },
    {
     "nome": "Comune di Ceriano Laghetto",
@@ -1634,9 +1674,9 @@
       "url": "https://www.comune.ceriano-laghetto.mb.it/novita/"
      }
     ],
-    "voci": 13,
+    "voci": 74,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 26
    },
    {
     "nome": "Comune di Cesano Maderno",
@@ -1670,9 +1710,9 @@
       "url": "https://www.comune.cesano-maderno.mb.it/novita/"
      }
     ],
-    "voci": 7,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 31
    },
    {
     "nome": "Comune di Concorezzo",
@@ -1700,7 +1740,7 @@
     ],
     "voci": 51,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 21
    },
    {
     "nome": "Comune di Cornate D'Adda",
@@ -1772,7 +1812,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Giussano",
@@ -1802,9 +1842,9 @@
       "url": "https://albo.comune.giussano.mb.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 172,
+    "voci": 173,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 62
    },
    {
     "nome": "Comune di Lazzate",
@@ -1840,7 +1880,7 @@
     ],
     "voci": 150,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 40
    },
    {
     "nome": "Comune di Lentate sul Seveso",
@@ -1858,9 +1898,9 @@
       "url": "https://comune.lentatesulseveso.mb.it/novita/notizia/tipologia/notizie/"
      }
     ],
-    "voci": 20,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 50
+    "secondi": 27
    },
    {
     "nome": "Comune di Limbiate",
@@ -1884,15 +1924,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.limbiate.mb.it/novita/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.limbiate.mb.it/novita/notizia/tipologia/notizie/"
      }
     ],
-    "voci": 86,
+    "voci": 107,
     "trovati": 0,
-    "secondi": 86
+    "secondi": 100
    },
    {
     "nome": "Comune di Meda",
@@ -1922,9 +1958,9 @@
       "url": "https://www.comune.meda.mb.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 48,
+    "voci": 44,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 24
    },
    {
     "nome": "Comune di Mezzago",
@@ -1948,7 +1984,7 @@
     ],
     "voci": 131,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Misinto",
@@ -1984,7 +2020,7 @@
     ],
     "voci": 88,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 28
    },
    {
     "nome": "Comune di Monza",
@@ -2007,20 +2043,20 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.monza.it/it/page/412919"
+      "url": "https://www.comune.monza.it/it/news?type=3"
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.monza.it/it/news?type=3"
+      "url": "https://www.comune.monza.it/it/page/412919"
      },
      {
       "nome": "Notizie",
       "url": "https://www.comune.monza.it/it/menu/news"
      }
     ],
-    "voci": 72,
+    "voci": 73,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 26
    },
    {
     "nome": "Comune di Muggio'",
@@ -2056,7 +2092,7 @@
     ],
     "voci": 47,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 22
    },
    {
     "nome": "Comune di Nova Milanese",
@@ -2092,7 +2128,7 @@
     ],
     "voci": 154,
     "trovati": 1,
-    "secondi": 66
+    "secondi": 67
    },
    {
     "nome": "Comune di Ornago",
@@ -2158,9 +2194,9 @@
       "url": "https://renate.trasparenza-valutazione-merito.it:443/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 79,
+    "voci": 70,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 23
    },
    {
     "nome": "Comune di Seregno",
@@ -2186,9 +2222,9 @@
       "url": "https://www.comune.seregno.mb.it/it/topics/56"
      }
     ],
-    "voci": 160,
+    "voci": 159,
     "trovati": 0,
-    "secondi": 65
+    "secondi": 67
    },
    {
     "nome": "Comune di Seveso",
@@ -2258,9 +2294,9 @@
       "url": "https://comune.sovico.mb.it/novita/notizia/tipologia/comunicati/"
      }
     ],
-    "voci": 19,
+    "voci": 21,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 32
    },
    {
     "nome": "Comune di Triuggio",
@@ -2294,9 +2330,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=227"
      }
     ],
-    "voci": 85,
+    "voci": 60,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 28
    },
    {
     "nome": "Comune di Vedano al Lambro",
@@ -2318,9 +2354,9 @@
       "url": "https://www.comune.vedanoallambro.mb.it/novita/?categoria=431"
      }
     ],
-    "voci": 7,
+    "voci": 6,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 18
    },
    {
     "nome": "Comune di Veduggio Con Colzano",
@@ -2354,7 +2390,7 @@
       "url": "https://www.comune.veduggioconcolzano.mb.it/it/menu/news"
      }
     ],
-    "voci": 89,
+    "voci": 93,
     "trovati": 0,
     "secondi": 27
    },
@@ -2390,9 +2426,9 @@
       "url": "https://www.comune.veranobrianza.mb.it/it/news?type=1"
      }
     ],
-    "voci": 45,
+    "voci": 46,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Villasanta",
@@ -2426,9 +2462,9 @@
       "url": "https://servizionline.comune.villasanta.mb.it/cmsvillasanta/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=80"
      }
     ],
-    "voci": 137,
+    "voci": 119,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 18
    },
    {
     "nome": "Comune di Vimercate",
@@ -2462,9 +2498,9 @@
       "url": "https://www.comune.vimercate.mb.it/it/news?type=1"
      }
     ],
-    "voci": 64,
+    "voci": 61,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 32
    },
    {
     "nome": "\" BANFI \" (Vimercate)",
@@ -2500,7 +2536,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "ALBERT EINSTEIN (Vimercate)",
@@ -2516,7 +2552,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 23
    },
    {
     "nome": "Centro Provinciale per L'Istruzione Degli Adulti Monza",
@@ -2552,7 +2588,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 67
+    "secondi": 19
    },
    {
     "nome": "E. FERMI (Desio)",
@@ -2568,7 +2604,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 2
    },
    {
     "nome": "ENRICO TOTI (Lentate Sul Seveso)",
@@ -2586,7 +2622,7 @@
       "url": "https://www.iclentate.edu.it/albo-pretorio"
      }
     ],
-    "voci": 179,
+    "voci": 183,
     "trovati": 0,
     "secondi": 57
    },
@@ -2606,9 +2642,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MIIC8EY003/4"
      }
     ],
-    "voci": 134,
-    "trovati": 4,
-    "secondi": 57
+    "voci": 111,
+    "trovati": 1,
+    "secondi": 58
    },
    {
     "nome": "EZIO VANONI (Vimercate)",
@@ -2624,7 +2660,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 5
    },
    {
     "nome": "F.LLI CERVI (Limbiate)",
@@ -2646,9 +2682,9 @@
       "url": "https://www.iccervilimbiate.edu.it/category/news/"
      }
     ],
-    "voci": 188,
+    "voci": 187,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 62
    },
    {
     "nome": "G. MERONI (Lissone)",
@@ -2667,15 +2703,15 @@
     "secondi": 2
    },
    {
-    "nome": "GIUSEPPE PARINI (Seregno)",
+    "nome": "GANDHI MOHANDAS KARAMCHAND (Besana In Brianza)",
     "tipo": "Scuola",
-    "sito": "https://www.liceopariniseregno.edu.it/",
+    "sito": "https://www.mkgandhi.edu.it/",
     "esito": "letto",
     "motivo": "",
     "pagine": [
      {
       "nome": "Home",
-      "url": "https://www.liceopariniseregno.edu.it/"
+      "url": "https://www.mkgandhi.edu.it/"
      }
     ],
     "voci": 1,
@@ -2712,7 +2748,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 19
    },
    {
     "nome": "I.C. I VIA DUCA D'AOSTA (Cesano Maderno)",
@@ -2746,9 +2782,9 @@
       "url": "https://lnx.ic1viaducadaosta.edu.it/drupal/albo-pretorio/assicurazione"
      }
     ],
-    "voci": 4,
+    "voci": 5,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 15
    },
    {
     "nome": "I.I.S. \"ENZO ANSELMO FERRARI\" (Monza)",
@@ -2764,7 +2800,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 9
    },
    {
     "nome": "I.T.C.S.P.A.C.L.E. ELSA MORANTE (Limbiate)",
@@ -2826,13 +2862,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Trasparenza",
-      "url": "https://www.iccavenagodibrianza.edu.it/amministrazione-trasparente"
+      "nome": "Home",
+      "url": "https://www.iccavenagodibrianza.edu.it/"
      }
     ],
-    "voci": 16,
+    "voci": 6,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 5
    },
    {
     "nome": "IC A.CASATI/MUGGIO'",
@@ -2848,7 +2884,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 15
    },
    {
     "nome": "IC A.DIAZ-MEDA",
@@ -2880,7 +2916,7 @@
     ],
     "voci": 190,
     "trovati": 0,
-    "secondi": 68
+    "secondi": 63
    },
    {
     "nome": "IC A.MORO E M.RI V. FANI VAREDO",
@@ -2896,7 +2932,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 10
    },
    {
     "nome": "IC ALBIATE TRIUGGIO",
@@ -2914,9 +2950,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MIIC829003/4"
      }
     ],
-    "voci": 37,
+    "voci": 36,
     "trovati": 1,
-    "secondi": 20
+    "secondi": 19
    },
    {
     "nome": "IC ALDO MORO/SEREGNO",
@@ -2932,7 +2968,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 9
    },
    {
     "nome": "IC ANNA FRANK/ MONZA",
@@ -2966,7 +3002,7 @@
       "url": "https://www.icannafrankmonza.edu.it/amministrazione-trasparente/bandi-di-gara-e-contratti/"
      }
     ],
-    "voci": 58,
+    "voci": 56,
     "trovati": 0,
     "secondi": 32
    },
@@ -3003,16 +3039,16 @@
      },
      {
       "nome": "Albo",
-      "url": "https://www.portaleargo.it/auth/sso/login/?login_challenge=1228eb695b8c42f7b50f0b947c8af668"
+      "url": "https://www.portaleargo.it/auth/sso/login/?login_challenge=69508c89b181451bb0a1bc227a1b188e"
      },
      {
       "nome": "Trasparenza",
       "url": "https://icbagattivalsecchi.edu.it/novita/amministrazione-trasparente/"
      }
     ],
-    "voci": 121,
+    "voci": 118,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 22
    },
    {
     "nome": "IC BARLASSINA",
@@ -3040,7 +3076,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 15
    },
    {
     "nome": "IC BUSNAGO",
@@ -3056,7 +3092,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "IC CESARE BATTISTI COGLIATE",
@@ -3067,7 +3103,11 @@
     "pagine": [
      {
       "nome": "Albo",
-      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MBIC866002/1"
+      "url": "https://iccogliate.edu.it/novita/albo_online_portal/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MBIC866002/1/IN_PUBBLICAZIONE/0/show"
      },
      {
       "nome": "Albo",
@@ -3075,12 +3115,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MBIC866002/3"
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MBIC866002/3/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 33,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 32
    },
    {
     "nome": "IC DI ARCORE",
@@ -3096,7 +3136,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 20
    },
    {
     "nome": "IC DON LORENZO MILANI/ MONZA",
@@ -3116,7 +3156,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 13
    },
    {
     "nome": "IC DON RINALDO BERETTA/GIUSSAN (Giussano)",
@@ -3130,7 +3170,7 @@
       "url": "https://icdonberettagiussano.edu.it/"
      }
     ],
-    "voci": 9,
+    "voci": 8,
     "trovati": 0,
     "secondi": 11
    },
@@ -3156,7 +3196,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 10
    },
    {
     "nome": "IC G. MARCONI/CONCOREZZO",
@@ -3172,7 +3212,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "IC G.D.ROMAGNOSI/CARATE BRIANZA",
@@ -3196,7 +3236,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 16
    },
    {
     "nome": "IC GABRIO PIOLA/GIUSSANO",
@@ -3220,7 +3260,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 13
    },
    {
     "nome": "IC GIANNI RODARI/SEREGNO",
@@ -3236,7 +3276,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 30
    },
    {
     "nome": "IC KOINE'/ MONZA",
@@ -3256,7 +3296,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 18
    },
    {
     "nome": "IC LINA MANDELLI/USMATE VELATE",
@@ -3288,7 +3328,7 @@
     ],
     "voci": 110,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "IC MANZONI/BOVISIO MASCIAGO (Bovisio-Masciago)",
@@ -3324,7 +3364,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 27
    },
    {
     "nome": "IC SALVO D'ACQUISTO/ MONZA",
@@ -3344,7 +3384,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 22
    },
    {
     "nome": "IC SAN FRUTTUOSO/MONZA",
@@ -3360,7 +3400,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "IC VIA ADUA-SEVESO",
@@ -3384,7 +3424,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 17
    },
    {
     "nome": "IC VIA AGNESI/DESIO",
@@ -3400,7 +3440,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 11
    },
    {
     "nome": "IC VIA CIALDINI/MEDA",
@@ -3426,7 +3466,7 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MBIC857004/4/IN_PUBBLICAZIONE/7e029262-53e1-4120-b80e-ba6824825c29/show"
      }
     ],
-    "voci": 15,
+    "voci": 14,
     "trovati": 0,
     "secondi": 11
    },
@@ -3444,7 +3484,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 17
    },
    {
     "nome": "IC VIA N.SAURO/BRUGHERIO",
@@ -3464,7 +3504,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 19
    },
    {
     "nome": "IC VIA PRATI/DESIO",
@@ -3484,7 +3524,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 10
    },
    {
     "nome": "IC VIA SAURO VERANO BRIANZA",
@@ -3504,7 +3544,7 @@
     ],
     "voci": 16,
     "trovati": 1,
-    "secondi": 13
+    "secondi": 19
    },
    {
     "nome": "IC VIA TOLSTOJ 1/DESIO",
@@ -3520,7 +3560,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "II VIA STELVIO (Cesano Maderno)",
@@ -3540,7 +3580,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 17
    },
    {
     "nome": "IIS \"LUIGI CASTIGLIONI\" (Limbiate)",
@@ -3556,7 +3596,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 27
    },
    {
     "nome": "IIS ETTORE MAJORANA (Cesano Maderno)",
@@ -3580,7 +3620,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 24
    },
    {
     "nome": "IST.COMPRENSIVO III DE AMICIS (Lissone)",
@@ -3596,7 +3636,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 20
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ALESSANDRO VOLTA",
@@ -3622,9 +3662,9 @@
       "url": "https://icvoltalazzate.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 30,
+    "voci": 31,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ALFREDO SASSI",
@@ -3639,12 +3679,12 @@
      },
      {
       "nome": "Albo",
-      "url": "https://www.portaleargo.it/auth/sso/login/?login_challenge=0367f4a89dad4c45bbb9461ce34045e8"
+      "url": "https://www.portaleargo.it/auth/sso/login/?login_challenge=ff4038fe7a5b40dc85375ce8b374c7ba"
      }
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - BELLUSCO E MEZZAGO",
@@ -3670,9 +3710,9 @@
       "url": "https://www.icbelluscomezzago.edu.it/argomento/news/"
      }
     ],
-    "voci": 16,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 20
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - DANTE ALIGHIERI/CORNATE D'ADDA",
@@ -3696,7 +3736,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - GIACOMO PACCINI-SOVICO",
@@ -3712,7 +3752,23 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 5
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - GIOVANNI XXIII - NOVA MILANESE",
+    "tipo": "Scuola",
+    "sito": "https://www.icnova.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icnova.edu.it/"
+     }
+    ],
+    "voci": 9,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - GIOVANNI XXIII-VEDANO AL LAMBRO",
@@ -3732,7 +3788,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC 'DON CAMAGNI' - BRUGHERIO",
@@ -3748,7 +3804,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC IST. COMPR. VIA DE GASPERI",
@@ -3762,25 +3818,9 @@
       "url": "https://www.icviadegasperi.edu.it/tipologia-documento/albo-online/"
      }
     ],
-    "voci": 27,
+    "voci": 28,
     "trovati": 0,
-    "secondi": 19
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - MANZONI'-ORNAGO/BURAGO",
-    "tipo": "Scuola",
-    "sito": "https://www.icornagoburago.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.icornagoburago.edu.it/"
-     }
-    ],
-    "voci": 9,
-    "trovati": 0,
-    "secondi": 11
+    "secondi": 14
    },
    {
     "nome": "ISTITUTO COMPRENSIVO CARNATE",
@@ -3804,7 +3844,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 22
    },
    {
     "nome": "ISTITUTO COMPRENSIVO LESMO (Camparada)",
@@ -3820,7 +3860,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 18
    },
    {
     "nome": "ISTITUTO COMPRENSIVO VILLASANTA",
@@ -3836,7 +3876,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 18
    },
    {
     "nome": "ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - A. OLIVETTI",
@@ -3852,21 +3892,37 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
-    "nome": "ISTITUTO SUPERIORE -  MARTIN LUTHER KING",
+    "nome": "ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - ISTITUTO P.S.S.C.T.S. 'L. MILANI'",
     "tipo": "Scuola",
-    "sito": "https://www.mlkmuggio.edu.it/",
+    "sito": "https://www.ipcmeda.edu.it/",
     "esito": "letto",
     "motivo": "",
     "pagine": [
      {
       "nome": "Home",
-      "url": "https://www.mlkmuggio.edu.it/"
+      "url": "https://www.ipcmeda.edu.it/"
      }
     ],
     "voci": 4,
+    "trovati": 0,
+    "secondi": 6
+   },
+   {
+    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'MARTINO BASSI'",
+    "tipo": "Scuola",
+    "sito": "https://www.iisbassi.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.iisbassi.edu.it/"
+     }
+    ],
+    "voci": 1,
     "trovati": 0,
     "secondi": 5
    },
@@ -3888,7 +3944,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 15
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - EUROPA UNITA",
@@ -3904,7 +3960,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 17
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - IS IRIS VERSARI",
@@ -3936,7 +3992,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 10
    },
    {
     "nome": "L. DA VINCI (Limbiate)",
@@ -3966,9 +4022,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SC27689"
      }
     ],
-    "voci": 15,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 11
    },
    {
     "nome": "LEONARDO DA VINCI (Carate Brianza)",
@@ -3980,15 +4036,11 @@
      {
       "nome": "Albo",
       "url": "https://www.davincicarate.edu.it/albo-online"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.davincicarate.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 66,
+    "voci": 57,
     "trovati": 0,
-    "secondi": 252
+    "secondi": 236
    },
    {
     "nome": "LICEO SCIENTIFICO E CLASSICO E. MAJORANA (Desio)",
@@ -4038,6 +4090,18 @@
       "url": "https://liceomeda.edu.it/tipologia-documento/albo-online/"
      },
      {
+      "nome": "Albo",
+      "url": "https://liceomeda.edu.it/documento/pubblicita-legale/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://www.portaleargo.it/albopretorio/online/#/SG29168/atti"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://liceomeda.edu.it/argomento/albo/"
+     },
+     {
       "nome": "Notizie",
       "url": "https://liceomeda.edu.it/argomento/notizie/"
      },
@@ -4046,9 +4110,9 @@
       "url": "https://liceomeda.edu.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 28,
+    "voci": 32,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 21
    },
    {
     "nome": "Liceo Artistico Statale Monza",
@@ -4088,7 +4152,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "MANZONI (Vimercate)",
@@ -4104,7 +4168,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 26
    },
    {
     "nome": "MARGHERITA HACK (Nova Milanese)",
@@ -4118,9 +4182,9 @@
       "url": "https://www.ic2nova.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 12,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 8
    },
    {
     "nome": "P.HENSEMBERGER (Monza)",
@@ -4139,22 +4203,6 @@
     "secondi": 2
    },
    {
-    "nome": "PAOLO FRISI (Monza)",
-    "tipo": "Scuola",
-    "sito": "https://www.frisimonza.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.frisimonza.edu.it/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
     "nome": "PRIMO LEVI (Seregno)",
     "tipo": "Scuola",
     "sito": "https://www.leviseregno.edu.it/",
@@ -4170,9 +4218,9 @@
       "url": "https://www.leviseregno.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 30,
+    "voci": 34,
     "trovati": 0,
-    "secondi": 260
+    "secondi": 248
    },
    {
     "nome": "RITA LEVI MONTALCINI-1909-2012 (Lissone)",
@@ -4192,7 +4240,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 21
    },
    {
     "nome": "VIA CORREGGIO (Monza)",
@@ -4252,7 +4300,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 27
    },
    {
     "nome": "VIA PACE (Limbiate)",
@@ -4266,9 +4314,9 @@
       "url": "https://www.icpacelimbiate.edu.it/albo-atti-correnti/"
      }
     ],
-    "voci": 23,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 26
    },
    {
     "nome": "VIA RAIBERTI (Monza)",
@@ -4284,7 +4332,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 14
    }
   ],
   "fonti": [
@@ -4297,8 +4345,8 @@
    {
     "nome": "Sintel Lombardia",
     "ok": true,
-    "trovati": 9,
-    "letti": 59
+    "trovati": 7,
+    "letti": 66
    }
   ],
   "note": []

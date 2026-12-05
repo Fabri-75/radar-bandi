@@ -3,10 +3,10 @@
   "sigla": "SO",
   "nome": "Sondrio"
  },
- "aggiornato": "2026-12-03T14:07:11.692873+00:00",
+ "aggiornato": "2026-12-05T10:51:45.382219+00:00",
  "giorni": 60,
- "durata_minuti": 6,
- "richieste": 538,
+ "durata_minuti": 8,
+ "richieste": 503,
  "righe": [],
  "copertura": {
   "enti": [
@@ -31,75 +31,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Bianzone",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "http://www.comune.poggiridenti.gov.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.biblioteche.provinciasondrio.gov.it/library/biblioteca-comunale-di-grosio/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "Biblioteca della Valchiavenna",
-    "tipo": "Biblioteca",
-    "sito": "https://www.valchiavennaonline.com/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 18
-   },
-   {
-    "nome": "Biblioteca di Biolo",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Ardenno",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca intercomunale G. Da Prada",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Fusine",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca parrocchiale Luigi e Giovanni Mitta",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Grosotto",
-    "pagine": [],
-    "trovati": 0
    },
    {
     "nome": "Comune di Albosaggia",
@@ -231,7 +162,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 27
    },
    {
     "nome": "Comune di Cercino",
@@ -484,7 +415,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di Pedesina",
@@ -495,7 +426,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di Piantedo",
@@ -572,7 +503,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di Rogolo",
@@ -660,7 +591,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Tresivio",
@@ -693,7 +624,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Villa di Chiavenna",
@@ -704,7 +635,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 1
    },
    {
     "nome": "CPIA 1 SONDRIO",
@@ -724,7 +655,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 3
    },
    {
     "nome": "I. C. DI DELEBIO (Dubino)",
@@ -735,7 +666,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 10
+   },
+   {
+    "nome": "I. C. DI TIRANO",
+    "tipo": "Scuola",
+    "sito": "https://www.ictirano.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "I. C. MARTINO ANZI - BORMIO (Valdidentro)",
@@ -777,18 +719,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "I.C. GROSIO GROSOTTO SONDALO",
-    "tipo": "Scuola",
-    "sito": "https://www.icgrosiogrosottosondalo.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "I.C. LUIGI CREDARO LIVIGNO",
@@ -824,15 +755,15 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO LUIGI CREDARO DI LIVIGNO",
+    "nome": "IS SARACENO - ROMEGIALLI (Morbegno)",
     "tipo": "Scuola",
-    "sito": "https://www.comprensivolivigno.edu.it/",
+    "sito": "https://www.saracenoromegialli.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "ISTITUTO PROFESSIONALE CROTTO CAURGA",
@@ -857,20 +788,9 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO TECNICO A.DE SIMONI-M.QUADRIO (Sondrio)",
+    "nome": "Istituto di Istruzione Secondaria Alberti",
     "tipo": "Scuola",
-    "sito": "https://www.itsdesimoni.com/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 39
-   },
-   {
-    "nome": "ISTITUTO TECNICO AGRARIO (Sondrio)",
-    "tipo": "Scuola",
-    "sito": "https://www.cnpiazzisondrio.edu.it/",
+    "sito": "https://www.iisalbertibormio.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
@@ -879,172 +799,15 @@
     "secondi": 5
    },
    {
-    "nome": "Biblioteca Civica \"Cipriano Rainoldi\"",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Castello dell'Acqua (letto con il Comune)",
+    "nome": "POLO LICEALE CITTA' DI SONDRIO",
+    "tipo": "Scuola",
+    "sito": "https://www.pololicealesondrio.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
     "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca Comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Caiolo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca Comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.bibliotecadiaprica.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.bibliotecadiaprica.it/"
-     }
-    ],
-    "voci": 6,
-    "trovati": 0,
-    "secondi": 2
-   },
-   {
-    "nome": "Biblioteca civica Pio Rajna",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Sondrio (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Livigno (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Tresivio (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://sondrio.comperio.it/library/biblioteca-comunale-di-castione-andevenno/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://sondrio.comperio.it/library/biblioteca-comunale-di-castione-andevenno/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
-    "nome": "Biblioteca comunale \"Libero della Briotta\"",
-    "tipo": "Biblioteca",
-    "sito": "https://www.biblioponte.eu/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.biblioponte.eu/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale Ezio Vanoni",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Morbegno (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale G.B. Noghera",
-    "tipo": "Biblioteca",
-    "sito": "https://biblioteche.provinciasondrio.it/library/biblioteca-comunale-di-berbenno-di-valtellina/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://biblioteche.provinciasondrio.it/library/biblioteca-comunale-di-berbenno-di-valtellina/"
-     }
-    ],
     "voci": 0,
     "trovati": 0,
     "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale di Forcola",
-    "tipo": "Biblioteca",
-    "sito": "https://www.forcolaweb.org/biblioteca/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Notizie",
-      "url": "https://www.forcolaweb.org/biblioteca/index.php?p=news"
-     }
-    ],
-    "voci": 4,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale la Dolce Collina",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ardenno (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca del Centro di studi storici valchiavennaschi",
-    "tipo": "Biblioteca",
-    "sito": "https://www.clavenna.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Notizie",
-      "url": "https://www.clavenna.it/articoli"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Punto prestito Val Masino",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Val Masino (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
    },
    {
     "nome": "Comune di Albaredo per San Marco",
@@ -1068,7 +831,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 19
    },
    {
     "nome": "Comune di Aprica",
@@ -1092,7 +855,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 12
    },
    {
     "nome": "Comune di Bianzone",
@@ -1116,7 +879,7 @@
     ],
     "voci": 94,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Bormio",
@@ -1150,7 +913,7 @@
       "url": "https://www.comune.bormio.so.it/it/news?type=1"
      }
     ],
-    "voci": 63,
+    "voci": 60,
     "trovati": 0,
     "secondi": 26
    },
@@ -1176,7 +939,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 21
    },
    {
     "nome": "Comune di Grosotto",
@@ -1196,7 +959,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 17
    },
    {
     "nome": "Comune di Livigno",
@@ -1230,7 +993,7 @@
       "url": "https://www.comune.livigno.so.it/it/menu/news"
      }
     ],
-    "voci": 27,
+    "voci": 31,
     "trovati": 0,
     "secondi": 10
    },
@@ -1256,7 +1019,7 @@
     ],
     "voci": 44,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "Comune di Mazzo di Valtellina",
@@ -1280,7 +1043,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Comune di Morbegno",
@@ -1314,9 +1077,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 251,
+    "voci": 242,
     "trovati": 0,
-    "secondi": 65
+    "secondi": 57
    },
    {
     "nome": "Comune di Rasura",
@@ -1340,7 +1103,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 20
    },
    {
     "nome": "Comune di Sernio",
@@ -1438,9 +1201,9 @@
       "url": "https://comune.sondrio.it/amm_trasp/"
      }
     ],
-    "voci": 82,
+    "voci": 81,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 20
    },
    {
     "nome": "Comune di Teglio",
@@ -1468,7 +1231,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 15
    },
    {
     "nome": "Comune di Tirano",
@@ -1502,9 +1265,9 @@
       "url": "https://www.comune.tirano.so.it/it/page/bandi-di-gara-e-contratti-16"
      }
     ],
-    "voci": 74,
+    "voci": 73,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 38
    },
    {
     "nome": "Comune di Tovo di Sant'Agata",
@@ -1526,9 +1289,9 @@
       "url": "https://comune.tovo.so.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 23,
+    "voci": 24,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 13
    },
    {
     "nome": "Comune di Valdidentro",
@@ -1562,9 +1325,9 @@
       "url": "https://www.comune.valdidentro.so.it/it/menu/news"
      }
     ],
-    "voci": 82,
+    "voci": 81,
     "trovati": 0,
-    "secondi": 48
+    "secondi": 44
    },
    {
     "nome": "Comune di Valdisotto",
@@ -1600,7 +1363,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "Comune di Valfurva",
@@ -1634,9 +1397,9 @@
       "url": "https://www.comune.valfurva.so.it/it/news?type=1"
      }
     ],
-    "voci": 37,
+    "voci": 68,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 22
    },
    {
     "nome": "Comune di Vervio",
@@ -1684,7 +1447,7 @@
     ],
     "voci": 74,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 13
    },
    {
     "nome": "I. C. DI TEGLIO (Bianzone)",
@@ -1700,23 +1463,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 57
-   },
-   {
-    "nome": "I. C. DI TIRANO",
-    "tipo": "Scuola",
-    "sito": "https://www.ictirano.edu.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.ictirano.edu.it/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 9
+    "secondi": 54
    },
    {
     "nome": "I. C. DI TRAONA",
@@ -1734,9 +1481,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SOIC81200L/3/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 36,
+    "voci": 34,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 24
    },
    {
     "nome": "I. C. VANONI ARDENNO",
@@ -1772,7 +1519,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 31
    },
    {
     "nome": "I.C. \"GAVAZZENI \" DI TALAMONA",
@@ -1786,9 +1533,9 @@
       "url": "https://ictalamona.edu.it/"
      }
     ],
-    "voci": 7,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 31
    },
    {
     "nome": "I.C. 1 \"SPINI VANONI\" MORBEGNO",
@@ -1824,7 +1571,7 @@
     ],
     "voci": 92,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 43
    },
    {
     "nome": "I.C. 2  DAMIANI DI MORBEGNO",
@@ -1874,9 +1621,25 @@
       "url": "https://icnovate.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 6,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 8
+   },
+   {
+    "nome": "I.C. GROSIO GROSOTTO SONDALO",
+    "tipo": "Scuola",
+    "sito": "https://www.icgrosiogrosottosondalo.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icgrosiogrosottosondalo.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
    },
    {
     "nome": "I.C. PONTE IN VALTELLINA",
@@ -1896,7 +1659,7 @@
     ],
     "voci": 40,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 8
    },
    {
     "nome": "I.C. SONDRIO - \"CENTRO\"",
@@ -1912,7 +1675,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 11
    },
    {
     "nome": "I.C. SONDRIO - \"PAESI OROBICI\" (Albosaggia)",
@@ -1930,9 +1693,9 @@
       "url": "https://www.icpaesiorobici.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 12,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 11
    },
    {
     "nome": "I.C. SONDRIO - \"PAESI RETICI\"",
@@ -1948,7 +1711,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 23
    },
    {
     "nome": "I.I.S. LEONARDO DA VINCI (Chiavenna)",
@@ -1964,7 +1727,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 5
    },
    {
     "nome": "IIS BALILLA PINCHETTI (Tirano)",
@@ -1974,29 +1737,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.pinchetti.net/"
+      "nome": "Notizie",
+      "url": "https://www.pinchetti.net/pagine/comunicati"
      }
     ],
     "voci": 1,
     "trovati": 0,
     "secondi": 5
-   },
-   {
-    "nome": "IS SARACENO - ROMEGIALLI (Morbegno)",
-    "tipo": "Scuola",
-    "sito": "https://www.saracenoromegialli.edu.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.saracenoromegialli.edu.it/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 8
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I. C. DI DELEBIO",
@@ -2036,7 +1783,7 @@
     ],
     "voci": 167,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 38
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C.'G.FUMASONI' BERBENNO DI V.",
@@ -2068,7 +1815,55 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 21
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO LUIGI CREDARO DI LIVIGNO",
+    "tipo": "Scuola",
+    "sito": "https://www.comprensivolivigno.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.comprensivolivigno.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "ISTITUTO TECNICO A.DE SIMONI-M.QUADRIO (Sondrio)",
+    "tipo": "Scuola",
+    "sito": "https://www.itsdesimoni.com/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.itsdesimoni.com/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "ISTITUTO TECNICO AGRARIO (Sondrio)",
+    "tipo": "Scuola",
+    "sito": "https://www.cnpiazzisondrio.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.cnpiazzisondrio.edu.it/"
+     }
+    ],
+    "voci": 22,
+    "trovati": 0,
+    "secondi": 10
    },
    {
     "nome": "ITI ENEA MATTEI (Sondrio)",
@@ -2086,9 +1881,9 @@
       "url": "https://www.itisondrio.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 41,
+    "voci": 43,
     "trovati": 0,
-    "secondi": 226
+    "secondi": 225
    },
    {
     "nome": "Istituto Comprensivo M. Anzi di Bormio",
@@ -2100,22 +1895,6 @@
      {
       "nome": "Home",
       "url": "https://www.icbormio.edu.it/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Istituto di Istruzione Secondaria Alberti",
-    "tipo": "Scuola",
-    "sito": "https://www.iisalbertibormio.edu.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.iisalbertibormio.edu.it/"
      }
     ],
     "voci": 0,
@@ -2140,23 +1919,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 22
-   },
-   {
-    "nome": "POLO LICEALE CITTA' DI SONDRIO",
-    "tipo": "Scuola",
-    "sito": "https://www.pololicealesondrio.edu.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.pololicealesondrio.edu.it/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 2
+    "secondi": 30
    }
   ],
   "fonti": [
@@ -2170,9 +1933,11 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 0,
-    "letti": 39
+    "letti": 40
    }
   ],
-  "note": []
+  "note": [
+   "Anagrafe biblioteche ICCU non raggiungibile (errore 504)"
+  ]
  }
 }

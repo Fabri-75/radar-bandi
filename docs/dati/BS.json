@@ -3,10 +3,10 @@
   "sigla": "BS",
   "nome": "Brescia"
  },
- "aggiornato": "2026-12-03T13:53:32.470619+00:00",
+ "aggiornato": "2026-12-05T10:34:24.409828+00:00",
  "giorni": 60,
- "durata_minuti": 18,
- "richieste": 3431,
+ "durata_minuti": 14,
+ "richieste": 3556,
  "righe": [
   {
    "ente": "Comune di Lonato del Garda",
@@ -50,7 +50,12 @@
    "scadenza": "2026-12-17",
    "importo": "€ 2.500,00",
    "partecipanti": "Personale interno / altre scuole",
-   "sintesi": [],
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "OGGETTO: determina a contrarre per avviare un procedimento di selezione di n. 1 esperto interno e/o esterno (psicologo), per la realizzazione del Progetto Affettività per l'a.s. 2026/2027 rivolto agli alunni di n. 5 classi quinte delle Scuole Primarie…"
+    }
+   ],
    "motivi": [
     "affettivita",
     "selezione"
@@ -69,7 +74,7 @@
    "cig": null,
    "cf": "80051160176",
    "id": "097edc461ac3",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "IC GUSSAGO",
@@ -86,11 +91,11 @@
     },
     {
      "voce": "Per chi / quante ore",
-     "testo": "…requisiti e delle specifiche competenze idonee e necessarie allo svolgimento delle attività previste dal Progetto Affettività rivolto agli alunni di n. 5 classi quinte delle Scuole Primarie, cui conferire l’incarico di PSICOLOGO per il Progetto Affettività."
+     "testo": "Destinatari dell’intervento sono gli alunni di n. 5 classi quinte delle Scuole Primarie."
     },
     {
      "voce": "Quando",
-     "testo": "Art. 2 - Sede, durata e modalità di realizzazione dell’incarico Le sedi della prestazione professionale oggetto della presente procedura sono le seguenti: - Scuola Primaria “Don Milani” - Ronco, ubicata in Via Cava, 28 - Gussago (BS) - Scuola Primaria “A.…"
+     "testo": "…connesse all'area tematica oggetto del presente bando. • 2 punti per ciascun incarico/attività (di durata minima di 20 • Precedenti esperienze di collaborazione presso altri enti ore) pubblici/privati o associazioni afferenti alla tipologia di intervento."
     },
     {
      "voce": "Requisiti",
@@ -98,11 +103,7 @@
     },
     {
      "voce": "Compenso",
-     "testo": "Art. 4 - Tipologia dell’incarico e compenso - Con il candidato affidatario dell’incarico relativo all’attività di cui all’art. 1 del presente avviso verrà redatto: - in caso di individuazione di personale interno all’Istituzione scolastica e/o di personale…"
-    },
-    {
-     "voce": "Come partecipare",
-     "testo": "Art. 3 - Requisiti di ammissione Possono presentare domanda gli esperti interni e/o esterni in possesso dei seguenti requisiti: REQUISITI OBBLIGATORI: - essere in possesso di Laurea Magistrale (o Specialistica / vecchio ordinamento) in Psicologia; - essere…"
+     "testo": "L’Istituto corrisponderà l’importo complessivo al termine dell’attività, previa presentazione della relativa fattura o ricevuta, relazione finale e attestazione delle ore effettivamente svolte."
     }
    ],
    "motivi": [
@@ -123,7 +124,7 @@
    "cig": null,
    "cf": "80051160176",
    "id": "16a2ea2a8a24",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "ISTITUTO COMPRENSIVO - IC D.ALIGHIERI CALCINATO",
@@ -379,6 +380,38 @@
    "cig": null,
    "cf": "96030340176",
    "id": "7b31ebb68e67",
+   "nuovo": false
+  },
+  {
+   "ente": "G.BERTOLOTTI - GAVARDO",
+   "tipo": "Scuola",
+   "titolo": "Determina dirigenziale di integrazione in autotutela e proroga dei termini dell’Avviso di selezione pubblica per il reclutamento di un esperto per il laboratorio teatrale per le classi prime della scuola secondaria di primo grado – a.s. 2026/27 (prot. n. 13876 del 01/12/2026)",
+   "pubblicazione": "2026-12-04",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "teatr",
+    "laboratorio teatrale",
+    "selezione",
+    "reclutamento"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Laboratori nelle scuole"
+   ],
+   "link": "https://web.spaggiari.eu/sdg2/Documenti/BSME0070/k0bh55jhuo",
+   "fonti": [
+    {
+     "nome": "sito web.spaggiari.eu",
+     "link": "https://web.spaggiari.eu/sdg2/Documenti/BSME0070/k0bh55jhuo"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "96030340176",
+   "id": "7c0f55afc772",
    "nuovo": true
   }
  ],
@@ -425,6 +458,178 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
+   },
+   {
+    "nome": "BIBLIOTECA COMUNALE \"ANTONINO CAPONNETTO\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Rodengo Saiano",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "BIBLIOTECA COMUNALE LA CASTAGNA AMARA",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Soiano del Lago",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Casa Torre",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Pertica Bassa",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Giuseppe Bontempi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Darfo Boario Terme",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Prealpino",
+    "tipo": "Biblioteca",
+    "sito": "://https.//opac.provincia.brescia.it/library/prealpino/",
+    "esito": "non letto",
+    "motivo": "errore: InvalidSchema",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Bione",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.comune.nave.bs.i/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://rbb.provincia.brescia.it/library/paitone/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale \"Giannetto Valzelli\"",
+    "tipo": "Biblioteca",
+    "sito": "https://www.bibliotecaborgosatollo.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale 'Gianni Rodari'",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Barbariga",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Aurelio Ghirardi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Moniga del Garda",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Gerolamo Muziano",
+    "tipo": "Biblioteca",
+    "sito": "https://opac.provincia.brescia.it/library/ACQUAFREDDA/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Biblioteca comunale Lorenzo Castigliego",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Comezzano Cizzago",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale R. Remondi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Fiesse",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Capovalle",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Capovalle",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca della Casa circondariale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Brescia",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca della Casa editrice Morcelliana",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Brescia",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca della Pinacoteca dell'età evolutiva Aldo Cibaldi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Rezzato",
+    "pagine": [],
+    "trovati": 0
    },
    {
     "nome": "Comune di Azzano Mella",
@@ -656,15 +861,15 @@
     "secondi": 106
    },
    {
-    "nome": "\"F. MENEGHINI\" - EDOLO",
+    "nome": "\"G.PASTORI\" (Brescia)",
     "tipo": "Scuola",
-    "sito": "https://www.istitutomeneghini.edu.it/",
+    "sito": "https://www.itaspastori.edu.it/",
     "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 106
+    "secondi": 3
    },
    {
     "nome": "ANNESSO ALL'I.P.AGR.E AMBIENTE (Corzano)",
@@ -695,7 +900,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "F.TASSARA - G.GHISLANDI (Breno)",
@@ -706,18 +911,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "I. C. F.ROSSELLI ARTOGNE",
-    "tipo": "Scuola",
-    "sito": "https://www.icartogne.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
+    "secondi": 6
    },
    {
     "nome": "I. C. NORD 2 BRESCIA",
@@ -729,17 +923,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
-   },
-   {
-    "nome": "I. S. \"OLIVELLI-PUTELLI\"- DARFO (Darfo Boario Terme)",
-    "tipo": "Scuola",
-    "sito": "https://www.olivelliputelli.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 81
    },
    {
     "nome": "I.C. \"DON MILANI\" ROVATO",
@@ -791,17 +974,6 @@
     "sito": "https://www.icbagolino.gov.it/",
     "esito": "non letto",
     "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "I.C. DON RAFFELLI PROVAGLIO (Corte Franca)",
-    "tipo": "Scuola",
-    "sito": "https://www.icprovagliodiseo.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
@@ -875,6 +1047,17 @@
     "sito": "https://www.icbellisabbiochiese.gov.it/",
     "esito": "non letto",
     "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "IC \"GIULIO BEVILACQUA\" CAZZAGO (Cazzago San Martino)",
+    "tipo": "Scuola",
+    "sito": "https://www.comprensivocazzago.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
@@ -969,17 +1152,6 @@
     "secondi": 5
    },
    {
-    "nome": "IC F.TONOLINI BRENO (Niardo)",
-    "tipo": "Scuola",
-    "sito": "https://www.icbreno.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
     "nome": "IC II TREBESCHI-DESENZANO (Sirmione)",
     "tipo": "Scuola",
     "sito": "https://www.icdesenzano2.gov.it/",
@@ -1032,7 +1204,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "IC REZZATO",
@@ -1044,28 +1216,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
-   },
-   {
-    "nome": "IC TEN.PELLEGRINI PISOGNE",
-    "tipo": "Scuola",
-    "sito": "https://www.icpisogne.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
-    "nome": "IC\"P.DA CEMMO\"-CAPO DI PONTE (Cedegolo)",
-    "tipo": "Scuola",
-    "sito": "https://www.iccapodiponte.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
    },
    {
     "nome": "ICS \"PAOLO BORSELLINO\" ADRO",
@@ -1090,17 +1240,6 @@
     "secondi": 5
    },
    {
-    "nome": "IST. COMPR. DI BIENNO",
-    "tipo": "Scuola",
-    "sito": "https://www.icbienno.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
     "nome": "IST. COMPRENSIVO COCCAGLIO",
     "tipo": "Scuola",
     "sito": "https://www.iccoccaglio.it/",
@@ -1121,28 +1260,6 @@
     "trovati": 0
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO - EDOLO CAP.",
-    "tipo": "Scuola",
-    "sito": "https://www.icedolo.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - I.C. CIVIDATE CAMUNO",
-    "tipo": "Scuola",
-    "sito": "https://www.icividate.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
     "nome": "ISTITUTO COMPRENSIVO - I.C. DI LONATO UGO DA COMO",
     "tipo": "Scuola",
     "sito": "",
@@ -1160,29 +1277,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO - IC DI RODENGO SAIANO",
+    "nome": "ISTITUTO COMPRENSIVO - IC CELLATICA COLLEBEATO",
     "tipo": "Scuola",
-    "sito": "https://www.icrodengosaiano.edu.it/",
+    "sito": "https://www.iccellaticacollebeato.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - IC PONTE DI LEGNO",
-    "tipo": "Scuola",
-    "sito": "https://www.icpontedilegno.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
+    "secondi": 7
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC SALO' 'T.OLIVELLI'",
@@ -1193,7 +1299,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC TITO SPERI CENTRO 2",
@@ -1205,72 +1311,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - IST. COMPR. DI BIENNO",
-    "tipo": "Scuola",
-    "sito": "https://www.icbienno.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO DARFO 2",
-    "tipo": "Scuola",
-    "sito": "https://www.icdarfo2.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO DI CONCESI",
-    "tipo": "Scuola",
-    "sito": "https://www.icconcesio.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO DI ESINE",
-    "tipo": "Scuola",
-    "sito": "https://www.icesine.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - L.EINAUDI - SALE MARASINO",
-    "tipo": "Scuola",
-    "sito": "https://www.icsalemarasino.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO DARFO 2 (Darfo Boario Terme)",
-    "tipo": "Scuola",
-    "sito": "https://www.icdarfo2.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
    },
    {
     "nome": "ISTITUTO COMPRENSIVO DI ESINE",
@@ -1304,15 +1344,15 @@
     "secondi": 4
    },
    {
-    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - I. S. 'OLIVELLI-PUTELLI'- DARFO",
+    "nome": "Istituto Comprensivo Azzano Mella",
     "tipo": "Scuola",
-    "sito": "https://www.olivelliputelli.edu.it/",
+    "sito": "https://www.icazzanomella.edu.it/",
     "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
+    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 107
+    "secondi": 6
    },
    {
     "nome": "Istituto Compresivo Statale Polo Est",
@@ -1326,28 +1366,6 @@
     "secondi": 3
    },
    {
-    "nome": "Istituto D'Istruzione Superiore F.Tassara - G.Ghislandi",
-    "tipo": "Scuola",
-    "sito": "http://www.iistassara.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 71
-   },
-   {
-    "nome": "L.EINAUDI - SALE MARASINO",
-    "tipo": "Scuola",
-    "sito": "https://www.icsalemarasino.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
     "nome": "LICEO SCIENTIFICO - 'COPERNICO' - BRESCIA",
     "tipo": "Scuola",
     "sito": "https://www.liceocopernicobrescia.gov.it/",
@@ -1357,28 +1375,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
-   },
-   {
-    "nome": "LICEO SCIENTIFICO - ISTITUTO D'ISTRUZIONE SUPERIORE C.GOLGI",
-    "tipo": "Scuola",
-    "sito": "https://www.liceogolgi.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
-    "nome": "LICEO SCIENTIFICO C.GOLGI (Breno)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceogolgi.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
    },
    {
     "nome": "PONTEVICO",
@@ -1433,7 +1429,7 @@
       "url": "http://www.pianodizonabresciaovest.it/servizi/bandi/BandiArchivio_fase01.aspx"
      }
     ],
-    "voci": 28,
+    "voci": 29,
     "trovati": 0,
     "secondi": 14
    },
@@ -1471,7 +1467,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Unione Antichi Borghi di Vallecamonica",
@@ -1537,7 +1533,7 @@
       "url": "https://www.unionealpiorobiebresciane.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 21,
+    "voci": 22,
     "trovati": 0,
     "secondi": 10
    },
@@ -1573,9 +1569,9 @@
       "url": "https://www.unionemediavallecamonica.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 62,
+    "voci": 61,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 10
    },
    {
     "nome": "Unione Dei Comuni della Valsaviore",
@@ -1639,7 +1635,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 49
+    "secondi": 51
    },
    {
     "nome": "Unione Lombarda Dei Comuni Montani dell'Alta Val Trompia - La Via del Ferro",
@@ -1655,7 +1651,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 11
    },
    {
     "nome": "Unione dei Comuni dell'Alta Valle Camonica",
@@ -1689,7 +1685,7 @@
       "url": "https://www.unionealtavallecamonica.bs.it/comunicatistampa"
      }
     ],
-    "voci": 18,
+    "voci": 19,
     "trovati": 0,
     "secondi": 14
    },
@@ -1716,6 +1712,395 @@
     "voci": 11,
     "trovati": 0,
     "secondi": 7
+   },
+   {
+    "nome": "Biblioteca Centro Culturale comunale Cesare Cantù",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Rovato (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Comunale Giacomo Pellegrinelli",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cividate Camuno (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Scientifica del Museo Archeologico della Valle Sabbia",
+    "tipo": "Biblioteca",
+    "sito": "http://museoarcheologicogavardo.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "http://museoarcheologicogavardo.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 2
+   },
+   {
+    "nome": "Biblioteca civica \"Felice Saleri\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Lumezzane (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica A. Anelli",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Desenzano del Garda (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica Giacinto Ubaldo Lanfranchi",
+    "tipo": "Biblioteca",
+    "sito": "https://www.bibliotecapalazzolo.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Notizie",
+      "url": "https://www.bibliotecapalazzolo.it/news"
+     },
+     {
+      "nome": "Cultura",
+      "url": "https://www.bibliotecapalazzolo.it/biblioteca"
+     }
+    ],
+    "voci": 21,
+    "trovati": 0,
+    "secondi": 18
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Ghedi (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Odolo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Offlaga (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Orzivecchi (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Travagliato (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Gianico (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Malegno (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Preseglie (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Lonato del Garda (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Carlo Bonometti\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Gussago (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale 'Angelica Plebani' Lodrino",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Lodrino (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale 'Renzo Frusca'",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Castenedolo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale A. De Gasperi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cellatica (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Alda Merini",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Padenghe sul Garda (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Eugenio Curiel",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Collebeato (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Giovanni Treccani Degli Alfieri",
+    "tipo": "Biblioteca",
+    "sito": "http://www.comune.montichiari.bs.it/c-99/biblioteca",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.comune.montichiari.bs.it/it/news?type=3"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.montichiari.bs.it/it/menu/news"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.montichiari.bs.it/it/news?type=1"
+     },
+     {
+      "nome": "Cultura",
+      "url": "https://www.comune.montichiari.bs.it/it/events"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://montichiari.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://montichiari.trasparenza-valutazione-merito.it/web/trasparenza/amministrazione-trasparente"
+     }
+    ],
+    "voci": 202,
+    "trovati": 0,
+    "secondi": 71
+   },
+   {
+    "nome": "Biblioteca comunale Maestro Tomaso Romano",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Alfianello (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Maria Evangelista Tumminelli",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Gardone Riviera (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Renato Vallini",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Agnosine (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Bagolino - Sezione Distaccata di Ponte Caffaro",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Bagolino (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Ceto",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Ceto (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Concesio",
+    "tipo": "Biblioteca",
+    "sito": "http://www.biblioteca.concesio.bs.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Notizie",
+      "url": "https://www.biblioteca.concesio.bs.it/category/news/"
+     },
+     {
+      "nome": "Cultura",
+      "url": "https://www.biblioteca.concesio.bs.it/eventi/"
+     },
+     {
+      "nome": "Cultura",
+      "url": "https://www.biblioteca.concesio.bs.it/category/eventi/"
+     }
+    ],
+    "voci": 24,
+    "trovati": 0,
+    "secondi": 23
+   },
+   {
+    "nome": "Biblioteca comunale di Niardo",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Niardo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Ono San Pietro",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Ono San Pietro (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Pezzaze",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Pezzaze (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Sellero",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Sellero (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di dello",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Dello (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca dell'Istituto saveriano",
+    "tipo": "Biblioteca",
+    "sito": "http://www.saveriani.bs.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://saveriani.bs.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 2
+   },
+   {
+    "nome": "Porto delle Culture – Biblioteca Sociale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.manolibera.org/porto-delle-culture/https://www.manolibera.org/porto-delle-culture/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.manolibera.org/porto-delle-culture/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "Comune di Acquafredda",
@@ -1775,7 +2160,7 @@
     ],
     "voci": 176,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 50
    },
    {
     "nome": "Comune di Agnosine",
@@ -1841,9 +2226,9 @@
       "url": "https://alfianello.trasparenza-valutazione-merito.it/"
      }
     ],
-    "voci": 24,
+    "voci": 26,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 15
    },
    {
     "nome": "Comune di Anfo",
@@ -1879,7 +2264,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 18
    },
    {
     "nome": "Comune di Angolo Terme",
@@ -1915,7 +2300,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 19
    },
    {
     "nome": "Comune di Artogne",
@@ -1951,7 +2336,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 18
    },
    {
     "nome": "Comune di Bagolino",
@@ -1960,14 +2345,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.bagolino.bs.it/area_letturaServizio/2309/pagsistema.html"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.bagolino.bs.it/pagina133704_avvisi.html"
-     },
      {
       "nome": "Albo",
       "url": "https://bagolino.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutra"
@@ -1983,9 +2360,17 @@
      {
       "nome": "Albo",
       "url": "https://bagolino.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16386"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://bagolino.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://bagolino.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16386"
      }
     ],
-    "voci": 10,
+    "voci": 4,
     "trovati": 0,
     "secondi": 12
    },
@@ -2121,9 +2506,9 @@
       "url": "https://trasparenza.comune.bedizzole.bs.it/"
      }
     ],
-    "voci": 10,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Berlingo",
@@ -2151,7 +2536,7 @@
     ],
     "voci": 57,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 8
    },
    {
     "nome": "Comune di Berzo Demo",
@@ -2213,9 +2598,9 @@
       "url": "https://www.comune.berzo-inferiore.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 38,
+    "voci": 40,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 16
    },
    {
     "nome": "Comune di Bienno",
@@ -2334,6 +2719,14 @@
     "pagine": [
      {
       "nome": "Albo",
+      "url": "https://www.comune.botticino.bs.it/area_letturaServizio/2221/pagsistema.html"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://www.comune.botticino.bs.it/pagina133704_avvisi.html"
+     },
+     {
+      "nome": "Albo",
       "url": "https://botticino.trasparenza-valutazione-merito.it/"
      },
      {
@@ -2347,17 +2740,9 @@
      {
       "nome": "Albo",
       "url": "https://form.agid.gov.it/c_b091/albo_pretorio_-_comune_di_botticino/dichiarazione"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://botticino.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://botticino.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=212"
      }
     ],
-    "voci": 1,
+    "voci": 7,
     "trovati": 0,
     "secondi": 12
    },
@@ -2383,7 +2768,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "Comune di Brandico",
@@ -2411,7 +2796,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 15
    },
    {
     "nome": "Comune di Braone",
@@ -2439,7 +2824,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 18
    },
    {
     "nome": "Comune di Breno",
@@ -2475,7 +2860,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 29
    },
    {
     "nome": "Comune di Brescia",
@@ -2503,7 +2888,7 @@
     ],
     "voci": 165,
     "trovati": 0,
-    "secondi": 98
+    "secondi": 99
    },
    {
     "nome": "Comune di Brione",
@@ -2531,15 +2916,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.brione.bs.it/Novita/Notizie"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.brione.bs.it/Amministrazione-Trasparente"
      }
     ],
-    "voci": 74,
+    "voci": 72,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Caino",
@@ -2573,9 +2954,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscaino/portale/trasparenza/trasparenzaamministrativa.aspx"
      }
     ],
-    "voci": 39,
+    "voci": 41,
     "trovati": 0,
-    "secondi": 63
+    "secondi": 62
    },
    {
     "nome": "Comune di Calcinato",
@@ -2609,7 +2990,7 @@
       "url": "https://www.comune.calcinato.bs.it/it/news?type=1"
      }
     ],
-    "voci": 91,
+    "voci": 100,
     "trovati": 0,
     "secondi": 39
    },
@@ -2713,9 +3094,9 @@
       "url": "https://www.comune.capo-di-ponte.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 72,
+    "voci": 67,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "Comune di Capovalle",
@@ -2751,7 +3132,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Capriano del Colle",
@@ -2787,7 +3168,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 18
    },
    {
     "nome": "Comune di Carpenedolo",
@@ -2819,7 +3200,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 20
    },
    {
     "nome": "Comune di Castegnato",
@@ -2913,9 +3294,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscastelcovati/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 109,
+    "voci": 105,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Castenedolo",
@@ -2937,9 +3318,9 @@
       "url": "https://comune.castenedolo.bs.it/novita/1-news"
      }
     ],
-    "voci": 31,
+    "voci": 32,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 28
    },
    {
     "nome": "Comune di Casto",
@@ -2975,7 +3356,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 39
    },
    {
     "nome": "Comune di Castrezzato",
@@ -3029,9 +3410,9 @@
       "url": "https://comune.cazzago.bs.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 200,
+    "voci": 199,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 21
    },
    {
     "nome": "Comune di Cedegolo",
@@ -3065,9 +3446,9 @@
       "url": "https://www.comune.cedegolo.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 46,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 12
    },
    {
     "nome": "Comune di Cellatica",
@@ -3091,7 +3472,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 26
    },
    {
     "nome": "Comune di Cerveno",
@@ -3121,9 +3502,9 @@
       "url": "https://www.comune.cerveno.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 70,
+    "voci": 63,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Ceto",
@@ -3153,9 +3534,9 @@
       "url": "https://www.comune.ceto.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 69,
+    "voci": 62,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 11
    },
    {
     "nome": "Comune di Cevo",
@@ -3255,7 +3636,7 @@
     ],
     "voci": 59,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 21
    },
    {
     "nome": "Comune di Cimbergo",
@@ -3347,7 +3728,7 @@
     ],
     "voci": 41,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 12
    },
    {
     "nome": "Comune di Collebeato",
@@ -3405,9 +3786,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscollio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 29,
+    "voci": 35,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 36
    },
    {
     "nome": "Comune di Cologne",
@@ -3475,7 +3856,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 17
    },
    {
     "nome": "Comune di Concesio",
@@ -3529,9 +3910,9 @@
       "url": "https://www.comune.cortefranca.bs.it/amministrazione-trasparente"
      }
     ],
-    "voci": 182,
+    "voci": 183,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 47
    },
    {
     "nome": "Comune di Corteno Golgi",
@@ -3563,7 +3944,7 @@
     ],
     "voci": 48,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Corzano",
@@ -3589,9 +3970,9 @@
       "url": "https://www.comune.corzano.bs.it/amministrazione/amministrazione-trasparente/"
      }
     ],
-    "voci": 47,
-    "trovati": 1,
-    "secondi": 14
+    "voci": 33,
+    "trovati": 0,
+    "secondi": 8
    },
    {
     "nome": "Comune di Darfo Boario Terme",
@@ -3621,7 +4002,7 @@
       "url": "https://darfo.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 57,
+    "voci": 51,
     "trovati": 0,
     "secondi": 32
    },
@@ -3695,7 +4076,7 @@
     ],
     "voci": 48,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Edolo",
@@ -3725,9 +4106,9 @@
       "url": "https://www.comune.edolo.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 274,
+    "voci": 276,
     "trovati": 0,
-    "secondi": 53
+    "secondi": 55
    },
    {
     "nome": "Comune di Erbusco",
@@ -3759,7 +4140,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 23
    },
    {
     "nome": "Comune di Esine",
@@ -3793,9 +4174,9 @@
       "url": "https://comune.esine.bs.it/novita"
      }
     ],
-    "voci": 54,
-    "trovati": 1,
-    "secondi": 25
+    "voci": 41,
+    "trovati": 0,
+    "secondi": 20
    },
    {
     "nome": "Comune di Fiesse",
@@ -3827,7 +4208,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Flero",
@@ -3854,16 +4235,16 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://trasparenza.comune.flero.bs.it/page/588/avvisi.html"
+      "url": "https://flero.patisweb.it/page/588/avvisi.html"
      },
      {
       "nome": "Trasparenza",
-      "url": "https://trasparenza.comune.flero.bs.it/page/10/bandi-di-gara-e-contratti.html"
+      "url": "https://flero.patisweb.it/page/10/bandi-di-gara-e-contratti.html"
      }
     ],
     "voci": 78,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 17
    },
    {
     "nome": "Comune di Gambara",
@@ -3885,7 +4266,7 @@
       "url": "https://www.comune.gambara.bs.it/Novita/Notizie"
      }
     ],
-    "voci": 21,
+    "voci": 25,
     "trovati": 0,
     "secondi": 7
    },
@@ -3917,9 +4298,9 @@
       "url": "https://www.comune.gardoneriviera.bs.it/Novita/Notizie"
      }
     ],
-    "voci": 109,
+    "voci": 106,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 31
    },
    {
     "nome": "Comune di Gardone Val Trompia",
@@ -3943,7 +4324,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 9
    },
    {
     "nome": "Comune di Gargnano",
@@ -3970,8 +4351,8 @@
      }
     ],
     "voci": 22,
-    "trovati": 1,
-    "secondi": 36
+    "trovati": 0,
+    "secondi": 32
    },
    {
     "nome": "Comune di Gavardo",
@@ -4029,9 +4410,9 @@
       "url": "https://www.comune.ghedi.brescia.it/it/news?type=1"
      }
     ],
-    "voci": 148,
+    "voci": 149,
     "trovati": 0,
-    "secondi": 54
+    "secondi": 49
    },
    {
     "nome": "Comune di Gianico",
@@ -4059,7 +4440,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Gottolengo",
@@ -4089,13 +4470,13 @@
       "url": "https://gottolengo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=4490"
      },
      {
-      "nome": "Notizie",
-      "url": "https://www.comune.gottolengo.bs.it/it/menu/news"
+      "nome": "Bandi/avvisi",
+      "url": "https://www.comune.gottolengo.bs.it/it/news?type=3"
      }
     ],
-    "voci": 65,
+    "voci": 23,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 17
    },
    {
     "nome": "Comune di Idro",
@@ -4210,7 +4591,15 @@
     "pagine": [
      {
       "nome": "Albo",
-      "url": "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1285"
+      "url": "https://www.comune.lavenone.bs.it/area_letturaServizio/2295/pagsistema.html"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://www.comune.lavenone.bs.it/pagina133704_avvisi.html"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1284"
      },
      {
       "nome": "Albo",
@@ -4223,17 +4612,9 @@
      {
       "nome": "Albo",
       "url": "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1285"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1284"
      }
     ],
-    "voci": 3,
+    "voci": 4,
     "trovati": 0,
     "secondi": 11
    },
@@ -4271,7 +4652,7 @@
     ],
     "voci": 98,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 59
    },
    {
     "nome": "Comune di Limone sul Garda",
@@ -4299,7 +4680,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Lodrino",
@@ -4333,9 +4714,9 @@
       "url": "https://www.comune.lodrino.bs.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 90,
+    "voci": 91,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 37
    },
    {
     "nome": "Comune di Lograto",
@@ -4435,7 +4816,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 15
    },
    {
     "nome": "Comune di Losine",
@@ -4465,9 +4846,9 @@
       "url": "https://www.comune.losine.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 57,
+    "voci": 51,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 15
    },
    {
     "nome": "Comune di Lozio",
@@ -4525,7 +4906,7 @@
       "url": "https://lumezzane.maggiolicloud.it/atti/Menu.aspx"
      }
     ],
-    "voci": 116,
+    "voci": 115,
     "trovati": 0,
     "secondi": 19
    },
@@ -4557,9 +4938,9 @@
       "url": "https://www.comune.mairano.bs.it/Argomenti/Amministrazione-Trasparente"
      }
     ],
-    "voci": 72,
+    "voci": 75,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 21
    },
    {
     "nome": "Comune di Malegno",
@@ -4595,7 +4976,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "Comune di Malonno",
@@ -4687,7 +5068,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 23
    },
    {
     "nome": "Comune di Marcheno",
@@ -4721,9 +5102,9 @@
       "url": "https://www.comune.marcheno.bs.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 92,
+    "voci": 93,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 21
    },
    {
     "nome": "Comune di Marmentino",
@@ -4755,7 +5136,7 @@
     ],
     "voci": 156,
     "trovati": 0,
-    "secondi": 62
+    "secondi": 59
    },
    {
     "nome": "Comune di Marone",
@@ -4783,7 +5164,7 @@
     ],
     "voci": 37,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Mazzano",
@@ -4809,9 +5190,9 @@
       "url": "https://www.comune.mazzano.bs.it/pagina133701_notizie.html"
      }
     ],
-    "voci": 68,
+    "voci": 66,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 24
    },
    {
     "nome": "Comune di Milzano",
@@ -4883,7 +5264,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "Comune di Monno",
@@ -4949,9 +5330,9 @@
       "url": "https://www.comune.monteisola.bs.it/avvisi"
      }
     ],
-    "voci": 16,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Monticelli Brusati",
@@ -4987,7 +5368,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 19
    },
    {
     "nome": "Comune di Montichiari",
@@ -5055,7 +5436,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Mura",
@@ -5091,7 +5472,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 11
    },
    {
     "nome": "Comune di Muscoline",
@@ -5127,7 +5508,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 12
    },
    {
     "nome": "Comune di Nave",
@@ -5197,9 +5578,9 @@
       "url": "https://www.comune.niardo.bs.it/notizie"
      }
     ],
-    "voci": 42,
+    "voci": 40,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 27
    },
    {
     "nome": "Comune di Nuvolento",
@@ -5235,7 +5616,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 13
    },
    {
     "nome": "Comune di Nuvolera",
@@ -5271,7 +5652,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Odolo",
@@ -5343,7 +5724,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Ome",
@@ -5379,7 +5760,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Ono San Pietro",
@@ -5409,9 +5790,9 @@
       "url": "https://www.comune.ono-san-pietro.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 41,
+    "voci": 43,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 32
    },
    {
     "nome": "Comune di Orzinuovi",
@@ -5441,9 +5822,9 @@
       "url": "https://orzinuovi.trasparenza-valutazione-merito.it/"
      }
     ],
-    "voci": 90,
+    "voci": 93,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "Comune di Orzivecchi",
@@ -5462,6 +5843,10 @@
      },
      {
       "nome": "Notizie",
+      "url": "https://www.comune.orzivecchi.bs.it/Novita"
+     },
+     {
+      "nome": "Notizie",
       "url": "https://www.comune.orzivecchi.bs.it/Novita/Notizie"
      },
      {
@@ -5469,9 +5854,9 @@
       "url": "https://orzivecchi.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 68,
+    "voci": 66,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 16
    },
    {
     "nome": "Comune di Ospitaletto",
@@ -5507,7 +5892,7 @@
     ],
     "voci": 186,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 51
    },
    {
     "nome": "Comune di Ossimo",
@@ -5573,9 +5958,9 @@
       "url": "https://comune.padenghesulgarda.bs.it/amministrazione-trasparente"
      }
     ],
-    "voci": 86,
+    "voci": 88,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 23
    },
    {
     "nome": "Comune di Paderno Franciacorta",
@@ -5605,9 +5990,9 @@
       "url": "https://www.comune.padernofranciacorta.bs.it/Menu?IDVoceMenu=334498"
      }
     ],
-    "voci": 92,
+    "voci": 88,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 21
    },
    {
     "nome": "Comune di Paisco Loveno",
@@ -5639,7 +6024,7 @@
     ],
     "voci": 37,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "Comune di Paitone",
@@ -5675,7 +6060,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Palazzolo Sull'Oglio",
@@ -5705,9 +6090,9 @@
       "url": "https://www.comune.palazzolosulloglio.bs.it/novita/news"
      }
     ],
-    "voci": 196,
-    "trovati": 2,
-    "secondi": 79
+    "voci": 194,
+    "trovati": 0,
+    "secondi": 78
    },
    {
     "nome": "Comune di Paratico",
@@ -5731,7 +6116,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 30
    },
    {
     "nome": "Comune di Paspardo",
@@ -5757,9 +6142,9 @@
       "url": "https://www.comune.paspardo.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 35,
+    "voci": 32,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 12
    },
    {
     "nome": "Comune di Passirano",
@@ -5861,9 +6246,9 @@
       "url": "https://perticabassa.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2484"
      }
     ],
-    "voci": 7,
+    "voci": 5,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Pezzaze",
@@ -5893,7 +6278,7 @@
       "url": "https://www.comune.pezzaze.bs.it/it/news?type=1"
      }
     ],
-    "voci": 67,
+    "voci": 49,
     "trovati": 0,
     "secondi": 9
    },
@@ -5929,9 +6314,9 @@
       "url": "https://www.comune.piancamuno.bs.it/avvisi"
      }
     ],
-    "voci": 19,
+    "voci": 21,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "Comune di Piancogno",
@@ -5965,9 +6350,9 @@
       "url": "https://www.comune.piancogno.bs.it/avvisi"
      }
     ],
-    "voci": 17,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Polaveno",
@@ -6001,9 +6386,9 @@
       "url": "https://www.comune.polaveno.bs.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 68,
+    "voci": 72,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 19
    },
    {
     "nome": "Comune di Pompiano",
@@ -6071,7 +6456,7 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Ponte di Legno",
@@ -6103,7 +6488,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 12
    },
    {
     "nome": "Comune di Pontoglio",
@@ -6133,9 +6518,9 @@
       "url": "https://www.comune.pontoglio.bs.it/amministrazione-trasparente"
      }
     ],
-    "voci": 184,
+    "voci": 181,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 44
    },
    {
     "nome": "Comune di Pozzolengo",
@@ -6169,9 +6554,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmspozzolengo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=10"
      }
     ],
-    "voci": 75,
+    "voci": 74,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 16
    },
    {
     "nome": "Comune di Pralboino",
@@ -6273,9 +6658,9 @@
       "url": "https://www.comune.prevalle.bs.it/amministrazione-trasparente"
      }
     ],
-    "voci": 41,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 26
    },
    {
     "nome": "Comune di Provaglio D'Iseo",
@@ -6303,7 +6688,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 22
    },
    {
     "nome": "Comune di Provagliovalsabbia",
@@ -6373,9 +6758,9 @@
       "url": "https://www.comune.puegnagodelgarda.bs.it/Novita/Notizie"
      }
     ],
-    "voci": 95,
+    "voci": 90,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "Comune di Rezzato",
@@ -6477,9 +6862,9 @@
       "url": "https://www.comune.rodengo-saiano.bs.it/Amministrazione-Trasparente"
      }
     ],
-    "voci": 182,
+    "voci": 174,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 21
    },
    {
     "nome": "Comune di Roe' Volciano",
@@ -6515,7 +6900,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Roncadelle",
@@ -6577,9 +6962,9 @@
       "url": "https://www.comune.rovato.bs.it/novita/comunicati/"
      }
     ],
-    "voci": 14,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 11
    },
    {
     "nome": "Comune di Rudiano",
@@ -6615,7 +7000,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 16
    },
    {
     "nome": "Comune di Sabbio Chiese",
@@ -6651,7 +7036,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 14
    },
    {
     "nome": "Comune di Sale Marasino",
@@ -6681,9 +7066,9 @@
       "url": "https://www.comune.sale-marasino.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 116,
+    "voci": 105,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Salo'",
@@ -6717,7 +7102,7 @@
       "url": "https://salo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=22544"
      }
     ],
-    "voci": 7,
+    "voci": 9,
     "trovati": 0,
     "secondi": 15
    },
@@ -6753,7 +7138,7 @@
       "url": "https://www.comune.sanfelicedelbenaco.bs.it/Novita/Avvisi"
      }
     ],
-    "voci": 21,
+    "voci": 22,
     "trovati": 0,
     "secondi": 10
    },
@@ -6781,9 +7166,9 @@
       "url": "https://www.comune.sangervasiobresciano.bs.it/novita/1-news"
      }
     ],
-    "voci": 6,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "Comune di San Paolo",
@@ -6847,7 +7232,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "Comune di Sarezzo",
@@ -6883,7 +7268,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 15
    },
    {
     "nome": "Comune di Saviore dell'Adamello",
@@ -6919,7 +7304,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Sellero",
@@ -6953,8 +7338,8 @@
       "url": "https://www.comune.sellero.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 33,
-    "trovati": 2,
+    "voci": 31,
+    "trovati": 0,
     "secondi": 15
    },
    {
@@ -6989,9 +7374,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsseniga/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 75,
+    "voci": 76,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 41
    },
    {
     "nome": "Comune di Serle",
@@ -7025,9 +7410,9 @@
       "url": "https://www.comune.serle.bs.it/pagina133704_avvisi.html"
      }
     ],
-    "voci": 7,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 17
    },
    {
     "nome": "Comune di Sirmione",
@@ -7050,20 +7435,20 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://comune.sirmione.bs.it/it/news?type=3"
+      "url": "https://www.comune.sirmione.bs.it/it/news?type=3"
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.sirmione.bs.it/it/menu/news"
+      "url": "https://www.comune.sirmione.bs.it/it/menu/news"
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.sirmione.bs.it/it/news?type=1"
+      "url": "https://www.comune.sirmione.bs.it/it/news?type=1"
      }
     ],
-    "voci": 115,
+    "voci": 116,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 44
    },
    {
     "nome": "Comune di Soiano del Lago",
@@ -7097,9 +7482,9 @@
       "url": "https://www.comune.soianodellago.bs.it/amministrazione-trasparente/sezioni/696506-bandi-gara-contratti"
      }
     ],
-    "voci": 29,
+    "voci": 36,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 20
    },
    {
     "nome": "Comune di Sonico",
@@ -7129,9 +7514,9 @@
       "url": "https://www.comune.sonico.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 47,
+    "voci": 43,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 18
    },
    {
     "nome": "Comune di Sulzano",
@@ -7161,9 +7546,9 @@
       "url": "https://www.comune.sulzano.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 45,
+    "voci": 44,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Comune di Tavernole Sul Mella",
@@ -7197,9 +7582,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavernole/portale/trasparenza/trasparenzaamministrativa.aspx"
      }
     ],
-    "voci": 53,
+    "voci": 52,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 38
    },
    {
     "nome": "Comune di Temu'",
@@ -7229,7 +7614,7 @@
       "url": "https://www.comune.temu.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 54,
+    "voci": 52,
     "trovati": 0,
     "secondi": 11
    },
@@ -7291,7 +7676,7 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 23
    },
    {
     "nome": "Comune di Toscolano Maderno",
@@ -7387,7 +7772,7 @@
     ],
     "voci": 35,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "Comune di Treviso Bresciano",
@@ -7455,7 +7840,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "Comune di Vallio Terme",
@@ -7489,9 +7874,9 @@
       "url": "https://www.comune.vallioterme.bs.it/pagina133704_avvisi.html"
      }
     ],
-    "voci": 11,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 15
    },
    {
     "nome": "Comune di Valvestino",
@@ -7527,7 +7912,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 23
    },
    {
     "nome": "Comune di Verolavecchia",
@@ -7629,9 +8014,9 @@
       "url": "https://www.comune.vezza-d-oglio.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 45,
+    "voci": 43,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 14
    },
    {
     "nome": "Comune di Villa Carcina",
@@ -7657,9 +8042,9 @@
       "url": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 70,
+    "voci": 68,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 17
    },
    {
     "nome": "Comune di Villachiara",
@@ -7719,7 +8104,7 @@
     ],
     "voci": 42,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "Comune di Vione",
@@ -7749,9 +8134,9 @@
       "url": "https://www.comune.vione.bs.it/Pages/amministrazione_trasparente_v3_0/"
      }
     ],
-    "voci": 47,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 20
    },
    {
     "nome": "Comune di Vobarno",
@@ -7781,9 +8166,9 @@
       "url": "https://www.comune.vobarno.bs.it/area_letturaServizio/2275/pagsistema.html"
      }
     ],
-    "voci": 14,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Zone",
@@ -7815,7 +8200,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "\"ANDREA MANTEGNA\" - BRESCIA",
@@ -7843,7 +8228,7 @@
     ],
     "voci": 114,
     "trovati": 2,
-    "secondi": 27
+    "secondi": 70
    },
    {
     "nome": "\"ARNALDO\" - BRESCIA",
@@ -7875,7 +8260,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "\"BAGATTA\" - DESENZANO (Desenzano Del Garda)",
@@ -7895,7 +8280,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "\"CAMILLO GOLGI\" (Brescia)",
@@ -7913,6 +8298,10 @@
       "url": "https://istitutogolgibrescia.edu.it/tipologia-documento/albo-online/page/3/"
      },
      {
+      "nome": "Albo",
+      "url": "https://istitutogolgibrescia.edu.it/tipologia-documento/albo-online/"
+     },
+     {
       "nome": "Trasparenza",
       "url": "https://istitutogolgibrescia.edu.it/amministrazione-trasparente/"
      },
@@ -7921,9 +8310,9 @@
       "url": "https://istitutogolgibrescia.edu.it/amministrazione-trasparente/bandi-di-gara-e-contratti/"
      }
     ],
-    "voci": 7,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 17
    },
    {
     "nome": "\"COSSALI\" - ORZINUOVI",
@@ -7965,9 +8354,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIS02200A/3/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 77,
+    "voci": 75,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 56
    },
    {
     "nome": "\"ENRICO FERMI\" (Salo')",
@@ -7977,13 +8366,41 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Trasparenza",
-      "url": "https://www.liceofermisalo.edu.it/amministrazione-trasparente"
+      "nome": "Home",
+      "url": "https://www.liceofermisalo.edu.it/"
      }
     ],
-    "voci": 10,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 3
+   },
+   {
+    "nome": "\"F. MENEGHINI\" - EDOLO",
+    "tipo": "Scuola",
+    "sito": "https://www.istitutomeneghini.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://iismeneghini.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.istitutomeneghini.edu.it/argomento/bandi-e-avvisi/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://iismeneghini.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://iismeneghini.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 14,
+    "trovati": 0,
+    "secondi": 8
    },
    {
     "nome": "\"FORTUNY\" - BRESCIA",
@@ -8002,30 +8419,6 @@
     "secondi": 2
    },
    {
-    "nome": "\"G.PASTORI\" (Brescia)",
-    "tipo": "Scuola",
-    "sito": "https://www.itaspastori.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.itaspastori.edu.it/albo-on-line/"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.itaspastori.edu.it/argomento/albo/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.itaspastori.edu.it/argomento/notizie/"
-     }
-    ],
-    "voci": 3,
-    "trovati": 0,
-    "secondi": 12
-   },
-   {
     "nome": "\"GIORGIO LA PIRA\" - SAREZZO",
     "tipo": "Scuola",
     "sito": "https://www.iclapira.edu.it/",
@@ -8041,9 +8434,9 @@
       "url": "https://www.iclapira.edu.it/albo-pretorio"
      }
     ],
-    "voci": 28,
+    "voci": 32,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 41
    },
    {
     "nome": "\"N. COPERNICO\" - BRESCIA",
@@ -8061,9 +8454,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSPS070005/3"
      }
     ],
-    "voci": 60,
+    "voci": 64,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 54
    },
    {
     "nome": "\"SRAFFA\" - BRESCIA",
@@ -8105,9 +8498,9 @@
       "url": "https://www.primoicdesenzano.edu.it/amministrazione-trasparente/bandi-di-gara-e-contratti/"
      }
     ],
-    "voci": 36,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "BAZOLI (Desenzano Del Garda)",
@@ -8133,9 +8526,9 @@
       "url": "https://www.bazolipolo.edu.it/servizio/amministrazione-trasparente/"
      }
     ],
-    "voci": 134,
+    "voci": 130,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 28
    },
    {
     "nome": "CALINI (Brescia)",
@@ -8151,7 +8544,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 21
    },
    {
     "nome": "CESARE BATTISTI (Salo')",
@@ -8173,9 +8566,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSTD02000X/8/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 104,
+    "voci": 103,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 26
    },
    {
     "nome": "CPIA 1 BRESCIA",
@@ -8199,7 +8592,7 @@
     ],
     "voci": 79,
     "trovati": 0,
-    "secondi": 61
+    "secondi": 92
    },
    {
     "nome": "CPIA 2 BRESCIA (Calcinato)",
@@ -8213,9 +8606,9 @@
       "url": "https://www.cpiagavardo.edu.it/category/news/"
      }
     ],
-    "voci": 41,
+    "voci": 42,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "CPIA 3 BRESCIA (Ospitaletto)",
@@ -8239,7 +8632,7 @@
     ],
     "voci": 86,
     "trovati": 0,
-    "secondi": 43
+    "secondi": 60
    },
    {
     "nome": "Centro istruzione Adulti di Gavardo",
@@ -8257,9 +8650,9 @@
       "url": "https://cpia2brescia.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 10,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "G.BERTOLOTTI - GAVARDO",
@@ -8273,9 +8666,9 @@
       "url": "https://www.icgavardo.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 9,
+    "voci": 10,
     "trovati": 2,
-    "secondi": 14
+    "secondi": 11
    },
    {
     "nome": "GHEDI \"RINALDINI\"",
@@ -8290,14 +8683,14 @@
      },
      {
       "nome": "Albo",
-      "url": "https://icghedi.edu.it/albo-pretorio/bando-di-selezione-degli-alunni-e-delle-alunne-la-partecipazione-mobilita-erasmus"
+      "url": "https://icghedi.edu.it/albo-pretorio/atto-dindirizzo-della-dirigente-scolastica-al-collegio-dei-docenti-lelaborazione-e"
      },
      {
       "nome": "Albo",
       "url": "https://icghedi.edu.it/albo-pretorio"
      }
     ],
-    "voci": 256,
+    "voci": 258,
     "trovati": 0,
     "secondi": 83
    },
@@ -8333,9 +8726,49 @@
       "url": "https://www.bagnoloscuole.edu.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 18,
+    "voci": 17,
     "trovati": 0,
     "secondi": 14
+   },
+   {
+    "nome": "I. C. F.ROSSELLI ARTOGNE",
+    "tipo": "Scuola",
+    "sito": "https://www.icartogne.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icartogne.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 8
+   },
+   {
+    "nome": "I. S. \"OLIVELLI-PUTELLI\"- DARFO (Darfo Boario Terme)",
+    "tipo": "Scuola",
+    "sito": "https://www.olivelliputelli.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://www.olivelliputelli.edu.it/argomento/albo/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://iisolivelli.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://amministrazionetrasparente.org/pagina-pubblica/BSIS02700D/amministrazione-trasparente"
+     }
+    ],
+    "voci": 19,
+    "trovati": 0,
+    "secondi": 23
    },
    {
     "nome": "I.C. \"MONTE ORFANO\" (Cologne)",
@@ -8359,7 +8792,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 9
    },
    {
     "nome": "I.C. 2 \"RITA LEVI MONTALCINI\" (Montichiari)",
@@ -8383,7 +8816,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 7
    },
    {
     "nome": "I.C. BORGO SAN GIACOMO (San Paolo)",
@@ -8395,15 +8828,11 @@
      {
       "nome": "Albo",
       "url": "https://lnx.icborgosangiacomo.edu.it/000/albo"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.icborgosangiacomo.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 20,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 5
    },
    {
     "nome": "I.C. BORGOSATOLLO",
@@ -8431,7 +8860,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 23
    },
    {
     "nome": "I.C. BOVEZZO",
@@ -8483,7 +8912,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 21
    },
    {
     "nome": "I.C. DI PREVALLE",
@@ -8493,13 +8922,29 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Trasparenza",
-      "url": "https://www.icprevalle.edu.it/amministrazione-trasparente"
+      "nome": "Home",
+      "url": "https://www.icprevalle.edu.it/"
      }
     ],
-    "voci": 7,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 3
+   },
+   {
+    "nome": "I.C. DON RAFFELLI PROVAGLIO (Corte Franca)",
+    "tipo": "Scuola",
+    "sito": "https://www.icprovagliodiseo.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icprovagliodiseo.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
    },
    {
     "nome": "I.C. FRA' T. BONGETTI OME",
@@ -8567,7 +9012,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 14
    },
    {
     "nome": "I.C. ORZINUOVI (Orzivecchi)",
@@ -8587,7 +9032,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 13
    },
    {
     "nome": "I.C. PONTOGLIO",
@@ -8655,7 +9100,7 @@
     ],
     "voci": 63,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 31
    },
    {
     "nome": "I.C. T.OLIVELLI VILLA CARCINA",
@@ -8673,9 +9118,9 @@
       "url": "https://www.icsolivelli.edu.it/albo-pretorio"
      }
     ],
-    "voci": 57,
+    "voci": 60,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 29
    },
    {
     "nome": "I.C. TRAVAGLIATO",
@@ -8709,9 +9154,9 @@
       "url": "https://ic1montichiari.edu.it/albo-pretorio"
      }
     ],
-    "voci": 266,
+    "voci": 268,
     "trovati": 0,
-    "secondi": 86
+    "secondi": 89
    },
    {
     "nome": "I.C. UNICO DI LUMEZZANE",
@@ -8729,9 +9174,9 @@
       "url": "https://icunicodilumezzane.edu.it/albo-pretorio"
      }
     ],
-    "voci": 69,
+    "voci": 93,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 53
    },
    {
     "nome": "I.C.DI PASSIRANO",
@@ -8763,7 +9208,7 @@
     ],
     "voci": 76,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 35
    },
    {
     "nome": "I.I.S. \"BONSIGNORI\" - REMEDELLO",
@@ -8795,7 +9240,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "I.I.S. \"L.EINAUDI\" (Chiari)",
@@ -8881,33 +9326,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.tartaglia-olivieri.edu.it/pagine/bandi-e-concorsi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.tartaglia-olivieri.edu.it/amministrazione-trasparente"
-     }
-    ],
-    "voci": 11,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
-    "nome": "IC \"GIULIO BEVILACQUA\" CAZZAGO (Cazzago San Martino)",
-    "tipo": "Scuola",
-    "sito": "https://www.comprensivocazzago.edu.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
       "nome": "Home",
-      "url": "https://www.comprensivocazzago.edu.it/"
+      "url": "https://www.tartaglia-olivieri.edu.it/"
      }
     ],
-    "voci": 0,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "IC CALVISANO",
@@ -8939,7 +9364,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "IC CARPENEDOLO",
@@ -8957,9 +9382,9 @@
       "url": "https://iccarpenedolo.edu.it/albo-pretorio"
      }
     ],
-    "voci": 249,
+    "voci": 244,
     "trovati": 0,
-    "secondi": 84
+    "secondi": 83
    },
    {
     "nome": "IC CASTEL MELLA",
@@ -8995,7 +9420,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "IC COLOMBO OVEST 1 BRESCIA",
@@ -9017,9 +9442,9 @@
       "url": "https://icovest1brescia.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 10,
+    "voci": 9,
     "trovati": 0,
-    "secondi": 57
+    "secondi": 65
    },
    {
     "nome": "IC DI CASTREZZATO",
@@ -9029,13 +9454,37 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Trasparenza",
-      "url": "https://www.iccastrezzato.edu.it/amministrazione-trasparente"
+      "nome": "Home",
+      "url": "https://www.iccastrezzato.edu.it/"
      }
     ],
-    "voci": 11,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 3
+   },
+   {
+    "nome": "IC F.TONOLINI BRENO (Niardo)",
+    "tipo": "Scuola",
+    "sito": "https://www.icbreno.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://icbreno.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icbreno.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?a=18"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icbreno.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 13,
+    "trovati": 0,
+    "secondi": 12
    },
    {
     "nome": "IC FLERO (Poncarale)",
@@ -9105,9 +9554,9 @@
       "url": "https://www.icgussago.edu.it/albo-pretorio"
      }
     ],
-    "voci": 36,
+    "voci": 29,
     "trovati": 4,
-    "secondi": 35
+    "secondi": 33
    },
    {
     "nome": "IC I^ DARFO BOARIO TERME (Gianico)",
@@ -9131,7 +9580,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 70
    },
    {
     "nome": "IC KENNEDY OVEST 3 BRESCIA",
@@ -9151,7 +9600,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 17
    },
    {
     "nome": "IC OSCAR DI PRATA TRENZANO",
@@ -9167,7 +9616,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 13
    },
    {
     "nome": "IC RINALDINI SUD 3 BRESCIA",
@@ -9183,7 +9632,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 3
    },
    {
     "nome": "IC RUDIANO 'M.A.CHIECCA'",
@@ -9257,9 +9706,49 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIC878006/3/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 95,
+    "voci": 93,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 14
+   },
+   {
+    "nome": "IC TEN.PELLEGRINI PISOGNE",
+    "tipo": "Scuola",
+    "sito": "https://www.icpisogne.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://amministrazionetrasparente.org/pagina-pubblica/BSIC82000E/amministrazione-trasparente"
+     }
+    ],
+    "voci": 7,
+    "trovati": 0,
+    "secondi": 6
+   },
+   {
+    "nome": "IC\"P.DA CEMMO\"-CAPO DI PONTE (Cedegolo)",
+    "tipo": "Scuola",
+    "sito": "https://www.iccapodiponte.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://iccapodiponte.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://iccapodiponte.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://iccapodiponte.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 12,
+    "trovati": 0,
+    "secondi": 13
    },
    {
     "nome": "IIS \"L. CEREBOTANI\" (Lonato Del Garda)",
@@ -9287,7 +9776,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "IIS \"MARZOLI\" - PALAZZOLO S/O (Palazzolo Sull'Oglio)",
@@ -9303,7 +9792,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "IIS ANTONIETTI - ISEO",
@@ -9327,7 +9816,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 31
    },
    {
     "nome": "IPSEOA CATERINA DE MEDICI - GARDONE R. (Desenzano Del Garda)",
@@ -9343,7 +9832,27 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 8
+   },
+   {
+    "nome": "IST. COMPR. DI BIENNO",
+    "tipo": "Scuola",
+    "sito": "https://www.icbienno.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://icbienno.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?a=18"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icbienno.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 2,
+    "trovati": 0,
+    "secondi": 14
    },
    {
     "nome": "IST. COMPRENSIVO BOTTICINO",
@@ -9367,7 +9876,7 @@
     ],
     "voci": 133,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 22
    },
    {
     "nome": "IST. COMPRENSIVO CASTEGNATO",
@@ -9389,9 +9898,9 @@
       "url": "https://comprensivocastegnato.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 18,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 15
    },
    {
     "nome": "IST. COMPRENSIVO OSPITALETTO",
@@ -9417,9 +9926,33 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIC827009/3"
      }
     ],
-    "voci": 23,
+    "voci": 24,
     "trovati": 0,
-    "secondi": 55
+    "secondi": 76
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - EDOLO CAP.",
+    "tipo": "Scuola",
+    "sito": "https://www.icedolo.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://icedolo.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icedolo.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icedolo.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 22,
+    "trovati": 0,
+    "secondi": 13
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I. C. NORD 2 BRESCIA",
@@ -9441,9 +9974,9 @@
       "url": "https://icnord2brescia.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 25,
+    "voci": 23,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 12
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. 'DON MILANI' ROVATO",
@@ -9479,7 +10012,31 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 10
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - I.C. CIVIDATE CAMUNO",
+    "tipo": "Scuola",
+    "sito": "https://www.icividate.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIC807004/1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://iccividatecamuno.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://iccividatecamuno.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 13,
+    "trovati": 0,
+    "secondi": 24
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. DI BAGOLINO",
@@ -9497,17 +10054,13 @@
       "url": "https://www.icbagolino.edu.it/news/"
      },
      {
-      "nome": "Notizie",
-      "url": "https://www.icbagolino.edu.it/category/news/"
-     },
-     {
       "nome": "Trasparenza",
       "url": "https://trasparenza-pa.net/?codcli=SC14982"
      }
     ],
-    "voci": 23,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. N.BERTHER S.ZENO-MONTIRONE",
@@ -9531,7 +10084,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 12
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. OME",
@@ -9557,9 +10110,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIC81100Q/3/IN_PUBBLICAZIONE/9fc65b5b-6d77-4a6f-9949-5c6b17909ed7/show"
      }
     ],
-    "voci": 27,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 34
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. VOBARNO",
@@ -9597,9 +10150,9 @@
       "url": "https://iccapriolo.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 26,
+    "voci": 28,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 18
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC AGOSTI DELLO",
@@ -9613,9 +10166,9 @@
       "url": "https://www.icdello.edu.it/albo-online"
      }
     ],
-    "voci": 48,
+    "voci": 35,
     "trovati": 0,
-    "secondi": 87
+    "secondi": 86
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC CASTELCOVATI",
@@ -9631,23 +10184,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 13
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - IC CELLATICA COLLEBEATO",
-    "tipo": "Scuola",
-    "sito": "https://www.iccellaticacollebeato.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.iccellaticacollebeato.edu.it/amministrazione-trasparente"
-     }
-    ],
-    "voci": 9,
-    "trovati": 0,
-    "secondi": 20
+    "secondi": 12
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC CENTRO 3 BRESCIA",
@@ -9669,9 +10206,9 @@
       "url": "https://www.iccentro3.edu.it/albo-pretorio"
      }
     ],
-    "voci": 44,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 48
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC D.ALIGHIERI CALCINATO",
@@ -9688,6 +10225,22 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 2
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - IC DI RODENGO SAIANO",
+    "tipo": "Scuola",
+    "sito": "https://www.icrodengosaiano.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icrodengosaiano.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC DI RONCADELLE",
@@ -9727,7 +10280,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 16
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC L.DA VINCI CASTENEDOLO",
@@ -9773,9 +10326,9 @@
       "url": "https://icnord1brescia.edu.it/novita/amministrazione-trasparente-portal/"
      }
     ],
-    "voci": 52,
+    "voci": 53,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 25
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC OSCAR DI PRATA TRENZANO",
@@ -9791,7 +10344,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC OVEST 2 BRESCIA",
@@ -9809,9 +10362,33 @@
       "url": "https://www.icovest2brescia.edu.it/albo-pretorio"
      }
     ],
-    "voci": 86,
+    "voci": 80,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 29
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - IC PONTE DI LEGNO",
+    "tipo": "Scuola",
+    "sito": "https://www.icpontedilegno.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://icpontedilegno.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icpontedilegno.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icpontedilegno.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 15,
+    "trovati": 0,
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC PRALBOINO",
@@ -9827,7 +10404,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC REZZATO",
@@ -9855,7 +10432,27 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 8
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - IST. COMPR. DI BIENNO",
+    "tipo": "Scuola",
+    "sito": "https://www.icbienno.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://icbienno.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?a=18"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icbienno.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 2,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO COCCAGLIO",
@@ -9879,7 +10476,99 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 18
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO DARFO 2",
+    "tipo": "Scuola",
+    "sito": "https://www.icdarfo2.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://icdarfo2.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icdarfo2.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icdarfo2.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 11,
+    "trovati": 0,
+    "secondi": 8
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO DI CONCESI",
+    "tipo": "Scuola",
+    "sito": "https://www.icconcesio.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icconcesio.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO DI ESINE",
+    "tipo": "Scuola",
+    "sito": "https://www.icesine.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://icesine.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.icesine.edu.it/bandi-e-avvisi-nazionali/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icesine.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icesine.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 17,
+    "trovati": 0,
+    "secondi": 19
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - L.EINAUDI - SALE MARASINO",
+    "tipo": "Scuola",
+    "sito": "https://www.icsalemarasino.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIC87100B/1/IN_PUBBLICAZIONE/0/show"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.icsalemarasino.edu.it/tipologia-articolo/le-notizie/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIC87100B/3/IN_PUBBLICAZIONE/0/show"
+     }
+    ],
+    "voci": 25,
+    "trovati": 0,
+    "secondi": 21
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - PONTEVICO CAP.",
@@ -9901,9 +10590,33 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIC89500X/7"
      }
     ],
-    "voci": 19,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 25
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO DARFO 2 (Darfo Boario Terme)",
+    "tipo": "Scuola",
+    "sito": "https://www.icdarfo2.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://icdarfo2.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icdarfo2.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icdarfo2.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 11,
+    "trovati": 0,
+    "secondi": 14
    },
    {
     "nome": "ISTITUTO COMPRENSIVO DI MAZZANO",
@@ -9927,7 +10640,7 @@
     ],
     "voci": 114,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 17
    },
    {
     "nome": "ISTITUTO COMPRENSIVO DI NAVE",
@@ -9951,7 +10664,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "ISTITUTO COMPRENSIVO GOTTOLENGO (Fiesse)",
@@ -9967,7 +10680,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "ISTITUTO COMPRENSIVO ISEO",
@@ -9989,9 +10702,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIC80300R/3"
      }
     ],
-    "voci": 122,
+    "voci": 121,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 60
    },
    {
     "nome": "ISTITUTO COMPRENSIVO MANERBIO",
@@ -10013,9 +10726,9 @@
       "url": "https://icmanerbio.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 6,
+    "voci": 5,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 22
    },
    {
     "nome": "ISTITUTO COMPRENSIVO STATALE ADRO",
@@ -10039,7 +10752,7 @@
     ],
     "voci": 104,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 26
    },
    {
     "nome": "ISTITUTO COMPRENSIVO VALTENESI (San Felice Del Benaco)",
@@ -10053,7 +10766,7 @@
       "url": "https://www.comprensivovaltenesi.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 8,
+    "voci": 9,
     "trovati": 0,
     "secondi": 9
    },
@@ -10087,7 +10800,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO SUPERIORE \"GIOVANNI FALCONE\" (Palazzolo Sull'Oglio)",
@@ -10109,9 +10822,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIS03400L/3/IN_PUBBLICAZIONE/0/show#new_tab"
      }
     ],
-    "voci": 117,
+    "voci": 116,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 40
    },
    {
     "nome": "ISTITUTO SUPERIORE - I.S. CASTELLI",
@@ -10155,7 +10868,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 8
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - DON MILANI - MONTICHIARI",
@@ -10179,7 +10892,31 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 13
+   },
+   {
+    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - I. S. 'OLIVELLI-PUTELLI'- DARFO",
+    "tipo": "Scuola",
+    "sito": "https://www.olivelliputelli.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://www.olivelliputelli.edu.it/argomento/albo/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://iisolivelli.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://amministrazionetrasparente.org/pagina-pubblica/BSIS02700D/amministrazione-trasparente"
+     }
+    ],
+    "voci": 19,
+    "trovati": 0,
+    "secondi": 17
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - PRIMO LEVI",
@@ -10199,23 +10936,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "Istituto Comprensivo Azzano Mella",
-    "tipo": "Scuola",
-    "sito": "https://www.icazzanomella.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.icazzanomella.edu.it/amministrazione-trasparente"
-     }
-    ],
-    "voci": 14,
-    "trovati": 0,
-    "secondi": 11
+    "secondi": 5
    },
    {
     "nome": "Istituto Comprensivo Polo Ovest",
@@ -10265,9 +10986,9 @@
       "url": "https://www.icsud1.edu.it/albo-online-2/"
      }
     ],
-    "voci": 14,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Istituto Comprensivo di Palazzolo sull'Oglio",
@@ -10287,7 +11008,55 @@
     ],
     "voci": 428,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 14
+   },
+   {
+    "nome": "Istituto D'Istruzione Superiore F.Tassara - G.Ghislandi",
+    "tipo": "Scuola",
+    "sito": "http://www.iistassara.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://iistassara.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://iistassara.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://iistassara.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 14,
+    "trovati": 0,
+    "secondi": 12
+   },
+   {
+    "nome": "L.EINAUDI - SALE MARASINO",
+    "tipo": "Scuola",
+    "sito": "https://www.icsalemarasino.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIC87100B/1/IN_PUBBLICAZIONE/0/show"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.icsalemarasino.edu.it/tipologia-articolo/le-notizie/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BSIC87100B/3/IN_PUBBLICAZIONE/0/show"
+     }
+    ],
+    "voci": 25,
+    "trovati": 0,
+    "secondi": 35
    },
    {
     "nome": "LENO CAP.",
@@ -10306,6 +11075,30 @@
     "secondi": 2
    },
    {
+    "nome": "LICEO SCIENTIFICO - ISTITUTO D'ISTRUZIONE SUPERIORE C.GOLGI",
+    "tipo": "Scuola",
+    "sito": "https://www.liceogolgi.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://liceogolgi.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://liceogolgi.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://liceogolgi.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 17,
+    "trovati": 0,
+    "secondi": 25
+   },
+   {
     "nome": "LICEO SCIENTIFICO - LEONARDO - BRESCIA",
     "tipo": "Scuola",
     "sito": "https://www.liceoleonardobs.it/",
@@ -10322,6 +11115,30 @@
     "secondi": 2
    },
    {
+    "nome": "LICEO SCIENTIFICO C.GOLGI (Breno)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceogolgi.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://liceogolgi.trasparenza.apps.ckube.it/pages/albo/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://liceogolgi.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://liceogolgi.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.B0"
+     }
+    ],
+    "voci": 17,
+    "trovati": 0,
+    "secondi": 21
+   },
+   {
     "nome": "LICEO SCIENTIFICO STATALE LEONARDO (Brescia)",
     "tipo": "Scuola",
     "sito": "https://www.liceoleonardobs.edu.it/",
@@ -10335,7 +11152,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 4
    },
    {
     "nome": "LICEO SCIENZE UMANE F. DE ANDRE' (Brescia)",
@@ -10381,9 +11198,9 @@
       "url": "https://liceogambara.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 81,
+    "voci": 87,
     "trovati": 0,
-    "secondi": 96
+    "secondi": 154
    },
    {
     "nome": "STATALE DI GARDONE V.T. (Gardone Val Trompia)",
@@ -10401,7 +11218,7 @@
       "url": "https://www.icgardone.edu.it/albo-pretorio"
      }
     ],
-    "voci": 34,
+    "voci": 20,
     "trovati": 0,
     "secondi": 11
    },
@@ -10425,9 +11242,9 @@
       "url": "https://icvestone.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 19,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 19
    }
   ],
   "fonti": [
@@ -10440,12 +11257,10 @@
    {
     "nome": "Sintel Lombardia",
     "ok": true,
-    "trovati": 1,
-    "letti": 100
+    "trovati": 0,
+    "letti": 103
    }
   ],
-  "note": [
-   "Anagrafe biblioteche ICCU non raggiungibile (errore 504)"
-  ]
+  "note": []
  }
 }
