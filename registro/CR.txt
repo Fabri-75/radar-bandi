@@ -1,408 +1,362 @@
-10:20:24 Cremona: 260 enti {'Comune': 112, 'Scuola': 53, 'Biblioteca': 76, 'Altro ente': 19}
-10:20:24   inizio Comune di Acquanegra Cremonese https://www.comune.acquanegra.cr.it/
-10:20:24   inizio Comune di Agnadello https://www.comune.agnadello.cr.it/
-10:20:24   inizio Comune di Annicco https://www.comune.annicco.cr.it/
-10:20:24   inizio Comune di Azzanello https://www.comune.azzanello.cr.it/
-10:20:24   inizio Comune di Bagnolo Cremasco https://www.comune.bagnolocremasco.cr.it/
-10:20:24   inizio Comune di Bonemerse http://www.comune.bonemerse.cr.it/
-10:20:24   inizio Comune di Bordolano https://www.comune.bordolano.cr.it/
-10:20:24   inizio Comune di Castelverde https://www.comune.castelverde.cr.it/
-10:20:24   inizio Comune di Calvatone https://www.comune.calvatone.cr.it/
-10:20:24   inizio Comune di Camisano https://comune.camisano.cr.it/
-10:20:35   inizio Comune di Campagnola Cremasca https://www.comune.campagnolacremasca.cr.it/
-10:20:35 [1/202] Comune di Calvatone                           letto     voci= 22 utili= 0 
-10:20:39   inizio Comune di Capergnanica https://www.comune.capergnanica.cr.it/
-10:20:39 [2/202] Comune di Castelverde                         letto     voci=  7 utili= 0 
-10:20:42   inizio Comune di Cappella De' Picenardi https://www.comune.cappelladepicenardi.cr.it/
-10:20:42 [3/202] Comune di Bonemerse                           letto     voci= 56 utili= 0 
-10:20:43   inizio Comune di Capralba https://www.comune.capralba.cr.it/
-10:20:43 [4/202] Comune di Bagnolo Cremasco                    letto     voci= 58 utili= 0 
-10:20:47   inizio Comune di Casalbuttano Ed Uniti https://www.comune.casalbuttanoeduniti.cr.it/
-10:20:47 [5/202] Comune di Azzanello                           letto     voci= 37 utili= 0 
-10:20:52   inizio Comune di Casale Cremasco-vidolasco https://www.comune.casalecremascovidolasco.cr.it/
-10:20:52 [6/202] Comune di Annicco                             letto     voci=  2 utili= 0 
-10:20:52   inizio Comune di Casaletto Ceredano https://www.comune.casalettoceredano.cr.it/
-10:20:52 [7/202] Comune di Capergnanica                        letto     voci= 16 utili= 0 
-10:20:52   inizio Comune di Casaletto di Sopra https://www.comune.casalettodisopra.cr.it/
-10:20:52 [8/202] Comune di Camisano                            letto     voci= 21 utili= 0 
-10:20:56   inizio Comune di Casaletto Vaprio https://www.comune.casalettovaprio.cr.it/
-10:20:56 [9/202] Comune di Capralba                            letto     voci=  6 utili= 0 
-10:20:58   inizio Comune di Casalmaggiore https://www.comune.casalmaggiore.cr.it/
-10:20:58 [10/202] Comune di Campagnola Cremasca                 letto     voci=  8 utili= 0 
-10:20:59   inizio Comune di Casalmorano https://www.comune.casalmorano.cr.it/
-10:20:59 [11/202] Comune di Agnadello                           letto     voci= 34 utili= 0 
-10:21:06   inizio Comune di Pozzaglio ed Uniti https://www.comune.pozzaglio.cr.it/
-10:21:06 [12/202] Comune di Casaletto di Sopra                  letto     voci= 16 utili= 0 
-10:21:07   inizio Comune di Casteldidone https://www.comune.casteldidone.cr.it/
-10:21:07 [13/202] Comune di Pozzaglio ed Uniti                  non letto voci=  0 utili= 0 bloccato da robots.txt
-10:21:07   inizio Comune di Castel Gabbiano https://www.comune.castelgabbiano.cr.it/
-10:21:07 [14/202] Comune di Casaletto Ceredano                  letto     voci= 41 utili= 0 
-10:21:10   inizio Comune di Castelleone https://www.comune.castelleone.cr.it/
-10:21:10 [15/202] Comune di Casalmaggiore                       letto     voci= 46 utili= 0 
-10:21:12   inizio Comune di Castelvisconti https://www.comune.castelvisconti.cr.it/
-10:21:12 [16/202] Comune di Casaletto Vaprio                    letto     voci=  7 utili= 0 
-10:21:13   inizio Comune di Cella Dati https://www.comune.celladati.cr.it/
-10:21:13 [17/202] Comune di Castelvisconti                      non letto voci=  0 utili= 0 bloccato da robots.txt
-10:21:14   inizio Comune di Chieve https://www.comune.chieve.cr.it/
-10:21:14 [18/202] Comune di Bordolano                           letto     voci= 21 utili= 0 
-10:21:14   inizio Comune di Cicognolo https://www.comune.cicognolo.cr.it/
-10:21:14 [19/202] Comune di Cappella De' Picenardi              letto     voci= 19 utili= 0 
-10:21:17   inizio Comune di Cingia De' Botti https://www.comune.cingiadebotti.cr.it/
-10:21:17 [20/202] Comune di Casteldidone                        letto     voci= 22 utili= 0 
-10:21:19   inizio Comune di Corte de' Cortesi con Cignone https://www.comune.cortedecortesiconcignone.cr.it/
-10:21:19 [21/202] Comune di Cella Dati                          letto     voci=  6 utili= 0 
-10:21:19   inizio Comune di Corte de' Frati https://www.comune.cortedefrati.cr.it/
-10:21:19 [22/202] Comune di Cicognolo                           non letto voci=  0 utili= 0 bloccato da robots.txt
-10:21:20   inizio Comune di Credera Rubbiano https://www.comune.crederarubbiano.cr.it/
-10:21:20 [23/202] Comune di Acquanegra Cremonese                letto     voci=113 utili= 0 
-10:21:20   inizio Comune di Crema https://www.comune.crema.cr.it/
-10:21:20 [24/202] Comune di Casalbuttano Ed Uniti               letto     voci= 23 utili= 0 
-10:21:22   inizio Comune di Cremona https://www.comune.cremona.it/
-10:21:22 [25/202] Comune di Casalmorano                         letto     voci= 31 utili= 0 
-10:21:25   inizio Comune di Cremosano https://www.comune.cremosano.cr.it/
-10:21:25 [26/202] Comune di Chieve                              letto     voci= 68 utili= 0 
-10:21:28   inizio Comune di Crotta d'Adda https://www.comune.crottadadda.cr.it/
-10:21:28 [27/202] Comune di Castel Gabbiano                     letto     voci=  8 utili= 0 
-10:21:29   inizio Comune di Cumignano sul Naviglio https://www.comune.cumignano.cr.it/
-10:21:29 [28/202] Comune di Crotta d'Adda                       non letto voci=  0 utili= 0 bloccato da robots.txt
-10:21:31   inizio Comune di Derovere https://www.comune.derovere.cr.it/
-10:21:31 [29/202] Comune di Corte de' Cortesi con Cignone       letto     voci= 21 utili= 0 
-10:21:33   inizio Comune di Dovera https://www.comune.dovera.cr.it/
-10:21:33 [30/202] Comune di Casale Cremasco-vidolasco           letto     voci= 97 utili= 0 
-10:21:35   inizio Comune di Fiesco https://www.comune.fiesco.cr.it/
-10:21:35 [31/202] Comune di Corte de' Frati                     letto     voci= 14 utili= 0 
-10:21:35   inizio Comune di Formigara https://www.comune.formigara.cr.it/
-10:21:35 [32/202] Comune di Derovere                            letto     voci=  4 utili= 0 
-10:21:38   inizio Comune di Gabbioneta Binanuova https://www.comune.gabbionetabinanuova.cr.it/
-10:21:38 [33/202] Comune di Credera Rubbiano                    letto     voci= 21 utili= 0 
-10:21:41   inizio Comune di Gadesco Pieve Delmona https://www.unionedelmona.cr.it/
-10:21:41 [34/202] Comune di Fiesco                              letto     voci= 39 utili= 0 
-10:21:42   inizio Comune di Genivolta https://www.comune.genivolta.cr.it/
-10:21:42 [35/202] Comune di Cremosano                           letto     voci= 14 utili= 0 
-10:21:45   inizio Comune di Gerre de' Caprioli https://www.comune.gerredecaprioli.cr.it/
-10:21:45 [36/202] Comune di Cingia De' Botti                    letto     voci=154 utili= 0 
-10:21:46   inizio Comune di Gombito https://www.comune.gombito.cr.it/
-10:21:46 [37/202] Comune di Formigara                           letto     voci=  8 utili= 0 
-10:21:52   inizio Comune di Grontardo https://www.comune.grontardo.cr.it/
-10:21:52 [38/202] Comune di Castelleone                         letto     voci=663 utili= 0 
-10:21:52   inizio Comune di Grumello Cremonese ed Uniti https://www.grumellocremonese.it/
-10:21:52 [39/202] Comune di Gadesco Pieve Delmona               letto     voci=  9 utili= 0 
-10:21:54   inizio Comune di Gussola https://www.comune.gussola.cr.it/
-10:21:54 [40/202] Comune di Cumignano sul Naviglio              letto     voci= 10 utili= 0 
-10:21:55   inizio Comune di Isola Dovarese https://www.comune.isoladovarese.cr.it/
-10:21:55 [41/202] Comune di Dovera                              letto     voci= 51 utili= 0 
-10:21:58   inizio Comune di Izano https://www.comune.izano.cr.it/
-10:21:58 [42/202] Comune di Grumello Cremonese ed Uniti         non letto voci=  0 utili= 0 errore 520
-10:21:58   inizio Comune di Madignano https://www.comune.madignano.cr.it/
-10:21:58 [43/202] Comune di Crema                               letto     voci=119 utili= 0 
-10:21:59   inizio Comune di Malagnino https://www.comune.malagnino.cr.it/
-10:21:59 [44/202] Comune di Madignano                           non letto voci=  0 utili= 0 bloccato da robots.txt
-10:21:59   inizio Comune di Martignana di Po https://www.comune.martignanadipo.cr.it/
-10:21:59 [45/202] Comune di Izano                               non letto voci=  0 utili= 0 bloccato da robots.txt
-10:22:00   inizio Comune di Monte Cremasco https://www.comune.montecremasco.cr.it/
-10:22:00 [46/202] Comune di Gerre de' Caprioli                  letto     voci= 72 utili= 0 
-10:22:00   inizio Comune di Montodine https://www.comune.montodine.cr.it/
-10:22:00 [47/202] Comune di Genivolta                           letto     voci=  1 utili= 0 
-10:22:01   inizio Comune di Moscazzano https://www.comune.moscazzano.cr.it/
-10:22:01 [48/202] Comune di Isola Dovarese                      letto     voci= 22 utili= 0 
-10:22:09   inizio Comune di Motta Baluffi https://comune.mottabaluffi.cr.it/
-10:22:09 [49/202] Comune di Martignana di Po                    letto     voci= 22 utili= 0 
-10:22:11   inizio Comune di Offanengo https://www.comune.offanengo.cr.it/
-10:22:11 [50/202] Comune di Grontardo                           letto     voci= 23 utili= 0 
-10:22:12   inizio Comune di Olmeneta https://www.comune.olmeneta.cr.it/
-10:22:12 [51/202] Comune di Gussola                             letto     voci= 38 utili= 0 
-10:22:14   inizio Comune di Ostiano https://www.comune.ostiano.cr.it/
-10:22:14 [52/202] Comune di Gombito                             letto     voci= 16 utili= 0 
-10:22:15   inizio Comune di Paderno Ponchielli https://www.comunedipadernoponchielli.cr.it/
-10:22:15 [53/202] Comune di Gabbioneta Binanuova                letto     voci= 32 utili= 0 
-10:22:20   inizio Comune di Palazzo Pignano https://www.comune.palazzopignano.cr.it/
-10:22:20 [54/202] Comune di Motta Baluffi                       letto     voci= 29 utili= 0 
-10:22:20   inizio Comune di Pandino https://www.comune.pandino.cr.it/
-10:22:20 [55/202] Comune di Montodine                           letto     voci= 17 utili= 0 
-10:22:21   inizio Comune di Pescarolo Ed Uniti https://www.comune.pescaroloeduniti.cr.it/
-10:22:21 [56/202] Comune di Palazzo Pignano                     non letto voci=  0 utili= 0 bloccato da robots.txt
-10:22:22   inizio Comune di Pessina Cremonese https://www.comune.pessinacremonese.cr.it/
-10:22:22 [57/202] Comune di Moscazzano                          letto     voci=  2 utili= 0 
-10:22:24   inizio Comune di Pianengo https://www.comune.pianengo.cr.it/
-10:22:24 [58/202] Comune di Monte Cremasco                      letto     voci= 47 utili= 0 
-10:22:25   inizio Comune di Pieranica https://www.comune.pieranica.cr.it/
-10:22:25 [59/202] Comune di Offanengo                           letto     voci=  8 utili= 0 
-10:22:26   inizio Comune di Pieve D'Olmi https://www.comune.pievedolmi.cr.it/
-10:22:26 [60/202] Comune di Olmeneta                            letto     voci=  8 utili= 0 
-10:22:27   inizio Comune di Pieve San Giacomo https://www.comune.pievesangiacomo.cr.it/
-10:22:27 [61/202] Comune di Malagnino                           letto     voci= 83 utili= 0 
-10:22:35   inizio Comune di Pizzighettone https://www.comune.pizzighettone.cr.it/
-10:22:35 [62/202] Comune di Paderno Ponchielli                  letto     voci= 16 utili= 0 
-10:22:36   inizio Comune di Quintano https://www.comune.quintano.cr.it/
-10:22:36 [63/202] Comune di Pescarolo Ed Uniti                  letto     voci=  7 utili= 0 
-10:22:37   inizio Comune di Ricengo https://www.comune.ricengo.cr.it/
-10:22:37 [64/202] Comune di Pessina Cremonese                   letto     voci= 33 utili= 0 
-10:22:40   inizio Comune di Ripalta Arpina https://www.comune.ripaltaarpina.cr.it/
-10:22:40 [65/202] Comune di Pandino                             letto     voci= 26 utili= 0 
-10:22:41   inizio Comune di Ripalta Cremasca https://www.comune.ripaltacremasca.cr.it/
-10:22:41 [66/202] Comune di Pieve San Giacomo                   letto     voci= 10 utili= 0 
-10:22:41   inizio Comune di Ripalta Guerina https://www.comune.ripaltaguerina.cr.it/
-10:22:41 [67/202] Comune di Ripalta Arpina                      non letto voci=  0 utili= 0 bloccato da robots.txt
-10:22:41   inizio Comune di Rivarolo del Re Ed Uniti https://www.comune.rivarolodelreeduniti.cr.it/
-10:22:41 [68/202] Comune di Pianengo                            letto     voci= 13 utili= 0 
-10:22:44   inizio Comune di Rivolta D'Adda https://www.comune.rivoltadadda.cr.it/
-10:22:44 [69/202] Comune di Pieranica                           letto     voci= 42 utili= 0 
-10:22:50   inizio Comune di Robecco D'Oglio https://www.comune.robeccodoglio.cr.it/
-10:22:50 [70/202] Comune di Ricengo                             letto     voci= 14 utili= 0 
-10:22:51   inizio Comune di Romanengo https://www.comune.romanengo.cr.it/
-10:22:51 [71/202] Comune di Robecco D'Oglio                     non letto voci=  0 utili= 0 bloccato da robots.txt
-10:22:51   inizio Comune di Salvirola https://www.comune.salvirola.cr.it/
-10:22:51 [72/202] Comune di Cremona                             letto     voci=216 utili= 0 
-10:22:52   inizio Comune di San Bassano https://www.comune.sanbassano.gov.it/
-10:22:52 [73/202] Comune di Ostiano                             letto     voci= 24 utili= 0 
-10:22:53   inizio Comune di San Daniele Po https://www.comune.sandanielepo.cr.it/
-10:22:53 [74/202] Comune di Pizzighettone                       letto     voci=  7 utili= 0 
-10:22:56   inizio Comune di San Giovanni In Croce http://www.comune.sangiovanniincroce.cr.it/
-10:22:56 [75/202] Comune di Ripalta Guerina                     letto     voci= 11 utili= 0 
-10:22:56   inizio Comune di San Martino del Lago https://www.comune.sanmartinodellago.cr.it/
-10:22:56 [76/202] Comune di Ripalta Cremasca                    letto     voci= 32 utili= 0 
-10:22:57   inizio Comune di Scandolara Ravara https://comune.scandolararavara.cr.it/
-10:22:57 [77/202] Comune di Rivolta D'Adda                      letto     voci= 40 utili= 0 
-10:22:57   inizio Comune di Scandolara Ripa D'Oglio https://www.comune.scandolararipadoglio.cr.it/
-10:22:57 [78/202] Comune di San Bassano                         non letto voci=  0 utili= 0 sito irraggiungibile
-10:23:00   inizio Comune di Sergnano https://comune.sergnano.cr.it/
-10:23:00 [79/202] Comune di San Daniele Po                      letto     voci= 37 utili= 0 
-10:23:01   inizio Comune di Sesto Ed Uniti https://www.comune.sestoeduniti.cr.it/
-10:23:01 [80/202] Comune di Rivarolo del Re Ed Uniti            letto     voci= 27 utili= 0 
-10:23:02   inizio Comune di Solarolo Rainerio https://www.comune.solarolorainerio.cr.it/
-10:23:02 [81/202] Comune di Pieve D'Olmi                        letto     voci=144 utili= 0 
-10:23:03   inizio Comune di Soncino https://www.comune.soncino.cr.it/
-10:23:03 [82/202] Comune di Romanengo                           letto     voci=  7 utili= 0 
-10:23:07   inizio Comune di Soresina https://www.comune.soresina.cr.it/
-10:23:07 [83/202] Comune di Scandolara Ravara                   letto     voci= 26 utili= 0 
-10:23:10   inizio Comune di Sospiro https://www.comune.sospiro.cr.it/
-10:23:10 [84/202] Comune di Scandolara Ripa D'Oglio             letto     voci= 22 utili= 0 
-10:23:12   inizio Comune di Spinadesco https://www.comune.spinadesco.cr.it/
-10:23:12 [85/202] Comune di Sesto Ed Uniti                      letto     voci=  9 utili= 0 
-10:23:12   inizio Comune di Spineda https://www.comune.spineda.cr.it/
-10:23:12 [86/202] Comune di Solarolo Rainerio                   letto     voci= 56 utili= 0 
-10:23:14   inizio Comune di Spino d'Adda https://www.comune.spinodadda.cr.it/
-10:23:14 [87/202] Comune di San Giovanni In Croce               non letto voci=  0 utili= 0 sito irraggiungibile
-10:23:18   inizio Comune di Stagno Lombardo https://www.comune.stagnolombardo.cr.it/
-10:23:18 [88/202] Comune di Quintano                            letto     voci= 43 utili= 0 
-10:23:20   inizio Comune di Cappella Cantone https://www.comune.cappellacantone.cr.it/
-10:23:20 [89/202] Comune di Sergnano                            letto     voci= 10 utili= 0 
-10:23:22   inizio Comune di Ticengo https://www.comune.ticengo.cr.it/
-10:23:22 [90/202] Comune di Sospiro                             letto     voci=  3 utili= 0 
-10:23:22   inizio Comune di Torlino Vimercati https://www.comune.torlinovimercati.cr.it/
-10:23:22 [91/202] Comune di Salvirola                           letto     voci= 41 utili= 0 
-10:23:23   inizio Comune di Tornata https://www.comune.tornata.cr.it/
-10:23:23 [92/202] Comune di Soncino                             letto     voci= 39 utili= 0 
-10:23:23   inizio Comune di Torre De' Picenardi https://www.comune.torredepicenardi.cr.it/
-10:23:23 [93/202] Comune di Soresina                            letto     voci= 54 utili= 0 
-10:23:23   inizio Comune di Torricella del Pizzo https://www.comune.torricelladelpizzo.cr.it/
-10:23:24 [94/202] Comune di Spineda                             letto     voci= 15 utili= 0 
-10:23:32   inizio Comune di Trescore Cremasco https://www.comune.trescorecremasco.cr.it/
-10:23:32 [95/202] Comune di Stagno Lombardo                     letto     voci= 17 utili= 0 
-10:23:32   inizio Comune di Trigolo https://www.comune.trigolo.cr.it/
-10:23:32 [96/202] Comune di Ticengo                             letto     voci=  4 utili= 0 
-10:23:35   inizio Comune di Vaiano Cremasco https://www.comune.vaianocremasco.cr.it/
-10:23:35 [97/202] Comune di Torricella del Pizzo                letto     voci= 30 utili= 0 
-10:23:36   inizio Comune di Vailate https://www.comune.vailate.cr.it/
-10:23:36 [98/202] Comune di Tornata                             letto     voci=  3 utili= 0 
-10:23:36   inizio Comune di Vescovato https://www.comune.vescovato.cr.it/
-10:23:36 [99/202] Comune di Spino d'Adda                        letto     voci= 16 utili= 0 
-10:23:37   inizio Comune di Volongo https://www.comune.volongo.cr.it/
-10:23:37 [100/202] Comune di Vescovato                           non letto voci=  0 utili= 0 bloccato da robots.txt
-10:23:37   inizio Comune di Voltido https://www.comune.voltido.cr.it/
-10:23:37 [101/202] Comune di San Martino del Lago                letto     voci=  0 utili= 0 
-10:23:37   inizio Comune di Piadena Drizzona https://www.comunepiadenadrizzona.cr.it/
-10:23:37 [102/202] Comune di Torre De' Picenardi                 letto     voci= 29 utili= 0 
-10:23:38   inizio Consorzio Casalasco Servizi Sociali https://www.concass.it/
-10:23:38 [103/202] Comune di Cappella Cantone                    letto     voci= 24 utili= 0 
-10:23:39   inizio Azienda Speciale Consortile del Distretto Sociale  https://www.aziendasocialecr.it/
-10:23:39 [104/202] Comune di Piadena Drizzona                    letto     voci=  0 utili= 0 sezione avvisi non trovata
-10:23:48   inizio Unione Lombarda dei Comuni Oglio - Ciria https://www.unionedeicomuni.cr.it/
-10:23:48 [105/202] Comune di Trigolo                             letto     voci= 12 utili= 0 
-10:23:49   inizio Unione di Comuni Lombarda Casalbuttano ed Uniti e  https://www.unionecacobo.it/
-10:23:49 [106/202] Comune di Torlino Vimercati                   letto     voci=  7 utili= 0 
-10:23:52   inizio Unione di Comuni Lombarda Foedus https://www.uclfoedus.it/
-10:23:52 [107/202] Comune di Trescore Cremasco                   letto     voci= 42 utili= 0 
-10:23:55   inizio Unione di Comuni Lombarda Terrae Nobilis http://www.unioneterraenobilis.cr.it/
-10:23:55 [108/202] Comune di Volongo                             letto     voci= 68 utili= 0 
-10:23:56   inizio Unione di Comuni Lombarda Unione del Delmona https://www.unionedelmona.cr.it/
-10:23:56 [109/202] Consorzio Casalasco Servizi Sociali           letto     voci= 22 utili= 0 
-10:23:58   inizio Unione Dei Comuni Centuriati di Bonemerse e Malagn https://www.unionecenturiati.cr.it/
-10:23:58 [110/202] Unione di Comuni Lombarda Terrae Nobilis      non letto voci=  0 utili= 0 sito irraggiungibile
-10:23:59   inizio Unione Dei Comuni Lombarda Dei Fontanili https://unionedeicomunilombardadeifontanili.cr.it/
-10:23:59 [111/202] Unione di Comuni Lombarda Foedus              letto     voci=  6 utili= 0 
-10:24:00   inizio Unione Dei Comuni Lombarda Terrae Fluminis https://www.unioneterraefluminis.cr.it/
-10:24:00 [112/202] Unione Lombarda dei Comuni Oglio - Ciria      letto     voci= 15 utili= 0 
-10:24:00   inizio Unione Lombarda Dei Comuni di Calvatone e Tornata https://www.unionecalvatonetornata.cr.it/
-10:24:00 [113/202] Unione di Comuni Lombarda Casalbuttano ed Uni letto     voci=  5 utili= 0 
-10:24:05   inizio Unione Lombarda Soresinese https://www.unionesoresinese.it/
-10:24:05 [114/202] Unione di Comuni Lombarda Unione del Delmona  letto     voci=  9 utili= 0 
-10:24:08   inizio Unione Lombarda Terre di Pievi e Castelli http://www.halleyweb.com/utrpvcst/hh/index.php
-10:24:08 [115/202] Unione Dei Comuni Lombarda Terrae Fluminis    letto     voci=  1 utili= 0 
-10:24:10   inizio Unione Municipia https://unionemunicipia.it/
-10:24:10 [116/202] Unione Dei Comuni Lombarda Dei Fontanili      letto     voci= 14 utili= 0 
-10:24:11   inizio Unione di Comuni Lombarda Palvareta Nova http://www.unionepalvaretanova.it/
-10:24:11 [117/202] Unione Lombarda Dei Comuni di Calvatone e Tor letto     voci=  2 utili= 0 
-10:24:14   inizio IC CASALMAGGIORE "DIOTTI" https://www.icdiotti.edu.it/
-10:24:14 [118/202] Unione di Comuni Lombarda Palvareta Nova      letto     voci=  0 utili= 0 sezione avvisi non trovata
-10:24:15   inizio IC CASTELVERDE "U.FERRARI" (Casalbuttano Ed Uniti) https://www.iccastelverde.edu.it/
-10:24:15 [119/202] Comune di Voltido                             letto     voci= 58 utili= 0 
-10:24:16   inizio IC SOSPIRO "G.B.PUERARI" https://www.icsospiro.edu.it/
-10:24:16 [120/202] Comune di Vailate                             letto     voci= 52 utili= 0 
-10:24:18   inizio IC VESCOVATO "U.FOSCOLO" (Gadesco-Pieve Delmona) https://www.icvescovato.edu.it/
-10:24:18 [121/202] Comune di Spinadesco                          letto     voci=150 utili= 0 
-10:24:19   inizio IC SONCINO "GIOVANNI XXIII" (Genivolta) https://www.icsoncino.edu.it/
-10:24:19 [122/202] Unione Municipia                              letto     voci= 30 utili= 0 
-10:24:19   inizio IC PIADENA "G.M. SACCHI" (Piadena Drizzona) https://www.icpiadena.edu.it/
-10:24:19 [123/202] Comune di Vaiano Cremasco                     letto     voci= 49 utili= 0 
-10:24:21   inizio "BRUNO MUNARI" (Crema) https://www.iismunari.edu.it/
-10:24:21 [124/202] Unione Lombarda Terre di Pievi e Castelli     non letto voci=  0 utili= 0 sito irraggiungibile
-10:24:27   inizio PANDINO "VISCONTEO" https://www.icpandino.gov.it/
-10:24:27 [125/202] "BRUNO MUNARI" (Crema)                        letto     voci= 13 utili= 0 
-10:24:28   inizio IC CREMONA UNO https://www.iccremonauno.edu.it/
-10:24:28 [126/202] Azienda Speciale Consortile del Distretto Soc letto     voci= 21 utili= 0 
-10:24:29   inizio I.C. GUSSOLA "DEDALO 2000" (Solarolo Rainerio) https://www.dedalo2000.it/
-10:24:29 [127/202] IC SOSPIRO "G.B.PUERARI"                      letto     voci= 17 utili= 0 
-10:24:29   inizio IC CASTELLEONE "P. SENTATI" https://www.iccastelleone.it/
-10:24:29 [128/202] Unione Dei Comuni Centuriati di Bonemerse e M letto     voci=  5 utili= 0 
-10:24:30   inizio IC MONTODINE " E.FERMI" (Credera Rubbiano) https://www.icfermimontodine.it/
-10:24:30 [129/202] IC CASTELLEONE "P. SENTATI"                   non letto voci=  0 utili= 0 bloccato da robots.txt
-10:24:32   inizio "STANGA" (Cremona) https://www.istitutostanga.edu.it/
-10:24:32 [130/202] PANDINO "VISCONTEO"                           non letto voci=  0 utili= 0 sito irraggiungibile
-10:24:34   inizio IC CREMONA DUE https://www.iccremona2.edu.it/
-10:24:34 [131/202] I.C. GUSSOLA "DEDALO 2000" (Solarolo Rainerio non letto voci=  0 utili= 0 sito irraggiungibile
-10:24:34   inizio "P.SRAFFA" (Crema) https://www.istitutostradivari.it/
-10:24:34 [132/202] IC MONTODINE " E.FERMI" (Credera Rubbiano)    non letto voci=  0 utili= 0 sito irraggiungibile
-10:24:40   inizio IC SORESINA "G. BERTESI" https://icbertesi.edu.it/
-10:24:40 [133/202] IC CASTELVERDE "U.FERRARI" (Casalbuttano Ed U letto     voci=209 utili= 0 
-10:24:41   inizio IC TRESCORE CREMASCO (Vailate) https://ictrescorecremasco.edu.it/scuola-secondaria-di-1-grad
-10:24:41 [134/202] IC CASALMAGGIORE "DIOTTI"                     letto     voci= 42 utili= 0 
-10:24:44   inizio CPIA 1 CREMONA https://www.cpiacr.edu.it/
-10:24:44 [135/202] IC TRESCORE CREMASCO (Vailate)                letto     voci=  0 utili= 0 sezione avvisi non trovata
-10:24:46   inizio IC CREMA UNO https://www.cremauno.edu.it/
-10:24:46 [136/202] IC VESCOVATO "U.FOSCOLO" (Gadesco-Pieve Delmo letto     voci=  2 utili= 0 
-10:24:50   inizio IC CREMONA QUATTRO https://iccremonaquattro.edu.it/
-10:24:50 [137/202] "P.SRAFFA" (Crema)                            letto     voci= 10 utili= 0 
-10:24:53   inizio "G. ROMANI" (Casalmaggiore) https://www.poloromani.edu.it/
-10:24:53 [138/202] IC PIADENA "G.M. SACCHI" (Piadena Drizzona)   letto     voci= 12 utili= 0 
-10:24:55   inizio IC PIZZIGHETTONE SAN BASSANO https://www.icpizzighettonesanbassano.edu.it/
-10:24:55 [139/202] CPIA 1 CREMONA                                letto     voci=  5 utili= 0 
-10:25:00   inizio IC FALCONE BORSELLINO-OFFANENGO (Casaletto Di Sopr https://icfalbor.edu.it/
-10:25:00 [140/202] IC CREMONA DUE                                letto     voci= 10 utili= 0 
-10:25:02   inizio IC CASALMAGGIORE "G.MARCONI" https://icmarconicasalmaggiore.edu.it/
-10:25:02 [141/202] IC CREMONA UNO                                letto     voci= 19 utili= 0 
-10:25:09   inizio "J. TORRIANI" (Cremona) https://www.iistorriani.it/
-10:25:09 [142/202] IC CREMONA QUATTRO                            letto     voci=  6 utili= 0 
-10:25:13   inizio "LUIGI CHIESA" (Dovera) https://www.icspinodadda.edu.it/
-10:25:13 [143/202] IC CREMA UNO                                  letto     voci= 44 utili= 0 
-10:25:22   inizio "A. GHISLERI - BELTRAMI" (Cremona) https://iisghisleri.edu.it/
-10:25:22 [144/202] IC CASALMAGGIORE "G.MARCONI"                  letto     voci= 55 utili= 0 
-10:25:26   inizio IC "RITA LEVI-MONTALCINI" (Monte Cremasco) https://www.icbagnolocr.edu.it/
-10:25:26 [145/202] IC FALCONE BORSELLINO-OFFANENGO (Casaletto Di letto     voci=110 utili= 0 
-10:25:27   inizio IC SERGNANO "PRIMO LEVI" (Camisano) https://www.icsergnanoprimolevi.edu.it/
-10:25:27 [146/202] "LUIGI CHIESA" (Dovera)                       letto     voci=113 utili= 0 
-10:25:28   inizio IC CREMA TRE - NELSON MANDELA https://iccrema3.edu.it/
-10:25:28 [147/202] IC PIZZIGHETTONE SAN BASSANO                  letto     voci= 20 utili= 0 
-10:25:33   inizio IC RIVOLTA D'ADDA "E.CALVI" https://www.icrivoltadadda.gov.it/
-10:25:33 [148/202] IC CREMA TRE - NELSON MANDELA                 letto     voci=  3 utili= 0 
-10:25:38   inizio RACCHETTI - DA VINCI (Crema) https://www.racchettidavinci.edu.it/
-10:25:38 [149/202] IC RIVOLTA D'ADDA "E.CALVI"                   non letto voci=  0 utili= 0 sito irraggiungibile
-10:25:38   inizio I.I.S. "G. GALILEI (Crema) https://www.galileicrema.edu.it/
-10:25:38 [150/202] "A. GHISLERI - BELTRAMI" (Cremona)            letto     voci=  4 utili= 0 
-10:25:38   inizio IC CREMA DUE https://www.iccremadue.gov.it/
-10:25:38 [151/202] "J. TORRIANI" (Cremona)                       letto     voci= 57 utili= 0 
-10:25:41   inizio IC CREMONA TRE https://www.iccremonatre.edu.it/
-10:25:41 [152/202] RACCHETTI - DA VINCI (Crema)                  letto     voci=  8 utili= 0 
-10:25:43   inizio I.I.S LUCA PACIOLI (Crema) https://www.pacioli.edu.it/
-10:25:43 [153/202] IC CREMA DUE                                  non letto voci=  0 utili= 0 sito irraggiungibile
-10:25:47   inizio "ANTONIO STRADIVARI" (Cremona) https://www.scuoladiliuteria.it/
-10:25:47 [154/202] IC SORESINA "G. BERTESI"                      letto     voci=111 utili= 0 
-10:25:49   inizio L.SC.UMANE"S. ANGUISSOLA" (Cremona) https://www.liceoanguissola.edu.it/
-10:25:49 [155/202] "ANTONIO STRADIVARI" (Cremona)                letto     voci=  2 utili= 0 
-10:25:50   inizio "L.EINAUDI" (Cremona) https://www.einaudicremona.gov.it/
-10:25:50 [156/202] I.I.S LUCA PACIOLI (Crema)                    letto     voci= 10 utili= 0 
-10:25:51   inizio "G. ASELLI" (Cremona) https://www.liceoaselli.edu.it/
-10:25:51 [157/202] Unione Lombarda Soresinese                    non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
-10:25:55   inizio "DANIELE MANIN" (Cremona) https://www.liceomanin-cr.edu.it/
-10:25:55 [158/202] IC SERGNANO "PRIMO LEVI" (Camisano)           letto     voci= 17 utili= 0 
-10:25:55   inizio Istituto Comprensivo Crema Due https://iccremadue.edu.it/
-10:25:55 [159/202] "L.EINAUDI" (Cremona)                         non letto voci=  0 utili= 0 sito irraggiungibile
-10:26:02   inizio ISTITUTO COMPRENSIVO - IC 'E.FERMI' (MONTODINE) https://www.icfermimontodine.edu.it/
-10:26:02 [160/202] IC SONCINO "GIOVANNI XXIII" (Genivolta)       letto     voci= 55 utili= 0 
-10:26:10   inizio ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTELLEON https://www.iccastelleone.edu.it/
-10:26:10 [161/202] IC CREMONA TRE                                letto     voci= 33 utili= 0 
-10:26:10   inizio ISTITUTO COMPRENSIVO - I.C.'DEDALO 2000' (GUSSOLA) https://www.dedalo2000.edu.it/
-10:26:10 [162/202] ISTITUTO COMPRENSIVO - IC 'E.FERMI' (MONTODIN letto     voci=  9 utili= 0 
-10:26:19   inizio ISTITUTO COMPRENSIVO - 'LUIGI CHIESA' https://www.icspinodadda.gov.it/
-10:26:19 [163/202] "DANIELE MANIN" (Cremona)                     letto     voci= 25 utili= 0 
-10:26:24   inizio ISTITUTO COMPRENSIVO - 'PROF.E.CALVI' https://www.icrivoltadadda.it/
-10:26:24 [164/202] ISTITUTO COMPRENSIVO - 'LUIGI CHIESA'         non letto voci=  0 utili= 0 sito irraggiungibile
-10:26:47   inizio ISTITUTO COMPRENSIVO - I.C. VISCONTEO DI PANDINO https://www.icpandino.edu.it/
-10:26:47 [165/202] "STANGA" (Cremona)                            letto     voci= 50 utili= 0 
-10:26:53   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'L.EINAUDI' https://www.einaudicremona.edu.it/
-10:26:53 [166/202] "G. ASELLI" (Cremona)                         letto     voci= 39 utili= 0 
-10:26:58   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'ANTONIO STRADIV https://www.istitutostradivari.edu.it/
-10:26:58 [167/202] ISTRUZIONE SECONDARIA SUPERIORE - 'L.EINAUDI' letto     voci= 56 utili= 0 
-10:27:05   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'G. GALILEI' https://www.galileicrema.it/
-10:27:05 [168/202] Istituto Comprensivo Crema Due                letto     voci=158 utili= 0 
-10:27:08   inizio Istituto di Istruzione Superiore P. Sraffa https://www.sraffacrema.edu.it/
-10:27:08 [169/202] ISTRUZIONE SECONDARIA SUPERIORE - 'ANTONIO ST letto     voci= 10 utili= 0 
-10:27:17   inizio Biblioteca comunale https://www.facebook.com/bibliotecabonemerse/
-10:27:17 [170/202] ISTITUTO COMPRENSIVO - I.C.'DEDALO 2000' (GUS letto     voci= 83 utili= 0 
-10:27:17   inizio Biblioteca comunale Walter Tobagi https://www.camisano.cr.it/
-10:27:17 [171/202] Biblioteca comunale                           non letto voci=  0 utili= 0 bloccato da robots.txt
-10:27:19   inizio Biblioteca comunale Anton Enrico Mortara http://bibliocasalmaggiore.it/
-10:27:19 [172/202] ISTITUTO COMPRENSIVO - I.C. VISCONTEO DI PAND letto     voci= 66 utili= 0 
-10:27:20   inizio Biblioteca comunale Elio Bozzetti medico e sindaco https://opac.provincia.brescia.it/library/biblioteca-di-chieve/
-10:27:20 [173/202] L.SC.UMANE"S. ANGUISSOLA" (Cremona)           letto     voci=120 utili= 0 
-10:27:22   inizio Biblioteca comunale https://www.comunecicognolo.cr.it/
-10:27:22 [174/202] Biblioteca comunale Walter Tobagi             non letto voci=  0 utili= 0 sito irraggiungibile
-10:27:23   inizio Biblioteca comunale https://www.uninedelmona.cr.it/
-10:27:23 [175/202] Biblioteca comunale Elio Bozzetti medico e si non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 403)
-10:27:25   inizio Centro Culturale Don Florindo Caserini-Biblioteca http://www.comune.grumellocremoneseeduniti.cr.it/
-10:27:25 [176/202] Biblioteca comunale Anton Enrico Mortara      letto     voci= 56 utili= 0 
-10:27:27   inizio Biblioteca comunale http://halleyweb.com/c019054/hh/index.php
-10:27:27 [177/202] Biblioteca comunale                           non letto voci=  0 utili= 0 sito irraggiungibile
-10:27:28   inizio Biblioteca comunale "Adelio Lazzarinetti" - Serviz https://www.comune.persicodosimo.cr.it/
-10:27:28 [178/202] Biblioteca comunale                           non letto voci=  0 utili= 0 sito irraggiungibile
-10:27:35   inizio Biblioteca comunale Carlo Bertolazzi https://www.bibliotecarivolta.it/
-10:27:35 [179/202] ISTITUTO COMPRENSIVO - 'PROF.E.CALVI'         letto     voci= 94 utili= 0 
-10:27:38   inizio Biblioteca comunale di San Bassano https://www.comune.sanbassano.cr.it/
-10:27:38 [180/202] Istituto di Istruzione Superiore P. Sraffa    letto     voci= 12 utili= 0 
-10:27:39   inizio Biblioteca comunale https://www.comunedisangiovanniincroce.it/
-10:27:39 [181/202] Biblioteca comunale Carlo Bertolazzi          letto     voci=  0 utili= 0 sezione avvisi non trovata
-10:27:39   inizio Biblioteca comunale UCL Municipia https://www.unionemunicipia.it/biblioteca/
-10:27:39 [182/202] Biblioteca comunale "Adelio Lazzarinetti" - S letto     voci=  9 utili= 0 
-10:27:41   inizio Biblioteca comunale https://www.comunesergnano.it/biblioteca.html
-10:27:41 [183/202] Biblioteca comunale                           non letto voci=  0 utili= 0 sito irraggiungibile
-10:27:44   inizio Biblioteca comunale Salina Teresa (Zina) https://www.comune.trescorecremasco.gov.it/servizi/biblioteca/index.aspx
-10:27:44 [184/202] Biblioteca comunale                           non letto voci=  0 utili= 0 sito irraggiungibile
-10:27:46   inizio Biblioteca comunale 'Giuseppe Bonisoli' https://opac.provincia.cremona.it/library/VESCOVATO/
-10:27:46 [185/202] Biblioteca comunale UCL Municipia             letto     voci= 20 utili= 0 
-10:27:47   inizio Biblioteca comunale https://www.comunecasalecremascovidolasco.it/
-10:27:47 [186/202] Biblioteca comunale                           non letto voci=  0 utili= 0 sito irraggiungibile
-10:27:49   inizio Biblioteca dei Musei civici di Cremona http://musei.comune.cremona.it/
-10:27:49 [187/202] Centro Culturale Don Florindo Caserini-Biblio letto     voci= 26 utili= 0 
-10:27:49   inizio Libreria civica https://www.bibliocremona.it/
-10:27:49 [188/202] Biblioteca comunale 'Giuseppe Bonisoli'       non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 403)
-10:27:50   inizio Biblioteca del Museo Civico https://www.comunecrema.it/
-10:27:50 [189/202] Biblioteca comunale Salina Teresa (Zina)      non letto voci=  0 utili= 0 sito irraggiungibile
-10:27:52   inizio Centro fumetto Andrea Pazienza http://www.cfapaz.org/
-10:27:52 [190/202] Biblioteca comunale                           non letto voci=  0 utili= 0 sito irraggiungibile
-10:27:53   inizio Biblioteca comunale https://rbb.provincia.brescia.it/opac/advanced?op_1=and&field_4=title&lop_4=1&value_4=&field_5=autha&lop_5=1&value_5=garbarino+paola&field_6=q&lop_6=1&value_6=&field_7=home-lib&lop_7=1&value_7=&submit=&sort=score&page=20
-10:27:53 [191/202] Biblioteca dei Musei civici di Cremona        letto     voci=  0 utili= 0 sezione avvisi non trovata
-10:27:56   inizio Biblioteca comunale https://www.unionecenturiati.cr.it/biblioteca-comunale-malagnino/
-10:27:56 [192/202] Biblioteca comunale                           non letto voci=  0 utili= 0 il sito blocca le visite automatiche (errore 403)
-10:27:57 [193/202] Centro fumetto Andrea Pazienza                letto     voci=  0 utili= 0 sezione avvisi non trovata
-10:27:57 [194/202] Libreria civica                               letto     voci=  5 utili= 0 
-10:28:06 [195/202] "G. ROMANI" (Casalmaggiore)                   letto     voci=136 utili= 0 
-10:28:12 [196/202] ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTE letto     voci= 27 utili= 0 
-10:28:14 [197/202] I.I.S. "G. GALILEI (Crema)                    letto     voci= 58 utili= 0 
-10:28:26 [198/202] Biblioteca comunale                           letto     voci=  5 utili= 0 
-10:28:26 [199/202] Biblioteca del Museo Civico                   letto     voci=124 utili= 0 
-10:28:37 [200/202] Biblioteca comunale di San Bassano            letto     voci= 94 utili= 0 
-10:28:38 [201/202] ISTRUZIONE SECONDARIA SUPERIORE - 'G. GALILEI letto     voci= 58 utili= 0 
-10:28:41 [202/202] IC "RITA LEVI-MONTALCINI" (Monte Cremasco)    letto     voci= 85 utili= 8 
-10:28:59 ANAC pubblicità legale: 0 avvisi letti, 0 utili
-10:29:03 Sintel Lombardia: 19 avvisi letti, 1 utili
-10:29:03 FINE: 7 avvisi utili, 214/260 siti letti, 1558 richieste, 9 min
+05:40:25 Cremona: 184 enti {'Altro ente': 19, 'Comune': 112, 'Scuola': 53}
+05:40:25   inizio Comune di Acquanegra Cremonese https://www.comune.acquanegra.cr.it/
+05:40:25   inizio Comune di Agnadello https://www.comune.agnadello.cr.it/
+05:40:25   inizio Comune di Annicco https://www.comune.annicco.cr.it/
+05:40:25   inizio Comune di Azzanello https://www.comune.azzanello.cr.it/
+05:40:25   inizio Comune di Bagnolo Cremasco https://www.comune.bagnolocremasco.cr.it/
+05:40:25   inizio Comune di Bonemerse http://www.comune.bonemerse.cr.it/
+05:40:25   inizio Comune di Bordolano https://www.comune.bordolano.cr.it/
+05:40:25   inizio Comune di Castelverde https://www.comune.castelverde.cr.it/
+05:40:25   inizio Comune di Calvatone https://www.comune.calvatone.cr.it/
+05:40:25   inizio Comune di Camisano https://comune.camisano.cr.it/
+05:40:33   inizio Comune di Campagnola Cremasca https://www.comune.campagnolacremasca.cr.it/
+05:40:33 [1/179] Comune di Calvatone                           letto     voci= 17 utili= 0 
+05:40:41   inizio Comune di Capergnanica https://www.comune.capergnanica.cr.it/
+05:40:41 [2/179] Comune di Castelverde                         letto     voci=  7 utili= 0 
+05:40:41   inizio Comune di Cappella De' Picenardi https://www.comune.cappelladepicenardi.cr.it/
+05:40:41 [3/179] Comune di Bonemerse                           letto     voci= 55 utili= 0 
+05:40:45   inizio Comune di Capralba https://www.comune.capralba.cr.it/
+05:40:45 [4/179] Comune di Bagnolo Cremasco                    letto     voci= 51 utili= 0 
+05:40:47   inizio Comune di Casalbuttano Ed Uniti https://www.comune.casalbuttanoeduniti.cr.it/
+05:40:47 [5/179] Comune di Azzanello                           letto     voci= 37 utili= 0 
+05:40:52   inizio Comune di Casale Cremasco-vidolasco https://www.comune.casalecremascovidolasco.cr.it/
+05:40:52 [6/179] Comune di Campagnola Cremasca                 letto     voci=  8 utili= 0 
+05:40:55   inizio Comune di Casaletto Ceredano https://www.comune.casalettoceredano.cr.it/
+05:40:55 [7/179] Comune di Capergnanica                        letto     voci= 17 utili= 0 
+05:40:59   inizio Comune di Casaletto di Sopra https://www.comune.casalettodisopra.cr.it/
+05:40:59 [8/179] Comune di Capralba                            letto     voci=  6 utili= 0 
+05:41:01   inizio Comune di Casaletto Vaprio https://www.comune.casalettovaprio.cr.it/
+05:41:01 [9/179] Comune di Camisano                            letto     voci= 25 utili= 0 
+05:41:07   inizio Comune di Casalmaggiore https://www.comune.casalmaggiore.cr.it/
+05:41:07 [10/179] Comune di Annicco                             letto     voci= 15 utili= 0 
+05:41:10   inizio Comune di Casalmorano https://www.comune.casalmorano.cr.it/
+05:41:10 [11/179] Comune di Casaletto Ceredano                  letto     voci= 41 utili= 0 
+05:41:12   inizio Comune di Pozzaglio ed Uniti https://www.comune.pozzaglio.cr.it/
+05:41:12 [12/179] Comune di Casaletto di Sopra                  letto     voci= 16 utili= 0 
+05:41:13   inizio Comune di Casteldidone https://www.comune.casteldidone.cr.it/
+05:41:13 [13/179] Comune di Casalbuttano Ed Uniti               letto     voci= 23 utili= 0 
+05:41:13   inizio Comune di Castel Gabbiano https://www.comune.castelgabbiano.cr.it/
+05:41:13 [14/179] Comune di Pozzaglio ed Uniti                  non letto voci=  0 utili= 0 bloccato da robots.txt
+05:41:14   inizio Comune di Castelleone https://www.comune.castelleone.cr.it/
+05:41:14 [15/179] Comune di Cappella De' Picenardi              letto     voci= 19 utili= 0 
+05:41:15   inizio Comune di Castelvisconti https://www.comune.castelvisconti.cr.it/
+05:41:15 [16/179] Comune di Bordolano                           letto     voci= 20 utili= 0 
+05:41:16   inizio Comune di Cella Dati https://www.comune.celladati.cr.it/
+05:41:16 [17/179] Comune di Castelvisconti                      non letto voci=  0 utili= 0 bloccato da robots.txt
+05:41:18   inizio Comune di Chieve https://www.comune.chieve.cr.it/
+05:41:18 [18/179] Comune di Casalmaggiore                       letto     voci= 46 utili= 0 
+05:41:20   inizio Comune di Cicognolo https://www.comune.cicognolo.cr.it/
+05:41:20 [19/179] Comune di Acquanegra Cremonese                letto     voci=112 utili= 0 
+05:41:22   inizio Comune di Cingia De' Botti https://www.comune.cingiadebotti.cr.it/
+05:41:22 [20/179] Comune di Cella Dati                          letto     voci=  6 utili= 0 
+05:41:24   inizio Comune di Corte de' Cortesi con Cignone https://www.comune.cortedecortesiconcignone.cr.it/
+05:41:24 [21/179] Comune di Casteldidone                        letto     voci= 22 utili= 0 
+05:41:26   inizio Comune di Corte de' Frati https://www.comune.cortedefrati.cr.it/
+05:41:26 [22/179] Comune di Cicognolo                           non letto voci=  0 utili= 0 bloccato da robots.txt
+05:41:26   inizio Comune di Credera Rubbiano https://www.comune.crederarubbiano.cr.it/
+05:41:26 [23/179] Comune di Castel Gabbiano                     letto     voci=  8 utili= 0 
+05:41:28   inizio Comune di Crema https://www.comune.crema.cr.it/
+05:41:28 [24/179] Comune di Agnadello                           letto     voci= 45 utili= 0 
+05:41:29   inizio Comune di Cremona https://www.comune.cremona.it/
+05:41:29 [25/179] Comune di Casaletto Vaprio                    letto     voci= 22 utili= 0 
+05:41:32   inizio Comune di Cremosano https://www.comune.cremosano.cr.it/
+05:41:32 [26/179] Comune di Chieve                              letto     voci= 67 utili= 0 
+05:41:33   inizio Comune di Crotta d'Adda https://www.comune.crottadadda.cr.it/
+05:41:33 [27/179] Comune di Casale Cremasco-vidolasco           letto     voci= 91 utili= 0 
+05:41:34   inizio Comune di Cumignano sul Naviglio https://www.comune.cumignano.cr.it/
+05:41:34 [28/179] Comune di Crotta d'Adda                       non letto voci=  0 utili= 0 bloccato da robots.txt
+05:41:36   inizio Comune di Derovere https://www.comune.derovere.cr.it/
+05:41:36 [29/179] Comune di Casalmorano                         letto     voci= 30 utili= 0 
+05:41:36   inizio Comune di Dovera https://www.comune.dovera.cr.it/
+05:41:36 [30/179] Comune di Corte de' Cortesi con Cignone       letto     voci= 21 utili= 0 
+05:41:40   inizio Comune di Fiesco https://www.comune.fiesco.cr.it/
+05:41:40 [31/179] Comune di Corte de' Frati                     letto     voci= 14 utili= 0 
+05:41:40   inizio Comune di Formigara https://www.comune.formigara.cr.it/
+05:41:40 [32/179] Comune di Derovere                            letto     voci=  4 utili= 0 
+05:41:45   inizio Comune di Gabbioneta Binanuova https://www.comune.gabbionetabinanuova.cr.it/
+05:41:45 [33/179] Comune di Credera Rubbiano                    letto     voci= 24 utili= 0 
+05:41:46   inizio Comune di Gadesco Pieve Delmona https://www.unionedelmona.cr.it/
+05:41:46 [34/179] Comune di Fiesco                              letto     voci= 39 utili= 0 
+05:41:47   inizio Comune di Genivolta https://www.comune.genivolta.cr.it/
+05:41:47 [35/179] Comune di Cingia De' Botti                    letto     voci=154 utili= 0 
+05:41:49   inizio Comune di Gerre de' Caprioli https://www.comune.gerredecaprioli.cr.it/
+05:41:49 [36/179] Comune di Cremosano                           letto     voci= 14 utili= 0 
+05:41:52   inizio Comune di Gombito https://www.comune.gombito.cr.it/
+05:41:52 [37/179] Comune di Formigara                           letto     voci=  8 utili= 0 
+05:41:57   inizio Comune di Grontardo https://www.comune.grontardo.cr.it/
+05:41:57 [38/179] Comune di Cumignano sul Naviglio              letto     voci= 10 utili= 0 
+05:41:57   inizio Comune di Grumello Cremonese ed Uniti https://www.grumellocremonese.it/
+05:41:57 [39/179] Comune di Gadesco Pieve Delmona               letto     voci=  9 utili= 0 
+05:41:58   inizio Comune di Gussola https://www.comune.gussola.cr.it/
+05:41:58 [40/179] Comune di Castelleone                         letto     voci=663 utili= 0 
+05:41:58   inizio Comune di Isola Dovarese https://www.comune.isoladovarese.cr.it/
+05:41:58 [41/179] Comune di Dovera                              letto     voci= 45 utili= 0 
+05:42:02   inizio Comune di Izano https://www.comune.izano.cr.it/
+05:42:02 [42/179] Comune di Gerre de' Caprioli                  letto     voci= 69 utili= 0 
+05:42:03   inizio Comune di Madignano https://www.comune.madignano.cr.it/
+05:42:03 [43/179] Comune di Izano                               non letto voci=  0 utili= 0 bloccato da robots.txt
+05:42:04   inizio Comune di Malagnino https://www.comune.malagnino.cr.it/
+05:42:04 [44/179] Comune di Grumello Cremonese ed Uniti         non letto voci=  0 utili= 0 errore 520
+05:42:04   inizio Comune di Martignana di Po https://www.comune.martignanadipo.cr.it/
+05:42:04 [45/179] Comune di Madignano                           non letto voci=  0 utili= 0 bloccato da robots.txt
+05:42:05   inizio Comune di Monte Cremasco https://www.comune.montecremasco.cr.it/
+05:42:05 [46/179] Comune di Crema                               letto     voci=119 utili= 0 
+05:42:06   inizio Comune di Montodine https://www.comune.montodine.cr.it/
+05:42:06 [47/179] Comune di Isola Dovarese                      letto     voci= 22 utili= 0 
+05:42:14   inizio Comune di Moscazzano https://www.comune.moscazzano.cr.it/
+05:42:14 [48/179] Comune di Martignana di Po                    letto     voci= 21 utili= 0 
+05:42:15   inizio Comune di Motta Baluffi https://comune.mottabaluffi.cr.it/
+05:42:15 [49/179] Comune di Grontardo                           letto     voci= 23 utili= 0 
+05:42:16   inizio Comune di Offanengo https://www.comune.offanengo.cr.it/
+05:42:16 [50/179] Comune di Gussola                             letto     voci= 36 utili= 0 
+05:42:16   inizio Comune di Olmeneta https://www.comune.olmeneta.cr.it/
+05:42:16 [51/179] Comune di Gombito                             letto     voci= 30 utili= 0 
+05:42:20   inizio Comune di Ostiano https://www.comune.ostiano.cr.it/
+05:42:20 [52/179] Comune di Gabbioneta Binanuova                letto     voci= 32 utili= 0 
+05:42:26   inizio Comune di Paderno Ponchielli https://www.comunedipadernoponchielli.cr.it/
+05:42:26 [53/179] Comune di Motta Baluffi                       letto     voci= 29 utili= 0 
+05:42:28   inizio Comune di Palazzo Pignano https://www.comune.palazzopignano.cr.it/
+05:42:28 [54/179] Comune di Olmeneta                            letto     voci=  8 utili= 0 
+05:42:29   inizio Comune di Pandino https://www.comune.pandino.cr.it/
+05:42:29 [55/179] Comune di Offanengo                           letto     voci=  7 utili= 0 
+05:42:29   inizio Comune di Pescarolo Ed Uniti https://www.comune.pescaroloeduniti.cr.it/
+05:42:29 [56/179] Comune di Palazzo Pignano                     non letto voci=  0 utili= 0 bloccato da robots.txt
+05:42:29   inizio Comune di Pessina Cremonese https://www.comune.pessinacremonese.cr.it/
+05:42:29 [57/179] Comune di Moscazzano                          letto     voci=  3 utili= 0 
+05:42:30   inizio Comune di Pianengo https://www.comune.pianengo.cr.it/
+05:42:30 [58/179] Comune di Malagnino                           letto     voci= 83 utili= 0 
+05:42:32   inizio Comune di Pieranica https://www.comune.pieranica.cr.it/
+05:42:32 [59/179] Comune di Monte Cremasco                      letto     voci= 46 utili= 0 
+05:42:37   inizio Comune di Pieve D'Olmi https://www.comune.pievedolmi.cr.it/
+05:42:37 [60/179] Comune di Montodine                           letto     voci= 23 utili= 0 
+05:42:41   inizio Comune di Pieve San Giacomo https://www.comune.pievesangiacomo.cr.it/
+05:42:41 [61/179] Comune di Paderno Ponchielli                  letto     voci= 15 utili= 0 
+05:42:43   inizio Comune di Pizzighettone https://www.comune.pizzighettone.cr.it/
+05:42:43 [62/179] Comune di Pescarolo Ed Uniti                  letto     voci=  7 utili= 0 
+05:42:47   inizio Comune di Quintano https://www.comune.quintano.cr.it/
+05:42:47 [63/179] Comune di Pandino                             letto     voci= 26 utili= 0 
+05:42:49   inizio Comune di Ricengo https://www.comune.ricengo.cr.it/
+05:42:49 [64/179] Comune di Pianengo                            letto     voci= 13 utili= 0 
+05:42:52   inizio Comune di Ripalta Arpina https://www.comune.ripaltaarpina.cr.it/
+05:42:52 [65/179] Comune di Pessina Cremonese                   letto     voci= 39 utili= 0 
+05:42:54   inizio Comune di Ripalta Cremasca https://www.comune.ripaltacremasca.cr.it/
+05:42:54 [66/179] Comune di Pieranica                           letto     voci= 40 utili= 0 
+05:42:54   inizio Comune di Ripalta Guerina https://www.comune.ripaltaguerina.cr.it/
+05:42:54 [67/179] Comune di Cremona                             letto     voci=216 utili= 0 
+05:42:56   inizio Comune di Rivarolo del Re Ed Uniti https://www.comune.rivarolodelreeduniti.cr.it/
+05:42:56 [68/179] Comune di Ripalta Arpina                      non letto voci=  0 utili= 0 bloccato da robots.txt
+05:42:56   inizio Comune di Rivolta D'Adda https://www.comune.rivoltadadda.cr.it/
+05:42:56 [69/179] Comune di Pieve San Giacomo                   letto     voci= 10 utili= 0 
+05:42:57   inizio Comune di Robecco D'Oglio https://www.comune.robeccodoglio.cr.it/
+05:42:57 [70/179] Comune di Ostiano                             letto     voci= 24 utili= 0 
+05:42:58   inizio Comune di Romanengo https://www.comune.romanengo.cr.it/
+05:42:58 [71/179] Comune di Pizzighettone                       letto     voci=  7 utili= 0 
+05:42:58   inizio Comune di Salvirola https://www.comune.salvirola.cr.it/
+05:42:58 [72/179] Comune di Robecco D'Oglio                     non letto voci=  0 utili= 0 bloccato da robots.txt
+05:43:03   inizio Comune di San Bassano https://www.comune.sanbassano.gov.it/
+05:43:03 [73/179] Comune di Ricengo                             letto     voci= 14 utili= 0 
+05:43:08   inizio Comune di San Daniele Po https://www.comune.sandanielepo.cr.it/
+05:43:08 [74/179] Comune di San Bassano                         non letto voci=  0 utili= 0 sito irraggiungibile
+05:43:10   inizio Comune di San Giovanni In Croce http://www.comune.sangiovanniincroce.cr.it/
+05:43:10 [75/179] Comune di Romanengo                           letto     voci=  7 utili= 0 
+05:43:10   inizio Comune di San Martino del Lago https://www.comune.sanmartinodellago.cr.it/
+05:43:10 [76/179] Comune di Ripalta Guerina                     letto     voci= 11 utili= 0 
+05:43:11   inizio Comune di Scandolara Ravara https://comune.scandolararavara.cr.it/
+05:43:11 [77/179] Comune di Rivolta D'Adda                      letto     voci= 40 utili= 0 
+05:43:11   inizio Comune di Scandolara Ripa D'Oglio https://www.comune.scandolararipadoglio.cr.it/
+05:43:11 [78/179] Comune di Ripalta Cremasca                    letto     voci= 30 utili= 0 
+05:43:15   inizio Comune di Sergnano https://comune.sergnano.cr.it/
+05:43:15 [79/179] Comune di Pieve D'Olmi                        letto     voci=144 utili= 0 
+05:43:16   inizio Comune di Sesto Ed Uniti https://www.comune.sestoeduniti.cr.it/
+05:43:16 [80/179] Comune di Rivarolo del Re Ed Uniti            letto     voci= 27 utili= 0 
+05:43:16   inizio Comune di Solarolo Rainerio https://www.comune.solarolorainerio.cr.it/
+05:43:16 [81/179] Comune di San Daniele Po                      letto     voci= 37 utili= 0 
+05:43:22   inizio Comune di Soncino https://www.comune.soncino.cr.it/
+05:43:22 [82/179] Comune di Scandolara Ravara                   letto     voci= 26 utili= 0 
+05:43:24   inizio Comune di Soresina https://www.comune.soresina.cr.it/
+05:43:24 [83/179] Comune di Salvirola                           letto     voci= 42 utili= 0 
+05:43:25   inizio Comune di Sospiro https://www.comune.sospiro.cr.it/
+05:43:25 [84/179] Comune di Scandolara Ripa D'Oglio             letto     voci= 22 utili= 0 
+05:43:27   inizio Comune di Spinadesco https://www.comune.spinadesco.cr.it/
+05:43:27 [85/179] Comune di Sesto Ed Uniti                      letto     voci=  9 utili= 0 
+05:43:27   inizio Comune di Spineda https://www.comune.spineda.cr.it/
+05:43:27 [86/179] Comune di San Giovanni In Croce               letto     voci= 25 utili= 0 
+05:43:28   inizio Comune di Spino d'Adda https://www.comune.spinodadda.cr.it/
+05:43:28 [87/179] Comune di Solarolo Rainerio                   letto     voci= 31 utili= 0 
+05:43:35   inizio Comune di Stagno Lombardo https://www.comune.stagnolombardo.cr.it/
+05:43:35 [88/179] Comune di Sospiro                             letto     voci=  3 utili= 0 
+05:43:36   inizio Comune di Cappella Cantone https://www.comune.cappellacantone.cr.it/
+05:43:36 [89/179] Comune di Quintano                            letto     voci= 43 utili= 0 
+05:43:38   inizio Comune di Ticengo https://www.comune.ticengo.cr.it/
+05:43:38 [90/179] Comune di Spineda                             letto     voci= 15 utili= 0 
+05:43:38   inizio Comune di Torlino Vimercati https://www.comune.torlinovimercati.cr.it/
+05:43:38 [91/179] Comune di Sergnano                            letto     voci= 10 utili= 0 
+05:43:41   inizio Comune di Tornata https://www.comune.tornata.cr.it/
+05:43:41 [92/179] Comune di Soresina                            letto     voci= 54 utili= 0 
+05:43:41   inizio Comune di Torre De' Picenardi https://www.comune.torredepicenardi.cr.it/
+05:43:41 [93/179] Comune di Soncino                             letto     voci= 39 utili= 0 
+05:43:48   inizio Comune di Torricella del Pizzo https://www.comune.torricelladelpizzo.cr.it/
+05:43:48 [94/179] Comune di Stagno Lombardo                     letto     voci= 17 utili= 0 
+05:43:49   inizio Comune di Trescore Cremasco https://www.comune.trescorecremasco.cr.it/
+05:43:49 [95/179] Comune di San Martino del Lago                letto     voci=  0 utili= 0 
+05:43:51   inizio Comune di Trigolo https://www.comune.trigolo.cr.it/
+05:43:51 [96/179] Comune di Ticengo                             letto     voci=  4 utili= 0 
+05:43:53   inizio Comune di Vaiano Cremasco https://www.comune.vaianocremasco.cr.it/
+05:43:53 [97/179] Comune di Tornata                             letto     voci=  3 utili= 0 
+05:43:54   inizio Comune di Vailate https://www.comune.vailate.cr.it/
+05:43:54 [98/179] Comune di Spino d'Adda                        letto     voci= 14 utili= 0 
+05:43:59   inizio Comune di Vescovato https://www.comune.vescovato.cr.it/
+05:43:59 [99/179] Comune di Torricella del Pizzo                letto     voci= 30 utili= 0 
+05:44:00   inizio Comune di Volongo https://www.comune.volongo.cr.it/
+05:44:00 [100/179] Comune di Vescovato                           non letto voci=  0 utili= 0 bloccato da robots.txt
+05:44:07   inizio Comune di Voltido https://www.comune.voltido.cr.it/
+05:44:07 [101/179] Comune di Genivolta                           non letto voci=  0 utili= 0 sito irraggiungibile
+05:44:07   inizio Comune di Piadena Drizzona https://www.comunepiadenadrizzona.cr.it/
+05:44:07 [102/179] Comune di Trescore Cremasco                   letto     voci= 42 utili= 0 
+05:44:08   inizio Consorzio Casalasco Servizi Sociali https://www.concass.it/
+05:44:08 [103/179] Comune di Trigolo                             letto     voci= 12 utili= 0 
+05:44:09   inizio Azienda Speciale Consortile del Distretto Sociale  https://www.aziendasocialecr.it/
+05:44:09 [104/179] Comune di Piadena Drizzona                    letto     voci=  0 utili= 0 sezione avvisi non trovata
+05:44:10   inizio Unione Lombarda dei Comuni Oglio - Ciria https://www.unionedeicomuni.cr.it/
+05:44:10 [105/179] Comune di Torlino Vimercati                   letto     voci= 17 utili= 0 
+05:44:13   inizio Unione di Comuni Lombarda Casalbuttano ed Uniti e  https://www.unionecacobo.it/
+05:44:13 [106/179] Comune di Cappella Cantone                    letto     voci= 27 utili= 0 
+05:44:15   inizio Unione di Comuni Lombarda Foedus https://www.uclfoedus.it/
+05:44:15 [107/179] Comune di Voltido                             letto     voci=  6 utili= 0 
+05:44:15   inizio Unione di Comuni Lombarda Terrae Nobilis http://www.unioneterraenobilis.cr.it/
+05:44:15 [108/179] Comune di Volongo                             letto     voci= 64 utili= 0 
+05:44:17   inizio Unione di Comuni Lombarda Unione del Delmona https://www.unionedelmona.cr.it/
+05:44:17 [109/179] Comune di Torre De' Picenardi                 letto     voci= 36 utili= 0 
+05:44:19   inizio Unione Dei Comuni Centuriati di Bonemerse e Malagn https://www.unionecenturiati.cr.it/
+05:44:19 [110/179] Unione di Comuni Lombarda Terrae Nobilis      non letto voci=  0 utili= 0 sito irraggiungibile
+05:44:22   inizio Unione Dei Comuni Lombarda Dei Fontanili https://unionedeicomunilombardadeifontanili.cr.it/
+05:44:22 [111/179] Unione di Comuni Lombarda Foedus              letto     voci=  6 utili= 0 
+05:44:22   inizio Unione Dei Comuni Lombarda Terrae Fluminis https://www.unioneterraefluminis.cr.it/
+05:44:22 [112/179] Unione Lombarda dei Comuni Oglio - Ciria      letto     voci= 14 utili= 0 
+05:44:25   inizio Unione Lombarda Dei Comuni di Calvatone e Tornata https://www.unionecalvatonetornata.cr.it/
+05:44:25 [113/179] Unione di Comuni Lombarda Casalbuttano ed Uni letto     voci=  5 utili= 0 
+05:44:25   inizio Unione Lombarda Soresinese https://www.unionesoresinese.it/
+05:44:25 [114/179] Consorzio Casalasco Servizi Sociali           letto     voci= 22 utili= 0 
+05:44:26   inizio Unione Lombarda Terre di Pievi e Castelli http://www.halleyweb.com/utrpvcst/hh/index.php
+05:44:26 [115/179] Unione di Comuni Lombarda Unione del Delmona  letto     voci=  9 utili= 0 
+05:44:30   inizio Unione Municipia https://unionemunicipia.it/
+05:44:30 [116/179] Unione Dei Comuni Lombarda Terrae Fluminis    letto     voci=  1 utili= 0 
+05:44:33   inizio Unione di Comuni Lombarda Palvareta Nova http://www.unionepalvaretanova.it/
+05:44:33 [117/179] Unione Dei Comuni Lombarda Dei Fontanili      letto     voci= 14 utili= 0 
+05:44:33   inizio IC CASALMAGGIORE "DIOTTI" https://www.icdiotti.edu.it/
+05:44:33 [118/179] Comune di Spinadesco                          letto     voci=150 utili= 0 
+05:44:33   inizio IC CASTELVERDE "U.FERRARI" (Casalbuttano Ed Uniti) https://www.iccastelverde.edu.it/
+05:44:33 [119/179] Unione Lombarda Dei Comuni di Calvatone e Tor letto     voci=  2 utili= 0 
+05:44:35   inizio IC SOSPIRO "G.B.PUERARI" https://www.icsospiro.edu.it/
+05:44:35 [120/179] Unione di Comuni Lombarda Palvareta Nova      letto     voci=  0 utili= 0 sezione avvisi non trovata
+05:44:36   inizio IC VESCOVATO "U.FOSCOLO" (Gadesco-Pieve Delmona) https://www.icvescovato.edu.it/
+05:44:36 [121/179] Comune di Vailate                             letto     voci= 52 utili= 0 
+05:44:38   inizio IC SONCINO "GIOVANNI XXIII" (Genivolta) https://www.icsoncino.edu.it/
+05:44:38 [122/179] Comune di Vaiano Cremasco                     letto     voci= 50 utili= 0 
+05:44:42   inizio IC PIADENA "G.M. SACCHI" (Piadena Drizzona) https://www.icpiadena.edu.it/
+05:44:42 [123/179] Unione Municipia                              letto     voci= 30 utili= 0 
+05:44:49   inizio "BRUNO MUNARI" (Crema) https://www.iismunari.edu.it/
+05:44:49 [124/179] Unione Lombarda Terre di Pievi e Castelli     letto     voci= 18 utili= 0 
+05:44:50   inizio PANDINO "VISCONTEO" https://www.icpandino.gov.it/
+05:44:50 [125/179] Unione Dei Comuni Centuriati di Bonemerse e M letto     voci=  5 utili= 0 
+05:44:52   inizio IC CREMONA UNO https://www.iccremonauno.edu.it/
+05:44:52 [126/179] IC CASTELVERDE "U.FERRARI" (Casalbuttano Ed U letto     voci=209 utili= 0 
+05:44:52   inizio I.C. GUSSOLA "DEDALO 2000" (Solarolo Rainerio) https://www.dedalo2000.it/
+05:44:52 [127/179] IC SOSPIRO "G.B.PUERARI"                      letto     voci= 16 utili= 0 
+05:44:55   inizio IC CASTELLEONE "P. SENTATI" https://www.iccastelleone.it/
+05:44:55 [128/179] PANDINO "VISCONTEO"                           non letto voci=  0 utili= 0 sito irraggiungibile
+05:44:55   inizio IC MONTODINE " E.FERMI" (Credera Rubbiano) https://www.icfermimontodine.it/
+05:44:55 [129/179] IC CASTELLEONE "P. SENTATI"                   non letto voci=  0 utili= 0 bloccato da robots.txt
+05:44:55   inizio "STANGA" (Cremona) https://www.istitutostanga.edu.it/
+05:44:55 [130/179] IC VESCOVATO "U.FOSCOLO" (Gadesco-Pieve Delmo letto     voci=  2 utili= 0 
+05:44:56   inizio IC CREMONA DUE https://www.iccremona2.edu.it/
+05:44:56 [131/179] "BRUNO MUNARI" (Crema)                        letto     voci= 13 utili= 0 
+05:44:57   inizio "P.SRAFFA" (Crema) https://www.istitutostradivari.it/
+05:44:57 [132/179] I.C. GUSSOLA "DEDALO 2000" (Solarolo Rainerio non letto voci=  0 utili= 0 sito irraggiungibile
+05:45:00   inizio IC SORESINA "G. BERTESI" https://icbertesi.edu.it/
+05:45:00 [133/179] IC CASALMAGGIORE "DIOTTI"                     letto     voci= 42 utili= 0 
+05:45:00   inizio IC TRESCORE CREMASCO (Vailate) https://ictrescorecremasco.edu.it/scuola-secondaria-di-1-grad
+05:45:00 [134/179] IC MONTODINE " E.FERMI" (Credera Rubbiano)    non letto voci=  0 utili= 0 sito irraggiungibile
+05:45:00   inizio CPIA 1 CREMONA https://www.cpiacr.edu.it/
+05:45:00 [135/179] Azienda Speciale Consortile del Distretto Soc letto     voci= 21 utili= 0 
+05:45:03   inizio IC CREMA UNO https://www.cremauno.edu.it/
+05:45:03 [136/179] IC TRESCORE CREMASCO (Vailate)                letto     voci=  0 utili= 0 sezione avvisi non trovata
+05:45:08   inizio IC CREMONA QUATTRO https://iccremonaquattro.edu.it/
+05:45:08 [137/179] CPIA 1 CREMONA                                letto     voci=  2 utili= 0 
+05:45:09   inizio "G. ROMANI" (Casalmaggiore) https://www.poloromani.edu.it/
+05:45:09 [138/179] IC PIADENA "G.M. SACCHI" (Piadena Drizzona)   letto     voci= 11 utili= 0 
+05:45:10   inizio IC PIZZIGHETTONE SAN BASSANO https://www.icpizzighettonesanbassano.edu.it/
+05:45:10 [139/179] "P.SRAFFA" (Crema)                            letto     voci= 10 utili= 0 
+05:45:22   inizio IC FALCONE BORSELLINO-OFFANENGO (Casaletto Di Sopr https://icfalbor.edu.it/
+05:45:22 [140/179] IC CREMONA DUE                                letto     voci= 10 utili= 0 
+05:45:25   inizio IC CASALMAGGIORE "G.MARCONI" https://icmarconicasalmaggiore.edu.it/
+05:45:25 [141/179] IC CREMONA UNO                                letto     voci= 19 utili= 0 
+05:45:27   inizio "J. TORRIANI" (Cremona) https://www.iistorriani.it/
+05:45:27 [142/179] IC CREMONA QUATTRO                            letto     voci=  6 utili= 0 
+05:45:28   inizio "LUIGI CHIESA" (Dovera) https://www.icspinodadda.edu.it/
+05:45:28 [143/179] IC CREMA UNO                                  letto     voci= 44 utili= 0 
+05:45:42   inizio "A. GHISLERI - BELTRAMI" (Cremona) https://iisghisleri.edu.it/
+05:45:42 [144/179] "LUIGI CHIESA" (Dovera)                       letto     voci=113 utili= 0 
+05:45:43   inizio IC "RITA LEVI-MONTALCINI" (Monte Cremasco) https://www.icbagnolocr.edu.it/
+05:45:43 [145/179] IC CASALMAGGIORE "G.MARCONI"                  letto     voci= 55 utili= 0 
+05:45:44   inizio IC SERGNANO "PRIMO LEVI" (Camisano) https://www.icsergnanoprimolevi.edu.it/
+05:45:44 [146/179] IC PIZZIGHETTONE SAN BASSANO                  letto     voci= 22 utili= 0 
+05:45:48   inizio IC CREMA TRE - NELSON MANDELA https://iccrema3.edu.it/
+05:45:48 [147/179] IC FALCONE BORSELLINO-OFFANENGO (Casaletto Di letto     voci=110 utili= 0 
+05:45:53   inizio IC RIVOLTA D'ADDA "E.CALVI" https://www.icrivoltadadda.gov.it/
+05:45:53 [148/179] IC CREMA TRE - NELSON MANDELA                 letto     voci=  3 utili= 0 
+05:45:58   inizio RACCHETTI - DA VINCI (Crema) https://www.racchettidavinci.edu.it/
+05:45:58 [149/179] IC RIVOLTA D'ADDA "E.CALVI"                   non letto voci=  0 utili= 0 sito irraggiungibile
+05:45:58   inizio I.I.S. "G. GALILEI (Crema) https://www.galileicrema.edu.it/
+05:45:58 [150/179] "A. GHISLERI - BELTRAMI" (Cremona)            letto     voci=  4 utili= 0 
+05:46:02   inizio IC CREMA DUE https://www.iccremadue.gov.it/
+05:46:02 [151/179] RACCHETTI - DA VINCI (Crema)                  letto     voci=  8 utili= 0 
+05:46:02   inizio IC CREMONA TRE https://www.iccremonatre.edu.it/
+05:46:02 [152/179] "J. TORRIANI" (Cremona)                       letto     voci= 57 utili= 0 
+05:46:07   inizio I.I.S LUCA PACIOLI (Crema) https://www.pacioli.edu.it/
+05:46:07 [153/179] IC SORESINA "G. BERTESI"                      letto     voci=111 utili= 0 
+05:46:07   inizio "ANTONIO STRADIVARI" (Cremona) https://www.scuoladiliuteria.it/
+05:46:07 [154/179] IC CREMA DUE                                  non letto voci=  0 utili= 0 sito irraggiungibile
+05:46:09   inizio L.SC.UMANE"S. ANGUISSOLA" (Cremona) https://www.liceoanguissola.edu.it/
+05:46:09 [155/179] "ANTONIO STRADIVARI" (Cremona)                letto     voci=  2 utili= 0 
+05:46:10   inizio "L.EINAUDI" (Cremona) https://www.einaudicremona.gov.it/
+05:46:10 [156/179] IC SERGNANO "PRIMO LEVI" (Camisano)           letto     voci= 17 utili= 0 
+05:46:11   inizio "G. ASELLI" (Cremona) https://www.liceoaselli.edu.it/
+05:46:11 [157/179] Unione Lombarda Soresinese                    non letto voci=  0 utili= 0 sito troppo lento (tempo scaduto)
+05:46:13   inizio "DANIELE MANIN" (Cremona) https://www.liceomanin-cr.edu.it/
+05:46:13 [158/179] I.I.S LUCA PACIOLI (Crema)                    letto     voci= 10 utili= 0 
+05:46:15   inizio Istituto Comprensivo Crema Due https://iccremadue.edu.it/
+05:46:15 [159/179] "L.EINAUDI" (Cremona)                         non letto voci=  0 utili= 0 sito irraggiungibile
+05:46:28   inizio ISTITUTO COMPRENSIVO - IC 'E.FERMI' (MONTODINE) https://www.icfermimontodine.edu.it/
+05:46:28 [160/179] IC CREMONA TRE                                letto     voci= 33 utili= 0 
+05:46:31   inizio ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTELLEON https://www.iccastelleone.edu.it/
+05:46:31 [161/179] IC SONCINO "GIOVANNI XXIII" (Genivolta)       letto     voci= 58 utili= 0 
+05:46:38   inizio ISTITUTO COMPRENSIVO - I.C.'DEDALO 2000' (GUSSOLA) https://www.dedalo2000.edu.it/
+05:46:38 [162/179] ISTITUTO COMPRENSIVO - IC 'E.FERMI' (MONTODIN letto     voci=  9 utili= 0 
+05:46:38   inizio ISTITUTO COMPRENSIVO - 'LUIGI CHIESA' https://www.icspinodadda.gov.it/
+05:46:38 [163/179] "DANIELE MANIN" (Cremona)                     letto     voci= 25 utili= 0 
+05:46:43   inizio ISTITUTO COMPRENSIVO - 'PROF.E.CALVI' https://www.icrivoltadadda.it/
+05:46:43 [164/179] ISTITUTO COMPRENSIVO - 'LUIGI CHIESA'         non letto voci=  0 utili= 0 sito irraggiungibile
+05:46:50   inizio ISTITUTO COMPRENSIVO - I.C. VISCONTEO DI PANDINO https://www.icpandino.edu.it/
+05:46:50 [165/179] "STANGA" (Cremona)                            letto     voci= 50 utili= 0 
+05:47:14   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'L.EINAUDI' https://www.einaudicremona.edu.it/
+05:47:14 [166/179] "G. ASELLI" (Cremona)                         letto     voci= 39 utili= 0 
+05:47:20   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'ANTONIO STRADIV https://www.istitutostradivari.edu.it/
+05:47:20 [167/179] ISTRUZIONE SECONDARIA SUPERIORE - 'L.EINAUDI' letto     voci= 56 utili= 0 
+05:47:23   inizio ISTRUZIONE SECONDARIA SUPERIORE - 'G. GALILEI' https://www.galileicrema.it/
+05:47:23 [168/179] Istituto Comprensivo Crema Due                letto     voci=158 utili= 0 
+05:47:27   inizio Istituto di Istruzione Superiore P. Sraffa https://www.sraffacrema.edu.it/
+05:47:27 [169/179] ISTITUTO COMPRENSIVO - I.C. VISCONTEO DI PAND letto     voci= 66 utili= 0 
+05:47:29 [170/179] ISTRUZIONE SECONDARIA SUPERIORE - 'ANTONIO ST letto     voci= 10 utili= 0 
+05:47:40 [171/179] ISTITUTO COMPRENSIVO - I.C.'DEDALO 2000' (GUS letto     voci= 85 utili= 0 
+05:47:41 [172/179] L.SC.UMANE"S. ANGUISSOLA" (Cremona)           letto     voci=119 utili= 0 
+05:47:50 [173/179] ISTITUTO COMPRENSIVO - 'PROF.E.CALVI'         letto     voci= 94 utili= 0 
+05:47:57 [174/179] Istituto di Istruzione Superiore P. Sraffa    letto     voci= 12 utili= 0 
+05:48:19 [175/179] I.I.S. "G. GALILEI (Crema)                    letto     voci= 53 utili= 0 
+05:48:31 [176/179] "G. ROMANI" (Casalmaggiore)                   letto     voci=136 utili= 0 
+05:48:32 [177/179] ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTE letto     voci= 27 utili= 0 
+05:48:46 [178/179] ISTRUZIONE SECONDARIA SUPERIORE - 'G. GALILEI letto     voci= 53 utili= 0 
+05:48:54 [179/179] IC "RITA LEVI-MONTALCINI" (Monte Cremasco)    letto     voci= 85 utili= 8 
+05:49:12 ANAC pubblicità legale: 0 avvisi letti, 0 utili
+05:49:15 Sintel Lombardia: 19 avvisi letti, 1 utili
+05:49:15 FINE: 7 avvisi utili, 156/184 siti letti, 1424 richieste, 11 min

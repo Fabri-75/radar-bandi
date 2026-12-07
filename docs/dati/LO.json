@@ -3,10 +3,10 @@
   "sigla": "LO",
   "nome": "Lodi"
  },
- "aggiornato": "2026-12-05T10:33:32.316596+00:00",
+ "aggiornato": "2026-12-07T05:56:17.263339+00:00",
  "giorni": 60,
- "durata_minuti": 4,
- "richieste": 749,
+ "durata_minuti": 6,
+ "richieste": 727,
  "righe": [
   {
    "ente": "Comune di Codogno",
@@ -42,104 +42,6 @@
  "copertura": {
   "enti": [
    {
-    "nome": "BIBLIOTECA CASA CIRCONDARIALE DI LODI",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Lodi",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca Comunale Dante Alighieri",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Cervignano d'Adda",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Casalmaiocco",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "http://www.comunedicomazzo.it/hh/index.php",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 503)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 4
-   },
-   {
-    "nome": "Biblioteca comunale 'maestro Alberto Manzi'",
-    "tipo": "Biblioteca",
-    "sito": "http://www.bibliotechelodi.it/site/elenco-biblioteche/biblioteca-comunale-di-pieve-fissiraga/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale - Agnese Corbellini",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Crespiatica",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Giacomo Dott Cavuoti",
-    "tipo": "Biblioteca",
-    "sito": "https://webopac.bibliotechelodi.it/library/Bertonico/",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 4
-   },
-   {
-    "nome": "Biblioteca comunale Giorgio La Pira",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Ospedaletto Lodigiano",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Oriana Fallaci",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Borghetto Lodigiano",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Zelo Buon Persico",
-    "tipo": "Biblioteca",
-    "sito": "https://www.cubinrete.it/zelo-buon-persico",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
     "nome": "Comune di Castelnuovo Bocca D'Adda",
     "tipo": "Comune",
     "sito": "https://www.comune.castelnuovoboccadadda.lo.it/",
@@ -148,7 +50,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 26
    },
    {
     "nome": "Comune di Comazzo",
@@ -159,7 +61,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Cornegliano Laudense",
@@ -181,7 +83,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 26
    },
    {
     "nome": "Comune di Livraga",
@@ -192,18 +94,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
-   },
-   {
-    "nome": "Comune di Lodi",
-    "tipo": "Comune",
-    "sito": "https://www.comune.lodi.it/",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
+    "secondi": 27
    },
    {
     "nome": "Comune di Maccastorna",
@@ -214,7 +105,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 26
    },
    {
     "nome": "Comune di Mairago",
@@ -225,7 +116,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 27
    },
    {
     "nome": "Comune di Meleti",
@@ -236,7 +127,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 26
    },
    {
     "nome": "Comune di Santo Stefano Lodigiano",
@@ -407,7 +298,7 @@
       "url": "https://at.cfpcons.lodi.it/"
      }
     ],
-    "voci": 255,
+    "voci": 243,
     "trovati": 0,
     "secondi": 13
    },
@@ -433,7 +324,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "Unione Nord Lodigiano",
@@ -453,7 +344,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Unione di Comuni Lombarda Oltre Adda Lodigiano",
@@ -478,138 +369,6 @@
     "voci": 3,
     "trovati": 0,
     "secondi": 9
-   },
-   {
-    "nome": "Biblioteca \"Popolare Luigi Ricca\"",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Codogno (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Cavenago D'Adda (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Massalengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di San Rocco al Porto (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Santo Stefano Lodigiano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Sordio (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale 'Luciano Giannini'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Montanaso Lombardo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Carlo Cattaneo",
-    "tipo": "Biblioteca",
-    "sito": "https://www.centrocultura.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Notizie",
-      "url": "https://www.centrocultura.it/Eventi/tabid/63/CategoryID/6/Default.aspx"
-     },
-     {
-      "nome": "Cultura",
-      "url": "https://www.centrocultura.it/Cultura.aspx"
-     },
-     {
-      "nome": "Cultura",
-      "url": "https://www.centrocultura.it/Eventi.aspx"
-     }
-    ],
-    "voci": 27,
-    "trovati": 0,
-    "secondi": 29
-   },
-   {
-    "nome": "Biblioteca comunale G. Dragoni",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Orio Litta (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Primo Levi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Mulazzano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Villanova del Sillaro",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Villanova del Sillaro (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale don Lorenzo Milani",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di San Martino In Strada (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Civica Biblioteca Laus",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Lodi Vecchio (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
    },
    {
     "nome": "Comune di Abbadia Cerreto",
@@ -669,7 +428,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 20
    },
    {
     "nome": "Comune di Boffalora d'Adda",
@@ -693,7 +452,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 9
    },
    {
     "nome": "Comune di Borghetto Lodigiano",
@@ -729,7 +488,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 12
    },
    {
     "nome": "Comune di Borgo San Giovanni",
@@ -765,7 +524,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Brembio",
@@ -837,7 +596,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 21
    },
    {
     "nome": "Comune di Casalmaiocco",
@@ -871,9 +630,9 @@
       "url": "https://www.comune.casalmaiocco.lo.it/it/news?type=3"
      }
     ],
-    "voci": 17,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 11
    },
    {
     "nome": "Comune di Casalpusterlengo",
@@ -907,7 +666,7 @@
       "url": "https://www.comune.casalpusterlengo.lo.it/it/news?type=3"
      }
     ],
-    "voci": 399,
+    "voci": 381,
     "trovati": 0,
     "secondi": 15
    },
@@ -945,7 +704,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 33
    },
    {
     "nome": "Comune di Caselle Lurani",
@@ -977,7 +736,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 35
    },
    {
     "nome": "Comune di Castelgerundo",
@@ -1029,7 +788,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 19
    },
    {
     "nome": "Comune di Castiraga Vidardo",
@@ -1061,7 +820,7 @@
     ],
     "voci": 48,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 23
    },
    {
     "nome": "Comune di Cavenago D'Adda",
@@ -1097,7 +856,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 20
    },
    {
     "nome": "Comune di Cervignano d'Adda",
@@ -1133,7 +892,7 @@
     ],
     "voci": 44,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 24
    },
    {
     "nome": "Comune di Codogno",
@@ -1167,9 +926,9 @@
       "url": "https://comune.codogno.lo.it/novita/"
      }
     ],
-    "voci": 296,
+    "voci": 283,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 39
    },
    {
     "nome": "Comune di Corno Giovine",
@@ -1205,7 +964,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 13
    },
    {
     "nome": "Comune di Corte Palasio",
@@ -1229,7 +988,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Crespiatica",
@@ -1321,7 +1080,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Graffignana",
@@ -1396,6 +1155,22 @@
     "secondi": 11
    },
    {
+    "nome": "Comune di Lodi",
+    "tipo": "Comune",
+    "sito": "https://www.comune.lodi.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://www.comune.lodi.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/2209"
+     }
+    ],
+    "voci": 24,
+    "trovati": 0,
+    "secondi": 78
+   },
+   {
     "nome": "Comune di Lodi Vecchio",
     "tipo": "Comune",
     "sito": "https://www.comune.lodivecchio.lo.it/",
@@ -1419,9 +1194,9 @@
       "url": "https://www.comune.lodivecchio.lo.it/area_letturaNotizia/pagsistema.html"
      }
     ],
-    "voci": 90,
+    "voci": 88,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 11
    },
    {
     "nome": "Comune di Maleo",
@@ -1457,7 +1232,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "Comune di Marudo",
@@ -1529,7 +1304,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 21
    },
    {
     "nome": "Comune di Merlino",
@@ -1553,7 +1328,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 22
    },
    {
     "nome": "Comune di Montanaso Lombardo",
@@ -1589,7 +1364,7 @@
     ],
     "voci": 92,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Mulazzano",
@@ -1625,7 +1400,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 22
    },
    {
     "nome": "Comune di Orio Litta",
@@ -1753,7 +1528,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Salerano Sul Lambro",
@@ -1813,7 +1588,7 @@
     ],
     "voci": 104,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 37
    },
    {
     "nome": "Comune di San Martino In Strada",
@@ -1919,9 +1694,9 @@
       "url": "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 297,
+    "voci": 283,
     "trovati": 0,
-    "secondi": 67
+    "secondi": 66
    },
    {
     "nome": "Comune di Secugnago",
@@ -1945,7 +1720,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "Comune di Senna Lodigiana",
@@ -1981,7 +1756,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Somaglia",
@@ -2015,7 +1790,7 @@
       "url": "https://www.comune.somaglia.lo.it/it/news?type=3"
      }
     ],
-    "voci": 148,
+    "voci": 135,
     "trovati": 0,
     "secondi": 12
    },
@@ -2045,7 +1820,7 @@
     ],
     "voci": 91,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Tavazzano con Villavesco",
@@ -2079,9 +1854,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 102,
+    "voci": 94,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 19
    },
    {
     "nome": "Comune di Terranova Dei Passerini",
@@ -2111,9 +1886,9 @@
       "url": "https://www.comune.terranovadeipasserini.lo.it/Menu?IDVoceMenu=216914"
      }
     ],
-    "voci": 48,
+    "voci": 46,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 10
    },
    {
     "nome": "Comune di Valera Fratta",
@@ -2145,7 +1920,7 @@
     ],
     "voci": 77,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "Comune di Zelo Buon Persico",
@@ -2233,7 +2008,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "I.I.S. CODOGNO (Lodi)",
@@ -2253,7 +2028,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "I.P. LUIGI EINAUDI DI LODI",
@@ -2277,7 +2052,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 16
    },
    {
     "nome": "I.T. AGOSTINO BASSI DI LODI",
@@ -2297,7 +2072,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 7
    },
    {
     "nome": "I.T. ANTONIO TOSI DI CODOGNO",
@@ -2321,7 +2096,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "IC - BORGHETTO LODIGIANO (Villanova Del Sillaro)",
@@ -2349,7 +2124,7 @@
     ],
     "voci": 96,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 18
    },
    {
     "nome": "IC ANTONIO GRAMSCI DI MULAZZANO",
@@ -2365,7 +2140,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "IC DI CASALPUSTERLENGO",
@@ -2389,7 +2164,7 @@
     ],
     "voci": 101,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 30
    },
    {
     "nome": "IC DI CODOGNO (San Fiorano)",
@@ -2405,7 +2180,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "IC DI LODI I",
@@ -2429,7 +2204,7 @@
     ],
     "voci": 99,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 19
    },
    {
     "nome": "IC DI LODI III",
@@ -2445,7 +2220,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 4
    },
    {
     "nome": "IC DI LODI V",
@@ -2465,7 +2240,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 14
    },
    {
     "nome": "IC DI SOMAGLIA (San Rocco Al Porto)",
@@ -2481,7 +2256,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 3
    },
    {
     "nome": "IC FEDERICO FELLINI - TAVAZZANO (Sordio)",
@@ -2497,7 +2272,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 21
    },
    {
     "nome": "IC MARIA SCOGLIO DI LIVRAGA (Senna Lodigiana)",
@@ -2521,7 +2296,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "IC ROMEO FUSARI DI CASTIGLIONE (Castiglione D'Adda)",
@@ -2537,7 +2312,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - GRAMSCI - LODI VECCHIO",
@@ -2561,7 +2336,7 @@
     ],
     "voci": 69,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO COMPLETO",
@@ -2681,7 +2456,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "Istituto Comprensivo di Lodi 2",
@@ -2713,7 +2488,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 19
    },
    {
     "nome": "LICEO GIOVANNI GANDINI DI LODI",
@@ -2757,7 +2532,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 8
    },
    {
     "nome": "LICEO MAFFEO VEGIO DI LODI",
@@ -2787,9 +2562,11 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 1,
-    "letti": 36
+    "letti": 35
    }
   ],
-  "note": []
+  "note": [
+   "Anagrafe biblioteche ICCU non raggiungibile (sito troppo lento (tempo scaduto))"
+  ]
  }
 }

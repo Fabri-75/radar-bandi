@@ -3,10 +3,10 @@
   "sigla": "LC",
   "nome": "Lecco"
  },
- "aggiornato": "2026-12-05T10:36:18.445140+00:00",
+ "aggiornato": "2026-12-07T05:57:22.189497+00:00",
  "giorni": 60,
- "durata_minuti": 8,
- "richieste": 982,
+ "durata_minuti": 10,
+ "richieste": 962,
  "righe": [
   {
    "ente": "Comune di Castello di Brianza",
@@ -130,7 +130,7 @@
    "cig": null,
    "cf": "94004460138",
    "id": "1ea76e5855ea",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "I.C.S. DON G. TICOZZI - LECCO 2",
@@ -169,84 +169,6 @@
  "copertura": {
   "enti": [
    {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Annone di Brianza",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.monticellobrianza.lc.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale \"Ilaria Alpi\"",
-    "tipo": "Biblioteca",
-    "sito": "https://www.facebook.com/biblioteca-comunale-ilaria-alpi-di-robbiate-304786819729084/",
-    "esito": "non letto",
-    "motivo": "bloccato da robots.txt",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 0
-   },
-   {
-    "nome": "Biblioteca comunale - Punto prestito",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Pasturo",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale G. Bontadini",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Carenno",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Giovanni Paolo II°",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Bulciago",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Primo Levi",
-    "tipo": "Biblioteca",
-    "sito": "http://www.osnago.net/comune/uffici/biblioteca/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 39
-   },
-   {
-    "nome": "Biblioteca del Museo civico di storia naturale Michelangelo Ambrosioni",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Merate",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
     "nome": "Comune di Airuno",
     "tipo": "Comune",
     "sito": "https://www.comune.airuno.lc.it/",
@@ -266,7 +188,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Barzago",
@@ -376,7 +298,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 27
    },
    {
     "nome": "Comune di Cesana Brianza",
@@ -393,17 +315,6 @@
     "nome": "Comune di Civate",
     "tipo": "Comune",
     "sito": "https://www.comune.civate.lc.it/",
-    "esito": "non letto",
-    "motivo": "bloccato da robots.txt",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 1
-   },
-   {
-    "nome": "Comune di Colico",
-    "tipo": "Comune",
-    "sito": "https://www.comune.colico.lc.it/",
     "esito": "non letto",
     "motivo": "bloccato da robots.txt",
     "pagine": [],
@@ -475,7 +386,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 27
    },
    {
     "nome": "Comune di Ello",
@@ -497,7 +408,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Garlate",
@@ -519,7 +430,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 27
    },
    {
     "nome": "Comune di Merate",
@@ -530,7 +441,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 3
    },
    {
     "nome": "Comune di Missaglia",
@@ -607,7 +518,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 26
    },
    {
     "nome": "Comune di Pagnona",
@@ -618,7 +529,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 2
    },
    {
     "nome": "Comune di Parlasco",
@@ -629,7 +540,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di Premana",
@@ -673,7 +584,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di Valgreghentino",
@@ -684,7 +595,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 2
    },
    {
     "nome": "Comune di Valvarrone",
@@ -695,7 +606,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 3
    },
    {
     "nome": "Comune di Varenna",
@@ -750,7 +661,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 54
+    "secondi": 60
    },
    {
     "nome": "I.C. CALOLZIOCORTE (Erve)",
@@ -827,7 +738,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 5
    },
    {
     "nome": "I.C. RITA LEVI MONTALCINI (Missaglia)",
@@ -880,7 +791,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "VITTORIO BACHELET OGGIONO",
@@ -938,346 +849,6 @@
     "secondi": 8
    },
    {
-    "nome": "Biblioteca \"Jella Lepman\"",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Cremella (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca civica \"Fortunata Valsecchi\"",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Erve (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca civica Giuseppe Panzeri",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Galbiate (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca civica Martino Fattarelli",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Colico (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca civica Uberto Pozzoli",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Lecco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca civica di Santa Maria Hoè",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Santa Maria Hoe' (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Barzano' (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Cesana Brianza (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Civate (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ello (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Paderno D'Adda (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Perledo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Primaluna (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Sirone (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.bibliotecabarzio.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Cultura",
-      "url": "https://www.bibliotecabarzio.it/index.php/eventi/"
-     }
-    ],
-    "voci": 34,
-    "trovati": 0,
-    "secondi": 4
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "http://www.lierna.net/pages/indirizzi%20utili/biblioteca/info%20biblioteca.html",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.lierna.net/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale \"Alda Merini\"",
-    "tipo": "Biblioteca",
-    "sito": "https://bibliotecadipescate.wordpress.com/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://bibliotecadipescate.wordpress.com/"
-     }
-    ],
-    "voci": 9,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale \"Giuseppe Parini\"",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Bosisio Parini (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale \"Nando Maggioni\"",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Nibionno (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale 'Italo Calvino'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Barzago (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale 'Piera De Gradi'",
-    "tipo": "Biblioteca",
-    "sito": "https://bibliotecagarlate.jimdofree.com/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://bibliotecagarlate.jimdofree.com/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 2
-   },
-   {
-    "nome": "Biblioteca comunale Alessandro Manzoni",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Merate (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Benedetto De Angelis",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Dervio (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Francesco Cherubini",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Missaglia (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Gianni Rodari",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ballabio (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Maestro Giovanni Marcucci",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Rogeno (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Monte Marenzo",
-    "tipo": "Biblioteca",
-    "sito": "https://lecco.biblioteche.it/library/monte-marenzo/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://lecco.biblioteche.it/library/monte-marenzo/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale di Sirtori",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Sirtori (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca dei Musei civici",
-    "tipo": "Biblioteca",
-    "sito": "http://www.museilecco.org/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://simulecco.it/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 4
-   },
-   {
-    "nome": "Biblioteca della Casa circondariale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.giustizia.it/giustizia/it/mg_data_view.wp?liveUid=2014DAPCARD&amp;Nome=UFF57083",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.giustizia.it/giustizia/page/it/pubblicita_legale"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.giustizia.it/giustizia/page/it/bandi_di_gara_e_contratti"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.giustizia.it/giustizia/page/it/gare_contratti_dal_1_gennaio_2024"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.giustizia.it/giustizia/page/it/amministrazione_trasparente"
-     }
-    ],
-    "voci": 6,
-    "trovati": 0,
-    "secondi": 8
-   },
-   {
-    "nome": "Biblioteca di Indovero Casargo",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Casargo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
     "nome": "Comune di Abbadia Lariana",
     "tipo": "Comune",
     "sito": "https://www.comune.abbadia-lariana.lc.it/",
@@ -1311,7 +882,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di Annone di Brianza",
@@ -1347,7 +918,7 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Barzano'",
@@ -1405,9 +976,9 @@
       "url": "https://comune.calco.lc.it/tipi_notizia/news/"
      }
     ],
-    "voci": 224,
+    "voci": 223,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 62
    },
    {
     "nome": "Comune di Calolziocorte",
@@ -1450,16 +1021,12 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.carenno.lc.it/Novita"
-     },
-     {
-      "nome": "Notizie",
       "url": "https://www.comune.carenno.lc.it/Novita/Notizie"
      }
     ],
     "voci": 38,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 33
    },
    {
     "nome": "Comune di Casargo",
@@ -1523,7 +1090,31 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 19
+   },
+   {
+    "nome": "Comune di Colico",
+    "tipo": "Comune",
+    "sito": "https://www.comune.colico.lc.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.comune.colico.lc.it/Novita/Avvisi"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.colico.lc.it/Novita"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.colico.lc.it/Novita/Notizie"
+     }
+    ],
+    "voci": 55,
+    "trovati": 0,
+    "secondi": 31
    },
    {
     "nome": "Comune di Cortenova",
@@ -1547,7 +1138,7 @@
     ],
     "voci": 41,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 25
    },
    {
     "nome": "Comune di Costa Masnaga",
@@ -1571,7 +1162,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 25
    },
    {
     "nome": "Comune di Dervio",
@@ -1607,7 +1198,7 @@
     ],
     "voci": 65,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 40
    },
    {
     "nome": "Comune di Erve",
@@ -1631,7 +1222,7 @@
     ],
     "voci": 56,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 21
    },
    {
     "nome": "Comune di Esino Lario",
@@ -1689,9 +1280,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgalbiate/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 170,
+    "voci": 167,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Introbio",
@@ -1711,7 +1302,7 @@
     ],
     "voci": 174,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 34
    },
    {
     "nome": "Comune di La Valletta Brianza",
@@ -1769,9 +1360,9 @@
       "url": "https://www.comune.lecco.it/Novita/Notizie"
      }
     ],
-    "voci": 269,
+    "voci": 222,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 59
    },
    {
     "nome": "Comune di Lierna",
@@ -1897,9 +1488,9 @@
       "url": "https://www.comune.mandello.lc.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 110,
+    "voci": 111,
     "trovati": 0,
-    "secondi": 54
+    "secondi": 49
    },
    {
     "nome": "Comune di Margno",
@@ -1923,7 +1514,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 17
    },
    {
     "nome": "Comune di Monte Marenzo",
@@ -1947,7 +1538,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Montevecchia",
@@ -2007,7 +1598,7 @@
     ],
     "voci": 42,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "Comune di Nibionno",
@@ -2023,9 +1614,13 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.nibionno.lc.it/Novita"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.nibionno.lc.it/Novita/Notizie"
      }
     ],
-    "voci": 15,
+    "voci": 39,
     "trovati": 0,
     "secondi": 11
    },
@@ -2063,7 +1658,7 @@
     ],
     "voci": 48,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 10
    },
    {
     "nome": "Comune di Osnago",
@@ -2099,7 +1694,7 @@
     ],
     "voci": 155,
     "trovati": 0,
-    "secondi": 64
+    "secondi": 63
    },
    {
     "nome": "Comune di Paderno D'Adda",
@@ -2145,9 +1740,9 @@
       "url": "https://www.comune.pasturo.lc.it/Novita/Notizie"
      }
     ],
-    "voci": 33,
+    "voci": 28,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "Comune di Perledo",
@@ -2169,9 +1764,9 @@
       "url": "https://comune.perledo.lc.it/tipi_notizia/news/"
      }
     ],
-    "voci": 49,
+    "voci": 50,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 13
    },
    {
     "nome": "Comune di Pescate",
@@ -2207,7 +1802,7 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 57
+    "secondi": 54
    },
    {
     "nome": "Comune di Primaluna",
@@ -2222,16 +1817,12 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.primaluna.lc.it/Novita"
-     },
-     {
-      "nome": "Notizie",
       "url": "https://www.comune.primaluna.lc.it/Novita/Notizie"
      }
     ],
     "voci": 48,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 15
    },
    {
     "nome": "Comune di Robbiate",
@@ -2255,7 +1846,7 @@
     ],
     "voci": 142,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 15
    },
    {
     "nome": "Comune di Rogeno",
@@ -2271,7 +1862,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Santa Maria Hoe'",
@@ -2299,7 +1890,7 @@
     ],
     "voci": 61,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 16
    },
    {
     "nome": "Comune di Suello",
@@ -2323,7 +1914,7 @@
     ],
     "voci": 51,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "Comune di Taceno",
@@ -2347,7 +1938,7 @@
     ],
     "voci": 43,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Comune di Valmadrera",
@@ -2407,7 +1998,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 15
    },
    {
     "nome": "Comune di Verderio",
@@ -2435,7 +2026,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 21
    },
    {
     "nome": "Comune di Vigano'",
@@ -2459,7 +2050,7 @@
     ],
     "voci": 40,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 8
    },
    {
     "nome": "ALESSANDRO GREPPI MONTICELLO (Monticello Brianza)",
@@ -2479,7 +2070,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "ALESSANDRO MANZONI (Lecco)",
@@ -2501,9 +2092,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCPC01000A/11"
      }
     ],
-    "voci": 76,
+    "voci": 77,
     "trovati": 0,
-    "secondi": 48
+    "secondi": 62
    },
    {
     "nome": "CPIA FABRIZIO DE ANDRE' (Lecco)",
@@ -2543,7 +2134,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 22
    },
    {
     "nome": "FRANCESCO VIGANO MERATE",
@@ -2567,7 +2158,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "I.C. A. VOLTA MANDELLO D. L. (Abbadia Lariana)",
@@ -2587,7 +2178,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "I.C. BARZANO'",
@@ -2639,7 +2230,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 2
    },
    {
     "nome": "I.C. CASATENOVO",
@@ -2667,7 +2258,7 @@
     ],
     "voci": 54,
     "trovati": 0,
-    "secondi": 135
+    "secondi": 133
    },
    {
     "nome": "I.C. CERNUSCO LOMBARDONE (Lomagna)",
@@ -2695,7 +2286,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 17
    },
    {
     "nome": "I.C. CIVATE (Suello)",
@@ -2715,7 +2306,7 @@
     ],
     "voci": 75,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 14
    },
    {
     "nome": "I.C. GALBIATE",
@@ -2739,7 +2330,7 @@
     ],
     "voci": 90,
     "trovati": 0,
-    "secondi": 48
+    "secondi": 52
    },
    {
     "nome": "I.C. MOLTENO (Rogeno)",
@@ -2791,7 +2382,7 @@
     ],
     "voci": 86,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 37
    },
    {
     "nome": "I.C. ROBBIATE",
@@ -2811,7 +2402,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 10
    },
    {
     "nome": "I.C. S. GIOV. BOSCO CREMENO (Cortenova)",
@@ -2835,7 +2426,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 6
    },
    {
     "nome": "I.C. VALMADRERA",
@@ -2859,7 +2450,7 @@
     ],
     "voci": 158,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 33
    },
    {
     "nome": "I.C.S. DON G. TICOZZI - LECCO 2",
@@ -2887,7 +2478,7 @@
     ],
     "voci": 43,
     "trovati": 1,
-    "secondi": 52
+    "secondi": 46
    },
    {
     "nome": "I.I.S. \"GIOVANNI BERTACCHI\" LECCO",
@@ -2911,7 +2502,7 @@
     ],
     "voci": 44,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 18
    },
    {
     "nome": "ICS Cassago Brianza Agostino di Ippona",
@@ -2935,7 +2526,7 @@
     ],
     "voci": 42,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 31
    },
    {
     "nome": "IST. ISTR.SUP. S.TEN. VASC. A. BADONI (Lecco)",
@@ -2957,9 +2548,9 @@
       "url": "https://iisbadoni.edu.it/novita/amministrazione-trasparente-portal/"
      }
     ],
-    "voci": 23,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 45
    },
    {
     "nome": "ISTITUTO COMPRENSIVO \"FALCONE E BORSELLINO\" LECCO 1",
@@ -2981,9 +2572,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCIC827009/7/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 167,
+    "voci": 163,
     "trovati": 0,
-    "secondi": 166
+    "secondi": 156
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - DI CALOLZIOCORTE",
@@ -2999,7 +2590,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - DI COLICO",
@@ -3031,7 +2622,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. M. D'OGGIONO - OGGIONO",
@@ -3075,7 +2666,7 @@
     ],
     "voci": 63,
     "trovati": 0,
-    "secondi": 150
+    "secondi": 161
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C.S. G.CARDUCCI - OLGINATE",
@@ -3103,7 +2694,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 108
+    "secondi": 105
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC BELLANO",
@@ -3131,7 +2722,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 49
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IST. COMPRENSIVO BOSISIO PARINI",
@@ -3153,7 +2744,7 @@
       "url": "https://www.comprensivobosisio.edu.it/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 13,
+    "voci": 12,
     "trovati": 0,
     "secondi": 16
    },
@@ -3183,7 +2774,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 74
+    "secondi": 75
    },
    {
     "nome": "ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - GRAZIELLA FUMAGALLI",
@@ -3205,7 +2796,7 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LCRC02000L/7"
      }
     ],
-    "voci": 38,
+    "voci": 39,
     "trovati": 0,
     "secondi": 81
    },
@@ -3227,7 +2818,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 17
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - G.PARINI",
@@ -3245,9 +2836,9 @@
       "url": "https://isgparinilecco.edu.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 28,
+    "voci": 27,
     "trovati": 0,
-    "secondi": 79
+    "secondi": 88
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - I.S. DI CALOLZIOCORTE",
@@ -3271,7 +2862,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 68
+    "secondi": 72
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - VITTORIO BACHELET OGGIONO",
@@ -3291,7 +2882,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Ic Rita Levi - Montalcini",
@@ -3315,7 +2906,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 80
+    "secondi": 75
    },
    {
     "nome": "Istituto Comprensivo Statale di La Valletta Brianza",
@@ -3339,7 +2930,7 @@
     ],
     "voci": 67,
     "trovati": 0,
-    "secondi": 186
+    "secondi": 182
    },
    {
     "nome": "Istituto Istruzione Superiore Medardo Rosso",
@@ -3367,7 +2958,7 @@
     ],
     "voci": 294,
     "trovati": 0,
-    "secondi": 95
+    "secondi": 96
    },
    {
     "nome": "LICEO SCIENTIFICO E MUSICALE G.B. GRASSI (Lecco)",
@@ -3395,7 +2986,7 @@
     ],
     "voci": 189,
     "trovati": 0,
-    "secondi": 248
+    "secondi": 246
    },
    {
     "nome": "M.G. AGNESI (Merate)",
@@ -3415,7 +3006,7 @@
     ],
     "voci": 26,
     "trovati": 1,
-    "secondi": 108
+    "secondi": 94
    },
    {
     "nome": "MARCO POLO COLICO",
@@ -3435,7 +3026,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 10
    }
   ],
   "fonti": [
@@ -3449,9 +3040,11 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 2,
-    "letti": 23
+    "letti": 22
    }
   ],
-  "note": []
+  "note": [
+   "Anagrafe biblioteche ICCU non raggiungibile (sito troppo lento (tempo scaduto))"
+  ]
  }
 }
