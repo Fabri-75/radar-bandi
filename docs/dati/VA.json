@@ -3,10 +3,10 @@
   "sigla": "VA",
   "nome": "Varese"
  },
- "aggiornato": "2026-12-07T06:16:36.658644+00:00",
+ "aggiornato": "2026-12-08T10:49:54.227008+00:00",
  "giorni": 60,
  "durata_minuti": 9,
- "richieste": 1816,
+ "richieste": 1821,
  "righe": [
   {
    "ente": "Comune di Cardano Al Campo",
@@ -300,7 +300,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "Biblioteca comunale",
@@ -482,7 +482,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 5
    },
    {
     "nome": "Comune di Castelseprio",
@@ -537,7 +537,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 72
+    "secondi": 73
    },
    {
     "nome": "Comune di Cremenaga",
@@ -548,7 +548,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Crosio della Valle",
@@ -603,7 +603,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Gemonio",
@@ -625,7 +625,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 4
    },
    {
     "nome": "Comune di Lozza",
@@ -702,7 +702,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 1
    },
    {
     "nome": "Comune di Porto Ceresio",
@@ -724,7 +724,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 3
    },
    {
     "nome": "Comune di Ranco",
@@ -804,6 +804,17 @@
     "secondi": 1
    },
    {
+    "nome": "\"ANGELO FRATTINI\" (Varese)",
+    "tipo": "Scuola",
+    "sito": "https://www.artisticovarese.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
+   },
+   {
     "nome": "\"CARLO ALBERTO DALLA CHIESA\" (Sesto Calende)",
     "tipo": "Scuola",
     "sito": "https://www.superiorisesto.it/",
@@ -826,15 +837,15 @@
     "secondi": 3
    },
    {
-    "nome": "\"E. STEIN\" (Gavirate)",
+    "nome": "CITTA' DI LUINO - CARLO VOLONTE'",
     "tipo": "Scuola",
-    "sito": "https://www.steingavirate.edu.it/",
+    "sito": "https://www.isisluino.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "CPIA 1 VARESE (Busto Arsizio)",
@@ -845,7 +856,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "CPIA 2 VARESE",
@@ -853,6 +864,17 @@
     "sito": "https://isisvarese.it/",
     "esito": "non letto",
     "motivo": "errore 500",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "DANIELE CRESPI (Busto Arsizio)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceocrespi.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
@@ -903,17 +925,6 @@
     "secondi": 5
    },
    {
-    "nome": "I.C. BUSTO A. \" BERTACCHI\" (Busto Arsizio)",
-    "tipo": "Scuola",
-    "sito": "https://www.istitutobertacchi.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "I.C. BUSTO A. \" G.A BOSSI\" (Busto Arsizio)",
     "tipo": "Scuola",
     "sito": "https://www.icbossibusto.edu.it/",
@@ -941,6 +952,17 @@
     "sito": "https://www.cantelloscuola.gov.it/",
     "esito": "non letto",
     "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "I.C. CAVARIA \"FERMI\" (Jerago Con Orago)",
+    "tipo": "Scuola",
+    "sito": "https://www.istitutocomprensivocavaria.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
@@ -975,7 +997,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "I.C. LONATE CEP.\"S. D'ACQUISTO\" (Cairate)",
@@ -986,7 +1008,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 106
+    "secondi": 71
    },
    {
     "nome": "I.C. MALNATE \"IQBAL MASIH\"",
@@ -1044,17 +1066,6 @@
     "secondi": 5
    },
    {
-    "nome": "I.C. SARONNO \"I.MILITI \"",
-    "tipo": "Scuola",
-    "sito": "https://www.icsmiliti.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
     "nome": "I.C. SESTO CALENDE \"UNGARETTI\"",
     "tipo": "Scuola",
     "sito": "https://www.icsestocalende.gov.it/",
@@ -1064,6 +1075,17 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
+   },
+   {
+    "nome": "I.C. TRADATE \"GALILEO GALILEI\"",
+    "tipo": "Scuola",
+    "sito": "https://www.icgalileitradate.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "I.C. VEDANO OLONA \"S.PELLICO\"",
@@ -1110,17 +1132,6 @@
     "secondi": 5
    },
    {
-    "nome": "I.C.CASTRONNO E.DE AMICIS",
-    "tipo": "Scuola",
-    "sito": "https://www.istitutocomprensivocastronno.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "I.C.GERENZANO",
     "tipo": "Scuola",
     "sito": "https://www.icsgerenzano.gov.it/",
@@ -1151,29 +1162,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "I.T.I.S \"RIVA\" - SARONNO",
-    "tipo": "Scuola",
-    "sito": "https://www.itisriva.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
+    "secondi": 7
    },
    {
     "nome": "IC GAVIRATE CARDUCCI",
     "tipo": "Scuola",
     "sito": "https://www.icgavirate.edu.it/?page_id=20553",
     "esito": "non letto",
-    "motivo": "bloccato da robots.txt",
+    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 8
    },
    {
     "nome": "IC VARESE 1 \"DON RIMOLDI\"",
@@ -1231,17 +1231,6 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO - I.C. UBOLDO ' MANZONI'",
-    "tipo": "Scuola",
-    "sito": "https://www.ic-manzoni-uboldo.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "ISTITUTO COMPRENSIVO - I.C.BUSTO A. N. TOMMASEO",
     "tipo": "Scuola",
     "sito": "https://www.tommaseobusto.edu.it/",
@@ -1250,12 +1239,12 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
-    "nome": "ISTITUTO TECNICO ECONOMICO - E. MONTALE (Tradate)",
+    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'CARLO ALBERTO DALLA CHIESA'",
     "tipo": "Scuola",
-    "sito": "https://www.isismontaletradate.com/",
+    "sito": "https://www.superiorisesto.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
@@ -1275,17 +1264,6 @@
     "secondi": 107
    },
    {
-    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - JOHN M. KEYNES",
-    "tipo": "Scuola",
-    "sito": "https://www.isiskeynes.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "ITET VARESE \"DAVERIO-CASULA-NERVI\"",
     "tipo": "Scuola",
     "sito": "https://www.itetvarese.edu.it/",
@@ -1295,6 +1273,17 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 8
+   },
+   {
+    "nome": "Istituto Comprensivo Statale IQBAL MASIH Malnate",
+    "tipo": "Scuola",
+    "sito": "https://www.comprensivomalnate.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "L. SCIENT. \"SERENI\" - LUINO (Laveno-Mombello)",
@@ -1316,7 +1305,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "LICEO SCIENTIFICO \"TOSI\" - BUSTO ARSIZIO",
@@ -1327,12 +1316,23 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "LICEO SCIENTIFICO G. B. GRASSI (Saronno)",
     "tipo": "Scuola",
     "sito": "https://www.gbgrassi.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
+   },
+   {
+    "nome": "LICEO STATALE \"A. MANZONI\" - VARESE",
+    "tipo": "Scuola",
+    "sito": "https://www.liceimanzoni.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
@@ -1354,7 +1354,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 3
    },
    {
     "nome": "Consorzio Parco Alto Milanese",
@@ -1370,7 +1370,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "Consorzio della Valbossa",
@@ -1438,7 +1438,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 8
    },
    {
     "nome": "Unione dei Comuni del Medio Verbano",
@@ -1500,11 +1500,15 @@
      {
       "nome": "Trasparenza",
       "url": "https://www.comune.bardelloconmalgessoebregano.va.it/ccbdmgbn/zf/index.php/trasparenza/index/index"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.comune.bardelloconmalgessoebregano.va.it/ccbdmgbn/zf/index.php/bandi-gara/bandi-gara/bandi"
      }
     ],
-    "voci": 17,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 11
    },
    {
     "nome": "Biblioteca Civica Adolfo Buzzi",
@@ -1939,7 +1943,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "Biblioteca comunale",
@@ -2330,11 +2334,11 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.agra.va.it/c012001/zf/index.php/trasparenza"
+      "url": "https://www.comune.agra.va.it/c012001/zf/index.php/atti-generali/index/dettaglio-atto/atto/28"
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.agra.va.it/zf/index.php/trasparenza/index/index"
+      "url": "https://www.comune.agra.va.it/c012001/zf/index.php/trasparenza/index/index"
      },
      {
       "nome": "Trasparenza",
@@ -2379,7 +2383,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di Arcisate",
@@ -2425,9 +2429,9 @@
       "url": "https://www.comune.arsagoseprio.va.it/home/novita.html?categoria=/TipiNotizia/001"
      }
     ],
-    "voci": 56,
+    "voci": 54,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 67
    },
    {
     "nome": "Comune di Azzate",
@@ -2463,7 +2467,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 25
    },
    {
     "nome": "Comune di Azzio",
@@ -2515,7 +2519,7 @@
     ],
     "voci": 47,
     "trovati": 0,
-    "secondi": 44
+    "secondi": 47
    },
    {
     "nome": "Comune di Bedero Valcuvia",
@@ -2551,7 +2555,7 @@
     ],
     "voci": 48,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 10
    },
    {
     "nome": "Comune di Besano",
@@ -2585,7 +2589,7 @@
       "url": "https://www.comune.besano.va.it/menu/183177/bandi-gara"
      }
     ],
-    "voci": 11,
+    "voci": 16,
     "trovati": 0,
     "secondi": 14
    },
@@ -2619,7 +2623,7 @@
     ],
     "voci": 38,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 16
    },
    {
     "nome": "Comune di Besozzo",
@@ -2647,7 +2651,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 19
    },
    {
     "nome": "Comune di Biandronno",
@@ -2678,12 +2682,12 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://comune.biandronno.va.it/novita/3-avviso"
+      "url": "https://www.halleyweb.com/c012014/zf/index.php/organi-politico-amministrativo/index/detail/categoria/78/idOrgano/GTkRrP-Q-F"
      }
     ],
-    "voci": 30,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 50
    },
    {
     "nome": "Comune di Bisuschio",
@@ -2719,7 +2723,7 @@
     ],
     "voci": 69,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 22
    },
    {
     "nome": "Comune di Bodio Lomnago",
@@ -2767,7 +2771,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "Comune di Brenta",
@@ -2790,20 +2794,20 @@
      },
      {
       "nome": "Bandi/avvisi",
+      "url": "https://halleyweb.com/c012019/zf/index.php/provvedimenti/index/list/categoria/112/tipoProvvedimento/0/tipo/1/tipoAtto//page/10"
+     },
+     {
+      "nome": "Bandi/avvisi",
       "url": "https://comune.brenta.va.it/novita/3-avviso"
      },
      {
       "nome": "Notizie",
       "url": "https://comune.brenta.va.it/novita"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.brenta.va.it/novita/1-news"
      }
     ],
-    "voci": 14,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 44
    },
    {
     "nome": "Comune di Brezzo di Bedero",
@@ -2835,7 +2839,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Brissago Valtravaglia",
@@ -2871,7 +2875,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 19
    },
    {
     "nome": "Comune di Brunello",
@@ -2935,7 +2939,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Busto Arsizio",
@@ -2971,7 +2975,7 @@
     ],
     "voci": 28,
     "trovati": 1,
-    "secondi": 22
+    "secondi": 20
    },
    {
     "nome": "Comune di Cadegliano Viconago",
@@ -2991,7 +2995,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 8
    },
    {
     "nome": "Comune di Cantello",
@@ -3027,7 +3031,7 @@
     ],
     "voci": 68,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 42
    },
    {
     "nome": "Comune di Caravate",
@@ -3073,13 +3077,21 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Bandi/avvisi",
+      "url": "https://comune.cardanoalcampo.va.it/novita/notizia/tipologia/avviso/"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://comune.cardanoalcampo.va.it/novita/"
+     },
+     {
       "nome": "Notizie",
       "url": "https://comune.cardanoalcampo.va.it/novita/notizia/tipologia/comunicati/"
      }
     ],
-    "voci": 4,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 94
+    "secondi": 16
    },
    {
     "nome": "Comune di Carnago",
@@ -3115,7 +3127,7 @@
     ],
     "voci": 83,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Caronno Pertusella",
@@ -3187,7 +3199,7 @@
     ],
     "voci": 40,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Casciago",
@@ -3217,7 +3229,7 @@
       "url": "https://comune.casciago.va.it/amministrazione/amministrazione-trasparente-fino-al-30-settembre-2024/"
      }
     ],
-    "voci": 231,
+    "voci": 232,
     "trovati": 0,
     "secondi": 15
    },
@@ -3279,7 +3291,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Cassano Valcuvia",
@@ -3313,7 +3325,7 @@
       "url": "https://www.comune.cassanovalcuvia.va.it/zf/index.php/bandi-gara/bandi-gara/bandi"
      }
     ],
-    "voci": 27,
+    "voci": 26,
     "trovati": 0,
     "secondi": 11
    },
@@ -3411,7 +3423,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 29
    },
    {
     "nome": "Comune di Cazzago Brabbia",
@@ -3426,6 +3438,10 @@
      },
      {
       "nome": "Bandi/avvisi",
+      "url": "https://www.comune.cazzagobrabbia.va.it/c012049/zf/index.php/provvedimenti/index/list/categoria/113/page/47/tipoProvvedimento/2/tipo/2"
+     },
+     {
+      "nome": "Bandi/avvisi",
       "url": "https://www.comune.cazzagobrabbia.va.it/c012049/zf/index.php/bandi-di-gara/bandi-di-gara/bando/pdf/1/time/1662549291/year/2022/page/2/serialBando/763"
      },
      {
@@ -3437,9 +3453,9 @@
       "url": "https://www.comune.cazzagobrabbia.va.it/c012049/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/scaduti"
      }
     ],
-    "voci": 21,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Comune di Cislago",
@@ -3475,7 +3491,7 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 18
    },
    {
     "nome": "Comune di Clivio",
@@ -3571,7 +3587,7 @@
     ],
     "voci": 64,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Cuasso al Monte",
@@ -3629,9 +3645,9 @@
       "url": "https://www.comune.cugliatefabiasco.va.it/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 88,
+    "voci": 87,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Curiglia Con Monteviasco",
@@ -3699,7 +3715,7 @@
     ],
     "voci": 40,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 29
    },
    {
     "nome": "Comune di Dumenza",
@@ -3763,7 +3779,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 13
    },
    {
     "nome": "Comune di Fagnano Olona",
@@ -3787,7 +3803,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 45
    },
    {
     "nome": "Comune di Ferno",
@@ -3883,7 +3899,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 11
    },
    {
     "nome": "Comune di Gavirate",
@@ -3935,7 +3951,7 @@
     ],
     "voci": 35,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "Comune di Gerenzano",
@@ -3946,11 +3962,11 @@
     "pagine": [
      {
       "nome": "Albo",
-      "url": "https://www.comune.gerenzano.va.it/it/page/130339"
+      "url": "https://comune.gerenzano.va.it/it/page/130339"
      },
      {
       "nome": "Albo",
-      "url": "https://telegram.me/share/url?url=https://www.comune.gerenzano.va.it/it/page/130339&text=Albo%20pretorio"
+      "url": "https://telegram.me/share/url?url=https://comune.gerenzano.va.it/it/page/130339&text=Albo%20pretorio"
      },
      {
       "nome": "Albo",
@@ -3966,12 +3982,12 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.gerenzano.va.it/it/news?type=3"
+      "url": "https://comune.gerenzano.va.it/it/news?type=3"
      }
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 18
    },
    {
     "nome": "Comune di Germignaga",
@@ -4079,7 +4095,7 @@
     ],
     "voci": 160,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 28
    },
    {
     "nome": "Comune di Gorla Minore",
@@ -4103,7 +4119,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 19
    },
    {
     "nome": "Comune di Grantola",
@@ -4175,7 +4191,7 @@
     ],
     "voci": 49,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 20
    },
    {
     "nome": "Comune di Induno Olona",
@@ -4237,13 +4253,13 @@
       "url": "https://comune.ispra.va.it/novita/"
      },
      {
-      "nome": "Trasparenza",
-      "url": "https://ispra.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
+      "nome": "Notizie",
+      "url": "https://comune.ispra.va.it/novita/notizia/tipologia/comunicato-stampa/"
      }
     ],
-    "voci": 11,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 77
+    "secondi": 79
    },
    {
     "nome": "Comune di Jerago con Orago",
@@ -4279,7 +4295,7 @@
     ],
     "voci": 92,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "Comune di Lavena Ponte Tresa",
@@ -4313,9 +4329,9 @@
       "url": "https://comune.lavenapontetresa.va.it/amministrazione-trasparente/sezioni/2579174-contratti-bandi-avvisi-pubblicati-prima-dopo-1"
      }
     ],
-    "voci": 27,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 17
    },
    {
     "nome": "Comune di Laveno Mombello",
@@ -4383,7 +4399,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 23
    },
    {
     "nome": "Comune di Lonate Ceppino",
@@ -4419,7 +4435,7 @@
     ],
     "voci": 59,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 19
    },
    {
     "nome": "Comune di Lonate Pozzolo",
@@ -4489,9 +4505,9 @@
       "url": "https://www.comune.luino.va.it/amministrazione-trasparente/sezioni/1297266-bandi-gara-alienazioni-immobili"
      }
     ],
-    "voci": 111,
+    "voci": 114,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 32
    },
    {
     "nome": "Comune di Maccagno con Pino e Veddasca",
@@ -4563,7 +4579,7 @@
     ],
     "voci": 74,
     "trovati": 0,
-    "secondi": 49
+    "secondi": 61
    },
    {
     "nome": "Comune di Marchirolo",
@@ -4599,7 +4615,7 @@
     ],
     "voci": 125,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 16
    },
    {
     "nome": "Comune di Marnate",
@@ -4635,7 +4651,7 @@
     ],
     "voci": 118,
     "trovati": 2,
-    "secondi": 61
+    "secondi": 60
    },
    {
     "nome": "Comune di Mercallo",
@@ -4654,7 +4670,11 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.mercallo.va.it/zf/index.php/trasparenza/index/index"
+      "url": "https://www.comune.mercallo.va.it/c012101/zf/index.php/trasparenza/index/index"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.comune.mercallo.va.it/c012101/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
      },
      {
       "nome": "Trasparenza",
@@ -4663,15 +4683,11 @@
      {
       "nome": "Trasparenza",
       "url": "https://www.comune.mercallo.va.it/c012101/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.mercallo.va.it/c012101/zf/index.php/trasparenza/index/index/categoria/80"
      }
     ],
-    "voci": 46,
+    "voci": 40,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Mesenzana",
@@ -4707,7 +4723,7 @@
     ],
     "voci": 75,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 10
    },
    {
     "nome": "Comune di Montegrino Valtravaglia",
@@ -4739,7 +4755,7 @@
     ],
     "voci": 45,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Comune di Morazzone",
@@ -4771,7 +4787,7 @@
     ],
     "voci": 81,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 21
    },
    {
     "nome": "Comune di Olgiate Olona",
@@ -4807,7 +4823,7 @@
     ],
     "voci": 37,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 41
    },
    {
     "nome": "Comune di Origgio",
@@ -4835,7 +4851,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "Comune di Orino",
@@ -4919,7 +4935,7 @@
     ],
     "voci": 83,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di Samarate",
@@ -5001,9 +5017,9 @@
       "url": "https://www.comune.sesto-calende.va.it/novita/"
      }
     ],
-    "voci": 13,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 10
    },
    {
     "nome": "Comune di Solbiate Arno",
@@ -5037,7 +5053,7 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssolbiatearno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=96"
      }
     ],
-    "voci": 72,
+    "voci": 77,
     "trovati": 0,
     "secondi": 15
    },
@@ -5075,7 +5091,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 25
    },
    {
     "nome": "Comune di Somma Lombardo",
@@ -5103,7 +5119,7 @@
     ],
     "voci": 86,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 38
    },
    {
     "nome": "Comune di Taino",
@@ -5139,7 +5155,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 23
    },
    {
     "nome": "Comune di Tradate",
@@ -5149,21 +5165,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://comune.tradate.va.it/novita/notizia/tipologia/avviso/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.tradate.va.it/novita/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.tradate.va.it/novita/notizia/tipologia/notizie/"
+      "nome": "Home",
+      "url": "https://comune.tradate.va.it/"
      }
     ],
-    "voci": 9,
+    "voci": 3,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 109
    },
    {
     "nome": "Comune di Tronzano Lago Maggiore",
@@ -5223,7 +5231,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 15
    },
    {
     "nome": "Comune di Valganna",
@@ -5259,7 +5267,7 @@
     ],
     "voci": 45,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "Comune di Varano Borghi",
@@ -5403,7 +5411,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 25
    },
    {
     "nome": "Comune di Vergiate",
@@ -5437,9 +5445,9 @@
       "url": "https://sportellotelematico.comune.vergiate.va.it/amministrazione-trasparente/amministrazione-trasparente"
      }
     ],
-    "voci": 141,
+    "voci": 144,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 15
    },
    {
     "nome": "Comune di Viggiu",
@@ -5475,23 +5483,35 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 28
    },
    {
-    "nome": "\"ANGELO FRATTINI\" (Varese)",
+    "nome": "\"E. STEIN\" (Gavirate)",
     "tipo": "Scuola",
-    "sito": "https://www.artisticovarese.edu.it/",
+    "sito": "https://www.steingavirate.edu.it/",
     "esito": "letto",
     "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.artisticovarese.edu.it/"
+      "nome": "Albo",
+      "url": "https://www.istitutosup-gavirate.net/website/la-scuola/albo-pretorio/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://www.istitutosup-gavirate.net/website/la-scuola/albo-pretorio/bandi/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://www.istitutosup-gavirate.net/website/la-scuola/albo-pretorio/regolamenti-aggiudicazione/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://www.istitutosup-gavirate.net/website/la-scuola/albo-pretorio/"
      }
     ],
-    "voci": 1,
+    "voci": 96,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 30
    },
    {
     "nome": "\"E.TOSI\" (Busto Arsizio)",
@@ -5511,7 +5531,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "\"GIOVANNI FALCONE\" (Gallarate)",
@@ -5578,22 +5598,6 @@
     "secondi": 9
    },
    {
-    "nome": "CITTA' DI LUINO - CARLO VOLONTE'",
-    "tipo": "Scuola",
-    "sito": "https://www.isisluino.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.isisluino.edu.it/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
     "nome": "Centro Provinciale Istruzione Adulti 2 Varese",
     "tipo": "Scuola",
     "sito": "https://www.cpiavarese.edu.it/",
@@ -5603,31 +5607,11 @@
      {
       "nome": "Albo",
       "url": "https://www.cpiavarese.edu.it/albo-online/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.cpiavarese.edu.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 7,
+    "voci": 6,
     "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "DANIELE CRESPI (Busto Arsizio)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceocrespi.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.liceocrespi.edu.it/"
-     }
-    ],
-    "voci": 2,
-    "trovati": 0,
-    "secondi": 7
+    "secondi": 25
    },
    {
     "nome": "I. C. SARONNO \"A.MORO\"",
@@ -5643,7 +5627,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "I.C VARESE 5\"DANTE ALIGHIERI\"",
@@ -5675,7 +5659,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "I.C. \"E. FERMI\" (Fagnano Olona)",
@@ -5739,7 +5723,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "I.C. BISUSCHIO\" DON MILANI\"",
@@ -5763,7 +5747,23 @@
     ],
     "voci": 70,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 20
+   },
+   {
+    "nome": "I.C. BUSTO A. \" BERTACCHI\" (Busto Arsizio)",
+    "tipo": "Scuola",
+    "sito": "https://www.istitutobertacchi.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.istitutobertacchi.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "I.C. BUSTO A. \"E. CRESPI\" (Busto Arsizio)",
@@ -5799,7 +5799,7 @@
     ],
     "voci": 40,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 13
    },
    {
     "nome": "I.C. BUSTO A. \"E. DE AMICIS\" (Busto Arsizio)",
@@ -5851,7 +5851,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 26
    },
    {
     "nome": "I.C. CARONNO P. \"A.DE GASPERI\" (Caronno Pertusella)",
@@ -5974,22 +5974,6 @@
     "secondi": 7
    },
    {
-    "nome": "I.C. CAVARIA \"FERMI\" (Jerago Con Orago)",
-    "tipo": "Scuola",
-    "sito": "https://www.istitutocomprensivocavaria.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.istitutocomprensivocavaria.edu.it/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
     "nome": "I.C. COMERIO \"CAMPO DEI FIORI\" (Casciago)",
     "tipo": "Scuola",
     "sito": "https://www.iccomerio.edu.it/",
@@ -6019,7 +6003,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 12
    },
    {
     "nome": "I.C. FERNO B.CROCE (Samarate)",
@@ -6083,7 +6067,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "I.C. GALLARATE \"PONTI\"",
@@ -6099,7 +6083,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 12
    },
    {
     "nome": "I.C. GEMONIO \"E. CURTI\" (Cittiglio)",
@@ -6141,7 +6125,7 @@
       "url": "https://comprensivoparini.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 4,
+    "voci": 2,
     "trovati": 0,
     "secondi": 13
    },
@@ -6215,6 +6199,22 @@
     ],
     "voci": 22,
     "trovati": 0,
+    "secondi": 9
+   },
+   {
+    "nome": "I.C. SARONNO \"I.MILITI \"",
+    "tipo": "Scuola",
+    "sito": "https://www.icsmiliti.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icsmiliti.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
     "secondi": 8
    },
    {
@@ -6243,43 +6243,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 10
-   },
-   {
-    "nome": "I.C. TRADATE \"GALILEO GALILEI\"",
-    "tipo": "Scuola",
-    "sito": "https://www.icgalileitradate.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://lnx.icgalileitradate.edu.it/albo"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://lnx.icgalileitradate.edu.it/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://lnx.icgalileitradate.edu.it/print/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://lnx.icgalileitradate.edu.it/print/albo"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://lnx.icgalileitradate.edu.it/albo-pretorio/comitato-la-valutazione-dei-docenti"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://lnx.icgalileitradate.edu.it/albo-pretorio/bandi-e-gare"
-     }
-    ],
-    "voci": 11,
-    "trovati": 0,
-    "secondi": 28
+    "secondi": 12
    },
    {
     "nome": "I.C. UBOLDO \" MANZONI\" (Origgio)",
@@ -6295,7 +6259,7 @@
     ],
     "voci": 45,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 22
    },
    {
     "nome": "I.C.CARDANO AL CAMPO",
@@ -6319,7 +6283,23 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 38
+   },
+   {
+    "nome": "I.C.CASTRONNO E.DE AMICIS",
+    "tipo": "Scuola",
+    "sito": "https://www.istitutocomprensivocastronno.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.istitutocomprensivocastronno.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "I.C.GAZZADA \"DON CAGNOLA\" (Gazzada Schianno)",
@@ -6365,9 +6345,9 @@
       "url": "https://icmonteggialaveno.edu.it/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 29,
+    "voci": 28,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "I.C.SOLBIATE ARNO GALVALIGI (Oggiona Con Santo Stefano)",
@@ -6381,17 +6361,13 @@
       "url": "https://icgalvaligi.edu.it/novita/albo-online/"
      },
      {
-      "nome": "Notizie",
-      "url": "https://icgalvaligi.edu.it/argomento/notizie/"
-     },
-     {
       "nome": "Trasparenza",
       "url": "https://icgalvaligi.edu.it/novita/amministrazione-trasparente/"
      }
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 16
    },
    {
     "nome": "I.P.S.I.A. \"ANTONIO PARMA\" - SARONNO",
@@ -6407,7 +6383,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "I.P.S.S.C.T. \"P.VERRI\" -BUSTO ARSIZIO",
@@ -6447,7 +6423,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 23
    },
    {
     "nome": "I.S.I.S. \"DA VINCI-PASCOLI\" (Gallarate)",
@@ -6467,7 +6443,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 15
    },
    {
     "nome": "I.T.C. \"GINO ZAPPA\" - SARONNO",
@@ -6488,6 +6464,22 @@
     "voci": 36,
     "trovati": 0,
     "secondi": 44
+   },
+   {
+    "nome": "I.T.I.S \"RIVA\" - SARONNO",
+    "tipo": "Scuola",
+    "sito": "https://www.itisriva.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.itisriva.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 9
    },
    {
     "nome": "IC CARAVATE \"G. E A. FRATTINI\"",
@@ -6515,7 +6507,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 20
    },
    {
     "nome": "IC TRAVEDONA MONATE G LEVA (Travedona-Monate)",
@@ -6567,7 +6559,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 7
    },
    {
     "nome": "IST.COMP. DI VIGGIU' M. LONGHI (Saltrio)",
@@ -6631,7 +6623,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 24
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. ANGERA",
@@ -6655,7 +6647,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 24
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. AZZATE 'L. DA VINCI'",
@@ -6675,7 +6667,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 26
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. BUSTO A. 'GALILEI'",
@@ -6691,7 +6683,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. CANTELLO 'GIOVANNI XXIII'",
@@ -6713,9 +6705,9 @@
       "url": "https://cantelloscuola.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 31,
+    "voci": 30,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 15
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. CISLAGO ' ALDO MORO'",
@@ -6775,7 +6767,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. GERMIGNAGA",
@@ -6817,9 +6809,9 @@
       "url": "https://scuolemarchirolo.edu.it/argomento/notizie/"
      }
     ],
-    "voci": 14,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 27
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. MESENZANA 'D. ZURETTI'",
@@ -6839,7 +6831,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 26
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. S. 'G.P.CLERICI'",
@@ -6885,9 +6877,25 @@
       "url": "https://iccmanzonisamarate.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 16,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 13
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - I.C. UBOLDO ' MANZONI'",
+    "tipo": "Scuola",
+    "sito": "https://www.ic-manzoni-uboldo.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.ic-manzoni-uboldo.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. VEDANO OLONA 'S.PELLICO'",
@@ -6907,7 +6915,7 @@
     ],
     "voci": 95,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 24
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. VENEGONO SUP.'G. MARCONI'",
@@ -6967,7 +6975,7 @@
     ],
     "voci": 60,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 37
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC VARESE 3 VIDOLETTI",
@@ -7026,20 +7034,20 @@
     "secondi": 8
    },
    {
-    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'CARLO ALBERTO DALLA CHIESA'",
+    "nome": "ISTITUTO TECNICO ECONOMICO - E. MONTALE (Tradate)",
     "tipo": "Scuola",
-    "sito": "https://www.superiorisesto.edu.it/",
+    "sito": "https://www.isismontaletradate.com/",
     "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
+    "motivo": "",
     "pagine": [
      {
       "nome": "Home",
-      "url": "https://www.superiorisesto.edu.it/"
+      "url": "https://www.isismontaletradate.com/"
      }
     ],
-    "voci": 0,
+    "voci": 5,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 10
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'DON MILANI'",
@@ -7094,20 +7102,20 @@
     "secondi": 9
    },
    {
-    "nome": "Istituto Comprensivo Statale IQBAL MASIH Malnate",
+    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - JOHN M. KEYNES",
     "tipo": "Scuola",
-    "sito": "https://www.comprensivomalnate.edu.it/",
+    "sito": "https://www.isiskeynes.edu.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
       "nome": "Home",
-      "url": "https://www.comprensivomalnate.edu.it/"
+      "url": "https://www.isiskeynes.edu.it/"
      }
     ],
-    "voci": 1,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 4
    },
    {
     "nome": "L. ART. \"CANDIANI\" - BUSTO ARSIZIO",
@@ -7159,7 +7167,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 13
    },
    {
     "nome": "LICEO SCIENTIFICO - L. SCIENT. 'SERENI' - LUINO",
@@ -7196,22 +7204,6 @@
     "voci": 4,
     "trovati": 0,
     "secondi": 14
-   },
-   {
-    "nome": "LICEO STATALE \"A. MANZONI\" - VARESE",
-    "tipo": "Scuola",
-    "sito": "https://www.liceimanzoni.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.liceimanzoni.edu.it/"
-     }
-    ],
-    "voci": 7,
-    "trovati": 0,
-    "secondi": 10
    }
   ],
   "fonti": [
@@ -7225,7 +7217,7 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 1,
-    "letti": 69
+    "letti": 66
    }
   ],
   "note": []

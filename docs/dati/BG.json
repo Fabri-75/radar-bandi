@@ -3,10 +3,10 @@
   "sigla": "BG",
   "nome": "Bergamo"
  },
- "aggiornato": "2026-12-07T05:56:29.460791+00:00",
+ "aggiornato": "2026-12-08T10:32:09.225876+00:00",
  "giorni": 60,
- "durata_minuti": 19,
- "richieste": 3407,
+ "durata_minuti": 16,
+ "richieste": 3373,
  "righe": [
   {
    "ente": "Comune di Bergamo",
@@ -144,6 +144,46 @@
    "cf": "00684170160",
    "id": "25dabcef2e5e",
    "nuovo": false
+  },
+  {
+   "ente": "Biblioteca della Fondazione Donizetti",
+   "tipo": "Biblioteca",
+   "titolo": "Selezionati i 33 titoli finalisti de “IL LIBRO SALVATO. Uno soltanto prima del fuoco”",
+   "pubblicazione": "2026-11-28",
+   "scadenza": "2027-02-16",
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "Il progetto, che prende spunto dallo spettacolo Il fuoco era la cura che la compagnia Sotterraneo rappresenterà al Teatro Sociale il 17 e 18 febbraio, nell’ambito della rassegna Altri Percorsi, entra ora nel vivo con la seconda votazione , aperta da venerdì…"
+    },
+    {
+     "voce": "Per chi / quante ore",
+     "testo": "…letteratura italiana e straniera al romanzo del Novecento con un forte taglio civile e politico, dalla narrativa per ragazzi alla letteratura fantasy, da testi religiosi a libri che documentano la memoria storica, anche dello stesso territorio bergamasco."
+    }
+   ],
+   "motivi": [
+    "teatr",
+    "spettacol",
+    "artisti",
+    "rassegn"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://www.teatrodonizetti.it/selezionati-i-33-titoli-finalisti-de-il-libro-salvato-uno-soltanto-prima-del-fuoco/",
+   "fonti": [
+    {
+     "nome": "sito teatrodonizetti.it",
+     "link": "https://www.teatrodonizetti.it/selezionati-i-33-titoli-finalisti-de-il-libro-salvato-uno-soltanto-prima-del-fuoco/"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "",
+   "id": "f4e679efe984",
+   "nuovo": true
   },
   {
    "ente": "TREVIGLIO \"DE AMICIS\"",
@@ -393,6 +433,206 @@
     "trovati": 0
    },
    {
+    "nome": "BIBLIOTECA COMUNALE POLOLARE DI ZANDOBBIO",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Zandobbio",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Centro Cultura -Tullio Carrara",
+    "tipo": "Biblioteca",
+    "sito": "http://biblioteca.nembro.net/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Biblioteca Rita Levi Montalcini",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Curno",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica M. Valgimigli",
+    "tipo": "Biblioteca",
+    "sito": "https://www.comune.vilminore@cmscalve.bg.it/",
+    "esito": "non letto",
+    "motivo": "bloccato da robots.txt",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 1
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Barbata",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.rbbg.it/library/ADRARA-SAN-MARTINO/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.comune.berzo-san-fermo.bg,it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.sbi.bassapianura.bg.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "http://www.comune.onore.gov.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.comunepradalunga.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale \"Franco Dotti\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Azzano San Paolo",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Centrale A. Tiraboschi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Bergamo",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Don Angelo Ubiali e Martino Vitali",
+    "tipo": "Biblioteca",
+    "sito": "http://clavisbg.provincia.brescia.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 37
+   },
+   {
+    "nome": "Biblioteca comunale Il Drago Verde",
+    "tipo": "Biblioteca",
+    "sito": "https://opacbg.provincia.brescia.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 74
+   },
+   {
+    "nome": "Biblioteca comunale di Roncobello",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Roncobello",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Zanica",
+    "tipo": "Biblioteca",
+    "sito": "https://www.comune.zanica@tiscali.it/",
+    "esito": "non letto",
+    "motivo": "certificato di sicurezza non valido",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 8
+   },
+   {
+    "nome": "Biblioteca del Civico museo archeologico",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Bergamo",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca della Casa circondariale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Bergamo",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca di Azzone",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Azzone",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Spazio Cultura Civico 5",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Cologno al Serio",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
     "nome": "Comune di Arzago D'Adda",
     "tipo": "Comune",
     "sito": "https://www.comune.arzago.bg.it/",
@@ -445,7 +685,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 29
    },
    {
     "nome": "Comune di Berbenno",
@@ -492,6 +732,17 @@
     "secondi": 2
    },
    {
+    "nome": "Comune di Brignano Gera d'Adda",
+    "tipo": "Comune",
+    "sito": "https://www.comune.brignano.bg.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
     "nome": "Comune di Brumano",
     "tipo": "Comune",
     "sito": "https://www.comune.brumano.bg.it/",
@@ -533,7 +784,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 29
    },
    {
     "nome": "Comune di Castelli Calepio",
@@ -588,7 +839,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 3
    },
    {
     "nome": "Comune di Colere",
@@ -599,7 +850,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Corna Imagna",
@@ -709,7 +960,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 27
    },
    {
     "nome": "Comune di Lallio",
@@ -720,7 +971,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 1
    },
    {
     "nome": "Comune di Levate",
@@ -753,7 +1004,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 29
    },
    {
     "nome": "Comune di Moio De' Calvi",
@@ -775,7 +1026,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Mornico al Serio",
@@ -863,7 +1114,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Rota d'Imagna",
@@ -1029,50 +1280,6 @@
     "secondi": 11
    },
    {
-    "nome": "\"EDOARDO AMALDI\" (Alzano Lombardo)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceoamaldi.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 107
-   },
-   {
-    "nome": "\"ETTORE MAJORANA\" (Seriate)",
-    "tipo": "Scuola",
-    "sito": "https://www.ettoremajorana.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "\"FILIPPO LUSSANA\" (Bergamo)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceolussana.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 107
-   },
-   {
-    "nome": "\"GIOVANNI FALCONE\" (Bergamo)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceofalconebg.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 106
-   },
-   {
     "nome": "\"GIULIO NATTA\" (Bergamo)",
     "tipo": "Scuola",
     "sito": "https://www.nattabg.gov.it/",
@@ -1092,7 +1299,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
+   },
+   {
+    "nome": "\"MAIRONI DA PONTE\" (Presezzo)",
+    "tipo": "Scuola",
+    "sito": "https://www.bettyambiveri.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "\"PIETRO PALEOCAPA\" (Bergamo)",
@@ -1104,28 +1322,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 142
-   },
-   {
-    "nome": "\"SERAFINO RIVA\" (Sarnico)",
-    "tipo": "Scuola",
-    "sito": "https://www.istitutoriva.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
-    "nome": "\"SIMONE WEIL\" (Treviglio)",
-    "tipo": "Scuola",
-    "sito": "https://www.isweil.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
    },
    {
     "nome": "\"VALLE D'ARGON\" (San Paolo D'Argon)",
@@ -1233,7 +1429,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 7
    },
    {
     "nome": "BONATE SOTTO \"CLARA LEVI\" (Madone)",
@@ -1267,6 +1463,17 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
+   },
+   {
+    "nome": "COVO - L. LOTTO",
+    "tipo": "Scuola",
+    "sito": "http://www.scuolecovo.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 215
    },
    {
     "nome": "DALMINE \"A. MORO\"",
@@ -1346,17 +1553,6 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO - ZANICA ISTITUTO COMPRENSIVO",
-    "tipo": "Scuola",
-    "sito": "https://www.iczanica.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 109
-   },
-   {
     "nome": "ISTITUTO COMPRENSIVO CHIUDUNO (Bolgare)",
     "tipo": "Scuola",
     "sito": "https://www.icchiuduno.edu.it/",
@@ -1365,7 +1561,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 5
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO CONVITTO (Lovere)",
+    "tipo": "Scuola",
+    "sito": "https://www.convittolovere.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "Istituto Comprensivo De Amicis Treviglio",
@@ -1469,7 +1676,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "VILMINORE DI SCALVE",
@@ -1587,7 +1794,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "Unione dei Comuni Lombarda Alme' e Villa D'Alme'",
@@ -1647,7 +1854,522 @@
     ],
     "voci": 107,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 23
+   },
+   {
+    "nome": "BIBLIOTECA COMUNALE POPOLARE",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Villa di Serio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Comunale Maestra Maria Sofia Campana",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Ghisalba (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Don Milani",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Pontirolo Nuovo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Oltressenda Alta (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Valbondione (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica Angelo Mai e Archivi storici",
+    "tipo": "Biblioteca",
+    "sito": "http://www.bibliotecamai.org/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.bibliotecamai.org/"
+     }
+    ],
+    "voci": 6,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Biblioteca civica di Brembate",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Brembate (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Albino (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Bolgare (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Calcio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cene (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cerete (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Costa di Mezzate (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Fino del Monte (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Gazzaniga (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Gorno (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Gromo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Leffe (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Martinengo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Medolago (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Oneta (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Parre (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Piario (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Valgoglio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Valtorta (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Fornovo San Giovanni (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Osio Sotto (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Terno d'Isola (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cazzano Sant'Andrea (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.sbi.nordovest.bg.it/bedulita",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Cultura",
+      "url": "https://www.sbi.nordovest.bg.it/eventi/"
+     }
+    ],
+    "voci": 5,
+    "trovati": 0,
+    "secondi": 28
+   },
+   {
+    "nome": "Biblioteca comunale \"Don Agostino Vitali\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Morengo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Giacomo Benzoni\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Songavazzo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale 'Ermanno Olmi'",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Filago (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Bettineschi Samuele",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Colere (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Decentrata B. Ambiveri",
+    "tipo": "Biblioteca",
+    "sito": "https://biblioteche.comune.bergamo.it/library/biblioteca-betty-ambiveri",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://biblioteche.comune.bergamo.it/library/biblioteca-betty-ambiveri"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale Elisa Perani",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Casnigo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Gerolamo Villa",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Fara Gera D'Adda (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Giancarlo Ferrari",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Arcene (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Gianni Sangalli",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Antegnate (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Mario Baiettini",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Fontanella (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Monsignor Luigi Chiodi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Verdello (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale decentrata C. Caversazzi",
+    "tipo": "Biblioteca",
+    "sito": "https://bergamo.biblioteche.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://bergamo.biblioteche.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale di Colzate",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Colzate (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Gandino",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Gandino (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Rovetta",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Rovetta (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Villa D'Ogna",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Villa D'ogna (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca dell'Accademia Carrara e GAMeC",
+    "tipo": "Biblioteca",
+    "sito": "https://www.lacarrara.it/visita/servizi/biblioteca/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://lacarrara.it/museo/bandi-di-gara/"
+     },
+     {
+      "nome": "Cultura",
+      "url": "https://lacarrara.it/ricerca-eventi/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://lacarrara.it/museo/amministrazione-trasparente-e-bilancio-sociale/"
+     }
+    ],
+    "voci": 24,
+    "trovati": 0,
+    "secondi": 8
+   },
+   {
+    "nome": "Biblioteca della Fondazione Donizetti",
+    "tipo": "Biblioteca",
+    "sito": "https://www.teatrodonizetti.it/it/fondazione-teatro-donizetti/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Notizie",
+      "url": "https://www.teatrodonizetti.it/news/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://trasparenza.teatrodonizetti.it/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://trasparenza.teatrodonizetti.it/docs-category/bandi/"
+     }
+    ],
+    "voci": 28,
+    "trovati": 1,
+    "secondi": 17
+   },
+   {
+    "nome": "Biblioteca mandamentale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Caprino Bergamasco (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca naturalistica del Museo civico di scienze naturali Enrico Caffi",
+    "tipo": "Biblioteca",
+    "sito": "https://www.museoscienzebergamo.it/il-museo/biblioteca/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Cultura",
+      "url": "https://www.museoscienzebergamo.it/il-museo/eventi/"
+     }
+    ],
+    "voci": 10,
+    "trovati": 0,
+    "secondi": 9
    },
    {
     "nome": "Comune di Adrara San Martino",
@@ -1707,7 +2429,7 @@
     ],
     "voci": 53,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 51
    },
    {
     "nome": "Comune di Albano Sant'Alessandro",
@@ -1739,7 +2461,7 @@
     ],
     "voci": 74,
     "trovati": 1,
-    "secondi": 30
+    "secondi": 32
    },
    {
     "nome": "Comune di Albino",
@@ -1766,16 +2488,16 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.albino.bg.it/it/news?type=3"
+      "url": "https://comune.albino.bg.it/it/news?type=3"
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.albino.bg.it/it/menu/news"
+      "url": "https://comune.albino.bg.it/it/menu/news"
      }
     ],
-    "voci": 136,
+    "voci": 35,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 22
    },
    {
     "nome": "Comune di Algua",
@@ -1809,9 +2531,9 @@
       "url": "https://www.comune.algua.bg.it/novita/notizie/"
      }
     ],
-    "voci": 34,
+    "voci": 36,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 22
    },
    {
     "nome": "Comune di Alme'",
@@ -1869,7 +2591,7 @@
       "url": "https://www.comune.almennosanbartolomeo.bergamo.it/novita/avvisi"
      }
     ],
-    "voci": 20,
+    "voci": 24,
     "trovati": 0,
     "secondi": 14
    },
@@ -1907,7 +2629,7 @@
     ],
     "voci": 266,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 46
    },
    {
     "nome": "Comune di Alzano Lombardo",
@@ -1943,7 +2665,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "Comune di Ambivere",
@@ -1975,7 +2697,7 @@
     ],
     "voci": 66,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 27
    },
    {
     "nome": "Comune di Antegnate",
@@ -2011,7 +2733,7 @@
     ],
     "voci": 56,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Arcene",
@@ -2045,9 +2767,9 @@
       "url": "https://www.comune.arcene.bg.it/novita/notizie/"
      }
     ],
-    "voci": 12,
+    "voci": 10,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 24
    },
    {
     "nome": "Comune di Ardesio",
@@ -2081,7 +2803,7 @@
       "url": "https://www.comune.ardesio.bg.it/amministrazione-trasparente/sezioni/3415835-contratti-banca-avvisi-pubblicati-dopo-1"
      }
     ],
-    "voci": 51,
+    "voci": 50,
     "trovati": 0,
     "secondi": 64
    },
@@ -2119,7 +2841,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "Comune di Aviatico",
@@ -2155,7 +2877,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 29
    },
    {
     "nome": "Comune di Azzano San Paolo",
@@ -2191,7 +2913,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 22
    },
    {
     "nome": "Comune di Bagnatica",
@@ -2215,7 +2937,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 28
    },
    {
     "nome": "Comune di Bariano",
@@ -2237,9 +2959,9 @@
       "url": "https://www.comune.bariano.bg.it/amministrazione-trasparente-esterna"
      }
     ],
-    "voci": 103,
+    "voci": 35,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 19
    },
    {
     "nome": "Comune di Bergamo",
@@ -2273,9 +2995,9 @@
       "url": "https://www.comune.bergamo.it/novita"
      }
     ],
-    "voci": 237,
+    "voci": 154,
     "trovati": 0,
-    "secondi": 92
+    "secondi": 58
    },
    {
     "nome": "Comune di Berzo San Fermo",
@@ -2311,7 +3033,7 @@
     ],
     "voci": 53,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 23
    },
    {
     "nome": "Comune di Bianzano",
@@ -2467,7 +3189,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 43
+    "secondi": 42
    },
    {
     "nome": "Comune di Borgo di Terzo",
@@ -2527,7 +3249,7 @@
     ],
     "voci": 77,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 37
    },
    {
     "nome": "Comune di Bracca",
@@ -2625,33 +3347,9 @@
       "url": "https://www.comune.brembatedisopra.bg.it/it/news?type=2"
      }
     ],
-    "voci": 36,
+    "voci": 35,
     "trovati": 0,
-    "secondi": 20
-   },
-   {
-    "nome": "Comune di Brignano Gera d'Adda",
-    "tipo": "Comune",
-    "sito": "https://www.comune.brignano.bg.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://brignanogeradadda.halleyegov.it/redirect.html?F=MC09"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://comune.brignano.bg.it/novita/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.brignano.bg.it/novita/"
-     }
-    ],
-    "voci": 6,
-    "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "Comune di Brusaporto",
@@ -2681,7 +3379,7 @@
       "url": "https://www.comune.brusaporto.bg.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 13,
+    "voci": 16,
     "trovati": 0,
     "secondi": 11
    },
@@ -2823,7 +3521,7 @@
     ],
     "voci": 60,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 63
    },
    {
     "nome": "Comune di Camerata Cornello",
@@ -2915,7 +3613,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 33
    },
    {
     "nome": "Comune di Caprino Bergamasco",
@@ -2973,7 +3671,7 @@
       "url": "https://www.comune.caravaggio.bg.it/it/news?type=1"
      }
     ],
-    "voci": 44,
+    "voci": 47,
     "trovati": 0,
     "secondi": 21
    },
@@ -3011,7 +3709,7 @@
     ],
     "voci": 42,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 39
    },
    {
     "nome": "Comune di Casazza",
@@ -3043,7 +3741,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "Comune di Casirate D'Adda",
@@ -3077,9 +3775,9 @@
       "url": "https://comune.casirate.bg.it/it/news?type=1"
      }
     ],
-    "voci": 72,
+    "voci": 77,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 40
    },
    {
     "nome": "Comune di Casnigo",
@@ -3177,9 +3875,9 @@
       "url": "https://castelrozzone.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=11534"
      }
     ],
-    "voci": 6,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 21
    },
    {
     "nome": "Comune di Castione della Presolana",
@@ -3265,7 +3963,7 @@
       "url": "https://www.comune.cavernago.bg.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 16,
+    "voci": 8,
     "trovati": 0,
     "secondi": 13
    },
@@ -3301,9 +3999,9 @@
       "url": "https://www.comune.cene.bg.it/it/news?type=1"
      }
     ],
-    "voci": 93,
+    "voci": 97,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 29
    },
    {
     "nome": "Comune di Cerete",
@@ -3335,7 +4033,7 @@
     ],
     "voci": 43,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "Comune di Chignolo d Isola",
@@ -3355,7 +4053,7 @@
     ],
     "voci": 172,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 47
    },
    {
     "nome": "Comune di Cisano Bergamasco",
@@ -3387,7 +4085,7 @@
     ],
     "voci": 166,
     "trovati": 0,
-    "secondi": 52
+    "secondi": 51
    },
    {
     "nome": "Comune di Ciserano",
@@ -3411,7 +4109,7 @@
     ],
     "voci": 180,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 46
    },
    {
     "nome": "Comune di Cividate al Piano",
@@ -3445,9 +4143,9 @@
       "url": "https://cividatealpiano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1270"
      }
     ],
-    "voci": 15,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Clusone",
@@ -3483,7 +4181,7 @@
     ],
     "voci": 119,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 34
    },
    {
     "nome": "Comune di Cologno al Serio",
@@ -3591,7 +4289,7 @@
     ],
     "voci": 81,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 14
    },
    {
     "nome": "Comune di Cornalba",
@@ -3683,7 +4381,7 @@
     ],
     "voci": 58,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 42
    },
    {
     "nome": "Comune di Costa Valle Imagna",
@@ -3749,9 +4447,9 @@
       "url": "https://www.comune.costavolpino.bg.it/it/news?type=3"
      }
     ],
-    "voci": 22,
+    "voci": 27,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "Comune di Costa di Mezzate",
@@ -3781,7 +4479,7 @@
       "url": "https://www.comune.costadimezzate.bg.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 20,
+    "voci": 17,
     "trovati": 0,
     "secondi": 19
    },
@@ -3871,7 +4569,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Dalmine",
@@ -3905,9 +4603,9 @@
       "url": "https://www.comune.dalmine.bg.it/it/news?type=1"
      }
     ],
-    "voci": 120,
+    "voci": 121,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 38
    },
    {
     "nome": "Comune di Dossena",
@@ -3943,7 +4641,7 @@
     ],
     "voci": 48,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 11
    },
    {
     "nome": "Comune di Endine Gaiano",
@@ -4039,7 +4737,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 33
    },
    {
     "nome": "Comune di Fara Olivana Con Sola",
@@ -4065,9 +4763,9 @@
       "url": "https://www.comune.faraolivanaconsola.bg.it/Menu?IDVoceMenu=330625"
      }
     ],
-    "voci": 91,
+    "voci": 87,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "Comune di Fino del Monte",
@@ -4101,9 +4799,9 @@
       "url": "https://www.comune.finodelmonte.bg.it/Menu?IDDettaglio=224498"
      }
     ],
-    "voci": 53,
+    "voci": 51,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 15
    },
    {
     "nome": "Comune di Fiorano Al Serio",
@@ -4137,7 +4835,7 @@
       "url": "https://www.comune.fioranoalserio.bg.it/amministrazione/documenti-e-dati/bandi-di-gara/"
      }
     ],
-    "voci": 59,
+    "voci": 58,
     "trovati": 0,
     "secondi": 38
    },
@@ -4203,7 +4901,7 @@
     ],
     "voci": 35,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 38
    },
    {
     "nome": "Comune di Fornovo San Giovanni",
@@ -4239,7 +4937,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 55
+    "secondi": 36
    },
    {
     "nome": "Comune di Gandellino",
@@ -4413,9 +5111,9 @@
       "url": "https://www.comune.ghisalba.bg.it/novita"
      }
     ],
-    "voci": 30,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 14
    },
    {
     "nome": "Comune di Gorlago",
@@ -4431,7 +5129,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 36
    },
    {
     "nome": "Comune di Grassobbio",
@@ -4455,7 +5153,7 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 29
    },
    {
     "nome": "Comune di Gromo",
@@ -4491,7 +5189,7 @@
     ],
     "voci": 90,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 38
    },
    {
     "nome": "Comune di Grone",
@@ -4549,9 +5247,9 @@
       "url": "https://www.comune.grumellodelmonte.bg.it/amministrazione-trasparente-esterna"
      }
     ],
-    "voci": 179,
+    "voci": 177,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 43
    },
    {
     "nome": "Comune di Isola di Fondra",
@@ -4659,7 +5357,7 @@
     ],
     "voci": 47,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 40
    },
    {
     "nome": "Comune di Lovere",
@@ -4717,9 +5415,9 @@
       "url": "https://www.comune.lurano.bg.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 18,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 25
    },
    {
     "nome": "Comune di Luzzana",
@@ -4777,9 +5475,9 @@
       "url": "https://www.comune.madone.bg.it/amministrazione-trasparente-esterna"
      }
     ],
-    "voci": 98,
+    "voci": 108,
     "trovati": 0,
-    "secondi": 77
+    "secondi": 76
    },
    {
     "nome": "Comune di Mapello",
@@ -4803,7 +5501,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 26
    },
    {
     "nome": "Comune di Martinengo",
@@ -4827,7 +5525,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di Medolago",
@@ -4913,7 +5611,7 @@
       "url": "https://www.comune.monasterolo-del-castello.bg.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 12,
+    "voci": 11,
     "trovati": 0,
     "secondi": 14
    },
@@ -4949,9 +5647,9 @@
       "url": "https://www.comune.morengo.bg.it/novita/news"
      }
     ],
-    "voci": 44,
+    "voci": 50,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 44
    },
    {
     "nome": "Comune di Mozzanica",
@@ -4975,7 +5673,7 @@
     ],
     "voci": 93,
     "trovati": 0,
-    "secondi": 86
+    "secondi": 87
    },
    {
     "nome": "Comune di Mozzo",
@@ -5009,9 +5707,9 @@
       "url": "https://www.comune.mozzo.bg.it/amministrazione-trasparente"
      }
     ],
-    "voci": 189,
+    "voci": 188,
     "trovati": 0,
-    "secondi": 57
+    "secondi": 52
    },
    {
     "nome": "Comune di Nembro",
@@ -5081,9 +5779,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsolmoalbrembo/portale/trasparenza/trasparenzaamministrativa.aspx"
      }
     ],
-    "voci": 38,
+    "voci": 48,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 20
    },
    {
     "nome": "Comune di Oneta",
@@ -5145,9 +5843,9 @@
       "url": "https://www.comune.onore.bg.it/Menu?IDDettaglio=206805"
      }
     ],
-    "voci": 68,
+    "voci": 69,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 13
    },
    {
     "nome": "Comune di Orio Al Serio",
@@ -5183,7 +5881,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di Ornica",
@@ -5249,7 +5947,7 @@
       "url": "https://www.comune.osiosopra.bg.it/it/news?type=3"
      }
     ],
-    "voci": 21,
+    "voci": 20,
     "trovati": 0,
     "secondi": 13
    },
@@ -5287,7 +5985,7 @@
     ],
     "voci": 119,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 37
    },
    {
     "nome": "Comune di Pagazzano",
@@ -5315,7 +6013,7 @@
     ],
     "voci": 51,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Comune di Palazzago",
@@ -5337,9 +6035,9 @@
       "url": "https://comune.palazzago.bg.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 53,
+    "voci": 51,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 30
    },
    {
     "nome": "Comune di Palosco",
@@ -5391,7 +6089,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 37
    },
    {
     "nome": "Comune di Pedrengo",
@@ -5499,7 +6197,7 @@
     ],
     "voci": 45,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 10
    },
    {
     "nome": "Comune di Piario",
@@ -5522,12 +6220,12 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.piario.bg.it/novita/tipologia/notizie/"
+      "url": "https://www.comune.piario.bg.it/novita/tipologia/comunicati/"
      }
     ],
     "voci": 41,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 26
    },
    {
     "nome": "Comune di Piazza Brembana",
@@ -5561,9 +6259,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmspiazzabrembana/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
      }
     ],
-    "voci": 99,
+    "voci": 101,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "Comune di Piazzatorre",
@@ -5597,7 +6295,7 @@
       "url": "https://www.comune.piazzatorre.bg.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 32,
+    "voci": 31,
     "trovati": 0,
     "secondi": 41
    },
@@ -5695,7 +6393,7 @@
     ],
     "voci": 37,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 22
    },
    {
     "nome": "Comune di Ponteranica",
@@ -5729,9 +6427,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsponteranica/portale/albopretorio/albopretorioconsultazione.aspx?P=600"
      }
     ],
-    "voci": 211,
+    "voci": 210,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 24
    },
    {
     "nome": "Comune di Pontida",
@@ -5767,7 +6465,7 @@
     ],
     "voci": 56,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 20
    },
    {
     "nome": "Comune di Pontirolo Nuovo",
@@ -5815,7 +6513,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 28
    },
    {
     "nome": "Comune di Predore",
@@ -5847,7 +6545,7 @@
     ],
     "voci": 59,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 17
    },
    {
     "nome": "Comune di Presezzo",
@@ -5883,7 +6581,7 @@
     ],
     "voci": 45,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 27
    },
    {
     "nome": "Comune di Pumenengo",
@@ -5951,7 +6649,7 @@
     ],
     "voci": 153,
     "trovati": 0,
-    "secondi": 58
+    "secondi": 57
    },
    {
     "nome": "Comune di Riva di Solto",
@@ -5985,9 +6683,9 @@
       "url": "https://www.comune.rivadisolto.bg.it/Menu?IDVoceMenu=286449"
      }
     ],
-    "voci": 49,
+    "voci": 54,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 12
    },
    {
     "nome": "Comune di Rogno",
@@ -6045,9 +6743,9 @@
       "url": "https://www.comune.romano.bg.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 25,
+    "voci": 24,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 22
    },
    {
     "nome": "Comune di Roncobello",
@@ -6083,7 +6781,7 @@
     ],
     "voci": 70,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 42
    },
    {
     "nome": "Comune di Roncola",
@@ -6109,9 +6807,9 @@
       "url": "https://www.comune.roncola.bg.it/amministrazione-trasparente-esterna"
      }
     ],
-    "voci": 140,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 44
+    "secondi": 29
    },
    {
     "nome": "Comune di Rovetta",
@@ -6145,7 +6843,7 @@
       "url": "https://www.comune.rovetta.bg.it/novita/1-news"
      }
     ],
-    "voci": 5,
+    "voci": 3,
     "trovati": 0,
     "secondi": 13
    },
@@ -6171,7 +6869,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di San Pellegrino Terme",
@@ -6199,7 +6897,7 @@
     ],
     "voci": 47,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 20
    },
    {
     "nome": "Comune di Santa Brigida",
@@ -6271,7 +6969,7 @@
     ],
     "voci": 105,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 48
    },
    {
     "nome": "Comune di Scanzorosciate",
@@ -6371,7 +7069,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 17
    },
    {
     "nome": "Comune di Seriate",
@@ -6441,9 +7139,9 @@
       "url": "https://www.comune.serina.bg.it/novita/avvisi/"
      }
     ],
-    "voci": 144,
+    "voci": 145,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 18
    },
    {
     "nome": "Comune di Solza",
@@ -6471,7 +7169,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 32
    },
    {
     "nome": "Comune di Songavazzo",
@@ -6503,7 +7201,7 @@
     ],
     "voci": 55,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "Comune di Sotto il Monte Giovanni XXIII",
@@ -6627,7 +7325,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di Stezzano",
@@ -6721,9 +7419,9 @@
       "url": "https://comune.taleggio.bg.it/tipi_notizia/news/"
      }
     ],
-    "voci": 45,
+    "voci": 46,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 26
    },
    {
     "nome": "Comune di Tavernola Bergamasca",
@@ -6755,7 +7453,7 @@
     ],
     "voci": 35,
     "trovati": 0,
-    "secondi": 59
+    "secondi": 62
    },
    {
     "nome": "Comune di Terno d'Isola",
@@ -6835,7 +7533,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 24
    },
    {
     "nome": "Comune di Torre de' Roveri",
@@ -6871,7 +7569,7 @@
     ],
     "voci": 85,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 25
    },
    {
     "nome": "Comune di Treviglio",
@@ -6903,7 +7601,7 @@
     ],
     "voci": 95,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 44
    },
    {
     "nome": "Comune di Treviolo",
@@ -6937,7 +7635,7 @@
       "url": "https://www.comune.treviolo.bg.it/it/menu/news"
      }
     ],
-    "voci": 35,
+    "voci": 33,
     "trovati": 0,
     "secondi": 15
    },
@@ -6975,7 +7673,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 22
    },
    {
     "nome": "Comune di Urgnano",
@@ -6991,7 +7689,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 30
    },
    {
     "nome": "Comune di Val Brembilla",
@@ -7063,7 +7761,7 @@
     ],
     "voci": 63,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 28
    },
    {
     "nome": "Comune di Valbrembo",
@@ -7127,7 +7825,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 47
    },
    {
     "nome": "Comune di Valleve",
@@ -7163,7 +7861,7 @@
     ],
     "voci": 45,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Valnegra",
@@ -7259,7 +7957,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "Comune di Verdello",
@@ -7287,7 +7985,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Vertova",
@@ -7323,7 +8021,7 @@
     ],
     "voci": 61,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 18
    },
    {
     "nome": "Comune di Viadanica",
@@ -7359,7 +8057,7 @@
     ],
     "voci": 35,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 38
    },
    {
     "nome": "Comune di Vigano San Martino",
@@ -7381,9 +8079,9 @@
       "url": "https://www.comune.vigano-san-martino.bg.it/novita/1-news"
      }
     ],
-    "voci": 34,
+    "voci": 36,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 20
    },
    {
     "nome": "Comune di Vigolo",
@@ -7410,12 +8108,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvigolo/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=80"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvigolo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=80"
      }
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 42
    },
    {
     "nome": "Comune di Villa D'Adda",
@@ -7443,7 +8141,7 @@
     ],
     "voci": 178,
     "trovati": 1,
-    "secondi": 70
+    "secondi": 71
    },
    {
     "nome": "Comune di Villa D'Alme'",
@@ -7467,7 +8165,7 @@
     ],
     "voci": 179,
     "trovati": 0,
-    "secondi": 59
+    "secondi": 58
    },
    {
     "nome": "Comune di Villa D'ogna",
@@ -7499,7 +8197,7 @@
     ],
     "voci": 42,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 30
    },
    {
     "nome": "Comune di Villa di Serio",
@@ -7523,7 +8221,7 @@
     ],
     "voci": 186,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 44
    },
    {
     "nome": "Comune di Villongo",
@@ -7583,7 +8281,7 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 27
    },
    {
     "nome": "Comune di Zogno",
@@ -7617,7 +8315,7 @@
       "url": "https://www.comune.zogno.bg.it/aree/governo/amministrazione-trasparente/"
      }
     ],
-    "voci": 55,
+    "voci": 53,
     "trovati": 0,
     "secondi": 11
    },
@@ -7651,7 +8349,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "\"ALFREDO SONZOGNI\" (Nembro)",
@@ -7743,7 +8441,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 19
    },
    {
     "nome": "\"DAVID MARIA TUROLDO\" (Zogno)",
@@ -7771,7 +8469,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "\"DECIO CELERI\" (Lovere)",
@@ -7795,7 +8493,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 20
    },
    {
     "nome": "\"DON LORENZO MILANI\" (Romano Di Lombardia)",
@@ -7812,6 +8510,58 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 3
+   },
+   {
+    "nome": "\"EDOARDO AMALDI\" (Alzano Lombardo)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceoamaldi.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://www.portaleargo.it/albopretorio/online/#/SS27968/atti"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://trasparenza-pa.net/?codcli=SS27968"
+     }
+    ],
+    "voci": 14,
+    "trovati": 0,
+    "secondi": 18
+   },
+   {
+    "nome": "\"ETTORE MAJORANA\" (Seriate)",
+    "tipo": "Scuola",
+    "sito": "https://www.ettoremajorana.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.ettoremajorana.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 7
+   },
+   {
+    "nome": "\"FILIPPO LUSSANA\" (Bergamo)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceolussana.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.liceolussana.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 8
    },
    {
     "nome": "\"G.B. RUBINI\" (Romano Di Lombardia)",
@@ -7831,7 +8581,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "\"GAETANO CANTONI\" (Treviglio)",
@@ -7871,7 +8621,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 5
    },
    {
     "nome": "\"GIACOMO QUARENGHI\" (Bergamo)",
@@ -7895,7 +8645,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 13
    },
    {
     "nome": "\"GINO STRADA\" - CASIRATE (Arzago D'Adda)",
@@ -7923,7 +8673,27 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 35
+   },
+   {
+    "nome": "\"GIOVANNI FALCONE\" (Bergamo)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceofalconebg.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://www.portaleargo.it/albopretorio/online/#/SS20907/atti"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://trasparenza-pa.net/?codcli=SS20907"
+     }
+    ],
+    "voci": 13,
+    "trovati": 0,
+    "secondi": 12
    },
    {
     "nome": "\"GUGLIELMO MARCONI\" (Dalmine)",
@@ -7947,7 +8717,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "\"GUGLIELMO OBERDAN\" (Treviglio)",
@@ -7995,7 +8765,7 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "\"LORENZO FEDERICI\" (Trescore Balneario)",
@@ -8015,7 +8785,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 15
    },
    {
     "nome": "\"LORENZO LOTTO\" (Trescore Balneario)",
@@ -8063,7 +8833,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "\"LUIGI EINAUDI\" (Dalmine)",
@@ -8095,23 +8865,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 13
-   },
-   {
-    "nome": "\"MAIRONI DA PONTE\" (Presezzo)",
-    "tipo": "Scuola",
-    "sito": "https://www.bettyambiveri.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.bettyambiveri.edu.it/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 9
+    "secondi": 12
    },
    {
     "nome": "\"MARIAGRAZIA MAMOLI\" (Bergamo)",
@@ -8262,6 +9016,38 @@
     "secondi": 13
    },
    {
+    "nome": "\"SERAFINO RIVA\" (Sarnico)",
+    "tipo": "Scuola",
+    "sito": "https://www.istitutoriva.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.istitutoriva.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 10
+   },
+   {
+    "nome": "\"SIMONE WEIL\" (Treviglio)",
+    "tipo": "Scuola",
+    "sito": "https://www.isweil.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://old.isweil.edu.it/altro/albo-online"
+     }
+    ],
+    "voci": 7,
+    "trovati": 0,
+    "secondi": 10
+   },
+   {
     "nome": "\"VITTORIO EMANUELE II\" (Bergamo)",
     "tipo": "Scuola",
     "sito": "https://www.vittorioemanuele.edu.it/",
@@ -8323,7 +9109,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "ALZANO LOMBARDO",
@@ -8355,7 +9141,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 12
    },
    {
     "nome": "BARIANO",
@@ -8377,9 +9163,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BGIC825005/7"
      }
     ],
-    "voci": 27,
+    "voci": 26,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 14
    },
    {
     "nome": "BERGAMO \"I MILLE\"",
@@ -8419,7 +9205,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 21
    },
    {
     "nome": "BERGAMO - DONADONI",
@@ -8475,7 +9261,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "BERGAMO - MAZZI (Orio Al Serio)",
@@ -8499,7 +9285,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 23
    },
    {
     "nome": "BERGAMO - S.LUCIA",
@@ -8519,7 +9305,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 13
    },
    {
     "nome": "BORGO DI TERZO (Vigano San Martino)",
@@ -8599,7 +9385,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 14
    },
    {
     "nome": "CALCINATE - ALDO MORO",
@@ -8715,7 +9501,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 26
    },
    {
     "nome": "CISANO BERGAMASCO (Caprino Bergamasco)",
@@ -8739,7 +9525,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "CISERANO",
@@ -8755,7 +9541,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 3
    },
    {
     "nome": "CLUSONE (Piario)",
@@ -8779,7 +9565,7 @@
     ],
     "voci": 25,
     "trovati": 1,
-    "secondi": 20
+    "secondi": 22
    },
    {
     "nome": "COLOGNO - \"ABATE G.BRAVI\" (Cologno Al Serio)",
@@ -8790,16 +9576,12 @@
     "pagine": [
      {
       "nome": "Albo",
-      "url": "https://www.iccolognoalserio.edu.it/albo-online"
-     },
-     {
-      "nome": "Albo",
       "url": "https://lnx.iccolognoalserio.edu.it/albo/"
      }
     ],
-    "voci": 13,
+    "voci": 3,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 8
    },
    {
     "nome": "COSTA VOLPINO",
@@ -8821,25 +9603,9 @@
       "url": "https://iccostavolpino.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 34,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 39
-   },
-   {
-    "nome": "COVO - L. LOTTO",
-    "tipo": "Scuola",
-    "sito": "http://www.scuolecovo.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.scuolecovo.edu.it/amministrazione-trasparente"
-     }
-    ],
-    "voci": 7,
-    "trovati": 0,
-    "secondi": 12
+    "secondi": 38
    },
    {
     "nome": "CPIA 2 BERGAMO (Verdellino)",
@@ -8855,7 +9621,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 5
    },
    {
     "nome": "CURNO",
@@ -8903,7 +9669,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 33
    },
    {
     "nome": "GAZZANIGA (Cene)",
@@ -8931,7 +9697,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "GIULIA GABRIELI (Brusaporto)",
@@ -8979,7 +9745,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 40
    },
    {
     "nome": "I. C. \"G. CARDUCCI\" (Dalmine)",
@@ -9019,7 +9785,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 22
    },
    {
     "nome": "I.T. TECNOLOGICO ED ECONOMICO VILMINORE (Vilminore Di Scalve)",
@@ -9039,7 +9805,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 15
    },
    {
     "nome": "IC MASTRI CARAVAGGINI (Caravaggio)",
@@ -9059,7 +9825,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 25
    },
    {
     "nome": "IC VALLE SERINA-S.PELLEGRINO T. (San Pellegrino Terme)",
@@ -9091,7 +9857,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO \"RITA LEVI-MONTALCINI\" (Bottanuco)",
@@ -9151,7 +9917,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ALMENNO S.B. LUIGI ANGELINI",
@@ -9187,7 +9953,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 2
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - BERGAMO - CAMOZZI",
@@ -9211,7 +9977,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 21
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - BERGAMO DE AMICIS",
@@ -9257,9 +10023,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SC15136"
      }
     ],
-    "voci": 18,
+    "voci": 20,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 18
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - BONATE SOPRA - ALDO MORO",
@@ -9283,7 +10049,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - BONATE SOTTO I C. 'CLARA LEVI'",
@@ -9303,7 +10069,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - BREMBATE SOTTO",
@@ -9335,7 +10101,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 7
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - CAPRIATE S.G. ' A. MANZONI'",
@@ -9362,16 +10128,16 @@
     "pagine": [
      {
       "nome": "Albo",
-      "url": "https://www.iccolognoalserio.edu.it/albo-online"
+      "url": "https://lnx.iccolognoalserio.edu.it/albo/"
      },
      {
-      "nome": "Albo",
-      "url": "https://lnx.iccolognoalserio.edu.it/albo/"
+      "nome": "Trasparenza",
+      "url": "https://www.iccolognoalserio.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 33,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 13
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - FARA D'ADDA",
@@ -9387,7 +10153,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - GORLAGO - ALDO MORO",
@@ -9415,7 +10181,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 56
+    "secondi": 59
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - GROMO - SORELLE DE MARCHI",
@@ -9435,7 +10201,7 @@
     ],
     "voci": 55,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 17
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - LEFFE ISTITUTO COMPRENSIVO",
@@ -9455,7 +10221,7 @@
     ],
     "voci": 84,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 19
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - OSIO SOPRA",
@@ -9487,7 +10253,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - PONTE S. PIETRO",
@@ -9519,7 +10285,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ROMANO DI LOMBARDIA 'E.FERMI'",
@@ -9559,7 +10325,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 7
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - SERIATE - ALDO MORO",
@@ -9591,7 +10357,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - TERNO ISOLA -PADRE C.ALBISETTI",
@@ -9615,7 +10381,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - URGNANO 'B. COLLEONI'",
@@ -9624,10 +10390,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://icurgnano.edu.it/novita/albo-online/"
-     },
      {
       "nome": "Albo",
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BGIC8AA007/5"
@@ -9639,7 +10401,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 41
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - VILLONGO",
@@ -9663,7 +10425,23 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 33
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - ZANICA ISTITUTO COMPRENSIVO",
+    "tipo": "Scuola",
+    "sito": "https://www.iczanica.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.iczanica.edu.it/"
+     }
+    ],
+    "voci": 4,
+    "trovati": 0,
+    "secondi": 8
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ZOGNO",
@@ -9706,22 +10484,6 @@
     "secondi": 2
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO CONVITTO (Lovere)",
-    "tipo": "Scuola",
-    "sito": "https://www.convittolovere.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.convittolovere.edu.it/"
-     }
-    ],
-    "voci": 2,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
     "nome": "ISTITUTO COMPRENSIVO TRESCORE (Trescore Balneario)",
     "tipo": "Scuola",
     "sito": "https://ictrescorebalneario.edu.it/",
@@ -9747,7 +10509,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 29
    },
    {
     "nome": "ISTITUTO TECNICO INDUSTRIALE - PIETRO PALEOCAPA",
@@ -9767,7 +10529,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'LUIGI EINAUDI'",
@@ -9831,7 +10593,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'OSCAR ARNULFO ROMERO'",
@@ -9855,7 +10617,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 18
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - DI BERGAMO",
@@ -9875,7 +10637,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - I.S.I.S.'GIULIO NATTA'",
@@ -9899,7 +10661,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "Istituto Comprensivo \"A. Tiraboschi\" di Paladina - Valbrembo - Brembate SP",
@@ -9915,7 +10677,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 6
    },
    {
     "nome": "Istituto Comprensivo Dalmine A.Moro",
@@ -9975,7 +10737,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 22
    },
    {
     "nome": "LOVERE",
@@ -9999,7 +10761,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "MAPELLO - PIERA GELPI",
@@ -10055,7 +10817,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 15
    },
    {
     "nome": "NEMBRO - E.TALPINO",
@@ -10095,7 +10857,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 14
    },
    {
     "nome": "PONTE NOSSA",
@@ -10123,7 +10885,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "PONTE S. PIETRO (Ponte San Pietro)",
@@ -10155,7 +10917,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "RANICA - MARIA PIAZZOLI",
@@ -10179,7 +10941,7 @@
     ],
     "voci": 23,
     "trovati": 1,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "ROMANO DI LOMBARDIA\"GB. RUBINI\"",
@@ -10195,7 +10957,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 5
    },
    {
     "nome": "ROVETTA - IC ANDREA FANTONI",
@@ -10223,7 +10985,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 15
    },
    {
     "nome": "S. OMOBONO TERME (Locatello)",
@@ -10279,7 +11041,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 43
    },
    {
     "nome": "SAN PELLEGRINO TERME",
@@ -10295,7 +11057,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 5
    },
    {
     "nome": "SERIATE - CESARE BATTISTI",
@@ -10319,7 +11081,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "SORISOLE \"A. LANFRANCHI\"",
@@ -10399,7 +11161,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 44
    },
    {
     "nome": "TAVERNOLA BERGAMASCA",
@@ -10435,7 +11197,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 28
    },
    {
     "nome": "TERNO ISOLA -PADRE C.ALBISETTI (Terno D'Isola)",
@@ -10481,9 +11243,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/BGIC8AE00E/7/IN_PUBBLICAZIONE/57c1f0fb-6368-43f3-b5c9-e2fd83525416/show"
      }
     ],
-    "voci": 136,
+    "voci": 133,
     "trovati": 2,
-    "secondi": 135
+    "secondi": 125
    },
    {
     "nome": "VAL BREMBILLA-GIOVANNI XXIII",
@@ -10515,7 +11277,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "VALNEGRA - F. GERVASONI (Olmo Al Brembo)",
@@ -10587,7 +11349,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 3
    },
    {
     "nome": "VERTOVA (Colzate)",
@@ -10611,7 +11373,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 17
    },
    {
     "nome": "VILLA D'ALME",
@@ -10633,9 +11395,9 @@
       "url": "https://icvilla.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 18,
+    "voci": 19,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 17
    },
    {
     "nome": "VILLA DI SERIO - F.NULLO",
@@ -10679,7 +11441,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 2
    }
   ],
   "fonti": [
@@ -10693,11 +11455,9 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 3,
-    "letti": 95
+    "letti": 96
    }
   ],
-  "note": [
-   "Anagrafe biblioteche ICCU non raggiungibile (sito troppo lento (tempo scaduto))"
-  ]
+  "note": []
  }
 }
