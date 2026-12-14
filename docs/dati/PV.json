@@ -3,10 +3,10 @@
   "sigla": "PV",
   "nome": "Pavia"
  },
- "aggiornato": "2026-12-11T15:06:05.740011+00:00",
+ "aggiornato": "2026-12-14T06:51:53.765005+00:00",
  "giorni": 60,
- "durata_minuti": 9,
- "richieste": 2002,
+ "durata_minuti": 18,
+ "richieste": 1789,
  "righe": [
   {
    "ente": "Biblioteca comunale Benedetta Ferrari Dagrada",
@@ -194,7 +194,7 @@
    "cig": null,
    "cf": "85001870188",
    "id": "2b64bf7739bb",
-   "nuovo": true
+   "nuovo": false
   }
  ],
  "copertura": {
@@ -220,6 +220,17 @@
     "trovati": 0
    },
    {
+    "nome": "UNIONE DEI COMUNI DI  SANTA CRISTINA E BISSONE,  BADIA PAVESE E MONTICELLI PAVESE",
+    "tipo": "Altro ente",
+    "sito": "https://www.halleyweb.com/ucppmor/hh/index.php",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 18
+   },
+   {
     "nome": "UNIONE DEI COMUNI LOMBARDI ALTO PAVESE - TERRE DEI VISCONTI E DEGLI SFORZA",
     "tipo": "Altro ente",
     "sito": "",
@@ -227,6 +238,17 @@
     "motivo": "nessun sito indicato negli open data",
     "pagine": [],
     "trovati": 0
+   },
+   {
+    "nome": "Unione Comuni Lombarda Terre Viscontee Basso Pavese",
+    "tipo": "Altro ente",
+    "sito": "https://www.unionecomuniterreviscontee.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
    },
    {
     "nome": "Unione Dei Comuni Lombarda Oltrepo Lombardo",
@@ -259,7 +281,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
+   },
+   {
+    "nome": "Unione di Comuni Lombarda Colline D'Oltrepo",
+    "tipo": "Altro ente",
+    "sito": "https://www.unionecollinedoltrepo.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
    },
    {
     "nome": "Unione di Comuni Lombarda di Lomello e Galliavola",
@@ -271,6 +304,411 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
+   },
+   {
+    "nome": "BIBLIOTECA COMUNALE TRE FIUMI",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Cornale e Bastida",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Panta Rei",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Trivolzio",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica Ricottiana",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Voghera",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Bascape'",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.casatisma.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.facebook/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "https://www.comunearenapo.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "http://www.biblioteche.pavia.it/PAV087",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 97
+   },
+   {
+    "nome": "Biblioteca comunale \"G. Ponte\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Pieve del Cairo",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Giorgio Leone\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Albonese",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale 'Lino Martin'",
+    "tipo": "Biblioteca",
+    "sito": "https://opac.unipv.it/opac/library/Giussago.%20Biblioteca%20Comunale/PAV17",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca comunale 'Mino Milani'",
+    "tipo": "Biblioteca",
+    "sito": "https://www.bibliogarlasco.blogspot.com/",
+    "esito": "non letto",
+    "motivo": "errore 404",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
+   },
+   {
+    "nome": "Biblioteca comunale Anna Del Bo Boffino",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Cassolnovo",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Anna Frank",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di San Martino Siccomario",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Carlo Vittadini",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Lungavilla",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Certosa di Pavia",
+    "tipo": "Biblioteca",
+    "sito": "http://www.certosadipavia.gov.it/c018046/zf/index.php/uffici/index/detail/categoria/91/id/1",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale Giovanni Arrigoni",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Gerenzago",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Il SognaLibro",
+    "tipo": "Biblioteca",
+    "sito": "https://catalogo.fondazioneperleggere.it/library/casorate-primo/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 98
+   },
+   {
+    "nome": "Biblioteca comunale Lelia Montagna",
+    "tipo": "Biblioteca",
+    "sito": "https://www.facebook.com/bibliotecachignolopo",
+    "esito": "non letto",
+    "motivo": "bloccato da robots.txt",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 0
+   },
+   {
+    "nome": "Biblioteca comunale Litubium",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Retorbido",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Mariuccia Vecchi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Montu' Beccaria",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Mirabello Scala",
+    "tipo": "Biblioteca",
+    "sito": "https://openweb.unipv.it/openweb/PAV09F/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 7
+   },
+   {
+    "nome": "Biblioteca comunale R. Burchi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Tromello",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Roger Biraghi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Ottobiano",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Bereguardo",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Bereguardo",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Magherno",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Magherno",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Pinarolo Po",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Pinarolo Po",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Verrua Po",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Verrua Po",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca d'arte dei Musei Civici",
+    "tipo": "Biblioteca",
+    "sito": "https://www.museicivici.comune.pv.i/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca del Carcere giudiziario",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Voghera",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca del Collegio Castiglioni",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Pavia",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca femminile della Casa circondariale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Vigevano",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca maschile della Casa circondariale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Vigevano",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Nicorvo",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "non letto",
+    "motivo": "senza sito proprio: avvisi sul sito del Comune di Nicorvo",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Comune di Alagna",
+    "tipo": "Comune",
+    "sito": "https://www.comune.alagna.pv.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Comune di Albonese",
+    "tipo": "Comune",
+    "sito": "https://www.comune.albonese.pv.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Comune di Albuzzano",
+    "tipo": "Comune",
+    "sito": "https://www.comune.albuzzano.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 26
+   },
+   {
+    "nome": "Comune di Arena Po",
+    "tipo": "Comune",
+    "sito": "https://www.comune.arenapo.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 107
+   },
+   {
+    "nome": "Comune di Badia Pavese",
+    "tipo": "Comune",
+    "sito": "https://www.comune.badiapavese.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
+    "nome": "Comune di Bagnaria",
+    "tipo": "Comune",
+    "sito": "https://www.comune.bagnaria.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
+    "nome": "Comune di Barbianello",
+    "tipo": "Comune",
+    "sito": "https://www.comune.barbianello.pv.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
    },
    {
     "nome": "Comune di Bastida Pancarana",
@@ -306,6 +744,17 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Bereguardo",
+    "tipo": "Comune",
+    "sito": "https://www.comune.bereguardo.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
+   },
+   {
     "nome": "Comune di Borgarello",
     "tipo": "Comune",
     "sito": "https://www.comune.borgarello.pv.it/",
@@ -315,6 +764,28 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
+   },
+   {
+    "nome": "Comune di Borgo Priolo",
+    "tipo": "Comune",
+    "sito": "https://www.comune.borgopriolo.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 107
+   },
+   {
+    "nome": "Comune di Borgoratto Mormorolo",
+    "tipo": "Comune",
+    "sito": "https://www.comune.borgoratto-mormorolo.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 107
    },
    {
     "nome": "Comune di Bornasco",
@@ -328,6 +799,28 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Bosnasco",
+    "tipo": "Comune",
+    "sito": "https://www.comune.bosnasco.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
+    "nome": "Comune di Brallo di Pregola",
+    "tipo": "Comune",
+    "sito": "https://www.comune.brallodipregola.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
     "nome": "Comune di Breme",
     "tipo": "Comune",
     "sito": "https://www.comunebreme.it/",
@@ -337,6 +830,83 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 3
+   },
+   {
+    "nome": "Comune di Bressana Bottarone",
+    "tipo": "Comune",
+    "sito": "https://www.comune.bressanabottarone.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
+    "nome": "Comune di Calvignano",
+    "tipo": "Comune",
+    "sito": "https://www.comune.calvignano.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 128
+   },
+   {
+    "nome": "Comune di Candia Lomellina",
+    "tipo": "Comune",
+    "sito": "https://www.comune.candialomellina.pv.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Comune di Canneto Pavese",
+    "tipo": "Comune",
+    "sito": "https://www.comune.cannetopavese.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 147
+   },
+   {
+    "nome": "Comune di Castana",
+    "tipo": "Comune",
+    "sito": "https://www.comune.castana.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 127
+   },
+   {
+    "nome": "Comune di Casteggio",
+    "tipo": "Comune",
+    "sito": "https://www.comune.casteggio.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 127
+   },
+   {
+    "nome": "Comune di Castelletto di Branduzzo",
+    "tipo": "Comune",
+    "sito": "https://www.comune.castellettodibranduzzo.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
    },
    {
     "nome": "Comune di Castello D'Agogna",
@@ -361,6 +931,17 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Cecima",
+    "tipo": "Comune",
+    "sito": "https://www.comune.cecima.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 159
+   },
+   {
     "nome": "Comune di Ceranova",
     "tipo": "Comune",
     "sito": "https://www.comune.ceranova.pv.it/",
@@ -372,6 +953,17 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Ceretto Lomellina",
+    "tipo": "Comune",
+    "sito": "https://www.comune.cerettolomellina.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 139
+   },
+   {
     "nome": "Comune di Cigognola",
     "tipo": "Comune",
     "sito": "https://www.comune.cigognola.pv.it/",
@@ -381,6 +973,17 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
+   },
+   {
+    "nome": "Comune di Corana",
+    "tipo": "Comune",
+    "sito": "https://www.comune.corana.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 115
    },
    {
     "nome": "Comune di Cornale e Bastida",
@@ -403,6 +1006,28 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
+   },
+   {
+    "nome": "Comune di Corvino San Quirico",
+    "tipo": "Comune",
+    "sito": "https://www.comune.corvino-san-quirico.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 134
+   },
+   {
+    "nome": "Comune di Costa de' Nobili",
+    "tipo": "Comune",
+    "sito": "https://www.comune.costadenobili.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 126
    },
    {
     "nome": "Comune di Cozzo",
@@ -457,7 +1082,29 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
+   },
+   {
+    "nome": "Comune di Giussago",
+    "tipo": "Comune",
+    "sito": "https://www.comune.giussago.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
+   },
+   {
+    "nome": "Comune di Gravellona Lomellina",
+    "tipo": "Comune",
+    "sito": "https://www.comune.gravellonalomellina.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
    },
    {
     "nome": "Comune di Langosco",
@@ -469,6 +1116,28 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
+   },
+   {
+    "nome": "Comune di Lardirago",
+    "tipo": "Comune",
+    "sito": "https://www.comune.lardirago.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
+   },
+   {
+    "nome": "Comune di Magherno",
+    "tipo": "Comune",
+    "sito": "https://www.comune.magherno.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 130
    },
    {
     "nome": "Comune di Marcignago",
@@ -504,6 +1173,28 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Menconico",
+    "tipo": "Comune",
+    "sito": "https://www.comune.menconico.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 125
+   },
+   {
+    "nome": "Comune di Mezzana Rabattone",
+    "tipo": "Comune",
+    "sito": "https://www.comune.mezzanarabattone.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 121
+   },
+   {
     "nome": "Comune di Mezzanino",
     "tipo": "Comune",
     "sito": "https://www.comune.mezzanino.pv.it/",
@@ -513,6 +1204,50 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
+   },
+   {
+    "nome": "Comune di Montalto Pavese",
+    "tipo": "Comune",
+    "sito": "https://www.comune.montaltopavese.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 120
+   },
+   {
+    "nome": "Comune di Montebello della Battaglia",
+    "tipo": "Comune",
+    "sito": "https://www.comune.montebellodellabattaglia.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 118
+   },
+   {
+    "nome": "Comune di Montecalvo Versiggia",
+    "tipo": "Comune",
+    "sito": "https://www.comune.montecalvo.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
+    "nome": "Comune di Monticelli Pavese",
+    "tipo": "Comune",
+    "sito": "https://www.comune.monticellipavese.pv.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
    },
    {
     "nome": "Comune di Montu' Beccaria",
@@ -570,6 +1305,105 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Parona",
+    "tipo": "Comune",
+    "sito": "https://www.comune.parona.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
+    "nome": "Comune di Pieve Porto Morone",
+    "tipo": "Comune",
+    "sito": "https://www.comune.pieveportomorone.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
+   },
+   {
+    "nome": "Comune di Portalbera",
+    "tipo": "Comune",
+    "sito": "https://www.comune.portalbera.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
+    "nome": "Comune di Rea",
+    "tipo": "Comune",
+    "sito": "https://www.comune.rea.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 107
+   },
+   {
+    "nome": "Comune di Rocca De' Giorgi",
+    "tipo": "Comune",
+    "sito": "https://www.comune.roccadegiorgi.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
+   },
+   {
+    "nome": "Comune di Rognano",
+    "tipo": "Comune",
+    "sito": "https://www.comune.rognano.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
+   },
+   {
+    "nome": "Comune di Roncaro",
+    "tipo": "Comune",
+    "sito": "https://www.comune.roncaro.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 26
+   },
+   {
+    "nome": "Comune di San Damiano al Colle",
+    "tipo": "Comune",
+    "sito": "https://www.comune.sandamianoalcolle.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 115
+   },
+   {
+    "nome": "Comune di San Genesio ed Uniti",
+    "tipo": "Comune",
+    "sito": "https://www.comune.sangenesio.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 26
+   },
+   {
     "nome": "Comune di San Martino Siccomario",
     "tipo": "Comune",
     "sito": "https://www.comune.sanmartino.pv.it/",
@@ -579,6 +1413,17 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
+   },
+   {
+    "nome": "Comune di Sant' Alessio con Vialone",
+    "tipo": "Comune",
+    "sito": "https://www.comune.santalessioconvialone.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
    },
    {
     "nome": "Comune di Sant'Angelo Lomellina",
@@ -603,6 +1448,17 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Santa Maria della Versa",
+    "tipo": "Comune",
+    "sito": "https://www.comune.santa-maria-della-versa.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
     "nome": "Comune di Sartirana Lomellina",
     "tipo": "Comune",
     "sito": "https://www.comune.sartiranalomellina.pv.it/",
@@ -611,7 +1467,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Sommo",
@@ -636,6 +1492,17 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Suardi",
+    "tipo": "Comune",
+    "sito": "https://www.comune.suardi.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 108
+   },
+   {
     "nome": "Comune di Torricella Verzate",
     "tipo": "Comune",
     "sito": "https://www.comune.torricellaverzate.pv.it/",
@@ -658,6 +1525,17 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Tromello",
+    "tipo": "Comune",
+    "sito": "https://www.comune.tromello.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
+   },
+   {
     "nome": "Comune di Trovo",
     "tipo": "Comune",
     "sito": "https://www.comune.trovo.pv.it/",
@@ -667,6 +1545,28 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
+   },
+   {
+    "nome": "Comune di Velezzo Lomellina",
+    "tipo": "Comune",
+    "sito": "https://www.comune.velezzolomellina.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
+   },
+   {
+    "nome": "Comune di Vellezzo Bellini",
+    "tipo": "Comune",
+    "sito": "https://www.comune.vellezzobellini.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
    },
    {
     "nome": "Comune di Villanterio",
@@ -689,6 +1589,17 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
+   },
+   {
+    "nome": "Comune di Zeccone",
+    "tipo": "Comune",
+    "sito": "https://www.comune.zeccone.pv.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 158
    },
    {
     "nome": "Comune di Zenevredo",
@@ -928,39 +1839,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 8
-   },
-   {
-    "nome": "UNIONE DEI COMUNI DI  SANTA CRISTINA E BISSONE,  BADIA PAVESE E MONTICELLI PAVESE",
-    "tipo": "Altro ente",
-    "sito": "https://www.halleyweb.com/ucppmor/hh/index.php",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/cucmgtda/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/cucmgtda/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/ucppmor/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     }
-    ],
-    "voci": 17,
-    "trovati": 0,
-    "secondi": 45
+    "secondi": 7
    },
    {
     "nome": "UNIONE DEI COMUNI LOMBARDA MAGHERNO-TORRE D'ARESE",
@@ -972,43 +1851,11 @@
      {
       "nome": "Bandi/avvisi",
       "url": "https://unionemaghernotorredarese.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/cucmgtda/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/cucmgtda/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/cucmgtda/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/cucmgtda/zf/index.php/bandi-gara/bandi-gara/bandi"
      }
     ],
-    "voci": 15,
+    "voci": 6,
     "trovati": 0,
-    "secondi": 26
-   },
-   {
-    "nome": "Unione Comuni Lombarda Terre Viscontee Basso Pavese",
-    "tipo": "Altro ente",
-    "sito": "https://www.unionecomuniterreviscontee.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.unionecomuniterreviscontee.it/hh/index.php"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 2
+    "secondi": 23
    },
    {
     "nome": "Unione Dei Comuni Lombarda Borghi e Valli D'Oltrepo'",
@@ -1036,7 +1883,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "Unione Lombarda Dei Comuni Oltrepadani",
@@ -1074,6 +1921,14 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsunionemicropolis/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsunionemicropolis/listaservizi.aspx?U=1&S=200"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.unionemicropolis.pv.it/it/news?type=3"
      },
@@ -1084,11 +1939,15 @@
      {
       "nome": "Notizie",
       "url": "https://www.unionemicropolis.pv.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsunionemicropolis/listaservizi.aspx?U=1&S=500"
      }
     ],
-    "voci": 33,
+    "voci": 37,
     "trovati": 0,
-    "secondi": 62
+    "secondi": 14
    },
    {
     "nome": "Unione dei Comuni Lombarda Verrua Po e Rea",
@@ -1120,7 +1979,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 29
    },
    {
     "nome": "Unione dei Comuni Lombarda dell'Alta Valle Versa",
@@ -1156,23 +2015,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 10
-   },
-   {
-    "nome": "Unione di Comuni Lombarda Colline D'Oltrepo",
-    "tipo": "Altro ente",
-    "sito": "https://www.unionecollinedoltrepo.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.unionecollinedoltrepo.pv.it/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 3,
-    "trovati": 0,
-    "secondi": 3
+    "secondi": 28
    },
    {
     "nome": "Unione di Comuni Lombarda Prima Collina",
@@ -1239,6 +2082,801 @@
     "secondi": 11
    },
    {
+    "nome": "BIBLIOTECA CIVICA PAOLO MIGLIORA",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Rivanazzano Terme (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "BibLions - Fondazione Policlinico San Matteo",
+    "tipo": "Biblioteca",
+    "sito": "http://www.sanmatteo.org/site/home/attivita-assistenziale/servizi-per-degenti-e-familiari/biblioteca.html",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://sanmatteo.org/bandi"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://sanmatteo.org/news"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://sanmatteo.org/amministrazione-trasparente"
+     }
+    ],
+    "voci": 285,
+    "trovati": 0,
+    "secondi": 111
+   },
+   {
+    "nome": "Biblioteca A. Frank",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Bastida Pancarana (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Filighera (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Marzano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca Comunale",
+    "tipo": "Biblioteca",
+    "sito": "http://biblioteche.comune.pv.it/site/home/sbi-soriga/biblioteca-di-roncaro.html",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Cultura",
+      "url": "https://biblioteche.comune.pavia.it/eventi"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 10
+   },
+   {
+    "nome": "Biblioteca civica",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Robbio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica \"Pietro Bazzini\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Stradella (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica Carlo Bonetta",
+    "tipo": "Biblioteca",
+    "sito": "https://biblioteche.comune.pavia.it/biblioteche/biblioteca-bonetta",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Cultura",
+      "url": "https://biblioteche.comune.pavia.it/eventi"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 7
+   },
+   {
+    "nome": "Biblioteca civica Carlo Tacconi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Sannazzaro De' Burgondi (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica Lucio Mastronardi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Vigevano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca civica di Ponte Nizza",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Ponte Nizza (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Castelletto di Branduzzo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cigognola (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Inverno e Monteleone (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Lardirago (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Robecco Pavese (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Suardi (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Val di Nizza (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Montebello della Battaglia (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Portalbera (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di San Giorgio di Lomellina (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di San Genesio ed Uniti (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Pieve Albignola (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Pieve Porto Morone (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Zerbo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale",
+    "tipo": "Biblioteca",
+    "sito": "http://www.utenti.quipo.it/mornicolosana",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://utenti.quipo.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale \"Ali di carta\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Carbonara al Ticino (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Bassani Franco\"",
+    "tipo": "Biblioteca",
+    "sito": "https://www.bibliotecaprimacollina.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Notizie",
+      "url": "https://www.bibliotecaprimacollina.it/notizie"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Biblioteca comunale \"C. Collodi\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cava Manara (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Dino Laboranti\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Dorno (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Gianni Rodari\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Bressana Bottarone (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Il Piccolo Principe\" di Vidigulfo",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Vidigulfo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Lino Aldani\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di San Cipriano Po (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Marino Muzzio\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Borgarello (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Roberto Gatti\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Casei Gerola (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale \"Stelio Lozza\"",
+    "tipo": "Biblioteca",
+    "sito": "http://www.demosdata.it/sgiuletta",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.demosdata.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 10
+   },
+   {
+    "nome": "Biblioteca comunale 'Alda Merini'",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Siziano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale 'Carla Protti'",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Travaco' Siccomario (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale - #Opendmind",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Torrevecchia Pia (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Benedetta Ferrari Dagrada",
+    "tipo": "Biblioteca",
+    "sito": "https://digilander.libero.it/bibliotecamiradolo/index.htm",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Notizie",
+      "url": "https://www.virgilio.it/notizie/"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.libero.it/magazine/news/"
+     }
+    ],
+    "voci": 6,
+    "trovati": 0,
+    "secondi": 12
+   },
+   {
+    "nome": "Biblioteca comunale CIVICA",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Rovescala (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Carlo Porta",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Frascarolo (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Erminia Lavezzi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Belgioioso (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale F. Moro",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Sartirana Lomellina (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Fabrizio Maffi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di San Zenone al Po (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Francesco Pezza",
+    "tipo": "Biblioteca",
+    "sito": "http://www.civico17.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://civico17.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Biblioteca comunale G. Marucchi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Valle Lomellina (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Gemma Biroli",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Gambolo' (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Gianni Rodari",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Vellezzo Bellini (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Giuseppe Masinari",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Mede (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Margherita Hack \"Signora delle stelle\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Landriano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Mario Bernazzani",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Corteolona e Genzone (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Opicino De Canistris",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Lomello (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Pelizza Marangoni",
+    "tipo": "Biblioteca",
+    "sito": "https://www.museocasteggio.it/biblioteca/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Cultura",
+      "url": "https://www.museocasteggio.it/eventi/"
+     }
+    ],
+    "voci": 13,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "Biblioteca comunale Peppe Ubicini",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Ceranova (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Pietro Maggi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Candia Lomellina (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Roberto Rampi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cilavegna (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Severino Grattoni",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cervesina (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale Villa Imbaldi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Cura Carpignano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Badia Pavese",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Badia Pavese (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Borgo san Siro",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Borgo San Siro (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Broni",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Broni (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Copiano",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Copiano (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca comunale di Godiasco-Salice Terme Rino Scupelli",
+    "tipo": "Biblioteca",
+    "sito": "https://www.sboltrepo.it/biblioteche-del-",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.sboltrepo.it/"
+     }
+    ],
+    "voci": 8,
+    "trovati": 0,
+    "secondi": 8
+   },
+   {
+    "nome": "Biblioteca comunale di Mezzanino A. M. Milanesi",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Mezzanino (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca del Collegio \"Lorenzo Valla\"",
+    "tipo": "Biblioteca",
+    "sito": "http://valla.edisu.pv.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Notizie",
+      "url": "https://valla.edisu.pv.it/eventi/"
+     },
+     {
+      "nome": "Cultura",
+      "url": "https://valla.edisu.pv.it/news-eventi/"
+     }
+    ],
+    "voci": 3,
+    "trovati": 0,
+    "secondi": 9
+   },
+   {
+    "nome": "Biblioteca del Collegio universitario S. Caterina da Siena",
+    "tipo": "Biblioteca",
+    "sito": "http://www.collegiosantacaterina.it/collegio-santa-caterina/biblioteca-del-collegio/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.collegiosantacaterina.it/ammissione-bandi-borse/"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.collegiosantacaterina.it/notizie/"
+     },
+     {
+      "nome": "Cultura",
+      "url": "https://www.collegiosantacaterina.it/collegio-santa-caterina/biblioteca-del-collegio/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 8
+   },
+   {
+    "nome": "Biblioteca del civico Museo di Scienze naturali \"G. Orlandi\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Voghera (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Biblioteca dell'Associazione Unitre",
+    "tipo": "Biblioteca",
+    "sito": "http://www.unitrepavia.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://unitrepavia.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Biblioteca dell'Istituto musicale Luigi Costa",
+    "tipo": "Biblioteca",
+    "sito": "http://www.vigevano.net/mariomainino/costa000000.htm",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.vigevano.net/mariomainino/costa000000.htm"
+     }
+    ],
+    "voci": 5,
+    "trovati": 0,
+    "secondi": 8
+   },
+   {
+    "nome": "Biblioteca di storia militare del Museo storico",
+    "tipo": "Biblioteca",
+    "sito": "http://www.museostoricogbeccari.it/home/?s=biblioteca",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://museostoricogbeccari.it/gli-archivi/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
+    "nome": "Biblioteca pubblica comunale",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Costa de' Nobili (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
+    "nome": "Casa della cultura e del sapere \"Daniele Vincenzo Montanari\"",
+    "tipo": "Biblioteca",
+    "sito": "",
+    "esito": "letto",
+    "motivo": "pubblica sul sito del Comune di Villanterio (letto con il Comune)",
+    "pagine": [],
+    "trovati": 0
+   },
+   {
     "nome": "COMUNE DI CAMPOSPINOSO ALBAREDO",
     "tipo": "Comune",
     "sito": "https://www.comune.campospinoso.pv.it/",
@@ -1264,223 +2902,11 @@
      {
       "nome": "Trasparenza",
       "url": "https://www.comune.campospinoso.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.campospinoso.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 47,
+    "voci": 46,
     "trovati": 0,
-    "secondi": 15
-   },
-   {
-    "nome": "Comune di Alagna",
-    "tipo": "Comune",
-    "sito": "https://www.comune.alagna.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=lgn1129"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.alagna.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.alagna.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.alagna.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.alagna.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 28,
-    "trovati": 0,
-    "secondi": 19
-   },
-   {
-    "nome": "Comune di Albonese",
-    "tipo": "Comune",
-    "sito": "https://www.comune.albonese.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.albonese.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     }
-    ],
-    "voci": 6,
-    "trovati": 0,
-    "secondi": 60
-   },
-   {
-    "nome": "Comune di Albuzzano",
-    "tipo": "Comune",
-    "sito": "https://www.comune.albuzzano.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c018004/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.albuzzano.pv.it/c018004/po/elenco_news.php?x=&area=&tags=2"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.albuzzano.pv.it/c018004/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 57,
-    "trovati": 0,
-    "secondi": 21
-   },
-   {
-    "nome": "Comune di Arena Po",
-    "tipo": "Comune",
-    "sito": "https://www.comune.arenapo.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://servizionline.comune.arenapo.pv.it/cmsarenapo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.arenapo.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.arenapo.pv.it/it-it/amministrazione/bandi-di-gara"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.arenapo.pv.it/it-it/amministrazione/documenti-albo-pretorio"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.arenapo.pv.it/it-it/amministrazione/bandi-di-gara"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.arenapo.pv.it/it-it/amministrazione/Atti-Albo-Pretorio"
-     }
-    ],
-    "voci": 103,
-    "trovati": 0,
-    "secondi": 14
-   },
-   {
-    "nome": "Comune di Badia Pavese",
-    "tipo": "Comune",
-    "sito": "https://www.comune.badiapavese.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.badiapavese.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.badiapavese.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.badiapavese.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.badiapavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.badiapavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 26,
-    "trovati": 0,
-    "secondi": 11
-   },
-   {
-    "nome": "Comune di Bagnaria",
-    "tipo": "Comune",
-    "sito": "https://www.comune.bagnaria.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=bgnr1260"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.bagnaria.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.bagnaria.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bagnaria.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bagnaria.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bagnaria.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 44,
-    "trovati": 0,
-    "secondi": 28
-   },
-   {
-    "nome": "Comune di Barbianello",
-    "tipo": "Comune",
-    "sito": "https://www.comune.barbianello.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?Ce=brbnll467"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.barbianello.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.barbianello.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.barbianello.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.barbianello.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 19,
-    "trovati": 0,
-    "secondi": 28
+    "secondi": 243
    },
    {
     "nome": "Comune di Bascape'",
@@ -1490,81 +2916,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://halleyweb.com/c018009/mc/mc_p_ricerca.php"
-     },
-     {
       "nome": "Notizie",
       "url": "https://www.comune.bascape.pv.it/it/news"
      }
     ],
-    "voci": 31,
+    "voci": 24,
     "trovati": 0,
-    "secondi": 68
-   },
-   {
-    "nome": "Comune di Bereguardo",
-    "tipo": "Comune",
-    "sito": "https://www.comune.bereguardo.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.bereguardo.pv.it/c018014/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.bereguardo.pv.it/c018014/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.bereguardo.pv.it/c018014/zf/index.php/trasparenza/index/index/categoria/80"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bereguardo.pv.it/c018014/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 7,
-    "trovati": 0,
-    "secondi": 8
-   },
-   {
-    "nome": "Comune di Borgo Priolo",
-    "tipo": "Comune",
-    "sito": "https://www.comune.borgopriolo.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=brgprl742"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.borgopriolo.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.borgopriolo.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.borgopriolo.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.borgopriolo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.borgopriolo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 115,
-    "trovati": 0,
-    "secondi": 37
+    "secondi": 69
    },
    {
     "nome": "Comune di Borgo San Siro",
@@ -1600,147 +2958,7 @@
     ],
     "voci": 61,
     "trovati": 0,
-    "secondi": 19
-   },
-   {
-    "nome": "Comune di Borgoratto Mormorolo",
-    "tipo": "Comune",
-    "sito": "https://www.comune.borgoratto-mormorolo.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=brgrttmrmrl906"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.borgoratto-mormorolo.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.borgoratto-mormorolo.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.borgoratto-mormorolo.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.borgoratto-mormorolo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.borgoratto-mormorolo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 56,
-    "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Bosnasco",
-    "tipo": "Comune",
-    "sito": "https://www.comune.bosnasco.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=bsnsc1135"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.bosnasco.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.bosnasco.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bosnasco.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bosnasco.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bosnasco.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 75,
-    "trovati": 0,
-    "secondi": 25
-   },
-   {
-    "nome": "Comune di Brallo di Pregola",
-    "tipo": "Comune",
-    "sito": "https://www.comune.brallodipregola.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=brlldprgl1449"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.brallodipregola.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.brallodipregola.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.brallodipregola.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.brallodipregola.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.brallodipregola.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 28,
-    "trovati": 0,
-    "secondi": 15
-   },
-   {
-    "nome": "Comune di Bressana Bottarone",
-    "tipo": "Comune",
-    "sito": "https://www.comune.bressanabottarone.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.bressanabottarone.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.bressanabottarone.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bressanabottarone.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bressanabottarone.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bressanabottarone.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 41,
-    "trovati": 0,
-    "secondi": 12
+    "secondi": 18
    },
    {
     "nome": "Comune di Broni",
@@ -1774,113 +2992,9 @@
       "url": "https://www.comune.broni.pv.it/it/news?type=3"
      }
     ],
-    "voci": 20,
+    "voci": 18,
     "trovati": 0,
     "secondi": 18
-   },
-   {
-    "nome": "Comune di Calvignano",
-    "tipo": "Comune",
-    "sito": "https://www.comune.calvignano.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?ce=clvgnn1192"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.calvignano.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.calvignano.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.calvignano.pv.it/it-it/novita/avvisi-notizie"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.calvignano.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.calvignano.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 15,
-    "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Candia Lomellina",
-    "tipo": "Comune",
-    "sito": "https://www.comune.candialomellina.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c018027/mc/mc_p_ricerca.php"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c018027/zf/index.php/bandi-di-gara/bandi-di-gara/tabelle-riassuntive"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.candialomellina.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.candialomellina.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.candialomellina.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 28,
-    "trovati": 0,
-    "secondi": 32
-   },
-   {
-    "nome": "Comune di Canneto Pavese",
-    "tipo": "Comune",
-    "sito": "https://www.comune.cannetopavese.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=cnntpvs703"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.cannetopavese.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.cannetopavese.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.cannetopavese.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.cannetopavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.cannetopavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 39,
-    "trovati": 0,
-    "secondi": 17
    },
    {
     "nome": "Comune di Carbonara al Ticino",
@@ -1889,6 +3003,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscarbonaraticino/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://comune.carbonaraalticino.pv.it/tipi_notizia/avvisi/"
@@ -1910,9 +3028,9 @@
       "url": "https://comune.carbonaraalticino.pv.it/trasparenza/bandi-di-gara/"
      }
     ],
-    "voci": 50,
+    "voci": 70,
     "trovati": 0,
-    "secondi": 68
+    "secondi": 44
    },
    {
     "nome": "Comune di Casanova Lonati",
@@ -1927,28 +3045,28 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.casanovalonati.pv.it/it-it/novita/avvisi"
+      "url": "https://comune.casanovalonati.pv.it/it-it/novita/avvisi"
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.casanovalonati.pv.it/it-it/novita"
+      "url": "https://comune.casanovalonati.pv.it/it-it/novita"
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.casanovalonati.pv.it/it-it/amministrazione-trasparente"
+      "url": "https://comune.casanovalonati.pv.it/it-it/amministrazione-trasparente"
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.casanovalonati.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
+      "url": "https://comune.casanovalonati.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.casanovalonati.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
+      "url": "https://comune.casanovalonati.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
     "voci": 43,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 172
    },
    {
     "nome": "Comune di Casatisma",
@@ -1966,13 +3084,21 @@
       "url": "https://www.comune.casatisma.pv.it/it-it/novita/avvisi"
      },
      {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasatisma/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
+     {
       "nome": "Notizie",
       "url": "https://www.comune.casatisma.pv.it/it-it/novita"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasatisma/listaservizi.aspx?U=1&S=500"
      }
     ],
-    "voci": 10,
+    "voci": 29,
     "trovati": 0,
-    "secondi": 57
+    "secondi": 150
    },
    {
     "nome": "Comune di Casei Gerola",
@@ -2018,6 +3144,10 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasorateprimo/portale/albopretorio/albopretorioconsultazione.aspx?P=600"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.casorateprimo.pv.it/it/news?type=3"
      },
@@ -2028,11 +3158,19 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.casorateprimo.pv.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasorateprimo/portale/trasparenza/trasparenzaamministrativa.aspx"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasorateprimo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 36,
+    "voci": 95,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 19
    },
    {
     "nome": "Comune di Cassolnovo",
@@ -2048,119 +3186,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.cassolnovo.pv.it/novita/notizia/tipologia/notizie/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c018035/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c018035/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c018035/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c018035/zf/index.php/uffici/index/detail/id/1"
      }
     ],
-    "voci": 12,
+    "voci": 5,
     "trovati": 0,
-    "secondi": 35
-   },
-   {
-    "nome": "Comune di Castana",
-    "tipo": "Comune",
-    "sito": "https://www.comune.castana.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=cstn705"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.castana.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.castana.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.castana.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.castana.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.castana.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 49,
-    "trovati": 0,
-    "secondi": 15
-   },
-   {
-    "nome": "Comune di Casteggio",
-    "tipo": "Comune",
-    "sito": "https://www.comune.casteggio.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://albopretorio.sipalinformatica.it/sipal_ap/servlet/ListPubblicazione?codfisc=00451040182&idsezione=1"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.casteggio.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.casteggio.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.casteggio.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.casteggio.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.casteggio.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 109,
-    "trovati": 0,
-    "secondi": 21
-   },
-   {
-    "nome": "Comune di Castelletto di Branduzzo",
-    "tipo": "Comune",
-    "sito": "https://www.comune.castellettodibranduzzo.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c018038/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.castellettodibranduzzo.pv.it/c018038/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 79,
-    "trovati": 0,
-    "secondi": 32
+    "secondi": 25
    },
    {
     "nome": "Comune di Cava Manara",
@@ -2184,87 +3214,11 @@
      {
       "nome": "Trasparenza",
       "url": "https://www.comune.cavamanara.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.cavamanara.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
     "voci": 137,
     "trovati": 0,
-    "secondi": 33
-   },
-   {
-    "nome": "Comune di Cecima",
-    "tipo": "Comune",
-    "sito": "https://www.comune.cecima.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=ccm674"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.cecima.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.cecima.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.cecima.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.cecima.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.cecima.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 18,
-    "trovati": 0,
-    "secondi": 11
-   },
-   {
-    "nome": "Comune di Ceretto Lomellina",
-    "tipo": "Comune",
-    "sito": "https://www.comune.cerettolomellina.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.cerettolomellina.pv.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-86265"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.cerettolomellina.pv.it/it-it/amministrazione/documenti-albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.cerettolomellina.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.cerettolomellina.pv.it/it-it/amministrazione/bandi-di-gara"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.cerettolomellina.pv.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-86265"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.cerettolomellina.pv.it/it-it/novita"
-     }
-    ],
-    "voci": 6,
-    "trovati": 0,
-    "secondi": 11
+    "secondi": 224
    },
    {
     "nome": "Comune di Cergnago",
@@ -2282,10 +3236,6 @@
       "url": "https://www.comune.cergnago.pv.it/Bandigare?Tipo=1"
      },
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnwebdl33art37/Home.aspx?ce=crgng547"
-     },
-     {
       "nome": "Notizie",
       "url": "https://www.comune.cergnago.pv.it/Notizie"
      },
@@ -2298,9 +3248,9 @@
       "url": "https://www.comune.cergnago.pv.it/Menu?IDVoceMenu=357732"
      }
     ],
-    "voci": 43,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 35
    },
    {
     "nome": "Comune di Certosa di Pavia",
@@ -2326,6 +3276,10 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscervesina/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.cervesina.pv.it/it/news?type=3"
      },
@@ -2336,11 +3290,19 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.cervesina.pv.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscervesina/portale/trasparenza/trasparenzaamministrativa.aspx"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscervesina/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 36,
+    "voci": 43,
     "trovati": 0,
-    "secondi": 85
+    "secondi": 38
    },
    {
     "nome": "Comune di Chignolo Po",
@@ -2349,6 +3311,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmschignolopo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.chignolopo.pv.it/it/news?type=3"
@@ -2360,11 +3326,19 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.chignolopo.pv.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmschignolopo/portale/trasparenza/trasparenzaamministrativa.aspx"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmschignolopo/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=81"
      }
     ],
-    "voci": 42,
+    "voci": 73,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 24
    },
    {
     "nome": "Comune di Cilavegna",
@@ -2400,7 +3374,7 @@
     ],
     "voci": 87,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 17
    },
    {
     "nome": "Comune di Codevilla",
@@ -2436,7 +3410,7 @@
     ],
     "voci": 35,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 143
    },
    {
     "nome": "Comune di Colli Verdi",
@@ -2472,7 +3446,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Confienza",
@@ -2508,7 +3482,7 @@
     ],
     "voci": 43,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 155
    },
    {
     "nome": "Comune di Copiano",
@@ -2528,111 +3502,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 16
-   },
-   {
-    "nome": "Comune di Corana",
-    "tipo": "Comune",
-    "sito": "https://www.comune.corana.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=crn1124"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.corana.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.corana.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.corana.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.corana.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.corana.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 25,
-    "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Corvino San Quirico",
-    "tipo": "Comune",
-    "sito": "https://www.comune.corvino-san-quirico.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.corvino-san-quirico.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.corvino-san-quirico.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c018057/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c018057/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c018057/zf/index.php/bandi-gara/avvisi/avvisi"
-     }
-    ],
-    "voci": 21,
-    "trovati": 0,
-    "secondi": 18
-   },
-   {
-    "nome": "Comune di Costa de' Nobili",
-    "tipo": "Comune",
-    "sito": "https://www.comune.costadenobili.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=cstdnbl1482"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.costadenobili.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.costadenobili.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.costadenobili.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.costadenobili.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.costadenobili.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 101,
-    "trovati": 0,
-    "secondi": 51
+    "secondi": 11
    },
    {
     "nome": "Comune di Dorno",
@@ -2668,7 +3538,7 @@
     ],
     "voci": 113,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 34
    },
    {
     "nome": "Comune di Fortunago",
@@ -2734,7 +3604,7 @@
       "url": "https://www.comune.frascarolo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 27,
+    "voci": 26,
     "trovati": 0,
     "secondi": 15
    },
@@ -2768,7 +3638,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 50
+    "secondi": 49
    },
    {
     "nome": "Comune di Gambolo'",
@@ -2788,15 +3658,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.gambolo.pv.it/it/news?type=2"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://gambolo.halleyweb.it/c018068/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 150,
+    "voci": 142,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 39
    },
    {
     "nome": "Comune di Garlasco",
@@ -2828,7 +3694,7 @@
     ],
     "voci": 35,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 20
    },
    {
     "nome": "Comune di Gerenzago",
@@ -2862,41 +3728,9 @@
       "url": "https://www.comunegerenzago.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 25,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 32
-   },
-   {
-    "nome": "Comune di Giussago",
-    "tipo": "Comune",
-    "sito": "https://www.comune.giussago.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.giussago.pv.it/c018072/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.giussago.pv.it/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.giussago.pv.it/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.giussago.pv.it/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.giussago.pv.it/zf/index.php/bandi-gara/bandi-gara/bandi/table-bandi-gara-page/62"
-     }
-    ],
-    "voci": 35,
-    "trovati": 0,
-    "secondi": 9
+    "secondi": 46
    },
    {
     "nome": "Comune di Godiasco Salice Terme",
@@ -2932,7 +3766,7 @@
     ],
     "voci": 80,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 24
    },
    {
     "nome": "Comune di Golferenzo",
@@ -2966,45 +3800,9 @@
       "url": "https://www.comune.golferenzo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 38,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 11
-   },
-   {
-    "nome": "Comune di Gravellona Lomellina",
-    "tipo": "Comune",
-    "sito": "https://www.comune.gravellonalomellina.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/atti-pubblicazioni/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/atti-pubblicazioni/albo-pretorio"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 69,
-    "trovati": 0,
-    "secondi": 12
+    "secondi": 15
    },
    {
     "nome": "Comune di Gropello Cairoli",
@@ -3013,10 +3811,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://halleyweb.com/c018076/mc/mc_p_ricerca.php"
-     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://comune.gropellocairoli.pv.it/amministrazione/documenti-e-dati/bandi-di-gara-e-contratti/"
@@ -3038,9 +3832,9 @@
       "url": "https://comune.gropellocairoli.pv.it/amm_trasp/"
      }
     ],
-    "voci": 86,
+    "voci": 77,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 26
    },
    {
     "nome": "Comune di Inverno e Monteleone",
@@ -3096,31 +3890,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 55
-   },
-   {
-    "nome": "Comune di Lardirago",
-    "tipo": "Comune",
-    "sito": "https://www.comune.lardirago.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.lardirago.pv.it/c018080/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.lardirago.pv.it/c018080/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.lardirago.pv.it/c018080/zf/index.php/bandi-gara/avvisi/avvisi"
-     }
-    ],
-    "voci": 10,
-    "trovati": 0,
-    "secondi": 15
+    "secondi": 53
    },
    {
     "nome": "Comune di Linarolo",
@@ -3184,7 +3954,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 16
    },
    {
     "nome": "Comune di Lungavilla",
@@ -3195,11 +3965,11 @@
     "pagine": [
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.lungavilla.pv.it/it-it/novita/avvisi"
+      "url": "https://www.comune.lungavilla.pv.it/it-it/amministrazione/bandi-di-gara"
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.lungavilla.pv.it/it-it/amministrazione/bandi-di-gara"
+      "url": "https://www.comune.lungavilla.pv.it/it-it/novita/avvisi"
      },
      {
       "nome": "Notizie",
@@ -3218,81 +3988,9 @@
       "url": "https://www.comune.lungavilla.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 48,
+    "voci": 45,
     "trovati": 0,
     "secondi": 41
-   },
-   {
-    "nome": "Comune di Magherno",
-    "tipo": "Comune",
-    "sito": "https://www.comune.magherno.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.magherno.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.magherno.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c018085/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c018085/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c018085/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c018085/zf/index.php/bandi-gara/bandi-gara/bandi"
-     }
-    ],
-    "voci": 150,
-    "trovati": 0,
-    "secondi": 30
-   },
-   {
-    "nome": "Comune di Menconico",
-    "tipo": "Comune",
-    "sito": "https://www.comune.menconico.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=mncnc1490"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.menconico.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.menconico.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.menconico.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.menconico.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.menconico.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 78,
-    "trovati": 0,
-    "secondi": 16
    },
    {
     "nome": "Comune di Mezzana Bigli",
@@ -3328,43 +4026,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 10
-   },
-   {
-    "nome": "Comune di Mezzana Rabattone",
-    "tipo": "Comune",
-    "sito": "https://www.comune.mezzanarabattone.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=mzznrbttn1130"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.mezzanarabattone.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.mezzanarabattone.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.mezzanarabattone.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.mezzanarabattone.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.mezzanarabattone.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 56,
-    "trovati": 0,
-    "secondi": 10
+    "secondi": 125
    },
    {
     "nome": "Comune di Miradolo Terme",
@@ -3384,127 +4046,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.miradoloterme.pv.it/it/news?type=2"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c018093/zf/index.php/trasparenza"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c018093/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c018093/zf/index.php/trasparenza/index/index/categoria/218"
      }
     ],
-    "voci": 72,
+    "voci": 57,
     "trovati": 0,
-    "secondi": 50
-   },
-   {
-    "nome": "Comune di Montalto Pavese",
-    "tipo": "Comune",
-    "sito": "https://www.comune.montaltopavese.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=mntltpvs1171"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.montaltopavese.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.montaltopavese.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.montaltopavese.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.montaltopavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.montaltopavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 27,
-    "trovati": 0,
-    "secondi": 13
-   },
-   {
-    "nome": "Comune di Montebello della Battaglia",
-    "tipo": "Comune",
-    "sito": "https://www.comune.montebellodellabattaglia.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?Ce=mntblldllbttgl974"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.montebellodellabattaglia.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.montebellodellabattaglia.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.montebellodellabattaglia.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.montebellodellabattaglia.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.montebellodellabattaglia.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 38,
-    "trovati": 0,
-    "secondi": 17
-   },
-   {
-    "nome": "Comune di Montecalvo Versiggia",
-    "tipo": "Comune",
-    "sito": "https://www.comune.montecalvo.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=mntclvvrsgg1127"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.montecalvo.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.montecalvo.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.montecalvo.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.montecalvo.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 41,
-    "trovati": 0,
-    "secondi": 10
+    "secondi": 22
    },
    {
     "nome": "Comune di Montescano",
@@ -3516,14 +4062,6 @@
      {
       "nome": "Albo",
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=mntscn704"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.montescano.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.montescano.pv.it/it-it/novita"
      },
      {
       "nome": "Trasparenza",
@@ -3538,9 +4076,9 @@
       "url": "https://www.comune.montescano.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 47,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 97
    },
    {
     "nome": "Comune di Montesegale",
@@ -3574,41 +4112,9 @@
       "url": "https://www.comune.montesegale.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 33,
+    "voci": 34,
     "trovati": 0,
-    "secondi": 13
-   },
-   {
-    "nome": "Comune di Monticelli Pavese",
-    "tipo": "Comune",
-    "sito": "https://www.comune.monticellipavese.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.monticellipavese.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.monticellipavese.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.monticellipavese.pv.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.monticellipavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.monticellipavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 40,
-    "trovati": 0,
-    "secondi": 20
+    "secondi": 58
    },
    {
     "nome": "Comune di Mornico Losana",
@@ -3618,33 +4124,17 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://halleyweb.com/c018101/mc/mc_p_ricerca.php"
-     },
-     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comunemornicolosana.pv.it/it-it/novita/avvisi"
      },
      {
       "nome": "Notizie",
       "url": "https://www.comunemornicolosana.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c018101/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c018101/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/scaduti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c018101/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
      }
     ],
-    "voci": 39,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 52
+    "secondi": 31
    },
    {
     "nome": "Comune di Olevano di Lomellina",
@@ -3676,27 +4166,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.olivagessi.pv.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c018105/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c018105/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c018105/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c018105/zf/index.php/bandi-di-concorso"
      }
     ],
-    "voci": 21,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 50
+    "secondi": 39
    },
    {
     "nome": "Comune di Pancarana",
@@ -3705,6 +4179,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmspancarana/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.pancarana.pv.it/it/news?type=3"
@@ -3716,43 +4194,19 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.pancarana.pv.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmspancarana/portale/trasparenza/trasparenzaamministrativa.aspx"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmspancarana/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 34,
+    "voci": 40,
     "trovati": 0,
-    "secondi": 85
-   },
-   {
-    "nome": "Comune di Parona",
-    "tipo": "Comune",
-    "sito": "https://www.comune.parona.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c018109/mc/mc_p_ricerca.php"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.parona.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.parona.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.parona.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.parona.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 37,
-    "trovati": 0,
-    "secondi": 25
+    "secondi": 37
    },
    {
     "nome": "Comune di Pavia",
@@ -3786,9 +4240,9 @@
       "url": "https://www.comune.pavia.it/novita"
      }
     ],
-    "voci": 121,
+    "voci": 119,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 45
    },
    {
     "nome": "Comune di Pietra De' Giorgi",
@@ -3818,7 +4272,7 @@
       "url": "https://www.comune.pietradegiorgi.pv.it/Menu?IDDettaglio=330019"
      }
     ],
-    "voci": 21,
+    "voci": 24,
     "trovati": 0,
     "secondi": 12
    },
@@ -3854,29 +4308,9 @@
       "url": "https://www.comune.pievealbignola.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 23,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Pieve Porto Morone",
-    "tipo": "Comune",
-    "sito": "https://www.comune.pieveportomorone.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.pieveportomorone.pv.it/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.pieveportomorone.pv.it/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 37,
-    "trovati": 0,
-    "secondi": 16
+    "secondi": 29
    },
    {
     "nome": "Comune di Pieve del Cairo",
@@ -3885,10 +4319,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c018113/mc/mc_gridev_messi.php?x=&servizio=&bck="
-     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.pievedelcairo.pv.it/it-it/novita/avvisi"
@@ -3910,9 +4340,9 @@
       "url": "https://www.comune.pievedelcairo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 55,
+    "voci": 23,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 34
    },
    {
     "nome": "Comune di Pinarolo Po",
@@ -3946,9 +4376,9 @@
       "url": "https://www.comune.pinarolopo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 84,
+    "voci": 78,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 44
    },
    {
     "nome": "Comune di Pizzale",
@@ -3984,7 +4414,7 @@
     ],
     "voci": 42,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 22
    },
    {
     "nome": "Comune di Ponte Nizza",
@@ -4020,67 +4450,7 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Portalbera",
-    "tipo": "Comune",
-    "sito": "https://www.comune.portalbera.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.portalbera.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.portalbera.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.portalbera.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.portalbera.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 25,
-    "trovati": 0,
-    "secondi": 36
-   },
-   {
-    "nome": "Comune di Rea",
-    "tipo": "Comune",
-    "sito": "https://www.comune.rea.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?ce=r1062"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.rea.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.rea.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.rea.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.rea.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 11,
-    "trovati": 0,
-    "secondi": 16
+    "secondi": 20
    },
    {
     "nome": "Comune di Redavalle",
@@ -4114,9 +4484,9 @@
       "url": "https://www.comune.redavalle.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 52,
+    "voci": 51,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "Comune di Retorbido",
@@ -4125,6 +4495,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsretorbido/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.retorbido.pv.it/it/news?type=3"
@@ -4136,11 +4510,19 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.retorbido.pv.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsretorbido/portale/trasparenza/trasparenzaamministrativa.aspx"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsretorbido/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=292"
      }
     ],
-    "voci": 44,
+    "voci": 66,
     "trovati": 0,
-    "secondi": 65
+    "secondi": 19
    },
    {
     "nome": "Comune di Rivanazzano Terme",
@@ -4171,12 +4553,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsrivanazzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsrivanazzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=81"
      }
     ],
-    "voci": 84,
+    "voci": 81,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 16
    },
    {
     "nome": "Comune di Robbio",
@@ -4204,7 +4586,7 @@
     ],
     "voci": 182,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 40
    },
    {
     "nome": "Comune di Robecco Pavese",
@@ -4238,33 +4620,9 @@
       "url": "https://www.comune.robeccopavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 31,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Rocca De' Giorgi",
-    "tipo": "Comune",
-    "sito": "https://www.comune.roccadegiorgi.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.roccadegiorgi.pv.it/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.roccadegiorgi.pv.it/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/scaduti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.roccadegiorgi.pv.it/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     }
-    ],
-    "voci": 8,
-    "trovati": 0,
-    "secondi": 6
+    "secondi": 11
    },
    {
     "nome": "Comune di Rocca Susella",
@@ -4300,31 +4658,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Rognano",
-    "tipo": "Comune",
-    "sito": "https://www.comune.rognano.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.rognano.pv.it/c018127/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.rognano.pv.it/c018127/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.rognano.pv.it/c018127/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 27,
-    "trovati": 0,
-    "secondi": 7
+    "secondi": 11
    },
    {
     "nome": "Comune di Romagnese",
@@ -4360,31 +4694,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Roncaro",
-    "tipo": "Comune",
-    "sito": "https://www.comune.roncaro.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.roncaro.pv.it/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.roncaro.pv.it/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.roncaro.pv.it/zf/index.php/bandi-gara/avvisi/avvisi"
-     }
-    ],
-    "voci": 34,
-    "trovati": 0,
-    "secondi": 14
+    "secondi": 11
    },
    {
     "nome": "Comune di Rosasco",
@@ -4416,7 +4726,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 18
    },
    {
     "nome": "Comune di Rovescala",
@@ -4450,9 +4760,9 @@
       "url": "https://www.comune.rovescala.pv.it/it/news?type=3"
      }
     ],
-    "voci": 89,
+    "voci": 93,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di San Cipriano Po",
@@ -4461,6 +4771,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanciprianopo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.sanciprianopo.pv.it/it-it/novita/avvisi"
@@ -4482,65 +4796,9 @@
       "url": "https://www.comune.sanciprianopo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 16,
+    "voci": 43,
     "trovati": 0,
-    "secondi": 37
-   },
-   {
-    "nome": "Comune di San Damiano al Colle",
-    "tipo": "Comune",
-    "sito": "https://www.comune.sandamianoalcolle.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?ce=sndmnlcll1139"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=sndmnlcll1139"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.sandamianoalcolle.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.sandamianoalcolle.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.sandamianoalcolle.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.sandamianoalcolle.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 26,
-    "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di San Genesio ed Uniti",
-    "tipo": "Comune",
-    "sito": "https://www.comune.sangenesio.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.sangenesio.pv.it/c018135/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.sangenesio.pv.it/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 35,
-    "trovati": 0,
-    "secondi": 5
+    "secondi": 19
    },
    {
     "nome": "Comune di San Giorgio di Lomellina",
@@ -4572,7 +4830,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 43
+    "secondi": 38
    },
    {
     "nome": "Comune di San Zenone al Po",
@@ -4606,9 +4864,9 @@
       "url": "https://www.comune.sanzenonealpo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 41,
+    "voci": 38,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 36
    },
    {
     "nome": "Comune di Sannazzaro De' Burgondi",
@@ -4644,39 +4902,7 @@
     ],
     "voci": 164,
     "trovati": 0,
-    "secondi": 21
-   },
-   {
-    "nome": "Comune di Sant' Alessio con Vialone",
-    "tipo": "Comune",
-    "sito": "https://www.comune.santalessioconvialone.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?ce=sntlsscnvln1133"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.santalessioconvialone.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.santalessioconvialone.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.santalessioconvialone.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.santalessioconvialone.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 15,
-    "trovati": 0,
-    "secondi": 8
+    "secondi": 22
    },
    {
     "nome": "Comune di Santa Giuletta",
@@ -4712,7 +4938,7 @@
     ],
     "voci": 79,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 18
    },
    {
     "nome": "Comune di Santa Margherita di Staffora",
@@ -4748,43 +4974,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Santa Maria della Versa",
-    "tipo": "Comune",
-    "sito": "https://www.comune.santa-maria-della-versa.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://santamariadellaversa.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://santamariadellaversa.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=3488"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://santamariadellaversa.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=3488"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.santa-maria-della-versa.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.santa-maria-della-versa.pv.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.santa-maria-della-versa.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 36,
-    "trovati": 0,
-    "secondi": 23
+    "secondi": 13
    },
    {
     "nome": "Comune di Scaldasole",
@@ -4818,9 +5008,9 @@
       "url": "https://www.comune.scaldasole.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 15,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 10
    },
    {
     "nome": "Comune di Semiana",
@@ -4829,6 +5019,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssemiana/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.semiana.pv.it/it-it/novita/avvisi"
@@ -4850,9 +5044,9 @@
       "url": "https://www.comune.semiana.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 9,
+    "voci": 31,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 27
    },
    {
     "nome": "Comune di Silvano Pietra",
@@ -4886,9 +5080,9 @@
       "url": "https://www.comune.silvanopietra.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 41,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 21
    },
    {
     "nome": "Comune di Siziano",
@@ -4922,9 +5116,9 @@
       "url": "https://comune.siziano.pv.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 549,
+    "voci": 540,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 32
    },
    {
     "nome": "Comune di Stradella",
@@ -4940,55 +5134,11 @@
      {
       "nome": "Albo",
       "url": "https://www.comune.stradella.pv.it/node/2215/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "http://www.halleyweb.com/c018153/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://www.halleyweb.com/c018153/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 14,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 20
-   },
-   {
-    "nome": "Comune di Suardi",
-    "tipo": "Comune",
-    "sito": "https://www.comune.suardi.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.suardi.pv.it/it-it/amministrazione/Atti-Albo-Pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.suardi.pv.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-fino-al-21-03-45101"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.suardi.pv.it/it-it/amministrazione/documenti-albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.suardi.pv.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.suardi.pv.it/it-it/amministrazione/bandi-di-gara"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.suardi.pv.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-103238"
-     }
-    ],
-    "voci": 2,
-    "trovati": 0,
-    "secondi": 11
+    "secondi": 22
    },
    {
     "nome": "Comune di Torrazza Coste",
@@ -5022,9 +5172,9 @@
       "url": "https://www.comune.torrazzacoste.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 51,
+    "voci": 50,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 18
    },
    {
     "nome": "Comune di Torre Beretti e Castellaro",
@@ -5033,6 +5183,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstorreberetti/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione/bandi-di-gara"
@@ -5052,15 +5206,11 @@
      {
       "nome": "Bandi/avvisi",
       "url": "https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-98115"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.torreberettiecastellaro.pv.it/it-it/novita"
      }
     ],
-    "voci": 12,
+    "voci": 29,
     "trovati": 0,
-    "secondi": 71
+    "secondi": 49
    },
    {
     "nome": "Comune di Torre D'Arese",
@@ -5070,13 +5220,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://halleyweb.com/c018157/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
+      "nome": "Home",
+      "url": "https://www.comune.torredarese.pv.it/it-it/home"
      }
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 142
    },
    {
     "nome": "Comune di Torre d'Isola",
@@ -5110,9 +5260,9 @@
       "url": "https://www.servizipubblicaamministrazione.it:443/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222055&Portale=10190"
      }
     ],
-    "voci": 78,
+    "voci": 75,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Torre de' Negri",
@@ -5148,7 +5298,7 @@
     ],
     "voci": 70,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Torrevecchia Pia",
@@ -5214,37 +5364,9 @@
       "url": "https://www.comune.travacosiccomario.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 56,
+    "voci": 53,
     "trovati": 0,
-    "secondi": 24
-   },
-   {
-    "nome": "Comune di Tromello",
-    "tipo": "Comune",
-    "sito": "https://www.comune.tromello.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.tromello.pv.it/c018164/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20003"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.tromello.pv.it/c018164/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.tromello.pv.it/zf/index.php/bandi-di-gara/bandi-di-gara/bando/sezione/scaduti/sidx/TIPO_CONTRATTO/sord/asc/cigBando/ZF90E69A77/serialBando/188"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.tromello.pv.it/c018164/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20082"
-     }
-    ],
-    "voci": 22,
-    "trovati": 0,
-    "secondi": 22
+    "secondi": 25
    },
    {
     "nome": "Comune di Val di Nizza",
@@ -5278,9 +5400,9 @@
       "url": "https://www.comune.valdinizza.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 44,
+    "voci": 43,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 28
    },
    {
     "nome": "Comune di Valeggio",
@@ -5308,7 +5430,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 11
    },
    {
     "nome": "Comune di Valle Lomellina",
@@ -5317,6 +5439,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvallelomellina/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.vallelomellina.pv.it/it-it/novita/avvisi"
@@ -5338,9 +5464,9 @@
       "url": "https://www.comune.vallelomellina.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 23,
+    "voci": 30,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 17
    },
    {
     "nome": "Comune di Valle Salimbene",
@@ -5412,59 +5538,7 @@
     ],
     "voci": 74,
     "trovati": 0,
-    "secondi": 20
-   },
-   {
-    "nome": "Comune di Velezzo Lomellina",
-    "tipo": "Comune",
-    "sito": "https://www.comune.velezzolomellina.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.velezzolomellina.pv.it/c018172/zf/index.php/bandi-di-gara/bandi-di-gara/tabelle-riassuntive"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.velezzolomellina.pv.it/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.velezzolomellina.pv.it/c018172/zf/index.php/trasparenza/index/index/categoria/81"
-     }
-    ],
-    "voci": 17,
-    "trovati": 0,
-    "secondi": 11
-   },
-   {
-    "nome": "Comune di Vellezzo Bellini",
-    "tipo": "Comune",
-    "sito": "https://www.comune.vellezzobellini.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.vellezzobellini.pv.it/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.vellezzobellini.pv.it/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.vellezzobellini.pv.it/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.vellezzobellini.pv.it/zf/index.php/bandi-di-gara/bandi-di-gara/bando/sezione/scaduti/sidx/DATA_SCADENZA/sord/desc/page/9/cigBando/Z622BBD8FF/serialBando/582"
-     }
-    ],
-    "voci": 31,
-    "trovati": 0,
-    "secondi": 23
+    "secondi": 19
    },
    {
     "nome": "Comune di Verretto",
@@ -5496,7 +5570,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "Comune di Verrua Po",
@@ -5511,24 +5585,24 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://www.comune.verruapo.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
+      "url": "https://comune.verruapo.pv.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.verruapo.pv.it/it-it/amministrazione/amministrazione-trasparente"
+      "url": "https://comune.verruapo.pv.it/it-it/amministrazione/amministrazione-trasparente"
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.verruapo.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
+      "url": "https://comune.verruapo.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.verruapo.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
+      "url": "https://comune.verruapo.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 126
    },
    {
     "nome": "Comune di Vidigulfo",
@@ -5560,7 +5634,7 @@
     ],
     "voci": 155,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 33
    },
    {
     "nome": "Comune di Vigevano",
@@ -5586,7 +5660,7 @@
       "url": "https://comune.vigevano.pv.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 108,
+    "voci": 104,
     "trovati": 1,
     "secondi": 47
    },
@@ -5634,9 +5708,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsardenghi/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=141"
      }
     ],
-    "voci": 45,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 10
    },
    {
     "nome": "Comune di Voghera",
@@ -5672,7 +5746,7 @@
     ],
     "voci": 60,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 35
    },
    {
     "nome": "Comune di Volpara",
@@ -5696,7 +5770,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 105
    },
    {
     "nome": "Comune di Zavattarello",
@@ -5726,33 +5800,9 @@
       "url": "https://www.comune.zavattarello.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 22,
+    "voci": 21,
     "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Zeccone",
-    "tipo": "Comune",
-    "sito": "https://www.comune.zeccone.pv.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.zeccone.pv.it/c018185/po/elenco_news.php?x=&area=&tags=2"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.zeccone.pv.it/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.zeccone.pv.it/c018185/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 41,
-    "trovati": 0,
-    "secondi": 7
+    "secondi": 13
    },
    {
     "nome": "Comune di Zeme",
@@ -5761,6 +5811,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmszeme/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.zeme.pv.it/it-it/novita/avvisi"
@@ -5780,15 +5834,11 @@
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.zeme.pv.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-dal-15-3-2024-91480"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.zeme.pv.it/it-it/novita"
      }
     ],
-    "voci": 34,
+    "voci": 41,
     "trovati": 0,
-    "secondi": 68
+    "secondi": 45
    },
    {
     "nome": "Comune di Zerbolo'",
@@ -5822,9 +5872,9 @@
       "url": "https://www.comune.zerbolo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 39,
+    "voci": 35,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 19
    },
    {
     "nome": "Comune di Zinasco",
@@ -5858,7 +5908,7 @@
       "url": "https://www.comune.zinasco.pv.it/Menu?IDDettaglio=238038"
      }
     ],
-    "voci": 62,
+    "voci": 60,
     "trovati": 0,
     "secondi": 18
    },
@@ -5876,7 +5926,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "CPIA 1 PAVIA",
@@ -5900,7 +5950,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "IC BELGIOIOSO (Valle Salimbene)",
@@ -5924,7 +5974,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 13
    },
    {
     "nome": "IC BEREGUARDO",
@@ -5956,7 +6006,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 21
    },
    {
     "nome": "IC CASTEGGIO",
@@ -5980,7 +6030,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 9
    },
    {
     "nome": "IC CERTOSA DI PAVIA (Borgarello)",
@@ -6000,7 +6050,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 15
    },
    {
     "nome": "IC CHIGNOLO PO (San Zenone Al Po)",
@@ -6026,9 +6076,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SC10313"
      }
     ],
-    "voci": 48,
+    "voci": 47,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 14
    },
    {
     "nome": "IC GAMBOLO'",
@@ -6140,7 +6190,7 @@
     ],
     "voci": 37,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "IC ROBBIO",
@@ -6168,7 +6218,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 18
    },
    {
     "nome": "IC SAN MARTINO SICCOMARIO (Travaco' Siccomario)",
@@ -6220,7 +6270,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 10
    },
    {
     "nome": "IC VIDIGULFO (Roncaro)",
@@ -6236,7 +6286,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "IC VIGEVANO P.ZZA VITT. VENETO",
@@ -6276,7 +6326,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "IC VIGEVANO VIA BOTTO",
@@ -6362,7 +6412,7 @@
       "url": "https://www.trasparenza-pa.net/?codcli=SG28619"
      }
     ],
-    "voci": 14,
+    "voci": 13,
     "trovati": 0,
     "secondi": 15
    },
@@ -6432,7 +6482,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 14
    },
    {
     "nome": "IIS MASERATI - VOGHERA",
@@ -6496,7 +6546,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "IIS TARAMELLI-FOSCOLO PAVIA",
@@ -6528,7 +6578,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "IPA POLLINI - MORTARA",
@@ -6624,7 +6674,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 23
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. VIA PAVIA - SIZIANO",
@@ -6656,7 +6706,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC A. MANZONI CAVA MANARA",
@@ -6676,7 +6726,7 @@
     ],
     "voci": 17,
     "trovati": 2,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC VIA NOVARIA - VILLANTERIO",
@@ -6752,7 +6802,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO BRESSANA B",
@@ -6778,9 +6828,9 @@
       "url": "https://trasparenza-pa.net//?codcli=sc26985"
      }
     ],
-    "voci": 17,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO BRONI",
@@ -6804,7 +6854,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO MORTARA",
@@ -6836,7 +6886,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO STRADELLA",
@@ -6858,7 +6908,7 @@
       "url": "https://trasparenza-pa.net/?codcli=SC27519"
      }
     ],
-    "voci": 14,
+    "voci": 16,
     "trovati": 0,
     "secondi": 8
    },
@@ -6884,7 +6934,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "ISTITUTO COMPRENSIVO DI VIA DANTE",
@@ -6904,7 +6954,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "ISTITUTO COMPRENSIVO SANDRO PERTINI",
@@ -6920,7 +6970,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 16
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - ALESSANDRO VOLTA - PAVIA",
@@ -6964,7 +7014,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 17
    },
    {
     "nome": "ITA GALLINI - VOGHERA",
@@ -6988,7 +7038,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "ITCG CASALE - VIGEVANO",
@@ -7028,7 +7078,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 8
    },
    {
     "nome": "ITI CARDANO - PAVIA",
@@ -7044,7 +7094,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 5
    },
    {
     "nome": "Istituto Comprensivo di Corso Cavour",
@@ -7084,7 +7134,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 11
    },
    {
     "nome": "Istituto Comprensivo di Via Angelini",
@@ -7108,7 +7158,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 6
    },
    {
     "nome": "Istituto Comprensivo di Via Scopoli",
@@ -7140,7 +7190,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "LICEO BENEDETTO CAIROLI - VIGEVANO",
@@ -7176,7 +7226,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 18
    }
   ],
   "fonti": [
@@ -7190,11 +7240,9 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 1,
-    "letti": 67
+    "letti": 69
    }
   ],
-  "note": [
-   "Anagrafe biblioteche ICCU non raggiungibile (errore 502)"
-  ]
+  "note": []
  }
 }

@@ -3,40 +3,11 @@
   "sigla": "MI",
   "nome": "Milano"
  },
- "aggiornato": "2026-12-11T15:13:21.782327+00:00",
+ "aggiornato": "2026-12-14T06:49:34.861290+00:00",
  "giorni": 60,
- "durata_minuti": 23,
- "richieste": 4487,
+ "durata_minuti": 22,
+ "richieste": 4308,
  "righe": [
-  {
-   "ente": "Comune di Milano",
-   "tipo": "Comune",
-   "titolo": "Realizzazione dell'iniziativa \"Natale a Villa Litta 2026\"",
-   "pubblicazione": "2026-10-13",
-   "scadenza": "2026-10-15",
-   "importo": "€ 26.000,00",
-   "partecipanti": null,
-   "sintesi": [],
-   "motivi": [
-    "natale",
-    "CPV 92300000-4"
-   ],
-   "temi": [
-    "Natale"
-   ],
-   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=225354242",
-   "fonti": [
-    {
-     "nome": "Sintel",
-     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=225354242"
-    }
-   ],
-   "esito": false,
-   "cig": "BD623A2939",
-   "cf": "01199250158",
-   "id": "3e982f4f4343",
-   "nuovo": false
-  },
   {
    "ente": "Comune di Bresso",
    "tipo": "Comune",
@@ -242,9 +213,9 @@
     "Teatro e spettacoli",
     "Estate e musica",
     "Legalita e temi civici",
+    "Lettura e biblioteche",
     "Infanzia e famiglie",
-    "Laboratori nelle scuole",
-    "Lettura e biblioteche"
+    "Laboratori nelle scuole"
    ],
    "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=226602171",
    "fonti": [
@@ -298,10 +269,6 @@
     },
     {
      "nome": "Sintel",
-     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227703361"
-    },
-    {
-     "nome": "Sintel",
      "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=225935498"
     },
     {
@@ -315,6 +282,10 @@
     {
      "nome": "Sintel",
      "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=226600906"
+    },
+    {
+     "nome": "Sintel",
+     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227953998"
     },
     {
      "nome": "Sintel",
@@ -345,7 +316,7 @@
    "cig": "XXXXXXXXXX",
    "cf": "01199250158",
    "id": "ab2d0d7e72fe",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "ente": "Comune di Cerro Maggiore",
@@ -851,6 +822,94 @@
    "cig": "BE368D2BDC",
    "cf": "01199250158",
    "id": "683556235673",
+   "nuovo": false
+  },
+  {
+   "ente": "Comune di Bussero",
+   "tipo": "Comune",
+   "titolo": "Bussero è Natale 2026 - Acquisizione servizio di intrattenimento - Spettacolo Epifania",
+   "pubblicazione": "2026-12-07",
+   "scadenza": "2026-12-11",
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "spettacol",
+    "intrattenimento",
+    "natale",
+    "CPV 92300000-4"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Natale"
+   ],
+   "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227703361",
+   "fonti": [
+    {
+     "nome": "Sintel",
+     "link": "http://www.sintel.regione.lombardia.it/eprocdata/auctionDetail.xhtml?id=227703361"
+    }
+   ],
+   "esito": false,
+   "cig": "BE2B4A8EC7",
+   "cf": "03063770154",
+   "id": "f9ffee5f9339",
+   "nuovo": true
+  },
+  {
+   "ente": "ISTITUTO COMPRENSIVO - SCUOLA PRIMARIA 'KAROL WOJTYLA",
+   "tipo": "Scuola",
+   "titolo": "Secondo Avviso pubblico esperti Piano Diritto allo Studio 2026-2027",
+   "pubblicazione": "2026-12-11",
+   "scadenza": "2026-12-17",
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "Avviso pubblico per l’affidamento di incarico a esperti interni/esterni per attività progettuali relative al PDS scuola PRIMARIA – A.S. 2026/2027"
+    },
+    {
+     "voce": "Per chi / quante ore",
+     "testo": "Diploma di scuola secondaria di II grado coerente con il progetto Punti 5 Laurea triennale coerente con il progetto Punti 9 Laurea specialistica/magistrale coerente con il progetto Punti 13 Formazione specifica nel settore per cui ci presenta Punti 2 (si…"
+    },
+    {
+     "voce": "Quando",
+     "testo": "…M.se Prot. 0007788/U del 11/12/2026 15:32 Art. 2 - Durata del contratto e periodo di svolgimento Le attività avranno inizio presumibilmente da gennaio 2027 e termineranno a fine maggio 2027, secondo calendarizzazione concordata con l'Istituto e…"
+    },
+    {
+     "voce": "Requisiti",
+     "testo": "Art.1- Requisiti di ammissione Possono presentare domanda di partecipazione alla selezione esperti interni/ esterni, di particolare e comprovata qualificazione in possesso dei seguenti requisiti:"
+    },
+    {
+     "voce": "Compenso",
+     "testo": "Art. 6 – Compenso previsto Il compenso all’esperto è fissato nell'importo previsto per ogni singolo progetto (COMPENSO OMNICOMPRENSIVO DI ONERI FISCALI E PREVIDENZIALI) da liquidare a fine incarico in relazione al regime fiscale applicato e all’effettivo…"
+    },
+    {
+     "voce": "Come partecipare",
+     "testo": "Le candidature dovranno pervenire entro e non oltre le ore 16:00 di giovedì 17 dicembre 2026."
+    }
+   ],
+   "motivi": [
+    "teatr",
+    "spettacol",
+    "artisti",
+    "avviso pubblico"
+   ],
+   "temi": [
+    "Teatro e spettacoli"
+   ],
+   "link": "https://www.icwojtylagarbagnate.edu.it/secondo-avviso-pubblico-esperti-piano-diritto-allo-studio-2026-2027/",
+   "fonti": [
+    {
+     "nome": "sito icwojtylagarbagnate.edu.it",
+     "link": "https://www.icwojtylagarbagnate.edu.it/secondo-avviso-pubblico-esperti-piano-diritto-allo-studio-2026-2027/"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "97632150153",
+   "id": "aeb18670816f",
    "nuovo": true
   },
   {
@@ -1215,8 +1274,8 @@
      "link": "https://servizionline.comune.corbetta.mi.it/hypersicportal/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
     },
     {
-     "nome": "sito comune.corbetta.mi.it",
-     "link": "https://comune.corbetta.mi.it/privacy"
+     "nome": "sito servizionline.comune.corbetta.mi.it",
+     "link": "https://servizionline.comune.corbetta.mi.it/hypersicportal/portale/albopretorio/albopretorioconsultazione.aspx?IDNODE=2015&categoria=2"
     }
    ],
    "esito": false,
@@ -1336,7 +1395,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 36
    },
    {
     "nome": "Biblioteca comunale - Aldo & Cele Daccò -",
@@ -1476,7 +1535,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 37
    },
    {
     "nome": "Nastroteca MAC",
@@ -1508,6 +1567,17 @@
     "secondi": 3
    },
    {
+    "nome": "Comune di Albairate",
+    "tipo": "Comune",
+    "sito": "https://www.comune.albairate.mi.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 28
+   },
+   {
     "nome": "Comune di Besate",
     "tipo": "Comune",
     "sito": "https://www.comune.besate.mi.it/",
@@ -1516,7 +1586,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Boffalora Sopra Ticino",
@@ -1528,6 +1598,28 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 3
+   },
+   {
+    "nome": "Comune di Busto Garolfo",
+    "tipo": "Comune",
+    "sito": "https://www.comune.bustogarolfo.mi.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
+   },
+   {
+    "nome": "Comune di Calvignasco",
+    "tipo": "Comune",
+    "sito": "https://www.comune.calvignasco.mi.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 35
    },
    {
     "nome": "Comune di Carpiano",
@@ -1552,6 +1644,17 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Casarile",
+    "tipo": "Comune",
+    "sito": "https://www.comune.casarile.mi.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 29
+   },
+   {
     "nome": "Comune di Casorezzo",
     "tipo": "Comune",
     "sito": "https://www.comune.casorezzo.mi.it/",
@@ -1571,7 +1674,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 2
    },
    {
     "nome": "Comune di Cusago",
@@ -1585,6 +1688,17 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Grezzago",
+    "tipo": "Comune",
+    "sito": "https://www.comune.grezzago.mi.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 229
+   },
+   {
     "nome": "Comune di Gudo Visconti",
     "tipo": "Comune",
     "sito": "https://www.comune.gudovisconti.mi.it/",
@@ -1594,6 +1708,28 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
+   },
+   {
+    "nome": "Comune di Mesero",
+    "tipo": "Comune",
+    "sito": "https://www.comune.mesero.mi.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
+   },
+   {
+    "nome": "Comune di Morimondo",
+    "tipo": "Comune",
+    "sito": "https://www.comune.morimondo.mi.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "Comune di Opera",
@@ -1607,15 +1743,37 @@
     "secondi": 1
    },
    {
-    "nome": "Comune di Pozzo D'Adda",
+    "nome": "Comune di Ozzero",
     "tipo": "Comune",
-    "sito": "https://www.comune.pozzodadda.mi.it/",
+    "sito": "https://www.comune.ozzero.mi.it/",
     "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
+    "motivo": "sito irraggiungibile",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 107
+    "secondi": 6
+   },
+   {
+    "nome": "Comune di Rho",
+    "tipo": "Comune",
+    "sito": "https://www.comune.rho.mi.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Comune di Robecco Sul Naviglio",
+    "tipo": "Comune",
+    "sito": "https://www.comune.robeccosulnaviglio.mi.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 29
    },
    {
     "nome": "Comune di Rodano",
@@ -1626,7 +1784,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 3
    },
    {
     "nome": "Comune di Solaro",
@@ -1637,7 +1795,29 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 1
+   },
+   {
+    "nome": "Comune di Tribiano",
+    "tipo": "Comune",
+    "sito": "https://www.comune.tribiano.mi.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Comune di Vermezzo Con Zelo",
+    "tipo": "Comune",
+    "sito": "https://www.comune.vermezzoconzelo.mi.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 111
    },
    {
     "nome": "A. SPINELLI C. MOLASCHI (Cusano Milanino)",
@@ -1645,6 +1825,17 @@
     "sito": "https://www.iisaltierospinelli.gov.it/",
     "esito": "non letto",
     "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "ARGENTIA-MAJORANA (Melzo)",
+    "tipo": "Scuola",
+    "sito": "https://www.argentiamajorana.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
@@ -1794,6 +1985,17 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
+    "secondi": 6
+   },
+   {
+    "nome": "I.C. \"CARLO LEVI\" (Vignate)",
+    "tipo": "Scuola",
+    "sito": "https://www.icsvignate.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
     "secondi": 5
    },
    {
@@ -1883,17 +2085,6 @@
     "secondi": 5
    },
    {
-    "nome": "I.C. RITA LEVI MONTALCINI (Cernusco Sul Naviglio)",
-    "tipo": "Scuola",
-    "sito": "https://www.icmontalcinicernusco.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "I.C. RITA LEVI-MONTALCINI (Bollate)",
     "tipo": "Scuola",
     "sito": "https://www.icbrianza.it/",
@@ -1902,7 +2093,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 8
    },
    {
     "nome": "I.C. SETTIMO MILANESE",
@@ -1913,7 +2104,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "I.C. TOMMASO GROSSI (Rho)",
@@ -1971,28 +2162,6 @@
     "secondi": 5
    },
    {
-    "nome": "I.C. VIA LINNEO (Milano)",
-    "tipo": "Scuola",
-    "sito": "https://www.icvialinneo.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "I.P. - A. VESPUCCI (Milano)",
-    "tipo": "Scuola",
-    "sito": "https://www.ipsarvespucci.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "I.P. - V. KANDINSKY (Milano)",
     "tipo": "Scuola",
     "sito": "https://www.iskandinsky.edu.it/",
@@ -2001,7 +2170,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "I.T. ECONOMICO E TECNOLOGICO- J. NIZZOLA (Trezzo Sull'Adda)",
@@ -2012,7 +2181,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 8
+   },
+   {
+    "nome": "I.T. TECNOLOGICO - S. CANNIZZARO (Rho)",
+    "tipo": "Scuola",
+    "sito": "https://www.itiscannizzaro.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "IC - MORANTE - FILZI (Milano)",
@@ -2053,17 +2233,6 @@
     "sito": "https://www.icrosmini.gov.it/",
     "esito": "non letto",
     "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "IC A. STOPPANI (Milano)",
-    "tipo": "Scuola",
-    "sito": "https://www.icstoppani.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
@@ -2155,7 +2324,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "IC BASIANO",
@@ -2166,7 +2335,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 4
    },
    {
     "nome": "IC BORSI (Milano)",
@@ -2336,7 +2505,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "IC IV E. MONTALE (Cologno Monzese)",
@@ -2391,7 +2560,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 7
    },
    {
     "nome": "IC MARGHERITA HACK (Assago)",
@@ -2460,17 +2629,6 @@
     "secondi": 5
    },
    {
-    "nome": "IC PISACANE E POERIO (Milano)",
-    "tipo": "Scuola",
-    "sito": "https://www.icpisacanepoerio.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "IC R FRANCESCHI (Trezzano Sul Naviglio)",
     "tipo": "Scuola",
     "sito": "https://www.icfranceschi.gov.it/",
@@ -2490,7 +2648,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 9
    },
    {
     "nome": "IC R.L. MONTALCINI (Peschiera Borromeo)",
@@ -2545,7 +2703,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 4
    },
    {
     "nome": "IC VIA CONSOLE MARCELLO (Milano)",
@@ -2600,7 +2758,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 7
    },
    {
     "nome": "IIS \"B. CAVALIERI- D. MARIGNONI\" (Milano)",
@@ -2615,17 +2773,6 @@
     "nome": "IIS EVANGELISTA TORRICELLI",
     "tipo": "Scuola",
     "sito": "https://www.torricellimi.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - D.GNOCCHI-S.COLOMBANO AL LAMBRO",
-    "tipo": "Scuola",
-    "sito": "https://www.icsancolombano.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
@@ -2656,17 +2803,6 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO - I.BAROZZI - MILANO",
-    "tipo": "Scuola",
-    "sito": "https://www.icsbarozzi.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "ISTITUTO COMPRENSIVO - I.C. MONTESSORI BOLLATE",
     "tipo": "Scuola",
     "sito": "https://www.icmontessori.gov.it/",
@@ -2678,26 +2814,15 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO - IC A STROBINO",
+    "nome": "ISTITUTO COMPRENSIVO ALDA MERINI",
     "tipo": "Scuola",
-    "sito": "https://www.scuoledicerro.edu.it/",
+    "sito": "https://www.icsaldamerini.edu.it/",
     "esito": "non letto",
     "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - RITA LEVI MONTALCINI",
-    "tipo": "Scuola",
-    "sito": "https://www.icsmontalcini.edu.it/pvw/app/MIME0087/pvw_sito.php",
-    "esito": "non letto",
-    "motivo": "bloccato da robots.txt",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 1
+    "secondi": 6
    },
    {
     "nome": "ISTITUTO PROFESSIONALE INDUSTRIA E ARTIGIANATO - CERNUSCO SUL NAVIGLIO",
@@ -2705,28 +2830,6 @@
     "sito": "https://www.ipsiacernusco.gov.it/",
     "esito": "non letto",
     "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "ISTITUTO TECNICO E LICEO - CARTESIO (Cinisello Balsamo)",
-    "tipo": "Scuola",
-    "sito": "https://www.cartesio.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "ISTITUTO TECNICO E LICEO - M. CURIE (Cernusco Sul Naviglio)",
-    "tipo": "Scuola",
-    "sito": "https://www.itsos-mariecurie.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
@@ -2832,28 +2935,6 @@
     "secondi": 5
    },
    {
-    "nome": "L. SCIENTIFICO - P. BOTTONI (Milano)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceobottoni.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "L. SCIENTIFICO - R.DONATELLI-B.PASCAL (Milano)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceodonatellipascal.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "LEONARDO DA VINCI (Cologno Monzese)",
     "tipo": "Scuola",
     "sito": "https://www.istitutoleonardodavinci.gov.it/",
@@ -2863,6 +2944,28 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
+   },
+   {
+    "nome": "LICEO - E. MAJORANA (Rho)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceomajoranarho.edu.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 72
+   },
+   {
+    "nome": "LICEO - ERASMO DA ROTTERDAM (Sesto San Giovanni)",
+    "tipo": "Scuola",
+    "sito": "https://www.erasmosesto.edu.it/",
+    "esito": "non letto",
+    "motivo": "errore 509",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "LICEO - P. LEVI (San Giuliano Milanese)",
@@ -2957,9 +3060,9 @@
       "url": "https://anci.lombardia.it/amministrazione-trasparente/bandi-di-gara-e-contratti/"
      }
     ],
-    "voci": 42,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 23
    },
    {
     "nome": "Azienda Sociale Sud Est Milano",
@@ -2983,7 +3086,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Unione Dei Comuni I Fontanili",
@@ -3013,14 +3116,6 @@
       "url": "https://www.unione.basianomasate.mi.it/site/aree/Documenti+albo+pretorio?open"
      },
      {
-      "nome": "Albo",
-      "url": "http://halleyweb.com/c015014/mc/mc_p_ricerca.php?menu=350&sa=0&tipohtml=1&rrfupro=../mc/mc_p_ricerca.php&nodo=17&&x=390d42052ff7974808bcaad24e3e28e6&fun=350&abi=0&server=&ente=c015014&DOABKPR=23&sigla=E1&fogliaClick=root_16&fnode=16#16La"
-     },
-     {
-      "nome": "Albo",
-      "url": "http://halleyweb.com/ucbasianomasate/mc/mc_p_ricerca.php?menu=350&sa=0&tipohtml=1&rrfupro=../mc/mc_p_ricerca.php&nodo=15&&x=a3e043d729eca1ec016863fe340a1d3a&fun=350&abi=0&server=&ente=ucbasianomasate&DOABKPR=23&sigla=E1&fogliaClick=root_14&fnode=14#14"
-     },
-     {
       "nome": "Bandi/avvisi",
       "url": "https://www.unione.basianomasate.mi.it/site/aree/Avvisi?open"
      },
@@ -3031,11 +3126,15 @@
      {
       "nome": "Notizie",
       "url": "https://www.unione.basianomasate.mi.it/site/aree/Novit%C3%A0?open"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.unione.basianomasate.mi.it/site/aree/Notizie?open"
      }
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 26
    },
    {
     "nome": "Unione di Comuni Lombarda Adda Martesana",
@@ -3044,10 +3143,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/unddamart/mc/mc_p_ricerca.php"
-     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://unioneaddamartesana.it/trasparenza/bandi-di-gara-e-contratti-2/bandi-di-gara-e-contratti/"
@@ -3061,9 +3156,9 @@
       "url": "https://unioneaddamartesana.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 27,
+    "voci": 20,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 21
    },
    {
     "nome": "Archivio storico civico e Biblioteca trivulziana",
@@ -3095,7 +3190,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 38
    },
    {
     "nome": "Biblioteca Corte Valenti",
@@ -3152,7 +3247,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 52
    },
    {
     "nome": "Biblioteca cardinal Schuster",
@@ -3234,9 +3329,9 @@
       "url": "https://comune.sestosangiovanni.mi.it/it/novita"
      }
     ],
-    "voci": 189,
+    "voci": 164,
     "trovati": 0,
-    "secondi": 67
+    "secondi": 68
    },
    {
     "nome": "Biblioteca comunale",
@@ -3363,14 +3458,14 @@
     "tipo": "Biblioteca",
     "sito": "https://www.bibliomilanoest.it/",
     "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
+    "motivo": "",
     "pagine": [
      {
       "nome": "Home",
       "url": "https://www.bibliomilanoest.it/"
      }
     ],
-    "voci": 0,
+    "voci": 1,
     "trovati": 0,
     "secondi": 2
    },
@@ -3392,7 +3487,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "Biblioteca comunale Ada Negri",
@@ -3579,7 +3674,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Biblioteca del Libro parlato",
@@ -3613,9 +3708,9 @@
       "url": "https://www.mudec.it/sponsorship/#eventi"
      }
     ],
-    "voci": 0,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 9
    },
    {
     "nome": "Biblioteca del Museo di Storia naturale e dell'Acquario civico di Milano",
@@ -3717,56 +3812,20 @@
      },
      {
       "nome": "Bandi/avvisi",
-      "url": "https://comune.abbiategrasso.mi.it/it/news?type=3"
+      "url": "https://www.comune.abbiategrasso.mi.it/it/news?type=3"
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.abbiategrasso.mi.it/it/menu/news"
+      "url": "https://www.comune.abbiategrasso.mi.it/it/menu/news"
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.abbiategrasso.mi.it/it/news?type=1"
+      "url": "https://www.comune.abbiategrasso.mi.it/it/news?type=1"
      }
     ],
-    "voci": 155,
+    "voci": 50,
     "trovati": 0,
-    "secondi": 43
-   },
-   {
-    "nome": "Comune di Albairate",
-    "tipo": "Comune",
-    "sito": "https://www.comune.albairate.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.albairate.mi.it/c015005/po/elenco_news.php?x=&area=&tags=15"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.albairate.mi.it/c015005/po/elenco_news.php?x=&area=&tags=1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.albairate.mi.it/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.albairate.mi.it/c015005/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.albairate.mi.it/c015005/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.albairate.mi.it/c015005/zf/index.php/trasparenza/index/index/categoria/217/page/5"
-     }
-    ],
-    "voci": 75,
-    "trovati": 0,
-    "secondi": 19
+    "secondi": 17
    },
    {
     "nome": "Comune di Arconate",
@@ -3814,7 +3873,7 @@
     ],
     "voci": 48,
     "trovati": 0,
-    "secondi": 56
+    "secondi": 29
    },
    {
     "nome": "Comune di Arluno",
@@ -3842,15 +3901,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.arluno.mi.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c015010/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 29,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 35
    },
    {
     "nome": "Comune di Assago",
@@ -3886,7 +3941,7 @@
     ],
     "voci": 128,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 44
    },
    {
     "nome": "Comune di Baranzate",
@@ -3952,9 +4007,9 @@
       "url": "https://www.comune.bareggio.mi.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 16,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 24
    },
    {
     "nome": "Comune di Basiano",
@@ -3968,14 +4023,6 @@
       "url": "https://www.unione.basianomasate.mi.it/site/aree/Documenti+albo+pretorio?open"
      },
      {
-      "nome": "Albo",
-      "url": "http://halleyweb.com/c015014/mc/mc_p_ricerca.php?menu=350&sa=0&tipohtml=1&rrfupro=../mc/mc_p_ricerca.php&nodo=17&&x=390d42052ff7974808bcaad24e3e28e6&fun=350&abi=0&server=&ente=c015014&DOABKPR=23&sigla=E1&fogliaClick=root_16&fnode=16#16La"
-     },
-     {
-      "nome": "Albo",
-      "url": "http://halleyweb.com/ucbasianomasate/mc/mc_p_ricerca.php?menu=350&sa=0&tipohtml=1&rrfupro=../mc/mc_p_ricerca.php&nodo=15&&x=a3e043d729eca1ec016863fe340a1d3a&fun=350&abi=0&server=&ente=ucbasianomasate&DOABKPR=23&sigla=E1&fogliaClick=root_14&fnode=14#14"
-     },
-     {
       "nome": "Bandi/avvisi",
       "url": "https://www.unione.basianomasate.mi.it/site/aree/Avvisi?open"
      },
@@ -3986,11 +4033,15 @@
      {
       "nome": "Notizie",
       "url": "https://www.unione.basianomasate.mi.it/site/aree/Novit%C3%A0?open"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.unione.basianomasate.mi.it/site/aree/Notizie?open"
      }
     ],
-    "voci": 28,
+    "voci": 29,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 35
    },
    {
     "nome": "Comune di Basiglio",
@@ -4020,7 +4071,7 @@
       "url": "https://www.comune.basiglio.mi.it/pagina133689_novit.html?tipologia=notizie"
      }
     ],
-    "voci": 32,
+    "voci": 25,
     "trovati": 0,
     "secondi": 14
    },
@@ -4032,10 +4083,6 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c015016/mc/mc_p_ricerca.php"
-     },
-     {
       "nome": "Bandi/avvisi",
       "url": "https://comune.bellinzagolombardo.mi.it/trasparenza/bandi-di-gara-e-contratti-2/bandi-di-gara-e-contratti/"
      },
@@ -4044,9 +4091,9 @@
       "url": "https://comune.bellinzagolombardo.mi.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 20,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 20
    },
    {
     "nome": "Comune di Bernate Ticino",
@@ -4070,7 +4117,7 @@
     ],
     "voci": 57,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Binasco",
@@ -4106,7 +4153,7 @@
     ],
     "voci": 47,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 16
    },
    {
     "nome": "Comune di Bollate",
@@ -4152,6 +4199,10 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbresso/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.bresso.mi.it/it/news?type=3"
      },
@@ -4162,11 +4213,15 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.bresso.mi.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbresso/servizionline.aspx"
      }
     ],
-    "voci": 152,
+    "voci": 226,
     "trovati": 0,
-    "secondi": 115
+    "secondi": 69
    },
    {
     "nome": "Comune di Bubbiano",
@@ -4196,9 +4251,9 @@
       "url": "https://www.comune.bubbiano.mi.it/amministrazione/documenti-e-dati/amministrazione-trasparente"
      }
     ],
-    "voci": 32,
+    "voci": 29,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 18
    },
    {
     "nome": "Comune di Buccinasco",
@@ -4230,7 +4285,7 @@
     ],
     "voci": 194,
     "trovati": 0,
-    "secondi": 65
+    "secondi": 64
    },
    {
     "nome": "Comune di Buscate",
@@ -4264,9 +4319,9 @@
       "url": "https://www.comune.buscate.mi.it/Menu?IDVoceMenu=269200"
      }
     ],
-    "voci": 127,
+    "voci": 125,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 31
    },
    {
     "nome": "Comune di Bussero",
@@ -4276,85 +4331,33 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://portaleonline.comune.bussero.mi.it/cmsbussero/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://portaleonline.comune.bussero.mi.it/cmsbussero/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://comune.bussero.mi.it/novita/notizia/tipologia/avvisi/"
      },
      {
       "nome": "Notizie",
       "url": "https://comune.bussero.mi.it/novita/"
-     }
-    ],
-    "voci": 13,
-    "trovati": 0,
-    "secondi": 175
-   },
-   {
-    "nome": "Comune di Busto Garolfo",
-    "tipo": "Comune",
-    "sito": "https://www.comune.bustogarolfo.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.bustogarolfo.mi.it/it-it/amministrazione/albo-pretorio"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.bustogarolfo.mi.it/it-it/novita/avvisi"
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.bustogarolfo.mi.it/it-it/novita"
+      "url": "https://comune.bussero.mi.it/novita/notizia/tipologia/notizie/"
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.comune.bustogarolfo.mi.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bustogarolfo.mi.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.bustogarolfo.mi.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
+      "url": "https://portaleonline.comune.bussero.mi.it/cmsbussero/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700"
      }
     ],
-    "voci": 241,
+    "voci": 86,
     "trovati": 0,
-    "secondi": 50
-   },
-   {
-    "nome": "Comune di Calvignasco",
-    "tipo": "Comune",
-    "sito": "https://www.comune.calvignasco.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.calvignasco.mi.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.calvignasco.mi.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c015042/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c015042/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c015042/zf/index.php/bandi-gara/bandi-gara/bandi"
-     }
-    ],
-    "voci": 27,
-    "trovati": 0,
-    "secondi": 53
+    "secondi": 39
    },
    {
     "nome": "Comune di Cambiago",
@@ -4400,10 +4403,6 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c015046/mc/mc_p_ricerca.php"
-     },
-     {
       "nome": "Bandi/avvisi",
       "url": "https://comune.canegrate.mi.it/novita/notizia/tipologia/avvisi/"
      },
@@ -4424,45 +4423,9 @@
       "url": "https://comune.canegrate.mi.it/amministrazione-trasparente/sezione/bandi-di-gara-e-contratti/"
      }
     ],
-    "voci": 46,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 21
-   },
-   {
-    "nome": "Comune di Casarile",
-    "tipo": "Comune",
-    "sito": "https://www.comune.casarile.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.casarile.mi.it/c015055/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.casarile.mi.it/c015055/zf/index.php/bandi-gara/bandi-gara/bandi?sat=1797000738&nodo=nodo3"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.casarile.mi.it/c015055/zf/index.php/bandi-gara/bandi-gara/bandi?sat=1797000739&nodo=nodo3"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.casarile.mi.it/c015055/zf/index.php/bandi-gara/bandi-gara/bandi?sat=1797000741&nodo=nodo3"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.casarile.mi.it/c015055/zf/index.php/bandi-gara/bandi-gara/bandi?sat=1797000742&nodo=nodo3"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.casarile.mi.it/c015055/zf/index.php/bandi-gara/bandi-gara/bandi?sat=1797000744&nodo=nodo3"
-     }
-    ],
-    "voci": 21,
-    "trovati": 0,
-    "secondi": 20
+    "secondi": 37
    },
    {
     "nome": "Comune di Cassano d'Adda",
@@ -4496,9 +4459,9 @@
       "url": "https://www.comune.cassanodadda.mi.it/it/menu/news"
      }
     ],
-    "voci": 79,
+    "voci": 76,
     "trovati": 0,
-    "secondi": 53
+    "secondi": 50
    },
    {
     "nome": "Comune di Cassina De' Pecchi",
@@ -4534,7 +4497,7 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "Comune di Castano Primo",
@@ -4570,7 +4533,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 17
    },
    {
     "nome": "Comune di Cernusco sul Naviglio",
@@ -4594,7 +4557,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 44
+    "secondi": 74
    },
    {
     "nome": "Comune di Cerro Maggiore",
@@ -4610,7 +4573,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 4
    },
    {
     "nome": "Comune di Cerro al Lambro",
@@ -4644,9 +4607,9 @@
       "url": "https://www.comune.cerroallambro.mi.it/it/news?type=3"
      }
     ],
-    "voci": 25,
+    "voci": 24,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Cesano Boscone",
@@ -4680,9 +4643,9 @@
       "url": "https://cesanoboscone.trasparenza-valutazione-merito.it:443/"
      }
     ],
-    "voci": 28,
+    "voci": 27,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 19
    },
    {
     "nome": "Comune di Cesate",
@@ -4716,9 +4679,9 @@
       "url": "https://comune.cesate.mi.it/notizie/"
      }
     ],
-    "voci": 10,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 21
    },
    {
     "nome": "Comune di Cinisello Balsamo",
@@ -4754,7 +4717,7 @@
     ],
     "voci": 55,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 18
    },
    {
     "nome": "Comune di Cisliano",
@@ -4778,7 +4741,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 8
    },
    {
     "nome": "Comune di Cologno Monzese",
@@ -4846,7 +4809,7 @@
     ],
     "voci": 155,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 61
    },
    {
     "nome": "Comune di Corbetta",
@@ -4880,9 +4843,9 @@
       "url": "https://servizionline.comune.corbetta.mi.it/hypersicportal/portale/albopretorio/albopretorioconsultazione.aspx?IDNODE=2015&categoria=2"
      }
     ],
-    "voci": 238,
+    "voci": 241,
     "trovati": 3,
-    "secondi": 17
+    "secondi": 13
    },
    {
     "nome": "Comune di Cormano",
@@ -4918,7 +4881,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 29
    },
    {
     "nome": "Comune di Cornaredo",
@@ -4942,7 +4905,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 20
    },
    {
     "nome": "Comune di Corsico",
@@ -4974,7 +4937,7 @@
     ],
     "voci": 60,
     "trovati": 0,
-    "secondi": 71
+    "secondi": 84
    },
    {
     "nome": "Comune di Cuggiono",
@@ -4996,9 +4959,9 @@
       "url": "https://comune.cuggiono.mi.it/novita/1-news"
      }
     ],
-    "voci": 9,
+    "voci": 21,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 13
    },
    {
     "nome": "Comune di Cusano Milanino",
@@ -5032,9 +4995,9 @@
       "url": "https://www.comune.cusano-milanino.mi.it/il-comune/bandi-di-gara/"
      }
     ],
-    "voci": 22,
+    "voci": 20,
     "trovati": 0,
-    "secondi": 44
+    "secondi": 43
    },
    {
     "nome": "Comune di Dairago",
@@ -5056,9 +5019,9 @@
       "url": "https://comune.dairago.mi.it/novita/notizia/tipologia/notizie/"
      }
     ],
-    "voci": 16,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 83
+    "secondi": 113
    },
    {
     "nome": "Comune di Dresano",
@@ -5092,9 +5055,9 @@
       "url": "https://www.comune.dresano.mi.it/it/news?type=1"
      }
     ],
-    "voci": 143,
+    "voci": 47,
     "trovati": 0,
-    "secondi": 58
+    "secondi": 27
    },
    {
     "nome": "Comune di Gaggiano",
@@ -5156,17 +5119,17 @@
       "url": "https://garbagnatemilanese.trasparenza-valutazione-merito.it/web/trasparenzaj/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=29243859&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=29243861"
      },
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://comune.garbagnate-milanese.mi.it/novita/notizia/tipologia/avviso/"
+      "nome": "Notizie",
+      "url": "https://comune.garbagnate-milanese.mi.it/novita/"
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.garbagnate-milanese.mi.it/novita/"
+      "url": "https://comune.garbagnate-milanese.mi.it/novita/notizia/tipologia/notizie/"
      }
     ],
-    "voci": 6,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 96
    },
    {
     "nome": "Comune di Gessate",
@@ -5194,15 +5157,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.gessate.mi.it/it/news?type=1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://trasparenza.comune.gessate.mi.it/c015106/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 130,
+    "voci": 128,
     "trovati": 0,
-    "secondi": 63
+    "secondi": 84
    },
    {
     "nome": "Comune di Gorgonzola",
@@ -5236,29 +5195,9 @@
       "url": "https://comune.gorgonzola.mi.it/novita/"
      }
     ],
-    "voci": 21,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 30
-   },
-   {
-    "nome": "Comune di Grezzago",
-    "tipo": "Comune",
-    "sito": "https://www.comune.grezzago.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.grezzago.mi.it/c015110/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.grezzago.mi.it/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 26,
-    "trovati": 0,
-    "secondi": 6
+    "secondi": 20
    },
    {
     "nome": "Comune di Inveruno",
@@ -5268,21 +5207,33 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://servizionline.comune.inveruno.mi.it/cmsinveruno/listaservizi.aspx?U=1&S=200"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.comune.inveruno.mi.it/cmsinveruno/listaservizi.aspx?U=2&S=2200"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.comune.inveruno.mi.it/cmsinveruno/portale/albopretorio/albopretorioconsultazione.aspx?P=8600"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.comune.inveruno.mi.it/cmsinveruno/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.inveruno.mi.it/novita/"
      },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.inveruno.mi.it/tipi_notizia/avvisi/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.inveruno.mi.it/novita/"
      }
     ],
-    "voci": 37,
+    "voci": 48,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 36
    },
    {
     "nome": "Comune di Inzago",
@@ -5291,6 +5242,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsinzago/portale/albopretorio/albopretorioconsultazione.aspx?P=600"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://comune.inzago.mi.it/tipi_notizia/avvisi/"
@@ -5306,11 +5261,15 @@
      {
       "nome": "Notizie",
       "url": "https://comune.inzago.mi.it/tipi_notizia/notizie/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsinzago/listaservizi.aspx?U=1&S=500"
      }
     ],
-    "voci": 43,
+    "voci": 107,
     "trovati": 0,
-    "secondi": 62
+    "secondi": 17
    },
    {
     "nome": "Comune di Lacchiarella",
@@ -5382,7 +5341,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 36
    },
    {
     "nome": "Comune di Legnano",
@@ -5394,6 +5353,10 @@
      {
       "nome": "Bandi/avvisi",
       "url": "https://comune.legnano.mi.it/novita/3-avviso"
+     },
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://comune.legnano.mi.it/avvisi"
      },
      {
       "nome": "Notizie",
@@ -5408,9 +5371,9 @@
       "url": "https://comune.legnano.mi.it/amministrazione-trasparente"
      }
     ],
-    "voci": 20,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 18
    },
    {
     "nome": "Comune di Liscate",
@@ -5424,10 +5387,6 @@
       "url": "https://www.comune.liscate.mi.it/il-comune-informa/albo-pretorio/"
      },
      {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c015122/mc/mc_p_ricerca.php"
-     },
-     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.liscate.mi.it/trasparenza/bandi-di-gara-e-contratti-2/bandi-di-gara-e-contratti/"
      },
@@ -5436,9 +5395,9 @@
       "url": "https://www.comune.liscate.mi.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 25,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 14
    },
    {
     "nome": "Comune di Locate di Triulzi",
@@ -5452,9 +5411,9 @@
       "url": "https://www.comune.locateditriulzi.mi.it/it/novita"
      }
     ],
-    "voci": 7,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Comune di Magenta",
@@ -5490,7 +5449,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 32
    },
    {
     "nome": "Comune di Magnago",
@@ -5513,12 +5472,20 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://comune.magnago.mi.it/amministrazione-trasparente/"
+      "url": "https://amministrazionetrasparente.comune.magnago.mi.it/Menu?IDDettaglio=336406"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://amministrazionetrasparente.comune.magnago.mi.it/Menu?IDDettaglio=336416"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://comune.magnago.mi.it/sezioni/bandi-di-gara-e-contratti/"
      }
     ],
-    "voci": 22,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 27
    },
    {
     "nome": "Comune di Marcallo con Casone",
@@ -5546,7 +5513,7 @@
     ],
     "voci": 180,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 29
    },
    {
     "nome": "Comune di Mediglia",
@@ -5574,7 +5541,7 @@
     ],
     "voci": 43,
     "trovati": 0,
-    "secondi": 71
+    "secondi": 72
    },
    {
     "nome": "Comune di Melegnano",
@@ -5626,31 +5593,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 11
-   },
-   {
-    "nome": "Comune di Mesero",
-    "tipo": "Comune",
-    "sito": "https://www.comune.mesero.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.halleyweb.com/c015144/mc/mc_p_ricerca.php"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.mesero.mi.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c015144/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 38,
-    "trovati": 0,
-    "secondi": 22
+    "secondi": 12
    },
    {
     "nome": "Comune di Milano",
@@ -5676,45 +5619,9 @@
       "url": "https://www.comune.milano.it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 29,
+    "voci": 27,
     "trovati": 0,
     "secondi": 59
-   },
-   {
-    "nome": "Comune di Morimondo",
-    "tipo": "Comune",
-    "sito": "https://www.comune.morimondo.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=mrmnd1496"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.morimondo.mi.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.morimondo.mi.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.morimondo.mi.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.morimondo.mi.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.morimondo.mi.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 66,
-    "trovati": 0,
-    "secondi": 11
    },
    {
     "nome": "Comune di Motta Visconti",
@@ -5729,7 +5636,15 @@
      },
      {
       "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmottavisconti/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
+     {
+      "nome": "Albo",
       "url": "https://comune.mottavisconti.mi.it/documenti/3030945/consulta-albo-pretorio-online"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmottavisconti/portale/albopretorio/albopretorioconsultazione.aspx?P=400&categoria=4"
      },
      {
       "nome": "Bandi/avvisi",
@@ -5738,19 +5653,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.mottavisconti.mi.it/novita"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.mottavisconti.mi.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://comune.mottavisconti.mi.it/amministrazione-trasparente"
      }
     ],
-    "voci": 13,
+    "voci": 65,
     "trovati": 0,
-    "secondi": 72
+    "secondi": 22
    },
    {
     "nome": "Comune di Nerviano",
@@ -5759,10 +5666,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c015154/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c015154"
-     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.nerviano.mi.it/pagina133689_novit.html?tipologia=avvisi"
@@ -5782,11 +5685,15 @@
      {
       "nome": "Trasparenza",
       "url": "https://trasparenza.comune.nerviano.mi.it/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://trasparenza.comune.nerviano.mi.it/page/588/avvisi.html"
      }
     ],
-    "voci": 13,
+    "voci": 19,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 22
    },
    {
     "nome": "Comune di Nosate",
@@ -5820,9 +5727,9 @@
       "url": "https://www.comune.nosate.mi.it/Menu?IDVoceMenu=269009"
      }
     ],
-    "voci": 70,
+    "voci": 68,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di Novate Milanese",
@@ -5856,9 +5763,9 @@
       "url": "https://comune.novate-milanese.mi.it/amministrazione-trasparente"
      }
     ],
-    "voci": 76,
+    "voci": 46,
     "trovati": 0,
-    "secondi": 61
+    "secondi": 45
    },
    {
     "nome": "Comune di Noviglio",
@@ -5886,11 +5793,15 @@
      {
       "nome": "Trasparenza",
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsnoviglio/portale/trasparenza/trasparenzaamministrativa.aspx"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsnoviglio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=80"
      }
     ],
-    "voci": 194,
+    "voci": 192,
     "trovati": 0,
-    "secondi": 110
+    "secondi": 54
    },
    {
     "nome": "Comune di Ossona",
@@ -5899,6 +5810,10 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsossona/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.ossona.mi.it/it/news?type=3"
@@ -5910,43 +5825,19 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.ossona.mi.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsossona/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsossona/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 44,
+    "voci": 98,
     "trovati": 0,
-    "secondi": 60
-   },
-   {
-    "nome": "Comune di Ozzero",
-    "tipo": "Comune",
-    "sito": "https://www.comune.ozzero.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.ozzero.mi.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.ozzero.mi.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.ozzero.mi.it/it-it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.ozzero.mi.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.ozzero.mi.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 93,
-    "trovati": 0,
-    "secondi": 27
+    "secondi": 14
    },
    {
     "nome": "Comune di Paderno Dugnano",
@@ -5982,7 +5873,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 37
    },
    {
     "nome": "Comune di Pantigliate",
@@ -6018,7 +5909,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 15
    },
    {
     "nome": "Comune di Parabiago",
@@ -6054,7 +5945,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 18
    },
    {
     "nome": "Comune di Paullo",
@@ -6077,18 +5968,18 @@
      },
      {
       "nome": "Albo",
+      "url": "https://paullo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=10864"
+     },
+     {
+      "nome": "Albo",
       "url": "https://paullo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=10864"
      },
      {
       "nome": "Notizie",
       "url": "https://www.comune.paullo.mi.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.paullo.mi.it/it/news?type=1"
      }
     ],
-    "voci": 153,
+    "voci": 141,
     "trovati": 0,
     "secondi": 40
    },
@@ -6100,6 +5991,18 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://pero.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=36338"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://pero.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=36338"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://pero.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.pero.mi.it/it/news?type=3"
      },
@@ -6110,15 +6013,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.pero.mi.it/it/news?type=1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://pero.trasparenza-valutazione-merito.it/"
      }
     ],
-    "voci": 155,
+    "voci": 152,
     "trovati": 0,
-    "secondi": 57
+    "secondi": 60
    },
    {
     "nome": "Comune di Peschiera Borromeo",
@@ -6127,6 +6026,14 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://portale.comune.peschieraborromeo.mi.it/cmspborromeo/portale/albopretorio/albopretorioconsultazione.aspx?P=600"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://portale.comune.peschieraborromeo.mi.it/cmspborromeo/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.peschieraborromeo.mi.it/it/news?type=3"
@@ -6142,19 +6049,11 @@
      {
       "nome": "Trasparenza",
       "url": "https://trasparenza.comune.peschieraborromeo.mi.it/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://trasparenza.comune.peschieraborromeo.mi.it/page/588/avvisi.html"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://trasparenza.comune.peschieraborromeo.mi.it/page/10/bandi-di-gara-e-contratti.html"
      }
     ],
-    "voci": 173,
+    "voci": 336,
     "trovati": 0,
-    "secondi": 119
+    "secondi": 67
    },
    {
     "nome": "Comune di Pessano Con Bornago",
@@ -6262,7 +6161,7 @@
     ],
     "voci": 86,
     "trovati": 0,
-    "secondi": 54
+    "secondi": 50
    },
    {
     "nome": "Comune di Pogliano Milanese",
@@ -6272,10 +6171,6 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://comune.poglianomilanese.mi.it/novita/notizia/tipologia/avvisi/"
-     },
-     {
       "nome": "Notizie",
       "url": "https://comune.poglianomilanese.mi.it/novita/"
      },
@@ -6284,9 +6179,33 @@
       "url": "https://comune.poglianomilanese.mi.it/novita/notizia/tipologia/notizie/"
      }
     ],
-    "voci": 17,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 36
+   },
+   {
+    "nome": "Comune di Pozzo D'Adda",
+    "tipo": "Comune",
+    "sito": "https://www.comune.pozzodadda.mi.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.comune.pozzodadda.mi.it/pageicardext/novit%C3%A0?tipo=avvisi"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.pozzodadda.mi.it/pageicardext/novit%C3%A0?tipo=comunicati"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.pozzodadda.mi.it/pageicardext/novit%C3%A0?tipo=notizie"
+     }
+    ],
+    "voci": 59,
+    "trovati": 0,
+    "secondi": 21
    },
    {
     "nome": "Comune di Pozzuolo Martesana",
@@ -6310,7 +6229,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "Comune di Pregnana Milanese",
@@ -6336,9 +6255,9 @@
       "url": "https://comune.pregnana.mi.it/trasparenza/sezioni-trasparenza/bandi-e-contratti/"
      }
     ],
-    "voci": 20,
+    "voci": 19,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 28
    },
    {
     "nome": "Comune di Rescaldina",
@@ -6374,43 +6293,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 17
-   },
-   {
-    "nome": "Comune di Rho",
-    "tipo": "Comune",
-    "sito": "https://www.comune.rho.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.rho.mi.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-43748"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.comune.rho.mi.it/zh-cn/amministrazione/documenti-dati-ext/albo-pretorio-43748"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.rho.mi.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.rho.mi.it/it-it/amministrazione/bandi-di-gara"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.rho.mi.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.rho.mi.it/it-it/amministrazione-trasparente"
-     }
-    ],
-    "voci": 735,
-    "trovati": 1,
-    "secondi": 94
+    "secondi": 15
    },
    {
     "nome": "Comune di Robecchetto con Induno",
@@ -6444,29 +6327,9 @@
       "url": "https://comune.robecchetto-con-induno.mi.it/novita"
      }
     ],
-    "voci": 48,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 21
-   },
-   {
-    "nome": "Comune di Robecco Sul Naviglio",
-    "tipo": "Comune",
-    "sito": "https://www.comune.robeccosulnaviglio.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "http://www.comune.robeccosulnaviglio.mi.it/c015184/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.robeccosulnaviglio.mi.it/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 20,
-    "trovati": 0,
-    "secondi": 13
+    "secondi": 22
    },
    {
     "nome": "Comune di Rosate",
@@ -6502,7 +6365,7 @@
     ],
     "voci": 141,
     "trovati": 0,
-    "secondi": 43
+    "secondi": 42
    },
    {
     "nome": "Comune di Rozzano",
@@ -6574,7 +6437,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 15
    },
    {
     "nome": "Comune di San Donato Milanese",
@@ -6602,7 +6465,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "Comune di San Giorgio Su Legnano",
@@ -6665,12 +6528,12 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://comune.sangiulianomilanese.mi.it/novita/notizia/tipologia/notizia/"
+      "url": "https://comune.sangiulianomilanese.mi.it/novita/"
      }
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 31
    },
    {
     "nome": "Comune di San Vittore Olona",
@@ -6684,9 +6547,9 @@
       "url": "https://www.comune.sanvittoreolona.mi.it/it/novita"
      }
     ],
-    "voci": 10,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "Comune di San Zenone al Lambro",
@@ -6718,7 +6581,7 @@
     ],
     "voci": 104,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 28
    },
    {
     "nome": "Comune di Santo Stefano Ticino",
@@ -6738,7 +6601,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 19
    },
    {
     "nome": "Comune di Sedriano",
@@ -6768,9 +6631,9 @@
       "url": "https://dgegovpa.it/Sedriano/AmministrazioneTrasparente/BandiContratti"
      }
     ],
-    "voci": 28,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 30
    },
    {
     "nome": "Comune di Segrate",
@@ -6794,7 +6657,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 70
+    "secondi": 71
    },
    {
     "nome": "Comune di Senago",
@@ -6830,7 +6693,7 @@
     ],
     "voci": 39,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 44
    },
    {
     "nome": "Comune di Sesto San Giovanni",
@@ -6864,9 +6727,9 @@
       "url": "https://www.comune.sestosangiovanni.mi.it/it/novita"
      }
     ],
-    "voci": 189,
+    "voci": 164,
     "trovati": 0,
-    "secondi": 71
+    "secondi": 69
    },
    {
     "nome": "Comune di Settala",
@@ -6876,11 +6739,11 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c015210/zf/index.php/trasparenza/index/#new_tab"
+      "nome": "Home",
+      "url": "https://www.comune.settala.mi.it/"
      }
     ],
-    "voci": 635,
+    "voci": 45,
     "trovati": 0,
     "secondi": 18
    },
@@ -6902,7 +6765,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 28
    },
    {
     "nome": "Comune di Trezzano Rosa",
@@ -6938,7 +6801,7 @@
     ],
     "voci": 52,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 27
    },
    {
     "nome": "Comune di Trezzano Sul Naviglio",
@@ -6968,9 +6831,9 @@
       "url": "https://trezzano.e-pal.it/L190/"
      }
     ],
-    "voci": 81,
+    "voci": 83,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 16
    },
    {
     "nome": "Comune di Trezzo Sull'Adda",
@@ -7006,35 +6869,7 @@
     ],
     "voci": 44,
     "trovati": 0,
-    "secondi": 19
-   },
-   {
-    "nome": "Comune di Tribiano",
-    "tipo": "Comune",
-    "sito": "https://www.comune.tribiano.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.tribiano.mi.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gara"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.tribiano.mi.it/it-it/amministrazione/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.tribiano.mi.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.tribiano.mi.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti"
-     }
-    ],
-    "voci": 20,
-    "trovati": 0,
-    "secondi": 8
+    "secondi": 18
    },
    {
     "nome": "Comune di Truccazzano",
@@ -7062,7 +6897,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Turbigo",
@@ -7098,7 +6933,7 @@
     ],
     "voci": 123,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 35
    },
    {
     "nome": "Comune di Vanzaghello",
@@ -7134,7 +6969,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 14
    },
    {
     "nome": "Comune di Vanzago",
@@ -7144,13 +6979,17 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://servizionline.comune.vanzago.mi.it/cmsvanzago/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://comune.vanzago.mi.it/trasparenza/bandi-di-gara-e-concorsi/"
      }
     ],
-    "voci": 22,
+    "voci": 81,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 14
    },
    {
     "nome": "Comune di Vaprio d'Adda",
@@ -7174,43 +7013,7 @@
     ],
     "voci": 150,
     "trovati": 0,
-    "secondi": 30
-   },
-   {
-    "nome": "Comune di Vermezzo Con Zelo",
-    "tipo": "Comune",
-    "sito": "https://www.comune.vermezzoconzelo.mi.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.vermezzoconzelo.mi.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.vermezzoconzelo.mi.it/it-it/amministrazione/bandi-di-gara"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.vermezzoconzelo.mi.it/it-it/amministrazione/documenti-albo-pretorio"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.vermezzoconzelo.mi.it/it-it/amministrazione/albo-pretorio"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.vermezzoconzelo.mi.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.vermezzoconzelo.mi.it/it-it/amministrazione-trasparente"
-     }
-    ],
-    "voci": 84,
-    "trovati": 1,
-    "secondi": 29
+    "secondi": 31
    },
    {
     "nome": "Comune di Vernate",
@@ -7282,7 +7085,7 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 33
    },
    {
     "nome": "Comune di Villa Cortese",
@@ -7338,7 +7141,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 97
+    "secondi": 102
    },
    {
     "nome": "Comune di Vittuone",
@@ -7348,33 +7151,33 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://albo.comune.vittuone.mi.it/cmsvittuone/servizionline.aspx"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://albo.comune.vittuone.mi.it/cmsvittuone/listaservizi.aspx?U=1&S=200"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://albo.comune.vittuone.mi.it/cmsvittuone/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://albo.comune.vittuone.mi.it/cmsvittuone/listaservizi.aspx?U=1&S=500"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://comune.vittuone.mi.it/novita/3-avviso"
      },
      {
       "nome": "Notizie",
       "url": "https://comune.vittuone.mi.it/novita"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.vittuone.mi.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://comune.vittuone.mi.it/amministrazione-trasparente"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://comune.vittuone.mi.it/amministrazione-trasparente/sezioni/3379262-bandi-gara-contratti-fino-31-12-2024"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://comune.vittuone.mi.it/amministrazione-trasparente/sezioni/3379221-bandi-gara-contratti-1-gennaio-2024"
      }
     ],
-    "voci": 36,
+    "voci": 105,
     "trovati": 0,
-    "secondi": 52
+    "secondi": 17
    },
    {
     "nome": "Comune di Vizzolo Predabissi",
@@ -7420,10 +7223,6 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c015247/mc/mc_p_ricerca.php"
-     },
-     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.zibidosangiacomo.mi.it/it/news?type=3"
      },
@@ -7444,9 +7243,9 @@
       "url": "https://www.comune.zibidosangiacomo.mi.it/it/page/amministrazione-trasparente"
      }
     ],
-    "voci": 57,
+    "voci": 50,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 24
    },
    {
     "nome": "A. BERNOCCHI (Legnano)",
@@ -7469,22 +7268,6 @@
     "secondi": 16
    },
    {
-    "nome": "ARGENTIA-MAJORANA (Melzo)",
-    "tipo": "Scuola",
-    "sito": "https://www.argentiamajorana.edu.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.argentiamajorana.edu.it/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "B. RUSSELL (Garbagnate Milanese)",
     "tipo": "Scuola",
     "sito": "https://www.russell-fontana.edu.it/",
@@ -7498,7 +7281,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "B. RUSSELL (Milano)",
@@ -7514,7 +7297,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 22
    },
    {
     "nome": "C. CATTANEO (Milano)",
@@ -7530,7 +7313,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 16
    },
    {
     "nome": "C. DELL'ACQUA (Legnano)",
@@ -7546,7 +7329,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 27
    },
    {
     "nome": "C. E. GADDA (Paderno Dugnano)",
@@ -7556,11 +7339,11 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Trasparenza",
-      "url": "https://www.iisgadda.edu.it/amministrazione-trasparente"
+      "nome": "Home",
+      "url": "https://www.iisgadda.edu.it/"
      }
     ],
-    "voci": 17,
+    "voci": 8,
     "trovati": 0,
     "secondi": 5
    },
@@ -7582,7 +7365,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 17
    },
    {
     "nome": "CONVITTO NAZIONALE - L. LONGONE",
@@ -7598,7 +7381,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 10
    },
    {
     "nome": "CPIA 4 MILANO (Bollate)",
@@ -7614,7 +7397,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 13
    },
    {
     "nome": "Centro Provinciale per l'Istruzione degli adulti 5 Milano",
@@ -7654,7 +7437,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 18
    },
    {
     "nome": "E. ALESSANDRINI (Abbiategrasso)",
@@ -7670,7 +7453,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 23
    },
    {
     "nome": "E. ALESSANDRINI (Vittuone)",
@@ -7694,7 +7477,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "F. BESTA (Milano)",
@@ -7718,7 +7501,7 @@
     ],
     "voci": 20,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "G. CARDANO (Milano)",
@@ -7734,7 +7517,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 4
    },
    {
     "nome": "G. CASIRAGHI (Cinisello Balsamo)",
@@ -7756,9 +7539,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SS16525"
      }
     ],
-    "voci": 17,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "G. FALCONE - A. RIGHI (Corsico)",
@@ -7774,7 +7557,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 28
    },
    {
     "nome": "G. GALILEI (Milano)",
@@ -7806,7 +7589,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 30
    },
    {
     "nome": "G. L. LAGRANGE (Milano)",
@@ -7822,7 +7605,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 230
+    "secondi": 226
    },
    {
     "nome": "G. TORNO (Castano Primo)",
@@ -7842,7 +7625,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "GIOVANNI XXIII (Cusano Milanino)",
@@ -7864,9 +7647,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MIIC8AY00D/3/IN_PUBBLICAZIONE/a710b6c8-3b3f-4625-8178-9f3427192fe2/show"
      }
     ],
-    "voci": 101,
+    "voci": 102,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 22
    },
    {
     "nome": "I. C. CLAUDIO ABBADO (Vimodrone)",
@@ -7882,7 +7665,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 13
    },
    {
     "nome": "I.C . \"NAZARIO SAURO\" (Milano)",
@@ -7898,7 +7681,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 28
    },
    {
     "nome": "I.C DI VIA PALMIERI (Milano)",
@@ -7916,25 +7699,9 @@
       "url": "https://icviapalmieri.edu.it/argomento/comunicati/"
      }
     ],
-    "voci": 5,
+    "voci": 2,
     "trovati": 0,
     "secondi": 13
-   },
-   {
-    "nome": "I.C. \"CARLO LEVI\" (Vignate)",
-    "tipo": "Scuola",
-    "sito": "https://www.icsvignate.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.icsvignate.edu.it/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 3
    },
    {
     "nome": "I.C. ALDA FAIP0' (Cambiago)",
@@ -7958,7 +7725,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 21
    },
    {
     "nome": "I.C. ALDO MORO (Ozzero)",
@@ -8030,7 +7797,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 18
    },
    {
     "nome": "I.C. EZIO FRANCESCHINI (Rho)",
@@ -8054,7 +7821,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "I.C. GUIDO GALLI (Milano)",
@@ -8078,7 +7845,7 @@
     ],
     "voci": 66,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "I.C. IQBAL MASIH (Pioltello)",
@@ -8094,7 +7861,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "I.C. LEONARDO DA VINCI (Senago)",
@@ -8112,9 +7879,9 @@
       "url": "https://icleonardodavincisenago.edu.it/notizie/"
      }
     ],
-    "voci": 18,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 27
    },
    {
     "nome": "I.C. LOCATELLI-QUASIMODO (Milano)",
@@ -8130,7 +7897,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "I.C. MARCELLO CANDIA (Milano)",
@@ -8150,7 +7917,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 5
    },
    {
     "nome": "I.C. MARGHERITA HACK (San Donato Milanese)",
@@ -8166,7 +7933,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 17
    },
    {
     "nome": "I.C. MONTESSORI (Bollate)",
@@ -8182,7 +7949,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "I.C. P.ZZA L. DA VINCI (Milano)",
@@ -8210,7 +7977,23 @@
     ],
     "voci": 59,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 29
+   },
+   {
+    "nome": "I.C. RITA LEVI MONTALCINI (Cernusco Sul Naviglio)",
+    "tipo": "Scuola",
+    "sito": "https://www.icmontalcinicernusco.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icmontalcinicernusco.edu.it/"
+     }
+    ],
+    "voci": 8,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "I.C. TIZIANO TERZANI (Cassinetta Di Lugagnano)",
@@ -8226,7 +8009,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 21
    },
    {
     "nome": "I.C. UMBERTO ECO (Milano)",
@@ -8242,7 +8025,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 36
    },
    {
     "nome": "I.C. VIA DE ANDREIS (Milano)",
@@ -8266,7 +8049,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 42
    },
    {
     "nome": "I.C. VIA DELLA COMMENDA (Milano)",
@@ -8306,7 +8089,23 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 27
+   },
+   {
+    "nome": "I.C. VIA LINNEO (Milano)",
+    "tipo": "Scuola",
+    "sito": "https://www.icvialinneo.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icvialinneo.edu.it/"
+     }
+    ],
+    "voci": 2,
+    "trovati": 0,
+    "secondi": 10
    },
    {
     "nome": "I.C. VIA MANIAGO (Milano)",
@@ -8317,12 +8116,16 @@
     "pagine": [
      {
       "nome": "Albo",
-      "url": "https://www.icviamaniago.edu.it/italiapa/visualizza-albo-pretorio/"
+      "url": "https://www.icviamaniago.edu.it/tipologia-documento/albo-online/"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.icviamaniago.edu.it/argomento/news/"
      }
     ],
-    "voci": 12,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 11
    },
    {
     "nome": "I.C. VIA MOISE' LORIA (Milano)",
@@ -8338,7 +8141,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 6
    },
    {
     "nome": "I.C. VIA PALESTRO (Abbiategrasso)",
@@ -8358,7 +8161,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 31
    },
    {
     "nome": "I.C. VIALE LIGURIA (Rozzano)",
@@ -8374,7 +8177,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 24
    },
    {
     "nome": "I.C. Via Don Sturzo Bresso",
@@ -8398,7 +8201,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 8
    },
    {
     "nome": "I.C.BREDA (Sesto San Giovanni)",
@@ -8450,7 +8253,23 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 17
+   },
+   {
+    "nome": "I.P. - A. VESPUCCI (Milano)",
+    "tipo": "Scuola",
+    "sito": "https://www.ipsarvespucci.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.ipsarvespucci.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 7
    },
    {
     "nome": "I.P. - C. PORTA (Milano)",
@@ -8466,7 +8285,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 7
    },
    {
     "nome": "I.P. - E. FALCK (Cinisello Balsamo)",
@@ -8502,7 +8321,7 @@
     ],
     "voci": 34,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "I.T. ECONOMICO E TECNOLOGICO- E. MATTEI (Rho)",
@@ -8518,23 +8337,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 22
-   },
-   {
-    "nome": "I.T. TECNOLOGICO - S. CANNIZZARO (Rho)",
-    "tipo": "Scuola",
-    "sito": "https://www.itiscannizzaro.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.itiscannizzaro.edu.it/"
-     }
-    ],
-    "voci": 2,
-    "trovati": 0,
-    "secondi": 8
+    "secondi": 26
    },
    {
     "nome": "IC \"G. PASCOLI\" (Milano)",
@@ -8550,7 +8353,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 23
    },
    {
     "nome": "IC A. BENEDETTI MICHELANGELI (Zibido San Giacomo)",
@@ -8566,7 +8369,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 3
    },
    {
     "nome": "IC A. DIAZ (Milano)",
@@ -8590,7 +8393,7 @@
     ],
     "voci": 49,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 52
    },
    {
     "nome": "IC A. MANZONI (Rescaldina)",
@@ -8610,7 +8413,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "IC A. RIZZOLI (Pregnana Milanese)",
@@ -8626,7 +8429,23 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 20
+   },
+   {
+    "nome": "IC A. STOPPANI (Milano)",
+    "tipo": "Scuola",
+    "sito": "https://www.icstoppani.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icstoppani.edu.it/"
+     }
+    ],
+    "voci": 5,
+    "trovati": 0,
+    "secondi": 3
    },
    {
     "nome": "IC A.MANZONI (Legnano)",
@@ -8640,9 +8459,9 @@
       "url": "https://icsmanzonilegnano.edu.it/albo-online"
      }
     ],
-    "voci": 16,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 37
    },
    {
     "nome": "IC A.MANZONI (Truccazzano)",
@@ -8690,7 +8509,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 43
    },
    {
     "nome": "IC AI NOSTRI CADUTI (Trezzo Sull'Adda)",
@@ -8714,7 +8533,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "IC ALBERT SCHWEITZER (Segrate)",
@@ -8734,7 +8553,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "IC ALDO MORO (Corbetta)",
@@ -8750,7 +8569,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 13
    },
    {
     "nome": "IC BALILLA PAGANELLI (Cinisello Balsamo)",
@@ -8782,7 +8601,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "IC BRUNO MUNARI (Milano)",
@@ -8798,7 +8617,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 21
    },
    {
     "nome": "IC C. CANTU' (Milano)",
@@ -8825,16 +8644,16 @@
     "tipo": "Scuola",
     "sito": "https://cardarelli-massaua.edu.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
       "nome": "Home",
       "url": "https://cardarelli-massaua.edu.it/"
      }
     ],
-    "voci": 3,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 30
    },
    {
     "nome": "IC CARDUCCI (San Vittore Olona)",
@@ -8852,9 +8671,9 @@
       "url": "https://www.icscarducci.edu.it/notizie/"
      }
     ],
-    "voci": 25,
+    "voci": 26,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 25
    },
    {
     "nome": "IC CARLO FONTANA (Magenta)",
@@ -8874,7 +8693,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "IC COPERNICO (Corsico)",
@@ -8910,7 +8729,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 15
    },
    {
     "nome": "IC D.ALIGHIERI DI VITTUONE",
@@ -8926,7 +8745,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 22
    },
    {
     "nome": "IC DANIELA MAURO (Pessano Con Bornago)",
@@ -8948,9 +8767,9 @@
       "url": "https://www.icdanielamauro.edu.it/albo-pretorio"
      }
     ],
-    "voci": 135,
+    "voci": 125,
     "trovati": 0,
-    "secondi": 64
+    "secondi": 62
    },
    {
     "nome": "IC DANTE ALIGHIERI (Opera)",
@@ -8970,7 +8789,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "IC DANTE ALIGHIERI (Sesto San Giovanni)",
@@ -8986,7 +8805,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 49
    },
    {
     "nome": "IC DE MARCHI (Paderno Dugnano)",
@@ -9028,9 +8847,9 @@
       "url": "https://icdellamargherita.edu.it/novita/amministrazione-trasparente/"
      }
     ],
-    "voci": 44,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "IC DI CARUGATE",
@@ -9050,7 +8869,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 9
    },
    {
     "nome": "IC DI INZAGO",
@@ -9098,7 +8917,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "IC DON GNOCCHI (Arese)",
@@ -9118,7 +8937,7 @@
     ],
     "voci": 194,
     "trovati": 0,
-    "secondi": 43
+    "secondi": 38
    },
    {
     "nome": "IC DON LORENZO MILANI (Turbigo)",
@@ -9136,7 +8955,7 @@
       "url": "https://www.comprensivoturbigo.edu.it/albo-pretorio/interpello-n-12-docente-aaaa-posto-comune-infanzia-20h-fino-al-22-12-2026"
      }
     ],
-    "voci": 263,
+    "voci": 262,
     "trovati": 0,
     "secondi": 62
    },
@@ -9156,9 +8975,9 @@
       "url": "https://www.icsnovate.edu.it/argomento/novita/"
      }
     ],
-    "voci": 6,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 24
    },
    {
     "nome": "IC DON MILANI LOCATE DI TRIULZI",
@@ -9174,7 +8993,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "IC DON ORIONE (Milano)",
@@ -9198,7 +9017,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 20
    },
    {
     "nome": "IC DON PINO PUGLISI (Bresso)",
@@ -9212,13 +9031,17 @@
       "url": "https://www.icb.edu.it/servizi/pubblicita-legale/"
      },
      {
+      "nome": "Notizie",
+      "url": "https://www.icb.edu.it/argomento/news/"
+     },
+     {
       "nome": "Trasparenza",
       "url": "https://www.icb.edu.it/amministrazione-trasparente/"
      }
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 20
    },
    {
     "nome": "IC DUCA D'AOSTA (Santo Stefano Ticino)",
@@ -9234,7 +9057,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 57
+    "secondi": 51
    },
    {
     "nome": "IC E. ALESSANDRINI (Cesano Boscone)",
@@ -9278,7 +9101,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 12
    },
    {
     "nome": "IC EMANUELA LOI (Mediglia)",
@@ -9294,7 +9117,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 43
+    "secondi": 35
    },
    {
     "nome": "IC ENRICO FERMI (San Giuliano Milanese)",
@@ -9314,7 +9137,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 21
    },
    {
     "nome": "IC ERASMO DA ROTTERDAM (Cisliano)",
@@ -9338,7 +9161,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "IC EUROPA UNITA (Arese)",
@@ -9354,7 +9177,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 25
    },
    {
     "nome": "IC FABRIZIO DE ANDRE' (Peschiera Borromeo)",
@@ -9386,7 +9209,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 22
    },
    {
     "nome": "IC FRANCESCHI (Milano)",
@@ -9402,7 +9225,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "IC FUTURA (Garbagnate Milanese)",
@@ -9426,7 +9249,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 28
    },
    {
     "nome": "IC G. CAPPONI (Milano)",
@@ -9494,7 +9317,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 45
    },
    {
     "nome": "IC G. TARRA (Busto Garolfo)",
@@ -9522,7 +9345,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 16
    },
    {
     "nome": "IC G.B. PERASSO (Milano)",
@@ -9558,7 +9381,7 @@
     ],
     "voci": 37,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 29
    },
    {
     "nome": "IC G.DEZZA (Melegnano)",
@@ -9590,7 +9413,7 @@
     ],
     "voci": 57,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 23
    },
    {
     "nome": "IC G.UNGARETTI (Melzo)",
@@ -9614,7 +9437,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 11
    },
    {
     "nome": "IC GIANNI RODARI (Baranzate)",
@@ -9644,7 +9467,7 @@
       "url": "https://www.iccarduccilegnano.edu.it/albo-online/"
      }
     ],
-    "voci": 10,
+    "voci": 9,
     "trovati": 0,
     "secondi": 6
    },
@@ -9662,7 +9485,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 17
    },
    {
     "nome": "IC GIOVANNI XXIII (Cesate)",
@@ -9678,7 +9501,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 32
    },
    {
     "nome": "IC GIUSTI - D'ASSISI (Milano)",
@@ -9710,7 +9533,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 33
    },
    {
     "nome": "IC L.CADORNA (Milano)",
@@ -9726,7 +9549,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "IC LEONARDO DA VINCI (Cesano Boscone)",
@@ -9746,7 +9569,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 43
+    "secondi": 41
    },
    {
     "nome": "IC LEONE TOLSTOJ (Milano)",
@@ -9762,7 +9585,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 23
    },
    {
     "nome": "IC M. GANDHI (Trezzano Rosa)",
@@ -9782,7 +9605,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 23
    },
    {
     "nome": "IC M.TERESA DI CALCUTTA (Milano)",
@@ -9798,7 +9621,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 7
    },
    {
     "nome": "IC MANZONI AD ORDINAM. MUSICALE (Cologno Monzese)",
@@ -9820,9 +9643,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MIIC822008/7/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 115,
+    "voci": 126,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 17
    },
    {
     "nome": "IC MARCO POLO (Senago)",
@@ -9846,7 +9669,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 34
    },
    {
     "nome": "IC MARGHERITA HACK (Cernusco Sul Naviglio)",
@@ -9862,7 +9685,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 6
    },
    {
     "nome": "IC MARTIRI DELLA LIBERTA (Sesto San Giovanni)",
@@ -9878,7 +9701,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 48
+    "secondi": 36
    },
    {
     "nome": "IC MONTE GRAPPA (Bussero)",
@@ -9900,9 +9723,9 @@
       "url": "https://icsbussero.edu.it/novita/amministrazione-trasparente-portal/"
      }
     ],
-    "voci": 29,
+    "voci": 31,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 21
    },
    {
     "nome": "IC MOROSINI MANARA (Milano)",
@@ -9922,7 +9745,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 13
    },
    {
     "nome": "IC NARCISI (Milano)",
@@ -9962,7 +9785,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 24
    },
    {
     "nome": "IC NOVIGLIO-CASARILE",
@@ -9978,7 +9801,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 32
    },
    {
     "nome": "IC P. THOUAR E L. GONZAGA (Milano)",
@@ -10006,7 +9829,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 16
    },
    {
     "nome": "IC PADERNO DUGNANO VIA MANZONI",
@@ -10034,7 +9857,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 13
    },
    {
     "nome": "IC PADRE PINO PUGLISI (Buccinasco)",
@@ -10062,7 +9885,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 31
    },
    {
     "nome": "IC PAOLO E LARISSA PINI (Milano)",
@@ -10102,7 +9925,7 @@
     ],
     "voci": 43,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 18
    },
    {
     "nome": "IC PAOLO NEGLIA (Pogliano Milanese)",
@@ -10116,9 +9939,9 @@
       "url": "https://www.icpaoloneglia.edu.it/"
      }
     ],
-    "voci": 7,
+    "voci": 6,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 15
    },
    {
     "nome": "IC PASQUALE SOTTOCORNO (Milano)",
@@ -10150,7 +9973,23 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 16
+   },
+   {
+    "nome": "IC PISACANE E POERIO (Milano)",
+    "tipo": "Scuola",
+    "sito": "https://www.icpisacanepoerio.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icpisacanepoerio.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 10
    },
    {
     "nome": "IC PRIMO LEVI (Milano)",
@@ -10174,7 +10013,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 17
    },
    {
     "nome": "IC Q.DI VONA-TITO SPERI (Milano)",
@@ -10190,7 +10029,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 14
    },
    {
     "nome": "IC QUINTINO DI VONA (Cassano D'Adda)",
@@ -10206,7 +10045,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 22
    },
    {
     "nome": "IC R. ZANDONAI (Cinisello Balsamo)",
@@ -10226,7 +10065,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 32
    },
    {
     "nome": "IC R0VANI (Sesto San Giovanni)",
@@ -10244,9 +10083,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MIIC8AZ009/3/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 22,
+    "voci": 21,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 23
    },
    {
     "nome": "IC REGINA ELENA (Solaro)",
@@ -10260,9 +10099,9 @@
       "url": "https://icsolaro.edu.it/servizio/albo-online/"
      }
     ],
-    "voci": 6,
+    "voci": 9,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 51
    },
    {
     "nome": "IC RINNOVATA PIZZIGONI (Milano)",
@@ -10278,7 +10117,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 4
    },
    {
     "nome": "IC RITA LEVI MONTALCINI (Buccinasco)",
@@ -10294,7 +10133,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 36
    },
    {
     "nome": "IC RITA LEVI MONTALCINI (Gorgonzola)",
@@ -10314,7 +10153,7 @@
     ],
     "voci": 154,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 29
    },
    {
     "nome": "IC RITA LEVI-MONTALCINI",
@@ -10330,7 +10169,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 45
    },
    {
     "nome": "IC ROSANNA GALBUSERA (Segrate)",
@@ -10350,7 +10189,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 16
    },
    {
     "nome": "IC S. ALLENDE (Paderno Dugnano)",
@@ -10382,7 +10221,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 35
    },
    {
     "nome": "IC SEDRIANO",
@@ -10422,7 +10261,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 20
    },
    {
     "nome": "IC SORELLE AGAZZI (Milano)",
@@ -10436,9 +10275,9 @@
       "url": "https://www.icsorelleagazzi.edu.it/tipologia-articolo/notizie/"
      }
     ],
-    "voci": 13,
+    "voci": 56,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 40
    },
    {
     "nome": "IC TEODORO CROCI (Paderno Dugnano)",
@@ -10474,7 +10313,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 16
    },
    {
     "nome": "IC TOMMASO GROSSI (Milano)",
@@ -10494,7 +10333,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 5
    },
    {
     "nome": "IC TRILUSSA (Milano)",
@@ -10510,7 +10349,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 32
    },
    {
     "nome": "IC VIA IV NOVEMBRE (Parabiago)",
@@ -10542,7 +10381,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 43
    },
    {
     "nome": "IC VIA LIBERTA' (San Donato Milanese)",
@@ -10566,7 +10405,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 25
    },
    {
     "nome": "IC VIA PAPA GIOVANNI PAOLO II (Magenta)",
@@ -10586,7 +10425,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 8
    },
    {
     "nome": "IC VIA SCIALOIA (Milano)",
@@ -10602,7 +10441,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 14
    },
    {
     "nome": "IC VIA VAL LAGARINA (Milano)",
@@ -10618,7 +10457,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 27
    },
    {
     "nome": "IC VIA VIQUARTERIO (Pieve Emanuele)",
@@ -10642,7 +10481,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 7
    },
    {
     "nome": "IC VIALE LEGNANO (Parabiago)",
@@ -10658,7 +10497,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 62
+    "secondi": 57
    },
    {
     "nome": "IC VIALE LOMBARDIA (Cologno Monzese)",
@@ -10694,7 +10533,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 13
    },
    {
     "nome": "IC. DI ROSATE (Bubbiano)",
@@ -10716,9 +10555,9 @@
       "url": "https://istitutocomprensivorosate.edu.it/novita/amministrazione-trasparente-portal/"
      }
     ],
-    "voci": 22,
+    "voci": 21,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 7
    },
    {
     "nome": "ICS GIOVANNI FALCONE (Cassina De' Pecchi)",
@@ -10738,7 +10577,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "IIS \"B.Cavalieri - D.Marignoni\"",
@@ -10768,9 +10607,9 @@
       "url": "https://www.marellidudovich.edu.it/"
      }
     ],
-    "voci": 2,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "IS PIERO DELLA FRANCESCA (San Donato Milanese)",
@@ -10818,7 +10657,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 22
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - 'ALDO MORO'-CANEGRATE",
@@ -10838,7 +10677,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 20
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - 'COPERNICO' CORSICO",
@@ -10862,7 +10701,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - 'E.FERMI' - CUSANO M.",
@@ -10878,7 +10717,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 56
+    "secondi": 58
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - 'ILARIA ALPI'",
@@ -10910,7 +10749,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 23
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - 25 APRILE - CORMANO",
@@ -10934,7 +10773,7 @@
     ],
     "voci": 112,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 24
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - A. RIZZOLI",
@@ -10950,7 +10789,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 19
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - A.SCARPA - MILANO",
@@ -10978,7 +10817,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ALESSANDRO MANZONI",
@@ -11010,7 +10849,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 32
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - B.DE LA RIVA-LEGNANO",
@@ -11030,7 +10869,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 24
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - CINQUE GIORNATE - MILANO",
@@ -11050,7 +10889,7 @@
     ],
     "voci": 69,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 48
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - CONFALONIERI-MILANO",
@@ -11074,7 +10913,23 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 45
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - D.GNOCCHI-S.COLOMBANO AL LAMBRO",
+    "tipo": "Scuola",
+    "sito": "https://www.icsancolombano.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icsancolombano.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - EUGENIO CURIEL/PAULLO",
@@ -11130,7 +10985,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 15
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - FRANCESCHI/TREZZANO S/N",
@@ -11158,7 +11013,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 22
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - G.PASCOLI- SESTO S.GIOVANNI",
@@ -11174,7 +11029,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 53
+    "secondi": 57
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I. C. ' VIA CAVOUR '",
@@ -11198,7 +11053,23 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 6
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - I.BAROZZI - MILANO",
+    "tipo": "Scuola",
+    "sito": "https://www.icsbarozzi.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icsbarozzi.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 8
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. A.MANZONI - CORMANO",
@@ -11214,7 +11085,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 39
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. BUONARROTI-CORSICO",
@@ -11234,7 +11105,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 39
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. LUIGI GALVANI - MILANO",
@@ -11250,7 +11121,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. RINNOVATA PIZZIGONI",
@@ -11290,7 +11161,7 @@
     ],
     "voci": 91,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.CALVINO-MILANO",
@@ -11312,9 +11183,25 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MIIC81900C/3"
      }
     ],
-    "voci": 17,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 21
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - IC A STROBINO",
+    "tipo": "Scuola",
+    "sito": "https://www.scuoledicerro.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.scuoledicerro.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC A.DIAZ - VAPRIO D'ADDA",
@@ -11338,7 +11225,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC GIORGIO PERLASCA/BAREGGIO",
@@ -11370,7 +11257,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 20
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC S.PELLICO/ARLUNO",
@@ -11386,7 +11273,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 18
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC VIA DEI SALICI",
@@ -11402,7 +11289,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC' ALESSANDRO VOLTA'/COLOGNO",
@@ -11422,7 +11309,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ICS BORSI - MILANO",
@@ -11460,9 +11347,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MIIC872009/7"
      }
     ],
-    "voci": 93,
+    "voci": 89,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IST.TO COMPR.VO LACCHIARELLA",
@@ -11478,7 +11365,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 56
+    "secondi": 31
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO A.B. SABIN",
@@ -11492,7 +11379,7 @@
       "url": "https://www.icsabin.edu.it/"
      }
     ],
-    "voci": 3,
+    "voci": 5,
     "trovati": 0,
     "secondi": 11
    },
@@ -11514,7 +11401,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 41
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO CAVALIERI",
@@ -11558,7 +11445,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO L.DA VINCI",
@@ -11590,7 +11477,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 39
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - L. MANARA - MILANO",
@@ -11618,7 +11505,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 28
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - MADRE TERESA DI CALCUTTA",
@@ -11700,13 +11587,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.montessorionline.edu.it/"
+      "nome": "Trasparenza",
+      "url": "https://www.montessorionline.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 1,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 6
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - R.PEZZANI - MILANO",
@@ -11742,7 +11629,23 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 46
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - RITA LEVI MONTALCINI",
+    "tipo": "Scuola",
+    "sito": "https://www.icsmontalcini.edu.it/pvw/app/MIME0087/pvw_sito.php",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icsmontalcini.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - S. AMBROGIO",
@@ -11762,7 +11665,7 @@
     ],
     "voci": 31,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 34
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - SANDRO PERTINI",
@@ -11782,7 +11685,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - SCUOLA PRIMARIA 'KAROL WOJTYLA",
@@ -11797,8 +11700,8 @@
      }
     ],
     "voci": 13,
-    "trovati": 1,
-    "secondi": 48
+    "trovati": 2,
+    "secondi": 60
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - VIA CONSOLE MARCELLO - MILANO",
@@ -11818,7 +11721,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 44
+    "secondi": 45
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - VIA VIQUARTERIO",
@@ -11842,7 +11745,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - VITTORIO LOCCHI - MILANO",
@@ -11858,23 +11761,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 47
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO ALDA MERINI",
-    "tipo": "Scuola",
-    "sito": "https://www.icsaldamerini.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.icsaldamerini.edu.it/"
-     }
-    ],
-    "voci": 1,
-    "trovati": 0,
-    "secondi": 5
+    "secondi": 43
    },
    {
     "nome": "ISTITUTO COMPRENSIVO DI BINASCO",
@@ -11910,7 +11797,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 33
    },
    {
     "nome": "ISTITUTO COMPRENSIVO V.DELLE FORZE ARMATE MILANO",
@@ -11920,13 +11807,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.icscabrini.edu.it/"
+      "nome": "Trasparenza",
+      "url": "https://www.icscabrini.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 1,
+    "voci": 6,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 4
    },
    {
     "nome": "ISTITUTO COMPRENSIVO VIA BIZET - PIOLTELLO",
@@ -11942,7 +11829,7 @@
     ],
     "voci": 5,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 34
    },
    {
     "nome": "ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - E.FALCK",
@@ -12004,9 +11891,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SG26812"
      }
     ],
-    "voci": 17,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "ISTITUTO SUPERIORE - PUECHER - OLIVETTI",
@@ -12026,7 +11913,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 27
    },
    {
     "nome": "ISTITUTO SUPERIORE - VITTORIO BACHELET",
@@ -12056,7 +11943,7 @@
       "url": "https://iisbachelet.edu.it/la-scuola/le-carte/116-amministrazione-trasparente"
      }
     ],
-    "voci": 11,
+    "voci": 8,
     "trovati": 0,
     "secondi": 16
    },
@@ -12072,9 +11959,9 @@
       "url": "https://www.itsos-mariecurie.edu.it/albo-online"
      }
     ],
-    "voci": 16,
+    "voci": 9,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "ISTITUTO TECNICO E LICEO - A. STEINER (Milano)",
@@ -12090,7 +11977,23 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 23
+   },
+   {
+    "nome": "ISTITUTO TECNICO E LICEO - CARTESIO (Cinisello Balsamo)",
+    "tipo": "Scuola",
+    "sito": "https://www.cartesio.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.cartesio.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "ISTITUTO TECNICO E LICEO - E. CONTI (Milano)",
@@ -12104,7 +12007,7 @@
       "url": "https://www.ettoreconti.edu.it/albo_pretorio.asp"
      }
     ],
-    "voci": 21,
+    "voci": 20,
     "trovati": 0,
     "secondi": 5
    },
@@ -12138,7 +12041,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO TECNICO E LICEO - E. MOLINARI (Milano)",
@@ -12150,15 +12053,11 @@
      {
       "nome": "Albo",
       "url": "https://www.istitutomolinari.edu.it/albo-online"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.istitutomolinari.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 60,
+    "voci": 59,
     "trovati": 0,
-    "secondi": 255
+    "secondi": 237
    },
    {
     "nome": "ISTITUTO TECNICO E LICEO - G. MARCONI (Gorgonzola)",
@@ -12178,7 +12077,7 @@
     ],
     "voci": 21,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 32
    },
    {
     "nome": "ISTITUTO TECNICO E LICEO - G. NATTA (Milano)",
@@ -12202,7 +12101,23 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
+   },
+   {
+    "nome": "ISTITUTO TECNICO E LICEO - M. CURIE (Cernusco Sul Naviglio)",
+    "tipo": "Scuola",
+    "sito": "https://www.itsos-mariecurie.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.itsos-mariecurie.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "ISTITUTO TECNICO E LICEO -A. GENTILESCHI (Milano)",
@@ -12216,9 +12131,9 @@
       "url": "https://www.gentileschi.edu.it/index.php/news"
      }
     ],
-    "voci": 15,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO TECNICO E LICEO-P. P. PASOLINI (Milano)",
@@ -12282,7 +12197,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 5
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - E.ALESSANDRINI",
@@ -12298,7 +12213,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 41
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - ENRICO DE NICOLA",
@@ -12322,7 +12237,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - EUGENIO MONTALE",
@@ -12338,7 +12253,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 26
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - GALVANI",
@@ -12358,7 +12273,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 36
+    "secondi": 38
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - ITALO CALVINO",
@@ -12374,7 +12289,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 55
+    "secondi": 58
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - LEONARDO DA VINCI",
@@ -12390,7 +12305,7 @@
     ],
     "voci": 19,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 37
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - SALVADOR ALLENDE",
@@ -12418,7 +12333,7 @@
     ],
     "voci": 72,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 14
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - SEVERI - CORRENTI",
@@ -12436,9 +12351,9 @@
       "url": "https://www.severi-correnti.edu.it/albo-pretorio"
      }
     ],
-    "voci": 26,
+    "voci": 22,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 5
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - VINCENZO BENINI",
@@ -12454,7 +12369,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 55
+    "secondi": 58
    },
    {
     "nome": "Istituto Comprensivo A.Frank",
@@ -12470,7 +12385,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 46
+    "secondi": 45
    },
    {
     "nome": "Istituto Comprensivo Anna Frank",
@@ -12486,7 +12401,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 12
    },
    {
     "nome": "Istituto Comprensivo Croci di Paderno Dugnano",
@@ -12522,7 +12437,7 @@
     ],
     "voci": 36,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Istituto Comprensivo Margherita Hack",
@@ -12538,7 +12453,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 40
    },
    {
     "nome": "Istituto Comprensivo Molino Vecchio - Gorgonzola",
@@ -12560,9 +12475,9 @@
       "url": "https://icmolinovecchio.edu.it/novita/amministrazione-trasparente/"
      }
     ],
-    "voci": 12,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "Istituto Comprensivo Monte Amiata",
@@ -12582,7 +12497,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 24
    },
    {
     "nome": "Istituto Comprensivo Orchidee",
@@ -12602,7 +12517,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 37
    },
    {
     "nome": "Istituto Comprensivo Statale - Morante Filzi",
@@ -12638,7 +12553,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 30
    },
    {
     "nome": "Istituto Comprensivo Statale Di Settimo Milanese",
@@ -12666,7 +12581,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 25
    },
    {
     "nome": "Istituto Comprensivo Statale di Via Gattamelata 35",
@@ -12682,7 +12597,7 @@
     ],
     "voci": 483,
     "trovati": 0,
-    "secondi": 59
+    "secondi": 64
    },
    {
     "nome": "Istituto Comprensivo Tommaso Grossi",
@@ -12702,7 +12617,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 32
    },
    {
     "nome": "Istituto Comprensivo Via IV Novembre Cornaredo",
@@ -12742,7 +12657,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 9
    },
    {
     "nome": "L. ARTISTICO - U. BOCCIONI (Milano)",
@@ -12794,7 +12709,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 21
    },
    {
     "nome": "L. CLASSICO - G PARINI (Milano)",
@@ -12826,7 +12741,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 20
    },
    {
     "nome": "L. CLASSICO - G. BERCHET (Milano)",
@@ -12862,7 +12777,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "L. EINAUDI - L. DA VINCI (Magenta)",
@@ -12886,7 +12801,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "L. SCIENTIFICO - A. EINSTEIN (Milano)",
@@ -12902,7 +12817,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 24
    },
    {
     "nome": "L. SCIENTIFICO - A. VOLTA (Milano)",
@@ -12934,7 +12849,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 42
    },
    {
     "nome": "L. SCIENTIFICO - L. DA VINCI (Milano)",
@@ -12958,7 +12873,39 @@
     ],
     "voci": 27,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
+   },
+   {
+    "nome": "L. SCIENTIFICO - P. BOTTONI (Milano)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceobottoni.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.liceobottoni.edu.it/"
+     }
+    ],
+    "voci": 3,
+    "trovati": 0,
+    "secondi": 5
+   },
+   {
+    "nome": "L. SCIENTIFICO - R.DONATELLI-B.PASCAL (Milano)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceodonatellipascal.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.liceodonatellipascal.edu.it/"
+     }
+    ],
+    "voci": 148,
+    "trovati": 0,
+    "secondi": 3
    },
    {
     "nome": "L. V. BERTARELLI - FERRARIS (Milano)",
@@ -13006,15 +12953,11 @@
      {
       "nome": "Albo",
       "url": "https://www.portaleargo.it/albopretorio/online/#/SS17565/atti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://trasparenza-pa.net/?codcli=SS17565"
      }
     ],
-    "voci": 15,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "LICEO - C. TENCA (Milano)",
@@ -13072,41 +13015,9 @@
       "url": "https://liceobramante.edu.it/albo-online/"
      }
     ],
-    "voci": 12,
+    "voci": 10,
     "trovati": 0,
     "secondi": 11
-   },
-   {
-    "nome": "LICEO - E. MAJORANA (Rho)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceomajoranarho.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.liceomajoranarho.edu.it/"
-     }
-    ],
-    "voci": 3,
-    "trovati": 0,
-    "secondi": 4
-   },
-   {
-    "nome": "LICEO - ERASMO DA ROTTERDAM (Sesto San Giovanni)",
-    "tipo": "Scuola",
-    "sito": "https://www.erasmosesto.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.erasmosesto.edu.it/"
-     }
-    ],
-    "voci": 4,
-    "trovati": 0,
-    "secondi": 6
    },
    {
     "nome": "LICEO - G. AGNESI (Milano)",
@@ -13154,7 +13065,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "LICEO - G. BRUNO (Melzo)",
@@ -13170,7 +13081,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 12
    },
    {
     "nome": "LICEO - G. GALILEI (Legnano)",
@@ -13186,7 +13097,7 @@
     ],
     "voci": 16,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 41
    },
    {
     "nome": "LICEO - G.FALCONE P. BORSELLINO (Arese)",
@@ -13206,7 +13117,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "LICEO - G.MARCONI (Milano)",
@@ -13248,9 +13159,9 @@
       "url": "https://www.titolivio.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 10,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 11
    },
    {
     "nome": "LICEO - VIRGILIO (Milano)",
@@ -13266,7 +13177,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 4
    },
    {
     "nome": "LICEO ARTISTICO - BRERA (Milano)",
@@ -13302,7 +13213,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 11
    },
    {
     "nome": "LICEO ARTISTICO CARAVAGGIO (Milano)",
@@ -13345,7 +13256,7 @@
     "pagine": [
      {
       "nome": "Albo",
-      "url": "https://www.liceoquasimodo.edu.it/index.php/novita/albo-pretorio"
+      "url": "https://www.liceoquasimodo.edu.it/novita/albo-pretorio"
      },
      {
       "nome": "Albo",
@@ -13353,14 +13264,14 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.liceoquasimodo.edu.it/index.php/"
+      "url": "https://www.liceoquasimodo.edu.it/"
      },
      {
       "nome": "Notizie",
       "url": "https://www.liceoquasimodo.edu.it/novita"
      }
     ],
-    "voci": 11,
+    "voci": 10,
     "trovati": 0,
     "secondi": 9
    },
@@ -13380,9 +13291,9 @@
       "url": "https://primolevibollate.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 2,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 19
    },
    {
     "nome": "LICEO E ISTITUTO TECNICO-E. DA ROTTERDAM (Bollate)",
@@ -13398,7 +13309,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 20
    },
    {
     "nome": "LICEO SCIENTIFICO - PRIMO LEVI",
@@ -13422,7 +13333,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 26
    },
    {
     "nome": "LICEO SCIENTIFICO - VITTORIO VENETO",
@@ -13482,11 +13393,19 @@
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.iisbellisario.edu.it/argomento/bandi/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.iisbellisario.edu.it/amministrazione-trasparente/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.iisbellisario.edu.it/amministrazione-trasparente/bandi-di-gara-e-contratti/"
      }
     ],
-    "voci": 3,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 20
    },
    {
     "nome": "M. CURIE - P. SRAFFA (Milano)",
@@ -13510,7 +13429,7 @@
     ],
     "voci": 18,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 19
    },
    {
     "nome": "N. MACHIAVELLI (Pioltello)",
@@ -13614,7 +13533,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 11
    },
    {
     "nome": "SEC.I GR S.CARRARO DALLA CHIESA (Milano)",
@@ -13634,7 +13553,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "SECON. I GR. CONVITTO LONGONE (Milano)",
@@ -13654,7 +13573,7 @@
     ],
     "voci": 45,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 31
    },
    {
     "nome": "SMS VIVAIO \"PER CIECHI\" (Milano)",
@@ -13678,7 +13597,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 20
    },
    {
     "nome": "V. F. PARETO (Milano)",
@@ -13728,7 +13647,7 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 35,
-    "letti": 400
+    "letti": 376
    }
   ],
   "note": []

@@ -3,10 +3,10 @@
   "sigla": "LO",
   "nome": "Lodi"
  },
- "aggiornato": "2026-12-11T14:52:04.914263+00:00",
+ "aggiornato": "2026-12-14T06:33:27.057203+00:00",
  "giorni": 60,
- "durata_minuti": 4,
- "richieste": 785,
+ "durata_minuti": 8,
+ "richieste": 664,
  "righe": [
   {
    "ente": "Comune di Codogno",
@@ -140,6 +140,17 @@
     "secondi": 3
    },
    {
+    "nome": "Comune di Caselle Landi",
+    "tipo": "Comune",
+    "sito": "https://www.comune.casellelandi.lo.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
+   },
+   {
     "nome": "Comune di Castelnuovo Bocca D'Adda",
     "tipo": "Comune",
     "sito": "https://www.comune.castelnuovoboccadadda.lo.it/",
@@ -148,7 +159,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di Comazzo",
@@ -181,7 +192,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di Livraga",
@@ -192,18 +203,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
-   },
-   {
-    "nome": "Comune di Lodi",
-    "tipo": "Comune",
-    "sito": "https://www.comune.lodi.it/",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
+    "secondi": 26
    },
    {
     "nome": "Comune di Maccastorna",
@@ -214,7 +214,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di Mairago",
@@ -225,7 +225,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
    },
    {
     "nome": "Comune di Meleti",
@@ -236,7 +236,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 26
+   },
+   {
+    "nome": "Comune di Pieve Fissiraga",
+    "tipo": "Comune",
+    "sito": "https://www.comune.pieve-fissiraga.lo.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
    },
    {
     "nome": "Comune di Santo Stefano Lodigiano",
@@ -258,7 +269,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Villanova del Sillaro",
@@ -376,6 +387,17 @@
     "secondi": 5
    },
    {
+    "nome": "ISTITUTO COMPRENSIVO - GRAMSCI - LODI VECCHIO",
+    "tipo": "Scuola",
+    "sito": "http://www.scuolalodivecchio.edu.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 71
+   },
+   {
     "nome": "Consorzio per La Formazione Professionale e per L'Educazione Permanente",
     "tipo": "Altro ente",
     "sito": "https://www.cfpcons.lodi.it/",
@@ -407,7 +429,7 @@
       "url": "https://at.cfpcons.lodi.it/"
      }
     ],
-    "voci": 239,
+    "voci": 175,
     "trovati": 0,
     "secondi": 16
    },
@@ -433,27 +455,23 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "Unione Nord Lodigiano",
     "tipo": "Altro ente",
     "sito": "https://www.unionenordlodigiano.com/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
-      "nome": "Notizie",
-      "url": "https://www.unionenordlodigiano.com/index.php/news/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.unionenordlodigiano.com/index.php/category/news/"
+      "nome": "Home",
+      "url": "https://www.unionenordlodigiano.com/"
      }
     ],
-    "voci": 14,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 2
    },
    {
     "nome": "Unione di Comuni Lombarda Oltre Adda Lodigiano",
@@ -475,7 +493,7 @@
       "url": "https://www.unioneoltreaddalodigiano.it/novita/1-news"
      }
     ],
-    "voci": 3,
+    "voci": 1,
     "trovati": 0,
     "secondi": 8
    },
@@ -562,9 +580,9 @@
       "url": "https://www.centrocultura.it/Eventi.aspx"
      }
     ],
-    "voci": 27,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 272
    },
    {
     "nome": "Biblioteca comunale G. Dragoni",
@@ -631,45 +649,25 @@
       "url": "https://www.comune.abbadiacerreto.lo.it/novita/1-news"
      }
     ],
-    "voci": 4,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 8
    },
    {
     "nome": "Comune di Bertonico",
     "tipo": "Comune",
     "sito": "https://www.comune.bertonico.lo.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://bertonico.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=898"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://bertonico.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=898"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://bertonico.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=899"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://bertonico.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://bertonico.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=899"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://bertonico.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
+      "nome": "Home",
+      "url": "https://www.comune.bertonico.lo.it/"
      }
     ],
-    "voci": 4,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 2
    },
    {
     "nome": "Comune di Boffalora d'Adda",
@@ -693,7 +691,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 7
    },
    {
     "nome": "Comune di Borghetto Lodigiano",
@@ -736,72 +734,32 @@
     "tipo": "Comune",
     "sito": "https://www.comune.borgosangiovanni.lo.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://www.comune.borgosangiovanni.lo.it/amministrazione-2/albo-pretorio/"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://borgosangiovanni.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://borgosangiovanni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=12599"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://borgosangiovanni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=12598"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://borgosangiovanni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=12599"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://borgosangiovanni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=12598"
+      "nome": "Home",
+      "url": "https://www.comune.borgosangiovanni.lo.it/"
      }
     ],
-    "voci": 10,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 2
    },
    {
     "nome": "Comune di Brembio",
     "tipo": "Comune",
     "sito": "https://www.comune.brembio.lo.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://www.comune.brembio.lo.it/amministrazione/albo-pretorio/"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://brembio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://brembio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=59586"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://brembio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=59586"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://brembio.trasparenza-valutazione-merito.it:443/web/trasparenza/albo-pretorio"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://brembio.trasparenza-valutazione-merito.it:443/"
+      "nome": "Home",
+      "url": "https://www.comune.brembio.lo.it/"
      }
     ],
-    "voci": 14,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 2
    },
    {
     "nome": "Comune di Casaletto Lodigiano",
@@ -837,7 +795,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 19
    },
    {
     "nome": "Comune di Casalmaiocco",
@@ -907,45 +865,9 @@
       "url": "https://www.comune.casalpusterlengo.lo.it/it/news?type=3"
      }
     ],
-    "voci": 375,
+    "voci": 279,
     "trovati": 0,
-    "secondi": 27
-   },
-   {
-    "nome": "Comune di Caselle Landi",
-    "tipo": "Comune",
-    "sito": "https://www.comune.casellelandi.lo.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://casellelandi.trasparenza-valutazione-merito.it:443/web/trasparenza/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://casellelandi.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=59073"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://casellelandi.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=59074"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://casellelandi.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=59073"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://casellelandi.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://casellelandi.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=59074"
-     }
-    ],
-    "voci": 7,
-    "trovati": 0,
-    "secondi": 42
+    "secondi": 14
    },
    {
     "nome": "Comune di Caselle Lurani",
@@ -1061,7 +983,7 @@
     ],
     "voci": 49,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 27
    },
    {
     "nome": "Comune di Cavenago D'Adda",
@@ -1097,7 +1019,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 17
    },
    {
     "nome": "Comune di Cervignano d'Adda",
@@ -1144,6 +1066,10 @@
     "pagine": [
      {
       "nome": "Albo",
+      "url": "https://servizionline.comune.codogno.lo.it/cmscodogno/portale/albopretorio/albopretorioconsultazione.aspx?P=6500"
+     },
+     {
+      "nome": "Albo",
       "url": "https://comune.codogno.lo.it/amministrazione/albo-pretorio-online/"
      },
      {
@@ -1161,15 +1087,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.codogno.lo.it/novita/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.codogno.lo.it/tipi_notizia/news/"
      }
     ],
-    "voci": 163,
+    "voci": 272,
     "trovati": 0,
-    "secondi": 53
+    "secondi": 30
    },
    {
     "nome": "Comune di Corno Giovine",
@@ -1205,7 +1127,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "Comune di Corte Palasio",
@@ -1227,7 +1149,7 @@
       "url": "https://www.comune.cortepalasio.lo.it/novita/1-news"
      }
     ],
-    "voci": 11,
+    "voci": 9,
     "trovati": 0,
     "secondi": 7
    },
@@ -1251,7 +1173,7 @@
       "url": "https://comune.crespiatica.lo.it/novita/1-news"
      }
     ],
-    "voci": 6,
+    "voci": 4,
     "trovati": 0,
     "secondi": 8
    },
@@ -1289,7 +1211,7 @@
     ],
     "voci": 115,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 29
    },
    {
     "nome": "Comune di Galgagnano",
@@ -1321,7 +1243,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 12
    },
    {
     "nome": "Comune di Graffignana",
@@ -1355,9 +1277,9 @@
       "url": "https://www.comune.graffignana.lo.it/it/news?type=3"
      }
     ],
-    "voci": 16,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 13
    },
    {
     "nome": "Comune di Guardamiglio",
@@ -1396,32 +1318,36 @@
     "secondi": 11
    },
    {
-    "nome": "Comune di Lodi Vecchio",
+    "nome": "Comune di Lodi",
     "tipo": "Comune",
-    "sito": "https://www.comune.lodivecchio.lo.it/",
+    "sito": "https://www.comune.lodi.it/",
     "esito": "letto",
     "motivo": "",
     "pagine": [
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.lodivecchio.lo.it/pagina133689_novit.html?tipologia=avvisi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.lodivecchio.lo.it/pagina133704_avvisi.html"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.lodivecchio.lo.it/pagina133689_novit.html"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.lodivecchio.lo.it/pagina133689_novit.html?tipologia=notizie"
+      "nome": "Albo",
+      "url": "https://www.comune.lodi.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/2209"
      }
     ],
-    "voci": 1,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 77
+   },
+   {
+    "nome": "Comune di Lodi Vecchio",
+    "tipo": "Comune",
+    "sito": "https://www.comune.lodivecchio.lo.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.comune.lodivecchio.lo.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 2
    },
    {
     "nome": "Comune di Maleo",
@@ -1457,7 +1383,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 14
    },
    {
     "nome": "Comune di Marudo",
@@ -1491,7 +1417,7 @@
       "url": "https://www.comune.marudo.lo.it/it/news?type=3"
      }
     ],
-    "voci": 22,
+    "voci": 20,
     "trovati": 0,
     "secondi": 11
    },
@@ -1527,9 +1453,9 @@
       "url": "https://comune.massalengo.lo.it/novita"
      }
     ],
-    "voci": 33,
+    "voci": 32,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 19
    },
    {
     "nome": "Comune di Merlino",
@@ -1553,7 +1479,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 24
    },
    {
     "nome": "Comune di Montanaso Lombardo",
@@ -1589,7 +1515,7 @@
     ],
     "voci": 92,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 17
    },
    {
     "nome": "Comune di Mulazzano",
@@ -1724,26 +1650,6 @@
     "secondi": 11
    },
    {
-    "nome": "Comune di Pieve Fissiraga",
-    "tipo": "Comune",
-    "sito": "https://www.comune.pieve-fissiraga.lo.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.pieve-fissiraga.lo.it/it-it/novita/avvisi"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.pieve-fissiraga.lo.it/it-it/novita"
-     }
-    ],
-    "voci": 17,
-    "trovati": 0,
-    "secondi": 11
-   },
-   {
     "nome": "Comune di Salerano Sul Lambro",
     "tipo": "Comune",
     "sito": "https://www.comune.saleranosullambro.lo.it/",
@@ -1775,9 +1681,9 @@
       "url": "https://www.comune.saleranosullambro.lo.it/it/news?type=2"
      }
     ],
-    "voci": 144,
+    "voci": 41,
     "trovati": 0,
-    "secondi": 56
+    "secondi": 17
    },
    {
     "nome": "Comune di San Fiorano",
@@ -1801,7 +1707,7 @@
     ],
     "voci": 103,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 39
    },
    {
     "nome": "Comune di San Martino In Strada",
@@ -1837,7 +1743,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 11
    },
    {
     "nome": "Comune di San Rocco al Porto",
@@ -1883,6 +1789,10 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.santangelolodigiano.lo.it/it/news?type=3"
      },
@@ -1893,11 +1803,19 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.santangelolodigiano.lo.it/it/news?type=1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/trasparenza/trasparenzaamministrativa.aspx"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 152,
+    "voci": 244,
     "trovati": 0,
-    "secondi": 112
+    "secondi": 67
    },
    {
     "nome": "Comune di Secugnago",
@@ -1921,7 +1839,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 13
    },
    {
     "nome": "Comune di Senna Lodigiana",
@@ -1991,9 +1909,9 @@
       "url": "https://www.comune.somaglia.lo.it/it/news?type=3"
      }
     ],
-    "voci": 95,
+    "voci": 69,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 15
    },
    {
     "nome": "Comune di Sordio",
@@ -2028,32 +1946,16 @@
     "tipo": "Comune",
     "sito": "https://www.comune.tavazzano.lo.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.tavazzanoconvillavesco.lo.it/it/news?type=3"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.tavazzanoconvillavesco.lo.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.tavazzanoconvillavesco.lo.it/it/news?type=2"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/trasparenza/trasparenzaamministrativa.aspx"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavazzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=81"
+      "nome": "Home",
+      "url": "https://www.comune.tavazzanoconvillavesco.lo.it/it"
      }
     ],
-    "voci": 141,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 7
    },
    {
     "nome": "Comune di Terranova Dei Passerini",
@@ -2115,9 +2017,9 @@
       "url": "https://valerafratta.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza"
      }
     ],
-    "voci": 74,
+    "voci": 70,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 11
    },
    {
     "nome": "Comune di Zelo Buon Persico",
@@ -2145,7 +2047,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Centro Provinciale per L'Istruzione Degli Adulti - Lodi",
@@ -2165,7 +2067,7 @@
     ],
     "voci": 96,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "I.I.S. ALESSANDRO VOLTA DI LODI",
@@ -2188,24 +2090,16 @@
     "tipo": "Scuola",
     "sito": "https://www.cesaris.edu.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://www.portaleargo.it/albopretorio/online/#/SG18208/atti"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://cesaris.edu.it/comunicati-2/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.trasparenza-pa.net/?codcli=sg18208"
+      "nome": "Home",
+      "url": "https://www.cesaris.edu.it/"
      }
     ],
-    "voci": 18,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 2
    },
    {
     "nome": "I.I.S. CODOGNO (Lodi)",
@@ -2236,20 +2130,12 @@
     "pagine": [
      {
       "nome": "Albo",
-      "url": "https://ipseinaudilodi.edu.it/novita/albo-online/"
-     },
-     {
-      "nome": "Albo",
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LORC01000Q/5"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://ipseinaudilodi.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 14,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 97
    },
    {
     "nome": "I.T. AGOSTINO BASSI DI LODI",
@@ -2269,7 +2155,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 8
    },
    {
     "nome": "I.T. ANTONIO TOSI DI CODOGNO",
@@ -2293,7 +2179,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 12
    },
    {
     "nome": "IC - BORGHETTO LODIGIANO (Villanova Del Sillaro)",
@@ -2321,23 +2207,23 @@
     ],
     "voci": 96,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 136
    },
    {
     "nome": "IC ANTONIO GRAMSCI DI MULAZZANO",
     "tipo": "Scuola",
     "sito": "https://www.icmulazzano.edu.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
-      "nome": "Notizie",
-      "url": "https://www.icmulazzano.edu.it/index.php/notizie/la-vita-della-scuola/news"
+      "nome": "Home",
+      "url": "https://www.icmulazzano.edu.it/"
      }
     ],
-    "voci": 2,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 2
    },
    {
     "nome": "IC DI CASALPUSTERLENGO",
@@ -2347,21 +2233,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://iccasalpusterlengo.edu.it/la-comunicazione-istituzionale/albo-online/"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LOIC80900D/1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://iccasalpusterlengo.edu.it/amministrazione-trasparente-2/"
+      "nome": "Home",
+      "url": "https://iccasalpusterlengo.edu.it/"
      }
     ],
-    "voci": 100,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 81
    },
    {
     "nome": "IC DI CODOGNO (San Fiorano)",
@@ -2417,7 +2295,7 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 4
    },
    {
     "nome": "IC DI LODI V",
@@ -2435,7 +2313,7 @@
       "url": "https://www.istitutocazzulani.edu.it/index.php/argomento/notizie/"
      }
     ],
-    "voci": 2,
+    "voci": 3,
     "trovati": 0,
     "secondi": 14
    },
@@ -2467,9 +2345,9 @@
       "url": "https://www.icfellini.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 12,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 14
    },
    {
     "nome": "IC MARIA SCOGLIO DI LIVRAGA (Senna Lodigiana)",
@@ -2493,7 +2371,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 13
    },
    {
     "nome": "IC ROMEO FUSARI DI CASTIGLIONE (Castiglione D'Adda)",
@@ -2509,31 +2387,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 14
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - GRAMSCI - LODI VECCHIO",
-    "tipo": "Scuola",
-    "sito": "http://www.scuolalodivecchio.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://scuolalodivecchio.edu.it/novita/albo-online/"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LOIC80300E/1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/LOIC80300E/3"
-     }
-    ],
-    "voci": 69,
-    "trovati": 0,
-    "secondi": 18
+    "secondi": 13
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO COMPLETO",
@@ -2557,7 +2411,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "ISTITUTO COMPRENSIVO DI ZELO BUON PERSICO",
@@ -2581,7 +2435,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 20
    },
    {
     "nome": "Istituto Comprensivo Carlo Collodi",
@@ -2597,7 +2451,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 24
    },
    {
     "nome": "Istituto Comprensivo Ic Riccardo Morzenti",
@@ -2611,9 +2465,9 @@
       "url": "http://www.icmorzenti.edu.it/"
      }
     ],
-    "voci": 2,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 17
    },
    {
     "nome": "Istituto Comprensivo Iv Circolo Lodi",
@@ -2637,23 +2491,23 @@
     ],
     "voci": 11,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 13
    },
    {
     "nome": "Istituto Comprensivo di Lodi 2",
     "tipo": "Scuola",
     "sito": "https://iclodidue.edu.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://iclodidue.edu.it/tipologia-documento/albo-online/"
+      "nome": "Home",
+      "url": "https://iclodidue.edu.it/"
      }
     ],
-    "voci": 15,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 2
    },
    {
     "nome": "Istituto Comprensivo di Somaglia",
@@ -2669,27 +2523,23 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 13
    },
    {
     "nome": "LICEO GIOVANNI GANDINI DI LODI",
     "tipo": "Scuola",
     "sito": "https://www.liceogandini.edu.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://www.liceogandini.edu.it/notizie/albo/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.liceogandini.edu.it/notizie/at/"
+      "nome": "Home",
+      "url": "https://www.liceogandini.edu.it/"
      }
     ],
-    "voci": 1,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 2
    },
    {
     "nome": "LICEO GIUSEPPE NOVELLO DI CODOGNO",
@@ -2711,25 +2561,25 @@
       "url": "https://trasparenza-pa.net/?codcli=SS23958"
      }
     ],
-    "voci": 14,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 7
    },
    {
     "nome": "LICEO MAFFEO VEGIO DI LODI",
     "tipo": "Scuola",
     "sito": "https://www.maffeovegio.edu.it/",
     "esito": "letto",
-    "motivo": "",
+    "motivo": "sezione avvisi non trovata",
     "pagine": [
      {
       "nome": "Home",
-      "url": "https://maffeovegio.edu.it/"
+      "url": "https://www.maffeovegio.edu.it/"
      }
     ],
-    "voci": 11,
+    "voci": 0,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 2
    }
   ],
   "fonti": [
@@ -2743,7 +2593,7 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 1,
-    "letti": 37
+    "letti": 34
    }
   ],
   "note": []
