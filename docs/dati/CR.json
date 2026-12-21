@@ -3,10 +3,10 @@
   "sigla": "CR",
   "nome": "Cremona"
  },
- "aggiornato": "2026-12-14T06:26:23.060021+00:00",
+ "aggiornato": "2026-12-21T05:30:50.714569+00:00",
  "giorni": 60,
- "durata_minuti": 10,
- "richieste": 1557,
+ "durata_minuti": 12,
+ "richieste": 1449,
  "righe": [
   {
    "ente": "Comune di Rivolta D'Adda",
@@ -289,6 +289,108 @@
    "cf": "93055700194",
    "id": "d56eacc1d9ee",
    "nuovo": false
+  },
+  {
+   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
+   "tipo": "Scuola",
+   "titolo": "Nomina commissione all'Avviso prot. n. 9725 del 27/11/2026 profetto \"Educazione all'affettività\" scuole secondarie di Bagnolo Cr, e Vaiano Cr.",
+   "pubblicazione": "2026-12-10",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "affettivita",
+    "educazione all'affettivita"
+   ],
+   "temi": [
+    "Legalita e temi civici"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/2904/documento/CRIC82800E",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/2904/documento/CRIC82800E"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "91037340196",
+   "id": "71f8a6a7e420",
+   "nuovo": true
+  },
+  {
+   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
+   "tipo": "Scuola",
+   "titolo": "Graduatoria provvisoria per l'individuazione di un esperto esterno/interno nell'ambito del progetto \"Educazione all’affettività\" – Avviso pubblico prot. n. 9725 del 27/11/2026.",
+   "pubblicazione": "2026-12-15",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "ALBO PRETORIO Graduatoria provvisoria per l'individuazione di un esperto esterno/interno nell'ambito del progetto \"Educazione all’affettività\" – Avviso pubblico prot. n. 9725 del 27/11/2026."
+    }
+   ],
+   "motivi": [
+    "affettivita",
+    "esperto esterno",
+    "avviso pubblico"
+   ],
+   "temi": [
+    "Laboratori nelle scuole",
+    "Legalita e temi civici"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/2909/documento/CRIC82800E",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/2909/documento/CRIC82800E"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "91037340196",
+   "id": "3ace87dd7c02",
+   "nuovo": true
+  },
+  {
+   "ente": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
+   "tipo": "Scuola",
+   "titolo": "Graduatoria definitiva per l'individuazione di un esperto esterno/interno nell'ambito del progetto \"Educazione all'affettività\" - Avviso pubblico prot. n. 9725 del 27/11/2026.",
+   "pubblicazione": "2026-12-17",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Cosa chiedono",
+     "testo": "ALBO PRETORIO Graduatoria definitiva per l'individuazione di un esperto esterno/interno nell'ambito del progetto \"Educazione all'affettività\" - Avviso pubblico prot. n. 9725 del 27/11/2026."
+    }
+   ],
+   "motivi": [
+    "affettivita",
+    "esperto esterno",
+    "educazione all'affettivita",
+    "avviso pubblico"
+   ],
+   "temi": [
+    "Laboratori nelle scuole",
+    "Legalita e temi civici"
+   ],
+   "link": "https://nuvola.madisoft.it/bacheca-digitale/2958/documento/CRIC82800E",
+   "fonti": [
+    {
+     "nome": "sito nuvola.madisoft.it",
+     "link": "https://nuvola.madisoft.it/bacheca-digitale/2958/documento/CRIC82800E"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "91037340196",
+   "id": "6e50d9763806",
+   "nuovo": true
   }
  ],
  "copertura": {
@@ -310,6 +412,28 @@
     "motivo": "nessun sito indicato negli open data",
     "pagine": [],
     "trovati": 0
+   },
+   {
+    "nome": "Unione Lombarda Terre di Pievi e Castelli",
+    "tipo": "Altro ente",
+    "sito": "http://www.halleyweb.com/utrpvcst/hh/index.php",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 16
+   },
+   {
+    "nome": "Unione di Comuni Lombarda Palvareta Nova",
+    "tipo": "Altro ente",
+    "sito": "http://www.unionepalvaretanova.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 503)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 16
    },
    {
     "nome": "Unione di Comuni Lombarda Terra di Cascine",
@@ -339,172 +463,6 @@
     "motivo": "nessun sito indicato negli open data",
     "pagine": [],
     "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Torre De' Picenardi",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.facebook.com/bibliotecabonemerse/",
-    "esito": "non letto",
-    "motivo": "bloccato da robots.txt",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comunecicognolo.cr.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.uninedelmona.cr.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comunedisangiovanniincroce.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comunesergnano.it/biblioteca.html",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comunecasalecremascovidolasco.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://rbb.provincia.brescia.it/opac/advanced?op_1=and&field_4=title&lop_4=1&value_4=&field_5=autha&lop_5=1&value_5=garbarino+paola&field_6=q&lop_6=1&value_6=&field_7=home-lib&lop_7=1&value_7=&submit=&sort=score&page=20",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale 'Giuseppe Bonisoli'",
-    "tipo": "Biblioteca",
-    "sito": "https://opac.provincia.cremona.it/library/VESCOVATO/",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale Elio Bozzetti medico e sindaco",
-    "tipo": "Biblioteca",
-    "sito": "https://opac.provincia.brescia.it/library/biblioteca-di-chieve/",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 403)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
-   },
-   {
-    "nome": "Biblioteca comunale Giancarla Assandri",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Gussola",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Giuditta Grisi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Robecco D'Oglio",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Martina Ghironi Civardi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Gombito",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Remo Contardi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "non letto",
-    "motivo": "senza sito proprio: avvisi sul sito del Comune di Annicco",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Salina Teresa (Zina)",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comune.trescorecremasco.gov.it/servizi/biblioteca/index.aspx",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
-    "nome": "Biblioteca comunale Walter Tobagi",
-    "tipo": "Biblioteca",
-    "sito": "https://www.camisano.cr.it/",
-    "esito": "non letto",
-    "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
    },
    {
     "nome": "Comune di Castelvisconti",
@@ -538,17 +496,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 1
-   },
-   {
-    "nome": "Comune di Fiesco",
-    "tipo": "Comune",
-    "sito": "https://www.comune.fiesco.cr.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 108
    },
    {
     "nome": "Comune di Izano",
@@ -626,6 +573,17 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
+   },
+   {
+    "nome": "Comune di San Giovanni In Croce",
+    "tipo": "Comune",
+    "sito": "http://www.comune.sangiovanniincroce.cr.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 18
    },
    {
     "nome": "Comune di Vescovato",
@@ -716,61 +674,6 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO - 'PROF.E.CALVI'",
-    "tipo": "Scuola",
-    "sito": "https://www.icrivoltadadda.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 108
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - I.C. VISCONTEO DI PANDINO",
-    "tipo": "Scuola",
-    "sito": "https://www.icpandino.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 71
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - I.C.'DEDALO 2000' (GUSSOLA)",
-    "tipo": "Scuola",
-    "sito": "https://www.dedalo2000.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 108
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTELLEONE)",
-    "tipo": "Scuola",
-    "sito": "https://www.iccastelleone.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 107
-   },
-   {
-    "nome": "L.SC.UMANE\"S. ANGUISSOLA\" (Cremona)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceoanguissola.edu.it/",
-    "esito": "non letto",
-    "motivo": "sito troppo lento (tempo scaduto)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 108
-   },
-   {
     "nome": "PANDINO",
     "tipo": "Scuola",
     "sito": "",
@@ -812,7 +715,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 47
    },
    {
     "nome": "Consorzio Casalasco Servizi Sociali",
@@ -834,9 +737,9 @@
       "url": "https://concass.it/category/news/"
      }
     ],
-    "voci": 22,
+    "voci": 23,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 25
    },
    {
     "nome": "Unione Dei Comuni Centuriati di Bonemerse e Malagnino",
@@ -850,9 +753,9 @@
       "url": "https://www.unionecenturiati.cr.it/it/page/150492"
      }
     ],
-    "voci": 3,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 30
    },
    {
     "nome": "Unione Dei Comuni Lombarda Dei Fontanili",
@@ -938,53 +841,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/unlomsores/mc/mc_p_ricerca.php"
-     },
-     {
       "nome": "Bandi/avvisi",
       "url": "https://www.unionesoresinese.it/bandi-e-concorsi.html"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://www.halleyweb.com/unlomsores/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 5,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 25
-   },
-   {
-    "nome": "Unione Lombarda Terre di Pievi e Castelli",
-    "tipo": "Altro ente",
-    "sito": "http://www.halleyweb.com/utrpvcst/hh/index.php",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "http://www.halleyweb.com/utrpvcst/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://www.halleyweb.com/utrpvcst/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://www.halleyweb.com/utrpvcst/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://www.halleyweb.com/utrpvcst/zf/index.php/trasparenza/index/index/categoria/166/page/item"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://www.halleyweb.com/utrpvcst/zf/index.php/trasparenza/index/index/categoria/8"
-     }
-    ],
-    "voci": 25,
-    "trovati": 0,
-    "secondi": 34
+    "secondi": 17
    },
    {
     "nome": "Unione Lombarda dei Comuni Oglio - Ciria",
@@ -1012,7 +875,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 12
    },
    {
     "nome": "Unione Municipia",
@@ -1040,7 +903,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 9
    },
    {
     "nome": "Unione di Comuni Lombarda Casalbuttano ed Uniti e Corte De' Cortesi con Cignone",
@@ -1074,7 +937,7 @@
       "url": "https://unionecacobo.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
      }
     ],
-    "voci": 5,
+    "voci": 7,
     "trovati": 0,
     "secondi": 12
    },
@@ -1101,22 +964,6 @@
     "voci": 6,
     "trovati": 0,
     "secondi": 7
-   },
-   {
-    "nome": "Unione di Comuni Lombarda Palvareta Nova",
-    "tipo": "Altro ente",
-    "sito": "http://www.unionepalvaretanova.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://guardaflix.ink/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 3
    },
    {
     "nome": "Unione di Comuni Lombarda Unione del Delmona",
@@ -1152,696 +999,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 10
-   },
-   {
-    "nome": "Biblioteca Enzo Mainardi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ticengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca civica",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Pizzighettone (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Acquanegra Cremonese (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Calvatone (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Capergnanica (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Casaletto Ceredano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Casalmorano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Credera Rubbiano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Dovera (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Fiesco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Formigara (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Martignana di Po (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Montodine (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Offanengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Paderno Ponchielli (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Pandino (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Pescarolo Ed Uniti (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Pozzaglio ed Uniti (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ricengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ripalta Arpina (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ripalta Guerina (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Rivarolo del Re Ed Uniti (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Salvirola (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Sospiro (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Trigolo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Campagnola Cremasca (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "http://halleyweb.com/c019054/hh/index.php",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.halleyweb.com/c019054/hh/login.php"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
-    "nome": "Biblioteca comunale",
-    "tipo": "Biblioteca",
-    "sito": "https://www.unionecenturiati.cr.it/biblioteca-comunale-malagnino/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionecenturiati.cr.it/it/page/150492"
-     }
-    ],
-    "voci": 3,
-    "trovati": 0,
-    "secondi": 29
-   },
-   {
-    "nome": "Biblioteca comunale \"Adelio Lazzarinetti\" - Servizio Biblioteche Unione del Delmona",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comune.persicodosimo.cr.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/bandi-e-avvisi/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/bandi-e-avvisi/bandi-e-avvisi-del-comune-di-persico-dosimo/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/amministrazione-trasparente/amministrazione-trasparente-del-comune-di-persico-dosimo/bandi-di-gara-e-contratti-del-comune-di-persico-dosimo/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/albo-pretorio/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/albo-pretorio/albo-pretorio-dellunione-di-comuni-lombarda-unione-del-delmona/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionedelmona.cr.it/amministrazione/albo-pretorio/albo-pretorio-del-comune-di-gadesco-pieve-delmona/"
-     }
-    ],
-    "voci": 9,
-    "trovati": 0,
-    "secondi": 11
-   },
-   {
-    "nome": "Biblioteca comunale 'Alda Merini'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Bagnolo Cremasco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale 'Italo Mauri'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ripalta Cremasca (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale 'Paolo Origgi'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Vailate (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale 'Rosalba Schiavini'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Pianengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale - Sala polifunzionale 'Chiesa Vecchia'",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Casaletto Vaprio (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Anton Enrico Mortara",
-    "tipo": "Biblioteca",
-    "sito": "http://bibliocasalmaggiore.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Cultura",
-      "url": "https://www.bibliocasalmaggiore.it/it/biblioteca/"
-     }
-    ],
-    "voci": 56,
-    "trovati": 0,
-    "secondi": 8
-   },
-   {
-    "nome": "Biblioteca comunale Carlo Bertolazzi",
-    "tipo": "Biblioteca",
-    "sito": "https://www.bibliotecarivolta.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.bibliotecarivolta.it/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 4
-   },
-   {
-    "nome": "Biblioteca comunale Ernesto Clerici",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Spinadesco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Fiorino Soldi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Cella Dati (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale G. Bragadini",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Stagno Lombardo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Pablo Neruda",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Romanengo (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale Prof. R. Cabrini",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Soresina (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale UCL Municipia",
-    "tipo": "Biblioteca",
-    "sito": "https://www.unionemunicipia.it/biblioteca/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.unionemunicipia.it/category/bandi_concorsi/"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.unionemunicipia.it/albo-pretorio/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.unionemunicipia.it/amministrazione-trasparente/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.unionemunicipia.it/trasparenza/bandi-di-gara-e-contratti/"
-     }
-    ],
-    "voci": 20,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
-    "nome": "Biblioteca comunale Virgilio Brocchi",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Castelleone (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale comune di voltido",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Voltido (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Capralba",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Capralba (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Madignano",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Madignano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Monte Cremasco",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Monte Cremasco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di Ostiano",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Ostiano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale di San Bassano",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comune.sanbassano.cr.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.sanbassano.cr.it/it/news?type=3"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.sanbassano.cr.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.sanbassano.cr.it/it/news?type=1"
-     },
-     {
-      "nome": "Cultura",
-      "url": "https://www.comune.sanbassano.cr.it/it/events"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanbassano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://trasparenza.comune.sanbassano.cr.it/"
-     }
-    ],
-    "voci": 85,
-    "trovati": 0,
-    "secondi": 61
-   },
-   {
-    "nome": "Biblioteca comunale di San Daniele Po",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di San Daniele Po (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca comunale don Lorenzo Milani",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Vaiano Cremasco (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca dei Musei civici di Cremona",
-    "tipo": "Biblioteca",
-    "sito": "http://musei.comune.cremona.it/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://musei.comune.cremona.it/it"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 2
-   },
-   {
-    "nome": "Biblioteca del Museo Civico",
-    "tipo": "Biblioteca",
-    "sito": "https://www.comunecrema.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.crema.cr.it/it/news?type=3"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.crema.cr.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.crema.cr.it/it/news?type=1"
-     },
-     {
-      "nome": "Cultura",
-      "url": "https://www.comune.crema.cr.it/it/events"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://crema.trasparenza-valutazione-merito.it/"
-     }
-    ],
-    "voci": 149,
-    "trovati": 0,
-    "secondi": 35
-   },
-   {
-    "nome": "Biblioteca pubblica comunale",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Moscazzano (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Biblioteca pubblica comunale Sergio Torresani",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Casalbuttano Ed Uniti (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Centro Culturale Don Florindo Caserini-Biblioteca",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Grumello Cremonese ed Uniti (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Centro culturale Agorà",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Castelverde (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Centro di Documentazione Cecilia Guerini Rocco",
-    "tipo": "Biblioteca",
-    "sito": "",
-    "esito": "letto",
-    "motivo": "pubblica sul sito del Comune di Spino d'Adda (letto con il Comune)",
-    "pagine": [],
-    "trovati": 0
-   },
-   {
-    "nome": "Centro fumetto Andrea Pazienza",
-    "tipo": "Biblioteca",
-    "sito": "http://www.cfapaz.org/",
-    "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
-    "pagine": [
-     {
-      "nome": "Home",
-      "url": "https://www.cfapaz.org/"
-     }
-    ],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Libreria civica",
-    "tipo": "Biblioteca",
-    "sito": "https://www.bibliocremona.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Cultura",
-      "url": "https://bibliocremona.it/biblioteca/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://bibliocremona.it/amministrazione-trasparente/"
-     }
-    ],
-    "voci": 5,
-    "trovati": 0,
-    "secondi": 16
+    "secondi": 9
    },
    {
     "nome": "Comune di Acquanegra Cremonese",
@@ -1875,9 +1033,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsacquanegracr/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=80"
      }
     ],
-    "voci": 102,
+    "voci": 50,
     "trovati": 0,
-    "secondi": 54
+    "secondi": 50
    },
    {
     "nome": "Comune di Agnadello",
@@ -1897,23 +1055,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.agnadello.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019002/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019002/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019002/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 45,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 100
+    "secondi": 82
    },
    {
     "nome": "Comune di Annicco",
@@ -1922,10 +1068,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "http://halleyweb.com/c019003/zf/index.php/bandi-di-gara/bandi-di-gara/tabelle-riassuntive"
-     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://comune.annicco.cr.it/novita/3-avviso"
@@ -1937,19 +1079,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.annicco.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c019003/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c019003/zf/index.php/trasparenza/index/index/categoria/103"
      }
     ],
-    "voci": 15,
+    "voci": 2,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 28
    },
    {
     "nome": "Comune di Azzanello",
@@ -1975,9 +1109,9 @@
       "url": "https://www.comune.azzanello.cr.it/pagine/amministrazione-trasparente"
      }
     ],
-    "voci": 34,
+    "voci": 30,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 22
    },
    {
     "nome": "Comune di Bagnolo Cremasco",
@@ -2011,7 +1145,7 @@
       "url": "https://comune.bagnolocremasco.cr.it/amministrazione-trasparente/sezioni/2565246-bandi-gara-contratti"
      }
     ],
-    "voci": 39,
+    "voci": 37,
     "trovati": 0,
     "secondi": 23
    },
@@ -2047,9 +1181,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbonemerse/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 51,
+    "voci": 45,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 13
    },
    {
     "nome": "Comune di Bordolano",
@@ -2067,9 +1201,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbordolano/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
      }
     ],
-    "voci": 24,
+    "voci": 19,
     "trovati": 0,
-    "secondi": 49
+    "secondi": 53
    },
    {
     "nome": "Comune di Calvatone",
@@ -2113,23 +1247,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.camisano.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c019010/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c019010/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c019010/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 25,
+    "voci": 21,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 42
    },
    {
     "nome": "Comune di Campagnola Cremasca",
@@ -2161,7 +1283,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 34
    },
    {
     "nome": "Comune di Capergnanica",
@@ -2195,9 +1317,9 @@
       "url": "https://comune.capergnanica.cr.it/amministrazione-trasparente/sezioni/2557372-bandi-gara-contratti"
      }
     ],
-    "voci": 15,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 16
    },
    {
     "nome": "Comune di Cappella Cantone",
@@ -2221,19 +1343,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.cappellacantone.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019013/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019013/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
      }
     ],
-    "voci": 27,
+    "voci": 24,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 23
    },
    {
     "nome": "Comune di Cappella De' Picenardi",
@@ -2247,13 +1361,17 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscappicenardi/portale/albopretorio/albopretorioconsultazione.aspx?P=400"
      },
      {
+      "nome": "Albo",
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscappicenardi/listaservizi.aspx?U=1&S=200"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.cappelladepicenardi.cr.it/category/avvisi/"
      }
     ],
-    "voci": 15,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 38
+    "secondi": 34
    },
    {
     "nome": "Comune di Capralba",
@@ -2287,9 +1405,9 @@
       "url": "https://capralba.trasparenza-valutazione-merito.it:443/web/trasparenza/albo-pretorio"
      }
     ],
-    "voci": 6,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "Comune di Casalbuttano Ed Uniti",
@@ -2325,7 +1443,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 28
    },
    {
     "nome": "Comune di Casale Cremasco-vidolasco",
@@ -2359,9 +1477,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasalecremasco/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 191,
+    "voci": 75,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 44
    },
    {
     "nome": "Comune di Casaletto Ceredano",
@@ -2397,7 +1515,7 @@
     ],
     "voci": 41,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 15
    },
    {
     "nome": "Comune di Casaletto Vaprio",
@@ -2417,23 +1535,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.casalettovaprio.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019020/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019020/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/scaduti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019020/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
      }
     ],
-    "voci": 23,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 17
    },
    {
     "nome": "Comune di Casaletto di Sopra",
@@ -2467,7 +1573,7 @@
       "url": "https://casalettodisopra.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25641"
      }
     ],
-    "voci": 16,
+    "voci": 10,
     "trovati": 0,
     "secondi": 13
    },
@@ -2505,7 +1611,7 @@
     ],
     "voci": 46,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Casalmorano",
@@ -2541,7 +1647,7 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Castel Gabbiano",
@@ -2571,9 +1677,9 @@
       "url": "https://comune.castelgabbiano.cr.it/amministrazione-trasparente/sezioni/3006290-bandi-gara-contratti"
      }
     ],
-    "voci": 8,
+    "voci": 10,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 24
    },
    {
     "nome": "Comune di Casteldidone",
@@ -2631,9 +1737,9 @@
       "url": "https://comune.castelleone.cr.it/tipi_notizia/news/"
      }
     ],
-    "voci": 670,
+    "voci": 674,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 41
    },
    {
     "nome": "Comune di Castelverde",
@@ -2669,7 +1775,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "Comune di Cella Dati",
@@ -2689,7 +1795,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 5
    },
    {
     "nome": "Comune di Chieve",
@@ -2720,12 +1826,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmschieve/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=80"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmschieve/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=80"
      }
     ],
-    "voci": 61,
+    "voci": 50,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 17
    },
    {
     "nome": "Comune di Cingia De' Botti",
@@ -2759,9 +1865,9 @@
       "url": "https://www.unionemunicipia.it/trasparenza/bandi-di-gara-e-contratti/"
      }
     ],
-    "voci": 164,
+    "voci": 167,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 35
    },
    {
     "nome": "Comune di Corte de' Cortesi con Cignone",
@@ -2795,7 +1901,7 @@
       "url": "https://cortedecortesiconcignone.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
      }
     ],
-    "voci": 21,
+    "voci": 23,
     "trovati": 0,
     "secondi": 12
    },
@@ -2823,9 +1929,9 @@
       "url": "https://www.comune.cortedefrati.cr.it/it/news"
      }
     ],
-    "voci": 12,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 18
    },
    {
     "nome": "Comune di Credera Rubbiano",
@@ -2849,15 +1955,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.crederarubbiano.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019034/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 24,
+    "voci": 21,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 20
    },
    {
     "nome": "Comune di Crema",
@@ -2883,9 +1985,9 @@
       "url": "https://crema.trasparenza-valutazione-merito.it/"
      }
     ],
-    "voci": 145,
+    "voci": 129,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 35
    },
    {
     "nome": "Comune di Cremona",
@@ -2919,9 +2021,9 @@
       "url": "https://www.comune.cremona.it/novita/notizie"
      }
     ],
-    "voci": 216,
+    "voci": 218,
     "trovati": 0,
-    "secondi": 97
+    "secondi": 77
    },
    {
     "nome": "Comune di Cremosano",
@@ -2957,7 +2059,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 20
    },
    {
     "nome": "Comune di Cumignano sul Naviglio",
@@ -2989,7 +2091,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 31
    },
    {
     "nome": "Comune di Derovere",
@@ -3042,6 +2144,26 @@
     "voci": 52,
     "trovati": 0,
     "secondi": 21
+   },
+   {
+    "nome": "Comune di Fiesco",
+    "tipo": "Comune",
+    "sito": "https://www.comune.fiesco.cr.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.comune.fiesco.cr.it/it-it/novita/avvisi"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://www.comune.fiesco.cr.it/it-it/novita"
+     }
+    ],
+    "voci": 38,
+    "trovati": 0,
+    "secondi": 13
    },
    {
     "nome": "Comune di Formigara",
@@ -3100,12 +2222,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgabbioneta/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=80"
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgabbioneta/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1&CP=80"
      }
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 37
    },
    {
     "nome": "Comune di Gadesco Pieve Delmona",
@@ -3141,7 +2263,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 11
    },
    {
     "nome": "Comune di Genivolta",
@@ -3169,7 +2291,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 19
    },
    {
     "nome": "Comune di Gerre de' Caprioli",
@@ -3203,9 +2325,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgerredecaprioli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 83,
+    "voci": 76,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 21
    },
    {
     "nome": "Comune di Gombito",
@@ -3215,29 +2337,17 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://gombito.halleyweb.it/mc/mc_p_ricerca.php"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c019049/zf/index.php/bandi-di-concorso"
-     },
-     {
       "nome": "Notizie",
       "url": "https://comune.gombito.cr.it/novita"
      },
      {
       "nome": "Notizie",
       "url": "https://comune.gombito.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://gombito.halleyweb.it/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 30,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 35
    },
    {
     "nome": "Comune di Grontardo",
@@ -3265,7 +2375,7 @@
     ],
     "voci": 23,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 9
    },
    {
     "nome": "Comune di Grumello Cremonese ed Uniti",
@@ -3274,18 +2384,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c019051/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c019051/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/c019051/zf/index.php/trasparenza/index/index"
-     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://comune.grumellocremoneseeduniti.cr.it/novita/3-avviso"
@@ -3299,9 +2397,9 @@
       "url": "https://comune.grumellocremoneseeduniti.cr.it/novita/1-news"
      }
     ],
-    "voci": 30,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 19
    },
    {
     "nome": "Comune di Gussola",
@@ -3355,9 +2453,9 @@
       "url": "https://www.comune.isoladovarese.cr.it/Novita/Notizie"
      }
     ],
-    "voci": 24,
+    "voci": 23,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 7
    },
    {
     "nome": "Comune di Malagnino",
@@ -3391,9 +2489,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmalagnino/portale/trasparenza/trasparenzaamministrativa.aspx"
      }
     ],
-    "voci": 70,
+    "voci": 38,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 11
    },
    {
     "nome": "Comune di Martignana di Po",
@@ -3427,9 +2525,9 @@
       "url": "https://www.comune.martignanadipo.cr.it/it/news?type=1"
      }
     ],
-    "voci": 18,
+    "voci": 21,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Monte Cremasco",
@@ -3463,9 +2561,9 @@
       "url": "https://comune.montecremasco.cr.it/amministrazione-trasparente"
      }
     ],
-    "voci": 22,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 22
    },
    {
     "nome": "Comune di Montodine",
@@ -3485,23 +2583,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.montodine.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c019059/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c019059/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://halleyweb.com/c019059/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 23,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 20
    },
    {
     "nome": "Comune di Moscazzano",
@@ -3529,15 +2615,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.moscazzano.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c019060/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 3,
+    "voci": 2,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 21
    },
    {
     "nome": "Comune di Motta Baluffi",
@@ -3571,9 +2653,9 @@
       "url": "https://www.unionemunicipia.it/trasparenza/bandi-di-gara-e-contratti/"
      }
     ],
-    "voci": 28,
+    "voci": 29,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Offanengo",
@@ -3609,7 +2691,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 16
    },
    {
     "nome": "Comune di Olmeneta",
@@ -3637,7 +2719,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 9
    },
    {
     "nome": "Comune di Ostiano",
@@ -3659,9 +2741,9 @@
       "url": "https://www.comune.ostiano.cr.it/novita/?categoria=431"
      }
     ],
-    "voci": 24,
+    "voci": 23,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 31
    },
    {
     "nome": "Comune di Paderno Ponchielli",
@@ -3697,7 +2779,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 13
    },
    {
     "nome": "Comune di Pandino",
@@ -3733,7 +2815,7 @@
     ],
     "voci": 29,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 18
    },
    {
     "nome": "Comune di Pescarolo Ed Uniti",
@@ -3761,7 +2843,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 23
    },
    {
     "nome": "Comune di Pessina Cremonese",
@@ -3781,23 +2863,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.pessinacremonese.cr.it/Novita/Notizie"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019070/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019070/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019070/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 39,
+    "voci": 33,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 16
    },
    {
     "nome": "Comune di Piadena Drizzona",
@@ -3845,7 +2915,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 21
    },
    {
     "nome": "Comune di Pieranica",
@@ -3879,9 +2949,9 @@
       "url": "https://comune.pieranica.cr.it/amministrazione-trasparente"
      }
     ],
-    "voci": 22,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 22
    },
    {
     "nome": "Comune di Pieve D'Olmi",
@@ -3917,7 +2987,7 @@
     ],
     "voci": 144,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 35
    },
    {
     "nome": "Comune di Pieve San Giacomo",
@@ -3945,7 +3015,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 20
    },
    {
     "nome": "Comune di Pizzighettone",
@@ -4015,9 +3085,9 @@
       "url": "https://comune.quintano.cr.it/amministrazione-trasparente/sezioni/3020021-bandi-gara-contratti-fino-31-12-2024"
      }
     ],
-    "voci": 45,
+    "voci": 30,
     "trovati": 0,
-    "secondi": 56
+    "secondi": 59
    },
    {
     "nome": "Comune di Ricengo",
@@ -4053,7 +3123,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 19
    },
    {
     "nome": "Comune di Ripalta Cremasca",
@@ -4087,9 +3157,9 @@
       "url": "https://comune.ripaltacremasca.cr.it/amministrazione-trasparente/sezioni/2491493-bandi-gara-contratti"
      }
     ],
-    "voci": 16,
+    "voci": 31,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 30
    },
    {
     "nome": "Comune di Ripalta Guerina",
@@ -4123,9 +3193,9 @@
       "url": "https://comune.ripaltaguerina.cr.it/documenti/2897793/amministrazione-trasparente"
      }
     ],
-    "voci": 9,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 17
    },
    {
     "nome": "Comune di Rivarolo del Re Ed Uniti",
@@ -4161,7 +3231,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Rivolta D'Adda",
@@ -4195,9 +3265,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsrivoltadadda/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 41,
+    "voci": 92,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 42
    },
    {
     "nome": "Comune di Romanengo",
@@ -4259,9 +3329,9 @@
       "url": "https://trasparenza.comune.salvirola.cr.it/pagine/amministrazione-trasparente"
      }
     ],
-    "voci": 40,
+    "voci": 41,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 36
    },
    {
     "nome": "Comune di San Daniele Po",
@@ -4296,34 +3366,6 @@
     "secondi": 8
    },
    {
-    "nome": "Comune di San Giovanni In Croce",
-    "tipo": "Comune",
-    "sito": "http://www.comune.sangiovanniincroce.cr.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.sangiovanniincroce.cr.it/c019090/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.sangiovanniincroce.cr.it/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.sangiovanniincroce.cr.it/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.sangiovanniincroce.cr.it/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     }
-    ],
-    "voci": 26,
-    "trovati": 0,
-    "secondi": 20
-   },
-   {
     "nome": "Comune di San Martino del Lago",
     "tipo": "Comune",
     "sito": "https://www.comune.sanmartinodellago.cr.it/",
@@ -4331,13 +3373,17 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?ce=snmrtndllg1729"
+     },
+     {
       "nome": "Notizie",
       "url": "https://www.comune.sanmartinodellago.cr.it/notizie/"
      }
     ],
-    "voci": 0,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 9
    },
    {
     "nome": "Comune di Scandolara Ravara",
@@ -4401,7 +3447,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 13
    },
    {
     "nome": "Comune di Sergnano",
@@ -4437,7 +3483,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 27
    },
    {
     "nome": "Comune di Sesto Ed Uniti",
@@ -4505,7 +3551,7 @@
     ],
     "voci": 61,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 12
    },
    {
     "nome": "Comune di Soncino",
@@ -4541,7 +3587,7 @@
     ],
     "voci": 39,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 15
    },
    {
     "nome": "Comune di Soresina",
@@ -4601,7 +3647,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 9
    },
    {
     "nome": "Comune di Spinadesco",
@@ -4637,7 +3683,7 @@
     ],
     "voci": 150,
     "trovati": 0,
-    "secondi": 66
+    "secondi": 52
    },
    {
     "nome": "Comune di Spineda",
@@ -4671,9 +3717,9 @@
       "url": "https://www.comune.spineda.cr.it/it/news?type=3"
      }
     ],
-    "voci": 15,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 11
    },
    {
     "nome": "Comune di Spino d'Adda",
@@ -4693,15 +3739,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.spinodadda.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019102/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 14,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 26
    },
    {
     "nome": "Comune di Stagno Lombardo",
@@ -4723,7 +3765,7 @@
       "url": "https://www.comune.stagnolombardo.cr.it/novita/?categoria=431"
      }
     ],
-    "voci": 17,
+    "voci": 18,
     "trovati": 0,
     "secondi": 14
    },
@@ -4759,9 +3801,9 @@
       "url": "https://ticengo.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
      }
     ],
-    "voci": 5,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Torlino Vimercati",
@@ -4770,10 +3812,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://halleyweb.com/c019105/zf/index.php/trasparenza/index/index/categoria/245"
-     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://comune.torlinovimercati.cr.it/novita/3-avviso"
@@ -4785,15 +3823,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.torlinovimercati.cr.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019105/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 17,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 27
    },
    {
     "nome": "Comune di Tornata",
@@ -4817,7 +3851,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "Comune di Torre De' Picenardi",
@@ -4837,23 +3871,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.torredepicenardi.cr.it/Novita/Notizie"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019107/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019107/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c019107/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 36,
+    "voci": 29,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 19
    },
    {
     "nome": "Comune di Torricella del Pizzo",
@@ -4881,7 +3903,7 @@
     ],
     "voci": 30,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Trescore Cremasco",
@@ -4907,9 +3929,9 @@
       "url": "https://www.comune.trescorecremasco.cr.it/pagine/amministrazione-trasparente"
      }
     ],
-    "voci": 39,
+    "voci": 40,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 18
    },
    {
     "nome": "Comune di Trigolo",
@@ -4939,9 +3961,9 @@
       "url": "https://comune.trigolo.cr.it/amministrazione-trasparente/sezioni/2732235-bandi-gara-contratti"
      }
     ],
-    "voci": 15,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 18
    },
    {
     "nome": "Comune di Vaiano Cremasco",
@@ -4971,9 +3993,9 @@
       "url": "https://comune.vaianocremasco.cr.it/amministrazione-trasparente"
      }
     ],
-    "voci": 43,
+    "voci": 40,
     "trovati": 0,
-    "secondi": 53
+    "secondi": 56
    },
    {
     "nome": "Comune di Vailate",
@@ -5007,7 +4029,7 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvailate/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700"
      }
     ],
-    "voci": 55,
+    "voci": 50,
     "trovati": 0,
     "secondi": 43
    },
@@ -5043,9 +4065,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvolongo/portale/trasparenza/trasparenzaamministrativa.aspx"
      }
     ],
-    "voci": 63,
+    "voci": 62,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 15
    },
    {
     "nome": "Comune di Voltido",
@@ -5055,13 +4077,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Bandi/avvisi",
-      "url": "https://comune.voltido.cr.it/bandi/"
+      "nome": "Home",
+      "url": "https://comune.voltido.cr.it/"
      }
     ],
-    "voci": 6,
+    "voci": 1,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 8
    },
    {
     "nome": "\"A. GHISLERI - BELTRAMI\" (Cremona)",
@@ -5072,12 +4094,20 @@
     "pagine": [
      {
       "nome": "Albo",
+      "url": "https://iisghisleri.edu.it/novita/albo_online_portal/"
+     },
+     {
+      "nome": "Albo",
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIS00300A/7"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://iisghisleri.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 67
+    "secondi": 19
    },
    {
     "nome": "\"ANTONIO STRADIVARI\" (Cremona)",
@@ -5093,7 +4123,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 3
    },
    {
     "nome": "\"BRUNO MUNARI\" (Crema)",
@@ -5107,9 +4137,9 @@
       "url": "https://www.iismunari.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 12,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 6
    },
    {
     "nome": "\"DANIELE MANIN\" (Cremona)",
@@ -5120,12 +4150,20 @@
     "pagine": [
      {
       "nome": "Albo",
+      "url": "https://liceomanin-cr.edu.it/novita/albo_online_portal/"
+     },
+     {
+      "nome": "Albo",
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRPC02000A/1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://liceomanin-cr.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 9,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 76
+    "secondi": 21
    },
    {
     "nome": "\"G. ASELLI\" (Cremona)",
@@ -5141,11 +4179,19 @@
      {
       "nome": "Albo",
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRPS01000V/1"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://liceoaselli.edu.it/didattica/offerta-formativa/liceo-scientifico-con-curvatura-in-scienza-dei-dati-e-intelligenza-artificiale-sdia/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://liceoaselli.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 38,
+    "voci": 34,
     "trovati": 0,
-    "secondi": 67
+    "secondi": 38
    },
    {
     "nome": "\"G. ROMANI\" (Casalmaggiore)",
@@ -5171,9 +4217,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIS00100P/3"
      }
     ],
-    "voci": 120,
+    "voci": 124,
     "trovati": 0,
-    "secondi": 106
+    "secondi": 60
    },
    {
     "nome": "\"J. TORRIANI\" (Cremona)",
@@ -5191,9 +4237,9 @@
       "url": "https://www.iistorriani.it/albo-pretorio"
      }
     ],
-    "voci": 82,
+    "voci": 95,
     "trovati": 0,
-    "secondi": 45
+    "secondi": 48
    },
    {
     "nome": "\"LUIGI CHIESA\" (Dovera)",
@@ -5208,12 +4254,16 @@
      },
      {
       "nome": "Albo",
+      "url": "https://www.icspinodadda.edu.it/albo-pretorio/convocazione-consiglio-di-istituto-il-giorno-21122026"
+     },
+     {
+      "nome": "Albo",
       "url": "https://www.icspinodadda.edu.it/albo-pretorio"
      }
     ],
-    "voci": 37,
+    "voci": 29,
     "trovati": 0,
-    "secondi": 50
+    "secondi": 23
    },
    {
     "nome": "\"P.SRAFFA\" (Crema)",
@@ -5229,7 +4279,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 20
    },
    {
     "nome": "\"STANGA\" (Cremona)",
@@ -5245,7 +4295,7 @@
     ],
     "voci": 50,
     "trovati": 0,
-    "secondi": 50
+    "secondi": 90
    },
    {
     "nome": "CPIA 1 CREMONA",
@@ -5265,7 +4315,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 13
    },
    {
     "nome": "I.I.S LUCA PACIOLI (Crema)",
@@ -5299,9 +4349,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIS009009/1/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 52,
+    "voci": 37,
     "trovati": 0,
-    "secondi": 72
+    "secondi": 110
    },
    {
     "nome": "IC \"RITA LEVI-MONTALCINI\" (Monte Cremasco)",
@@ -5315,9 +4365,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC82800E/1/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 84,
-    "trovati": 8,
-    "secondi": 117
+    "voci": 66,
+    "trovati": 11,
+    "secondi": 201
    },
    {
     "nome": "IC CASALMAGGIORE \"DIOTTI\"",
@@ -5328,16 +4378,24 @@
     "pagine": [
      {
       "nome": "Albo",
-      "url": "https://www.icdiotti.edu.it/novita/albo-pretorio"
+      "url": "https://icdiotti.edu.it/novita/albo_online_portal/"
      },
      {
       "nome": "Albo",
-      "url": "https://www.icdiotti.edu.it/albo-pretorio"
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC80100E/1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC80100E/3"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC80100E/3/IN_PUBBLICAZIONE/345f9c1a-8c5a-4b27-b667-ee1ba373da42/show"
      }
     ],
-    "voci": 41,
+    "voci": 4,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 12
    },
    {
     "nome": "IC CASALMAGGIORE \"G.MARCONI\"",
@@ -5353,11 +4411,15 @@
      {
       "nome": "Albo",
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC816008/1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://icmarconicasalmaggiore.edu.it/2019/10/07/questionario-sui-livelli-di-conoscenza-gradimento-e-soddisfazione-relativi-alla-sezione-amministrazione-trasparente/"
      }
     ],
-    "voci": 38,
+    "voci": 55,
     "trovati": 0,
-    "secondi": 61
+    "secondi": 33
    },
    {
     "nome": "IC CASTELVERDE \"U.FERRARI\" (Casalbuttano Ed Uniti)",
@@ -5381,7 +4443,7 @@
     ],
     "voci": 210,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 16
    },
    {
     "nome": "IC CREMA TRE - NELSON MANDELA",
@@ -5423,9 +4485,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC82700P/4"
      }
     ],
-    "voci": 48,
+    "voci": 61,
     "trovati": 0,
-    "secondi": 51
+    "secondi": 44
    },
    {
     "nome": "IC CREMONA DUE",
@@ -5447,9 +4509,9 @@
       "url": "https://iccremona2.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 10,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 57
+    "secondi": 60
    },
    {
     "nome": "IC CREMONA QUATTRO",
@@ -5477,7 +4539,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 64
+    "secondi": 23
    },
    {
     "nome": "IC CREMONA TRE",
@@ -5488,12 +4550,24 @@
     "pagine": [
      {
       "nome": "Albo",
+      "url": "https://iccremonatre.edu.it/novita/albo_online_portal/"
+     },
+     {
+      "nome": "Albo",
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC82000X/5/IN_PUBBLICAZIONE/0/show"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC82000X/5"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://iccremonatre.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 25,
+    "voci": 59,
     "trovati": 0,
-    "secondi": 77
+    "secondi": 162
    },
    {
     "nome": "IC CREMONA UNO",
@@ -5515,9 +4589,9 @@
       "url": "https://iccremonauno.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 17,
+    "voci": 15,
     "trovati": 1,
-    "secondi": 78
+    "secondi": 109
    },
    {
     "nome": "IC FALCONE BORSELLINO-OFFANENGO (Casaletto Di Sopra)",
@@ -5528,6 +4602,10 @@
     "pagine": [
      {
       "nome": "Albo",
+      "url": "https://icfalbor.edu.it/novita/albo_online_portal/"
+     },
+     {
+      "nome": "Albo",
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC80500T/7"
      },
      {
@@ -5535,9 +4613,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC80500T/3/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 105,
+    "voci": 110,
     "trovati": 0,
-    "secondi": 89
+    "secondi": 35
    },
    {
     "nome": "IC PIADENA \"G.M. SACCHI\" (Piadena Drizzona)",
@@ -5559,9 +4637,9 @@
       "url": "https://icpiadena.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 16,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 116
+    "secondi": 108
    },
    {
     "nome": "IC PIZZIGHETTONE SAN BASSANO",
@@ -5587,9 +4665,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC808009/3/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 23,
+    "voci": 24,
     "trovati": 0,
-    "secondi": 70
+    "secondi": 56
    },
    {
     "nome": "IC SERGNANO \"PRIMO LEVI\" (Camisano)",
@@ -5611,9 +4689,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC80600N/4"
      }
     ],
-    "voci": 17,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 82
+    "secondi": 27
    },
    {
     "nome": "IC SONCINO \"GIOVANNI XXIII\" (Genivolta)",
@@ -5639,9 +4717,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC811005/3/IN_PUBBLICAZIONE/bd7754e5-b8ae-4168-ba7b-2e3830ec8617/show"
      }
     ],
-    "voci": 63,
+    "voci": 61,
     "trovati": 0,
-    "secondi": 145
+    "secondi": 223
    },
    {
     "nome": "IC SORESINA \"G. BERTESI\"",
@@ -5659,9 +4737,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC80000P/4"
      }
     ],
-    "voci": 107,
+    "voci": 106,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 48
    },
    {
     "nome": "IC SOSPIRO \"G.B.PUERARI\"",
@@ -5683,9 +4761,9 @@
       "url": "https://icsospiro.edu.it/novita/amministrazione-trasparente-3/"
      }
     ],
-    "voci": 14,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 57
    },
    {
     "nome": "IC TRESCORE CREMASCO (Vailate)",
@@ -5701,7 +4779,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 3
    },
    {
     "nome": "IC VESCOVATO \"U.FOSCOLO\" (Gadesco-Pieve Delmona)",
@@ -5729,7 +4807,83 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 26
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - 'PROF.E.CALVI'",
+    "tipo": "Scuola",
+    "sito": "https://www.icrivoltadadda.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://icrivoltadadda.edu.it/novita/albo_online_portal/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC81800X/1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC81800X/4"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC81800X/4/IN_PUBBLICAZIONE/3baccacc-81b0-4fc8-ad56-a1b64425e92c/show"
+     }
+    ],
+    "voci": 94,
+    "trovati": 0,
+    "secondi": 86
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - I.C. VISCONTEO DI PANDINO",
+    "tipo": "Scuola",
+    "sito": "https://www.icpandino.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://icpandino.edu.it/novita/albo_online_portal/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC81900Q/5"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC81900Q/7"
+     }
+    ],
+    "voci": 85,
+    "trovati": 0,
+    "secondi": 138
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - I.C.'DEDALO 2000' (GUSSOLA)",
+    "tipo": "Scuola",
+    "sito": "https://www.dedalo2000.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://dedalo2000.edu.it/novita/albo-online/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC81300R/5"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://dedalo2000.edu.it/novita/amministrazione-trasparente-2/"
+     }
+    ],
+    "voci": 60,
+    "trovati": 0,
+    "secondi": 115
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - IC 'E.FERMI' (MONTODINE)",
@@ -5749,7 +4903,35 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - IC 'P. SENTATI' (CASTELLEONE)",
+    "tipo": "Scuola",
+    "sito": "https://www.iccastelleone.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://iccastelleone.edu.it/novita/albo-online-portal/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC804002/5/IN_PUBBLICAZIONE/0/show"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC804002/7/IN_PUBBLICAZIONE/0/show"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC804002/7/IN_PUBBLICAZIONE/a197165c-02b9-4d53-945e-99015b242acd/show"
+     }
+    ],
+    "voci": 31,
+    "trovati": 0,
+    "secondi": 69
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'ANTONIO STRADIVARI'",
@@ -5765,7 +4947,7 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 13
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'G. GALILEI'",
@@ -5783,9 +4965,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIS009009/1/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 52,
+    "voci": 37,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 76
    },
    {
     "nome": "ISTRUZIONE SECONDARIA SUPERIORE - 'L.EINAUDI'",
@@ -5803,7 +4985,7 @@
       "url": "https://www.einaudicremona.edu.it/albo-pretorio"
      }
     ],
-    "voci": 44,
+    "voci": 62,
     "trovati": 0,
     "secondi": 5
    },
@@ -5827,9 +5009,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRIC825003/7"
      }
     ],
-    "voci": 155,
+    "voci": 156,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 99
    },
    {
     "nome": "Istituto di Istruzione Superiore P. Sraffa",
@@ -5843,9 +5025,33 @@
       "url": "https://www.sraffacrema.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 12,
+    "voci": 9,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 4
+   },
+   {
+    "nome": "L.SC.UMANE\"S. ANGUISSOLA\" (Cremona)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceoanguissola.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://liceoanguissola.edu.it/novita/albo_online_portal/"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRPM02000E/1"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/CRPM02000E/3"
+     }
+    ],
+    "voci": 117,
+    "trovati": 0,
+    "secondi": 71
    },
    {
     "nome": "RACCHETTI - DA VINCI (Crema)",
@@ -5875,9 +5081,11 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 1,
-    "letti": 18
+    "letti": 16
    }
   ],
-  "note": []
+  "note": [
+   "Anagrafe biblioteche ICCU non raggiungibile (sito troppo lento (tempo scaduto))"
+  ]
  }
 }
