@@ -3,10 +3,10 @@
   "sigla": "SO",
   "nome": "Sondrio"
  },
- "aggiornato": "2026-12-21T05:57:49.160215+00:00",
+ "aggiornato": "2026-12-28T06:01:41.919935+00:00",
  "giorni": 60,
- "durata_minuti": 9,
- "richieste": 469,
+ "durata_minuti": 6,
+ "richieste": 526,
  "righe": [],
  "copertura": {
   "enti": [
@@ -25,6 +25,17 @@
     "nome": "Unione Dei Comuni di Spriana e Torre di Santa Maria",
     "tipo": "Altro ente",
     "sito": "https://www.unionesprianatorre.it/",
+    "esito": "non letto",
+    "motivo": "bloccato da robots.txt",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 1
+   },
+   {
+    "nome": "Comune di Albaredo per San Marco",
+    "tipo": "Comune",
+    "sito": "https://comune.albaredopersanmarco.so.it/",
     "esito": "non letto",
     "motivo": "bloccato da robots.txt",
     "pagine": [],
@@ -162,7 +173,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 28
    },
    {
     "nome": "Comune di Cercino",
@@ -195,7 +206,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
    },
    {
     "nome": "Comune di Chiuro",
@@ -352,17 +363,6 @@
     "secondi": 1
    },
    {
-    "nome": "Comune di Lovero",
-    "tipo": "Comune",
-    "sito": "https://www.comune.lovero.so.it/",
-    "esito": "non letto",
-    "motivo": "il sito blocca le visite automatiche (errore 503)",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 4
-   },
-   {
     "nome": "Comune di Madesimo",
     "tipo": "Comune",
     "sito": "https://www.comune.madesimo.so.it/",
@@ -426,7 +426,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 27
    },
    {
     "nome": "Comune di Pedesina",
@@ -437,7 +437,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 27
    },
    {
     "nome": "Comune di Piantedo",
@@ -580,7 +580,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 28
    },
    {
     "nome": "Comune di Torre di Santa Maria",
@@ -624,7 +624,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 27
    },
    {
     "nome": "Comune di Verceia",
@@ -658,17 +658,6 @@
     "trovati": 0
    },
    {
-    "nome": "Centro Provinciale Istruzione Adulti",
-    "tipo": "Scuola",
-    "sito": "http://www.cpia1sondrio.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
     "nome": "I. C. DI DELEBIO (Dubino)",
     "tipo": "Scuola",
     "sito": "https://www.icdelebio.org/",
@@ -678,17 +667,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 10
-   },
-   {
-    "nome": "I. C. DI TIRANO",
-    "tipo": "Scuola",
-    "sito": "https://www.ictirano.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
    },
    {
     "nome": "I. C. MARTINO ANZI - BORMIO (Valdidentro)",
@@ -720,17 +698,6 @@
     "motivo": "nessun sito indicato negli open data",
     "pagine": [],
     "trovati": 0
-   },
-   {
-    "nome": "I.C. GARIBALDI DI CHIAVENNA (Madesimo)",
-    "tipo": "Scuola",
-    "sito": "https://www.icgaribaldi.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
    },
    {
     "nome": "I.C. LUIGI CREDARO LIVIGNO",
@@ -766,28 +733,6 @@
     "secondi": 5
    },
    {
-    "nome": "I.I.S. LEONARDO DA VINCI (Chiavenna)",
-    "tipo": "Scuola",
-    "sito": "https://www.davincichiavenna.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "IS SARACENO - ROMEGIALLI (Morbegno)",
-    "tipo": "Scuola",
-    "sito": "https://www.saracenoromegialli.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "ISTITUTO PROFESSIONALE CROTTO CAURGA",
     "tipo": "Scuola",
     "sito": "https://www.ipcrottocaurga.gov.it/",
@@ -797,85 +742,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
-   },
-   {
-    "nome": "ISTITUTO PROFESSIONALE CROTTO CAURGA (Chiavenna)",
-    "tipo": "Scuola",
-    "sito": "https://www.ipcrottocaurga.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
-    "nome": "ISTITUTO TECNICO AGRARIO (Sondrio)",
-    "tipo": "Scuola",
-    "sito": "https://www.cnpiazzisondrio.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "Istituto Comprensivo M. Anzi di Bormio",
-    "tipo": "Scuola",
-    "sito": "https://www.icbormio.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
-    "nome": "Istituto di Istruzione Secondaria Alberti",
-    "tipo": "Scuola",
-    "sito": "https://www.iisalbertibormio.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 7
-   },
-   {
-    "nome": "POLO LICEALE CITTA' DI SONDRIO",
-    "tipo": "Scuola",
-    "sito": "https://www.pololicealesondrio.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "Comune di Albaredo per San Marco",
-    "tipo": "Comune",
-    "sito": "https://comune.albaredopersanmarco.so.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://comune.albaredopersanmarco.so.it/tipi_notizia/avviso/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.albaredopersanmarco.so.it/novita/"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://comune.albaredopersanmarco.so.it/tipi_notizia/news/"
-     }
-    ],
-    "voci": 7,
-    "trovati": 0,
-    "secondi": 20
    },
    {
     "nome": "Comune di Aprica",
@@ -897,9 +763,9 @@
       "url": "https://comune.aprica.so.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 14,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 106
+    "secondi": 17
    },
    {
     "nome": "Comune di Bianzone",
@@ -923,7 +789,7 @@
     ],
     "voci": 100,
     "trovati": 0,
-    "secondi": 78
+    "secondi": 15
    },
    {
     "nome": "Comune di Bormio",
@@ -932,6 +798,18 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://bormio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://bormio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=37441"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://bormio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=37441"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.bormio.so.it/it/news?type=3"
@@ -947,7 +825,7 @@
     ],
     "voci": 33,
     "trovati": 0,
-    "secondi": 68
+    "secondi": 12
    },
    {
     "nome": "Comune di Grosio",
@@ -971,7 +849,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 110
+    "secondi": 25
    },
    {
     "nome": "Comune di Grosotto",
@@ -989,9 +867,9 @@
       "url": "https://comune.grosotto.so.it/novita/"
      }
     ],
-    "voci": 8,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 80
+    "secondi": 27
    },
    {
     "nome": "Comune di Livigno",
@@ -1001,21 +879,57 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Bandi/avvisi",
+      "nome": "Albo",
+      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=5497"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=5497"
+     },
+     {
+      "nome": "Albo",
       "url": "https://www.comune.livigno.so.it/it/news?type=3"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=5499&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1452813402"
      },
      {
       "nome": "Notizie",
       "url": "https://www.comune.livigno.so.it/it/menu/news"
+     }
+    ],
+    "voci": 31,
+    "trovati": 0,
+    "secondi": 15
+   },
+   {
+    "nome": "Comune di Lovero",
+    "tipo": "Comune",
+    "sito": "https://www.comune.lovero.so.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://comune.lovero.so.it/tipi_notizia/avvisi/"
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.livigno.so.it/it/news?type=1"
+      "url": "https://comune.lovero.so.it/novita/"
+     },
+     {
+      "nome": "Notizie",
+      "url": "https://comune.lovero.so.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 37,
+    "voci": 44,
     "trovati": 0,
-    "secondi": 71
+    "secondi": 10
    },
    {
     "nome": "Comune di Mazzo di Valtellina",
@@ -1037,9 +951,9 @@
       "url": "https://comune.mazzo.so.it/tipi_notizia/notizie/"
      }
     ],
-    "voci": 31,
+    "voci": 32,
     "trovati": 0,
-    "secondi": 73
+    "secondi": 11
    },
    {
     "nome": "Comune di Morbegno",
@@ -1073,9 +987,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
      }
     ],
-    "voci": 153,
+    "voci": 275,
     "trovati": 0,
-    "secondi": 33
+    "secondi": 65
    },
    {
     "nome": "Comune di Rasura",
@@ -1099,7 +1013,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 21
    },
    {
     "nome": "Comune di Sernio",
@@ -1131,7 +1045,7 @@
     ],
     "voci": 40,
     "trovati": 0,
-    "secondi": 64
+    "secondi": 14
    },
    {
     "nome": "Comune di Sondalo",
@@ -1141,21 +1055,33 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://sondalo.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://sondalo.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://sondalo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=37641"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://sondalo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=37641"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.sondalo.so.it/it/news?type=3"
      },
      {
       "nome": "Notizie",
       "url": "https://www.comune.sondalo.so.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.sondalo.so.it/it/news?type=1"
      }
     ],
-    "voci": 55,
+    "voci": 43,
     "trovati": 0,
-    "secondi": 73
+    "secondi": 18
    },
    {
     "nome": "Comune di Sondrio",
@@ -1187,7 +1113,7 @@
     ],
     "voci": 82,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 17
    },
    {
     "nome": "Comune di Teglio",
@@ -1213,6 +1139,10 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://tirano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.tirano.so.it/it/news?type=3"
      },
@@ -1233,9 +1163,9 @@
       "url": "https://www.comune.tirano.so.it/it/page/bandi-di-gara-e-contratti-16"
      }
     ],
-    "voci": 38,
+    "voci": 78,
     "trovati": 0,
-    "secondi": 60
+    "secondi": 31
    },
    {
     "nome": "Comune di Tovo di Sant'Agata",
@@ -1259,7 +1189,7 @@
     ],
     "voci": 24,
     "trovati": 0,
-    "secondi": 59
+    "secondi": 10
    },
    {
     "nome": "Comune di Valdidentro",
@@ -1269,21 +1199,33 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://valdidentro.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://valdidentro.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://valdidentro.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=38012"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://valdidentro.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=38012"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.valdidentro.so.it/it/news?type=3"
      },
      {
       "nome": "Notizie",
       "url": "https://www.comune.valdidentro.so.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.valdidentro.so.it/it/news?type=1"
      }
     ],
-    "voci": 84,
+    "voci": 81,
     "trovati": 0,
-    "secondi": 91
+    "secondi": 44
    },
    {
     "nome": "Comune di Valdisotto",
@@ -1293,21 +1235,33 @@
     "motivo": "",
     "pagine": [
      {
+      "nome": "Albo",
+      "url": "https://valdisotto.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://valdisotto.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://form.agid.gov.it/c_l563/albo_pretorio_e_amministrazione_trasparente/dichiarazione"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://valdisotto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=38155"
+     },
+     {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.valdisotto.so.it/it/news?type=3"
      },
      {
       "nome": "Notizie",
       "url": "https://www.comune.valdisotto.so.it/it/menu/news"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.valdisotto.so.it/it/news?type=1"
      }
     ],
-    "voci": 38,
+    "voci": 31,
     "trovati": 0,
-    "secondi": 67
+    "secondi": 11
    },
    {
     "nome": "Comune di Valfurva",
@@ -1316,6 +1270,18 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://valfurva.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://valfurva.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=38341"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://valfurva.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=38341"
+     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.valfurva.so.it/it/news?type=3"
@@ -1329,9 +1295,9 @@
       "url": "https://www.comune.valfurva.so.it/it/news?type=1"
      }
     ],
-    "voci": 33,
+    "voci": 36,
     "trovati": 0,
-    "secondi": 70
+    "secondi": 16
    },
    {
     "nome": "Comune di Vervio",
@@ -1355,7 +1321,7 @@
     ],
     "voci": 67,
     "trovati": 0,
-    "secondi": 85
+    "secondi": 11
    },
    {
     "nome": "Comune di Villa di Tirano",
@@ -1379,7 +1345,23 @@
     ],
     "voci": 73,
     "trovati": 0,
-    "secondi": 64
+    "secondi": 13
+   },
+   {
+    "nome": "Centro Provinciale Istruzione Adulti",
+    "tipo": "Scuola",
+    "sito": "http://www.cpia1sondrio.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.cpia1sondrio.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 10,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "I. C. DI TEGLIO (Bianzone)",
@@ -1395,7 +1377,27 @@
     ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 52
+    "secondi": 7
+   },
+   {
+    "nome": "I. C. DI TIRANO",
+    "tipo": "Scuola",
+    "sito": "https://www.ictirano.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Bandi/avvisi",
+      "url": "https://www.ictirano.edu.it/pagine/avvisi"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.ictirano.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 10,
+    "trovati": 0,
+    "secondi": 41
    },
    {
     "nome": "I. C. DI TRAONA",
@@ -1413,9 +1415,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SOIC81200L/3/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 28,
+    "voci": 29,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 20
    },
    {
     "nome": "I. C. VANONI ARDENNO",
@@ -1449,9 +1451,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SOIC815004/3/IN_PUBBLICAZIONE/7c7a6411-ab85-48ed-82fc-a5108cf23312/show"
      }
     ],
-    "voci": 19,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 18
+    "secondi": 21
    },
    {
     "nome": "I.C. \"GAVAZZENI \" DI TALAMONA",
@@ -1467,7 +1469,7 @@
     ],
     "voci": 8,
     "trovati": 0,
-    "secondi": 54
+    "secondi": 90
    },
    {
     "nome": "I.C. 1 \"SPINI VANONI\" MORBEGNO",
@@ -1503,7 +1505,7 @@
     ],
     "voci": 92,
     "trovati": 0,
-    "secondi": 34
+    "secondi": 28
    },
    {
     "nome": "I.C. 2  DAMIANI DI MORBEGNO",
@@ -1523,7 +1525,7 @@
     ],
     "voci": 60,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    },
    {
     "nome": "I.C. DI COSIO VALTELLINO",
@@ -1539,7 +1541,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 8
+    "secondi": 10
    },
    {
     "nome": "I.C. DI NOVATE MEZZOLA",
@@ -1553,25 +1555,41 @@
       "url": "https://icnovate.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 2,
+    "voci": 3,
     "trovati": 0,
     "secondi": 8
+   },
+   {
+    "nome": "I.C. GARIBALDI DI CHIAVENNA (Madesimo)",
+    "tipo": "Scuola",
+    "sito": "https://www.icgaribaldi.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.icgaribaldi.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 2
    },
    {
     "nome": "I.C. GROSIO GROSOTTO SONDALO",
     "tipo": "Scuola",
     "sito": "https://www.icgrosiogrosottosondalo.edu.it/",
     "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
+    "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.icgrosiogrosottosondalo.edu.it/"
+      "nome": "Trasparenza",
+      "url": "https://www.icgrosiogrosottosondalo.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 0,
+    "voci": 9,
     "trovati": 0,
-    "secondi": 3
+    "secondi": 51
    },
    {
     "nome": "I.C. PONTE IN VALTELLINA",
@@ -1589,9 +1607,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SOIC80400N/3"
      }
     ],
-    "voci": 43,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 9
+    "secondi": 10
    },
    {
     "nome": "I.C. SONDRIO - \"CENTRO\"",
@@ -1607,7 +1625,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 20
    },
    {
     "nome": "I.C. SONDRIO - \"PAESI OROBICI\" (Albosaggia)",
@@ -1625,9 +1643,9 @@
       "url": "https://www.icpaesiorobici.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 8,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 32
+    "secondi": 64
    },
    {
     "nome": "I.C. SONDRIO - \"PAESI RETICI\"",
@@ -1643,7 +1661,23 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 44
+   },
+   {
+    "nome": "I.I.S. LEONARDO DA VINCI (Chiavenna)",
+    "tipo": "Scuola",
+    "sito": "https://www.davincichiavenna.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.davincichiavenna.edu.it/"
+     }
+    ],
+    "voci": 1,
+    "trovati": 0,
+    "secondi": 2
    },
    {
     "nome": "IIS BALILLA PINCHETTI (Tirano)",
@@ -1661,9 +1695,25 @@
       "url": "https://www.pinchetti.net/amministrazione-trasparente"
      }
     ],
-    "voci": 11,
+    "voci": 9,
     "trovati": 0,
-    "secondi": 35
+    "secondi": 36
+   },
+   {
+    "nome": "IS SARACENO - ROMEGIALLI (Morbegno)",
+    "tipo": "Scuola",
+    "sito": "https://www.saracenoromegialli.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.saracenoromegialli.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 10,
+    "trovati": 0,
+    "secondi": 24
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I. C. DI DELEBIO",
@@ -1679,7 +1729,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. BERTACCHI - CHIAVENNA",
@@ -1693,6 +1743,14 @@
       "url": "https://icbertacchi.edu.it/albo-online"
      },
      {
+      "nome": "Albo",
+      "url": "https://icbertacchi.edu.it/albo-online/dettaglio/44679"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://icbertacchi.edu.it/albo-online/dettaglio/44704"
+     },
+     {
       "nome": "Trasparenza",
       "url": "https://icbertacchi.edu.it/amministrazione-trasparente"
      },
@@ -1701,9 +1759,9 @@
       "url": "https://icbertacchi.edu.it/amministrazione-trasparente/16"
      }
     ],
-    "voci": 165,
+    "voci": 171,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 46
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C.'G.FUMASONI' BERBENNO DI V.",
@@ -1733,25 +1791,41 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/SOIC801006/3/IN_PUBBLICAZIONE/3f9a5d27-5a3b-4e0a-9f2f-d3b07d32c25f/show"
      }
     ],
-    "voci": 26,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 19
    },
    {
     "nome": "ISTITUTO COMPRENSIVO LUIGI CREDARO DI LIVIGNO",
     "tipo": "Scuola",
     "sito": "https://www.comprensivolivigno.edu.it/",
     "esito": "letto",
-    "motivo": "sezione avvisi non trovata",
+    "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.comprensivolivigno.edu.it/"
+      "nome": "Trasparenza",
+      "url": "https://www.comprensivolivigno.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 0,
+    "voci": 9,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 45
+   },
+   {
+    "nome": "ISTITUTO PROFESSIONALE CROTTO CAURGA (Chiavenna)",
+    "tipo": "Scuola",
+    "sito": "https://www.ipcrottocaurga.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.ipcrottocaurga.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 9,
+    "trovati": 0,
+    "secondi": 35
    },
    {
     "nome": "ISTITUTO TECNICO A.DE SIMONI-M.QUADRIO (Sondrio)",
@@ -1761,13 +1835,37 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.itsdesimoni.com/"
+      "nome": "Trasparenza",
+      "url": "https://www.itsdesimoni.com/amministrazione-trasparente"
      }
     ],
-    "voci": 1,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 61
+   },
+   {
+    "nome": "ISTITUTO TECNICO AGRARIO (Sondrio)",
+    "tipo": "Scuola",
+    "sito": "https://www.cnpiazzisondrio.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://www.cnpiazzisondrio.edu.it/pagine/albo-online"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://convittosondrio.trasparenza.amministrazioniweb.it/"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://convittosondrio.trasparenza.amministrazioniweb.it/amministrazione-trasparente/bandi-di-gara-e-contratti-2/"
+     }
+    ],
+    "voci": 25,
+    "trovati": 0,
+    "secondi": 9
    },
    {
     "nome": "ITI ENEA MATTEI (Sondrio)",
@@ -1781,9 +1879,41 @@
       "url": "https://www.itisondrio.edu.it/amministrazione-trasparente"
      }
     ],
+    "voci": 9,
+    "trovati": 0,
+    "secondi": 4
+   },
+   {
+    "nome": "Istituto Comprensivo M. Anzi di Bormio",
+    "tipo": "Scuola",
+    "sito": "https://www.icbormio.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.icbormio.edu.it/amministrazione-trasparente"
+     }
+    ],
     "voci": 10,
     "trovati": 0,
-    "secondi": 217
+    "secondi": 65
+   },
+   {
+    "nome": "Istituto di Istruzione Secondaria Alberti",
+    "tipo": "Scuola",
+    "sito": "https://www.iisalbertibormio.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.iisalbertibormio.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 10,
+    "trovati": 0,
+    "secondi": 5
    },
    {
     "nome": "LICEO P.NERVI - G.FERRARI (Morbegno)",
@@ -1801,9 +1931,25 @@
       "url": "https://nerviferrari.edu.it/servizi/131-pubblicita-legale"
      }
     ],
-    "voci": 11,
+    "voci": 10,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 43
+   },
+   {
+    "nome": "POLO LICEALE CITTA' DI SONDRIO",
+    "tipo": "Scuola",
+    "sito": "https://www.pololicealesondrio.edu.it/",
+    "esito": "letto",
+    "motivo": "sezione avvisi non trovata",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.pololicealesondrio.edu.it/"
+     }
+    ],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 3
    }
   ],
   "fonti": [
@@ -1817,7 +1963,7 @@
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 0,
-    "letti": 39
+    "letti": 35
    }
   ],
   "note": [

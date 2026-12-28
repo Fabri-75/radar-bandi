@@ -3,10 +3,10 @@
   "sigla": "MN",
   "nome": "Mantova"
  },
- "aggiornato": "2026-12-21T05:47:07.783846+00:00",
+ "aggiornato": "2026-12-28T05:59:55.571823+00:00",
  "giorni": 60,
  "durata_minuti": 9,
- "richieste": 1106,
+ "richieste": 1055,
  "righe": [
   {
    "ente": "I.C. CASTELLUCCHIO",
@@ -275,7 +275,12 @@
    "scadenza": null,
    "importo": null,
    "partecipanti": null,
-   "sintesi": [],
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "…la raccolta di proposte artistiche per realizzazione di concerti e spettacoli nell’ambito della rassegna denominata “Mantova Live Summer Festival 2027” Avviso Pubblico per la raccolta di proposte artistiche per realizzazione di concerti e spettacoli…"
+    }
+   ],
    "motivi": [
     "animazione",
     "avviso pubblico"
@@ -363,6 +368,83 @@
    "nuovo": false
   },
   {
+   "ente": "Comune di Mantova",
+   "tipo": "Comune",
+   "titolo": "Avviso per il conferimento degli incarichi di Elevata Qualificazione presso il Comune di Mantova",
+   "pubblicazione": "2026-11-12",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "…la raccolta di proposte artistiche per realizzazione di concerti e spettacoli nell’ambito della rassegna denominata “Mantova Live Summer Festival 2027” Avviso Pubblico per la raccolta di proposte artistiche per realizzazione di concerti e spettacoli…"
+    }
+   ],
+   "motivi": [
+    "spettacol",
+    "artisti",
+    "proposte artistiche",
+    "concert",
+    "rassegn"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Estate e musica"
+   ],
+   "link": "https://www.comune.mantova.it/it/news?type=3",
+   "fonti": [
+    {
+     "nome": "sito comune.mantova.it",
+     "link": "https://www.comune.mantova.it/it/news?type=3"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "00189800204",
+   "id": "c9337fab18e9",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Mantova",
+   "tipo": "Comune",
+   "titolo": "Selezione per stabilizzazione 1 Istruttore Direttivo Attività Tecniche - Esito colloqui, graduatoria di merito e graduatoria finale",
+   "pubblicazione": "2026-11-19",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "…la raccolta di proposte artistiche per realizzazione di concerti e spettacoli nell’ambito della rassegna denominata “Mantova Live Summer Festival 2027” Avviso Pubblico per la raccolta di proposte artistiche per realizzazione di concerti e spettacoli…"
+    }
+   ],
+   "motivi": [
+    "spettacol",
+    "artisti",
+    "proposte artistiche",
+    "concert",
+    "rassegn",
+    "selezione"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Estate e musica"
+   ],
+   "link": "https://www.comune.mantova.it/it/news?type=3",
+   "fonti": [
+    {
+     "nome": "sito comune.mantova.it",
+     "link": "https://www.comune.mantova.it/it/news?type=3"
+    }
+   ],
+   "esito": true,
+   "cig": null,
+   "cf": "00189800204",
+   "id": "ccf125323ff9",
+   "nuovo": true
+  },
+  {
    "ente": "I.C. SERMIDE (Sermide E Felonica)",
    "tipo": "Scuola",
    "titolo": "AVVISO PUBBLICO PER L’INDIVIDUAZIONE DI N. 1 ESPERTO ESTERNO PER LA REALIZZAZIONE DEL PROGETTO DI TEATRO PER GLI ALUNNI DELLA SCUOLA PRIMARIA",
@@ -392,20 +474,153 @@
    "cf": "93034840202",
    "id": "88929e513b29",
    "nuovo": false
+  },
+  {
+   "ente": "Comune di Mantova",
+   "tipo": "Comune",
+   "titolo": "Avviso pubblico per la raccolta di proposte di esperienze turistiche da inserire nel all'interno del portale \"Visit Mantova\"",
+   "pubblicazione": "2026-12-11",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "…la raccolta di proposte artistiche per realizzazione di concerti e spettacoli nell’ambito della rassegna denominata “Mantova Live Summer Festival 2027” Avviso Pubblico per la raccolta di proposte artistiche per realizzazione di concerti e spettacoli…"
+    }
+   ],
+   "motivi": [
+    "spettacol",
+    "artisti",
+    "proposte artistiche",
+    "concert",
+    "rassegn",
+    "avviso pubblico"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Estate e musica"
+   ],
+   "link": "https://www.comune.mantova.it/it/news?type=3",
+   "fonti": [
+    {
+     "nome": "sito comune.mantova.it",
+     "link": "https://www.comune.mantova.it/it/news?type=3"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "00189800204",
+   "id": "84b8f9c5f132",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Mantova",
+   "tipo": "Comune",
+   "titolo": "AFFIDAMENTO DEL SERVIZIO DI ORGANIZZAZIONE DELLA RASSEGNA MUSICALE ESTIVA MANTOVA LIVE SUMMER FESTIVAL ANNO 2025, IN PROGRAMMA IN PIAZZA SORDELLO E PRESSO IL GIARDINO DELL’ESEDRA DI PALAZZO TE",
+   "pubblicazione": "2026-12-23",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [],
+   "motivi": [
+    "rassegn",
+    "estiv",
+    "musical",
+    "musicale",
+    "affidamento"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Estate e musica"
+   ],
+   "link": "https://pubblicitalegale.anticorruzione.it/bandi/0ef47707-0ecb-4d43-a14a-e275574271ac",
+   "fonti": [
+    {
+     "nome": "ANAC",
+     "link": "https://pubblicitalegale.anticorruzione.it/bandi/0ef47707-0ecb-4d43-a14a-e275574271ac"
+    }
+   ],
+   "esito": false,
+   "cig": "B60E65FF14",
+   "cf": "00189800204",
+   "id": "430e8e9fc8e2",
+   "nuovo": true
+  },
+  {
+   "ente": "Comune di Mantova",
+   "tipo": "Comune",
+   "titolo": "Avviso Pubblico per la raccolta di proposte artistiche per realizzazione di concerti e spettacoli nell’ambito della rassegna denominata “Mantova Live Summer Festival 2027”",
+   "pubblicazione": "2026-12-24",
+   "scadenza": null,
+   "importo": null,
+   "partecipanti": null,
+   "sintesi": [
+    {
+     "voce": "Attività",
+     "testo": "…la raccolta di proposte artistiche per realizzazione di concerti e spettacoli nell’ambito della rassegna denominata “Mantova Live Summer Festival 2027” Avviso Pubblico per la raccolta di proposte artistiche per realizzazione di concerti e spettacoli…"
+    }
+   ],
+   "motivi": [
+    "spettacol",
+    "artisti",
+    "proposte artistiche",
+    "concert",
+    "rassegn",
+    "avviso pubblico"
+   ],
+   "temi": [
+    "Teatro e spettacoli",
+    "Estate e musica"
+   ],
+   "link": "https://www.comune.mantova.it/it/news?type=3",
+   "fonti": [
+    {
+     "nome": "sito comune.mantova.it",
+     "link": "https://www.comune.mantova.it/it/news?type=3"
+    }
+   ],
+   "esito": false,
+   "cig": null,
+   "cf": "00189800204",
+   "id": "c8e9fd425f93",
+   "nuovo": true
   }
  ],
  "copertura": {
   "enti": [
    {
-    "nome": "Unione di Comuni Lombarda Terra Dei Gonzaga",
+    "nome": "Unione Colli Mantovani",
     "tipo": "Altro ente",
-    "sito": "http://trasparenza.unioneterradeigonzaga.it/",
+    "sito": "https://www.halleyweb.com/ucmantovani",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 22
+   },
+   {
+    "nome": "Unione di Comuni Lombarda Mincio Po",
+    "tipo": "Altro ente",
+    "sito": "https://www.minciopo.it/",
     "esito": "non letto",
     "motivo": "sito troppo lento (tempo scaduto)",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 106
+   },
+   {
+    "nome": "Unione di Comuni Lombarda Terra Dei Gonzaga",
+    "tipo": "Altro ente",
+    "sito": "http://trasparenza.unioneterradeigonzaga.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 8
    },
    {
     "nome": "Comune di Borgocarbonara",
@@ -430,6 +645,17 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Guidizzolo",
+    "tipo": "Comune",
+    "sito": "https://www.comune.guidizzolo.mn.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 106
+   },
+   {
     "nome": "Comune di Mariana Mantovana",
     "tipo": "Comune",
     "sito": "https://www.comune.mariana.mn.it/",
@@ -452,6 +678,17 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Motteggiana",
+    "tipo": "Comune",
+    "sito": "https://www.comune.motteggiana.mn.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 19
+   },
+   {
     "nome": "Comune di Ostiglia",
     "tipo": "Comune",
     "sito": "https://www.comune.ostiglia.mn.it/",
@@ -471,7 +708,18 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 1
+   },
+   {
+    "nome": "Comune di Piubega",
+    "tipo": "Comune",
+    "sito": "https://www.comune.piubega.mn.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
    },
    {
     "nome": "Comune di Pomponesco",
@@ -485,6 +733,28 @@
     "secondi": 1
    },
    {
+    "nome": "Comune di Roncoferraro",
+    "tipo": "Comune",
+    "sito": "https://www.comune.roncoferraro.mn.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 27
+   },
+   {
+    "nome": "Comune di Roverbella",
+    "tipo": "Comune",
+    "sito": "https://www.comune.roverbella.mn.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 106
+   },
+   {
     "nome": "Comune di Schivenoglia",
     "tipo": "Comune",
     "sito": "https://www.comune.schivenoglia.mn.it/",
@@ -493,7 +763,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 73
+    "secondi": 72
    },
    {
     "nome": "Comune di Sermide e Felonica",
@@ -504,7 +774,29 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
+   },
+   {
+    "nome": "Comune di Serravalle a Po",
+    "tipo": "Comune",
+    "sito": "https://www.comune.serravalleapo.mn.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 106
+   },
+   {
+    "nome": "Comune di Sustinente",
+    "tipo": "Comune",
+    "sito": "https://www.comune.sustinente.mn.it/",
+    "esito": "non letto",
+    "motivo": "sito troppo lento (tempo scaduto)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 106
    },
    {
     "nome": "Comune di Suzzara",
@@ -515,7 +807,7 @@
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 1
+    "secondi": 2
    },
    {
     "nome": "Comune di Volta Mantovana",
@@ -534,17 +826,6 @@
     "sito": "https://www.manzoni.gov.it/",
     "esito": "non letto",
     "motivo": "sito irraggiungibile",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
-    "nome": "G. GALILEI (Ostiglia)",
-    "tipo": "Scuola",
-    "sito": "https://www.galileiostiglia.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
@@ -573,15 +854,15 @@
     "secondi": 5
    },
    {
-    "nome": "I.C. ASOLA",
+    "nome": "I. C. GONZAGA - PEGOGNAGA",
     "tipo": "Scuola",
-    "sito": "https://www.icasola.edu.it/",
+    "sito": "https://www.icgonzaga.edu.it/",
     "esito": "non letto",
-    "motivo": "errore 509",
+    "motivo": "sito irraggiungibile",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
-    "secondi": 5
+    "secondi": 74
    },
    {
     "nome": "I.C. BORGOVIRGILIO (Bagnolo San Vito)",
@@ -595,6 +876,17 @@
     "secondi": 5
    },
    {
+    "nome": "I.C. CASTELLUCCHIO",
+    "tipo": "Scuola",
+    "sito": "https://www.iccastellucchio.edu.it/",
+    "esito": "non letto",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 52
+   },
+   {
     "nome": "I.C. PORTO MANTOVANO",
     "tipo": "Scuola",
     "sito": "https://www.icportomantovano.gov.it/",
@@ -604,6 +896,17 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
+   },
+   {
+    "nome": "I.C. VIADANA \"PARAZZI\"",
+    "tipo": "Scuola",
+    "sito": "https://www.icparazziviadana.edu.it/",
+    "esito": "non letto",
+    "motivo": "sito irraggiungibile",
+    "pagine": [],
+    "voci": 0,
+    "trovati": 0,
+    "secondi": 39
    },
    {
     "nome": "I.C. VOLTA MANTOVANA",
@@ -639,17 +942,6 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO COMPR. GUIDIZZOLO (Solferino)",
-    "tipo": "Scuola",
-    "sito": "https://www.icguidizzolo.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
-   },
-   {
     "nome": "ISTITUTO COMPRENSIVO - I.C. MANTOVA 1",
     "tipo": "Scuola",
     "sito": "https://www.icmantova1.gov.it/",
@@ -659,17 +951,6 @@
     "voci": 0,
     "trovati": 0,
     "secondi": 5
-   },
-   {
-    "nome": "ISTITUTO COMPRENSIVO - I.C. MANTOVA 2",
-    "tipo": "Scuola",
-    "sito": "https://www.comprensivodue.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 7
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I.C. QUISTELLO",
@@ -683,59 +964,15 @@
     "secondi": 5
    },
    {
-    "nome": "ISTITUTO COMPRENSIVO - I.C. VOLTA MANT.NA",
+    "nome": "Istituto Comprensivo di Porto Mantovano",
     "tipo": "Scuola",
-    "sito": "https://www.icvoltamantovana.edu.it/",
+    "sito": "https://www.icportomantovano.edu.it/",
     "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - A. MANZONI",
-    "tipo": "Scuola",
-    "sito": "https://www.manzoni.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - GIOVANNI FALCONE",
-    "tipo": "Scuola",
-    "sito": "http://www.giovannifalcone.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
+    "motivo": "il sito blocca le visite automatiche (errore 403)",
     "pagine": [],
     "voci": 0,
     "trovati": 0,
     "secondi": 4
-   },
-   {
-    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - IS E.SANFELICE",
-    "tipo": "Scuola",
-    "sito": "https://www.istitutosanfelice.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 6
-   },
-   {
-    "nome": "LC LIC.CLASS. VIRGILIO MN (Mantova)",
-    "tipo": "Scuola",
-    "sito": "https://www.liceovirgiliomantova.edu.it/",
-    "esito": "non letto",
-    "motivo": "errore 509",
-    "pagine": [],
-    "voci": 0,
-    "trovati": 0,
-    "secondi": 5
    },
    {
     "nome": "Consorzio Oltrepo' Mantovano",
@@ -763,7 +1000,7 @@
     ],
     "voci": 2,
     "trovati": 0,
-    "secondi": 52
+    "secondi": 51
    },
    {
     "nome": "Consorzio Progetto Solidarieta'",
@@ -797,29 +1034,9 @@
       "url": "https://www.consorzioprogettosolidarieta.it/amministrazione-trasparente/bandi-gara-contratti/bandi-gara-contratti-dal-1-gennaio-2024-delibera"
      }
     ],
-    "voci": 39,
+    "voci": 32,
     "trovati": 0,
     "secondi": 13
-   },
-   {
-    "nome": "Unione Colli Mantovani",
-    "tipo": "Altro ente",
-    "sito": "https://www.halleyweb.com/ucmantovani",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.halleyweb.com/ucmantovani/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/ucmantovani/zf/index.php/trasparenza/index/index"
-     }
-    ],
-    "voci": 44,
-    "trovati": 0,
-    "secondi": 24
    },
    {
     "nome": "Unione Dei Comuni Castelli Morenici",
@@ -829,61 +1046,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://halleyweb.com/c020034/mc/mc_p_ricerca.php"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "http://www.halleyweb.com/c020034/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
       "nome": "Notizie",
       "url": "https://www.comune.medole.mn.it/territorio-e-comunita/news.html"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c020034/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c020034/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c020034/zf/index.php/trasparenza/index/index/categoria/325"
      }
     ],
-    "voci": 41,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 46
-   },
-   {
-    "nome": "Unione di Comuni Lombarda Mincio Po",
-    "tipo": "Altro ente",
-    "sito": "https://www.minciopo.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.minciopo.it/home/novita.html?categoria=/TipiNotizia/003"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.minciopo.it/home/novita.html?q=&categoria=003"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.minciopo.it/home/novita.html"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.minciopo.it/home/novita.html?categoria=/TipiNotizia/001"
-     }
-    ],
-    "voci": 13,
-    "trovati": 0,
-    "secondi": 68
+    "secondi": 19
    },
    {
     "nome": "Comune di Acquanegra sul Chiese",
@@ -903,23 +1072,11 @@
      {
       "nome": "Notizie",
       "url": "https://comune.acquanegra.mn.it/novita/1-news"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c020001/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c020001/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c020001/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 31,
+    "voci": 28,
     "trovati": 0,
-    "secondi": 41
+    "secondi": 42
    },
    {
     "nome": "Comune di Asola",
@@ -943,15 +1100,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.asola.mn.it/tipi_notizia/notizie/"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c020002/zf/index.php/trasparenza/index/index"
      }
     ],
-    "voci": 15,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 24
+    "secondi": 40
    },
    {
     "nome": "Comune di Bagnolo San Vito",
@@ -985,9 +1138,9 @@
       "url": "https://www.comune.bagnolosanvito.mn.it/it/news?type=1"
      }
     ],
-    "voci": 32,
+    "voci": 56,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 29
    },
    {
     "nome": "Comune di Borgo Mantovano",
@@ -1023,7 +1176,7 @@
     ],
     "voci": 28,
     "trovati": 0,
-    "secondi": 28
+    "secondi": 32
    },
    {
     "nome": "Comune di Borgo Virgilio",
@@ -1047,19 +1200,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.borgovirgilio.mn.it/it/news?type=1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/borgovirgi/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/borgovirgi/zf/index.php/bandi-gara/bandi-gara/bandi"
      }
     ],
-    "voci": 63,
+    "voci": 60,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 21
    },
    {
     "nome": "Comune di Bozzolo",
@@ -1127,7 +1272,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 26
    },
    {
     "nome": "Comune di Casalmoro",
@@ -1159,7 +1304,7 @@
     ],
     "voci": 22,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 17
    },
    {
     "nome": "Comune di Casaloldo",
@@ -1193,9 +1338,9 @@
       "url": "https://www.comune.casaloldo.mn.it/it/menu/news"
      }
     ],
-    "voci": 102,
+    "voci": 101,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 28
    },
    {
     "nome": "Comune di Casalromano",
@@ -1225,9 +1370,9 @@
       "url": "https://www.comune.casalromano.mn.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti"
      }
     ],
-    "voci": 20,
+    "voci": 23,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Castel D'Ario",
@@ -1263,7 +1408,7 @@
     ],
     "voci": 32,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 14
    },
    {
     "nome": "Comune di Castel Goffredo",
@@ -1282,12 +1427,12 @@
      },
      {
       "nome": "Notizie",
-      "url": "https://www.comune.castelgoffredo.mn.it/it/news?type=1"
+      "url": "https://www.comune.castelgoffredo.mn.it/it/news?type=2"
      }
     ],
-    "voci": 50,
+    "voci": 39,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 8
    },
    {
     "nome": "Comune di Castelbelforte",
@@ -1321,9 +1466,9 @@
       "url": "https://www.comune.castelbelforte.mn.it/it/news?type=1"
      }
     ],
-    "voci": 73,
+    "voci": 79,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 29
    },
    {
     "nome": "Comune di Castellucchio",
@@ -1357,9 +1502,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscastellucchio/listaservizi.aspx?U=1&S=500"
      }
     ],
-    "voci": 93,
+    "voci": 118,
     "trovati": 0,
-    "secondi": 12
+    "secondi": 15
    },
    {
     "nome": "Comune di Castiglione delle Stiviere",
@@ -1393,9 +1538,9 @@
       "url": "https://www.comune.castiglione.mn.it/it/news?type=1"
      }
     ],
-    "voci": 47,
+    "voci": 49,
     "trovati": 0,
-    "secondi": 23
+    "secondi": 26
    },
    {
     "nome": "Comune di Ceresara",
@@ -1419,7 +1564,7 @@
     ],
     "voci": 162,
     "trovati": 0,
-    "secondi": 20
+    "secondi": 21
    },
    {
     "nome": "Comune di Commessaggio",
@@ -1447,7 +1592,7 @@
     ],
     "voci": 6,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 12
    },
    {
     "nome": "Comune di Curtatone",
@@ -1483,7 +1628,7 @@
     ],
     "voci": 26,
     "trovati": 0,
-    "secondi": 26
+    "secondi": 23
    },
    {
     "nome": "Comune di Dosolo",
@@ -1513,9 +1658,9 @@
       "url": "https://comune.dosolo.mn.it/novita/1-news"
      }
     ],
-    "voci": 36,
+    "voci": 38,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 32
    },
    {
     "nome": "Comune di Gazoldo Degli Ippoliti",
@@ -1529,25 +1674,13 @@
       "url": "https://www.comune.gazoldo.mn.it/a/albo-pretorio.html"
      },
      {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c020024/mc/mc_p_ricerca.php"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "http://www.halleyweb.com/c020024/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
       "nome": "Notizie",
       "url": "https://www.comune.gazoldo.mn.it/territorio-e-comunita/news.html"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://www.halleyweb.com/c020024/zf/index.php/trasparenza?x=0de495c7a793ac2c584ee4395d466cf8&impresa=&cod_fis=&servizio=312"
      }
     ],
-    "voci": 43,
+    "voci": 13,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 22
    },
    {
     "nome": "Comune di Gazzuolo",
@@ -1599,15 +1732,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.goito.mn.it/it-it/novita"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c020026/zf/index.php/trasparenza"
      }
     ],
-    "voci": 24,
+    "voci": 18,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 31
    },
    {
     "nome": "Comune di Gonzaga",
@@ -1641,33 +1770,9 @@
       "url": "https://www.comune.gonzaga.mn.it/it/news?type=1"
      }
     ],
-    "voci": 46,
+    "voci": 48,
     "trovati": 0,
-    "secondi": 20
-   },
-   {
-    "nome": "Comune di Guidizzolo",
-    "tipo": "Comune",
-    "sito": "https://www.comune.guidizzolo.mn.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.guidizzolo.mn.it/home/novita.html?categoria=/TipiNotizia/003"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.guidizzolo.mn.it/home/novita.html"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.guidizzolo.mn.it/home/novita.html?categoria=/TipiNotizia/001"
-     }
-    ],
-    "voci": 40,
-    "trovati": 0,
-    "secondi": 95
+    "secondi": 19
    },
    {
     "nome": "Comune di Magnacavallo",
@@ -1676,10 +1781,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.halleyweb.com/c020029/po/il-comune-informa.php?x="
-     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.magnacavallo.mn.it/novita/3-avviso"
@@ -1698,12 +1799,12 @@
      },
      {
       "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/c020029/zf/index.php/bandi-gara/bandi-gara/bandi"
+      "url": "https://www.comune.magnacavallo.mn.it/amministrazione-trasparente/sezioni/600284-bandi-gara-contratti"
      }
     ],
-    "voci": 18,
+    "voci": 14,
     "trovati": 0,
-    "secondi": 31
+    "secondi": 18
    },
    {
     "nome": "Comune di Mantova",
@@ -1725,9 +1826,9 @@
       "url": "https://www.comune.mantova.it/it/news?type=1"
      }
     ],
-    "voci": 155,
-    "trovati": 1,
-    "secondi": 123
+    "voci": 154,
+    "trovati": 8,
+    "secondi": 122
    },
    {
     "nome": "Comune di Marcaria",
@@ -1761,9 +1862,9 @@
       "url": "https://www.comune.marcaria.mn.it/Menu?IDDettaglio=326882"
      }
     ],
-    "voci": 29,
+    "voci": 35,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 20
    },
    {
     "nome": "Comune di Marmirolo",
@@ -1797,9 +1898,9 @@
       "url": "https://www.comune.marmirolo.mn.it/it/news?type=1"
      }
     ],
-    "voci": 42,
+    "voci": 43,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 18
    },
    {
     "nome": "Comune di Medole",
@@ -1809,33 +1910,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://halleyweb.com/c020034/mc/mc_p_ricerca.php"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "http://www.halleyweb.com/c020034/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
       "nome": "Notizie",
       "url": "https://www.comune.medole.mn.it/territorio-e-comunita/news.html"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c020034/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c020034/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://halleyweb.com/c020034/zf/index.php/trasparenza/index/index/categoria/169"
      }
     ],
-    "voci": 41,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 37
+    "secondi": 20
    },
    {
     "nome": "Comune di Moglia",
@@ -1874,62 +1955,6 @@
     "secondi": 15
    },
    {
-    "nome": "Comune di Motteggiana",
-    "tipo": "Comune",
-    "sito": "https://www.comune.motteggiana.mn.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.motteggiana.mn.it/c020037/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.motteggiana.mn.it/c020037/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/scaduti"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.motteggiana.mn.it/c020037/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     }
-    ],
-    "voci": 34,
-    "trovati": 0,
-    "secondi": 12
-   },
-   {
-    "nome": "Comune di Piubega",
-    "tipo": "Comune",
-    "sito": "https://www.comune.piubega.mn.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.piubega.mn.it/c020041/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.piubega.mn.it/c020041/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.piubega.mn.it/c020041/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.piubega.mn.it/c020041/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.piubega.mn.it/c020041/zf/index.php/trasparenza/index/index/categoria/217"
-     }
-    ],
-    "voci": 32,
-    "trovati": 0,
-    "secondi": 9
-   },
-   {
     "nome": "Comune di Poggio Rusco",
     "tipo": "Comune",
     "sito": "https://www.comune.poggiorusco.mn.it/",
@@ -1951,7 +1976,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 87
+    "secondi": 91
    },
    {
     "nome": "Comune di Ponti sul Mincio",
@@ -1967,7 +1992,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 2
+    "secondi": 3
    },
    {
     "nome": "Comune di Porto Mantovano",
@@ -1997,9 +2022,9 @@
       "url": "https://servizionline.comune.porto-mantovano.mn.it/L190/"
      }
     ],
-    "voci": 79,
+    "voci": 169,
     "trovati": 0,
-    "secondi": 40
+    "secondi": 61
    },
    {
     "nome": "Comune di Quingentole",
@@ -2017,9 +2042,9 @@
       "url": "https://www.comune.quingentole.mn.it/vivere-il-comune/dati-generali/notizie"
      }
     ],
-    "voci": 33,
+    "voci": 30,
     "trovati": 0,
-    "secondi": 77
+    "secondi": 75
    },
    {
     "nome": "Comune di Quistello",
@@ -2051,7 +2076,7 @@
     ],
     "voci": 66,
     "trovati": 0,
-    "secondi": 22
+    "secondi": 20
    },
    {
     "nome": "Comune di Redondesco",
@@ -2061,21 +2086,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c020048/mc/mc_p_ricerca.php"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://www.halleyweb.com/c020048/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "http://www.halleyweb.com/c020048/zf/index.php/trasparenza/index/index/categoria/85"
+      "nome": "Home",
+      "url": "https://www.comune.redondesco.mn.it/"
      }
     ],
-    "voci": 11,
+    "voci": 2,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 10
    },
    {
     "nome": "Comune di Rivarolo Mantovano",
@@ -2133,61 +2150,9 @@
       "url": "https://www.comune.rodigo.mn.it/novita/?categoria=431"
      }
     ],
-    "voci": 9,
+    "voci": 7,
     "trovati": 0,
-    "secondi": 9
-   },
-   {
-    "nome": "Comune di Roncoferraro",
-    "tipo": "Comune",
-    "sito": "https://www.comune.roncoferraro.mn.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.roncoferraro.mn.it/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.roncoferraro.mn.it/c020052/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.roncoferraro.mn.it/c020052/zf/index.php/bandi-gara/avvisi/avvisi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.comune.roncoferraro.mn.it/c020052/zf/index.php/bandi-di-gara/bandi-di-gara/bando/sezione/scaduti/sidx/DATA_SCADENZA/sord/asc/6/page/8/cigBando/Z9E282B9CA/serialBando/339"
-     }
-    ],
-    "voci": 19,
-    "trovati": 0,
-    "secondi": 18
-   },
-   {
-    "nome": "Comune di Roverbella",
-    "tipo": "Comune",
-    "sito": "https://www.comune.roverbella.mn.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.roverbella.mn.it/home/novita.html?categoria=/TipiNotizia/003"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.roverbella.mn.it/home/novita.html"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.roverbella.mn.it/home/novita.html?categoria=/TipiNotizia/001"
-     }
-    ],
-    "voci": 39,
-    "trovati": 0,
-    "secondi": 70
+    "secondi": 10
    },
    {
     "nome": "Comune di Sabbioneta",
@@ -2196,10 +2161,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://sabbioneta.e-pal.it/AlboOnline/ricercaAlbo"
-     },
      {
       "nome": "Bandi/avvisi",
       "url": "https://www.comune.sabbioneta.mn.it/it/news?type=3"
@@ -2211,15 +2172,11 @@
      {
       "nome": "Notizie",
       "url": "https://www.comune.sabbioneta.mn.it/it/news?type=1"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://sabbioneta.e-pal.it/L190/"
      }
     ],
-    "voci": 83,
+    "voci": 52,
     "trovati": 0,
-    "secondi": 44
+    "secondi": 113
    },
    {
     "nome": "Comune di San Benedetto Po",
@@ -2255,7 +2212,7 @@
     ],
     "voci": 42,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 20
    },
    {
     "nome": "Comune di San Giacomo delle Segnate",
@@ -2289,9 +2246,9 @@
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=10"
      }
     ],
-    "voci": 25,
+    "voci": 24,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 41
    },
    {
     "nome": "Comune di San Giorgio Bigarello",
@@ -2327,7 +2284,7 @@
     ],
     "voci": 155,
     "trovati": 0,
-    "secondi": 65
+    "secondi": 61
    },
    {
     "nome": "Comune di San Giovanni del Dosso",
@@ -2361,9 +2318,9 @@
       "url": "https://comune.sangiovannideldosso.mn.it/novita/1-news"
      }
     ],
-    "voci": 47,
+    "voci": 40,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 18
    },
    {
     "nome": "Comune di San Martino dall'Argine",
@@ -2397,33 +2354,9 @@
       "url": "https://www.comune.sanmartinodallargine.mn.it/it/menu/news"
      }
     ],
-    "voci": 21,
+    "voci": 28,
     "trovati": 0,
-    "secondi": 11
-   },
-   {
-    "nome": "Comune di Serravalle a Po",
-    "tipo": "Comune",
-    "sito": "https://www.comune.serravalleapo.mn.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.serravalleapo.mn.it/home/novita.html?categoria=/TipiNotizia/003"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.serravalleapo.mn.it/home/novita.html"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.serravalleapo.mn.it/home/novita.html?categoria=/TipiNotizia/001"
-     }
-    ],
-    "voci": 21,
-    "trovati": 0,
-    "secondi": 70
+    "secondi": 20
    },
    {
     "nome": "Comune di Solferino",
@@ -2433,57 +2366,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "http://www.halleyweb.com/c020063/mc/mc_p_ricerca.php"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "http://www.halleyweb.com/c020063/zf/index.php/bandi-di-gara/bandi-di-gara/elenco/sezione/attivi"
-     },
-     {
       "nome": "Notizie",
       "url": "https://comune.solferino.mn.it/territorio-e-comunita/news.html"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/unmedpsm/zf/index.php/trasparenza/index/index"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/unmedpsm/zf/index.php/bandi-gara/bandi-gara/bandi"
-     },
-     {
-      "nome": "Trasparenza",
-      "url": "https://www.halleyweb.com/unmedpsm/zf/index.php/bandi-gara/avvisi/avvisi"
      }
     ],
-    "voci": 38,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 32
-   },
-   {
-    "nome": "Comune di Sustinente",
-    "tipo": "Comune",
-    "sito": "https://www.comune.sustinente.mn.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://www.comune.sustinente.mn.it/home/novita.html?categoria=/TipiNotizia/003"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.sustinente.mn.it/home/novita.html"
-     },
-     {
-      "nome": "Notizie",
-      "url": "https://www.comune.sustinente.mn.it/home/novita.html?categoria=/TipiNotizia/001"
-     }
-    ],
-    "voci": 19,
-    "trovati": 0,
-    "secondi": 66
+    "secondi": 19
    },
    {
     "nome": "Comune di Viadana",
@@ -2517,9 +2406,9 @@
       "url": "https://www.comune.viadana.mn.it/amministrazione-trasparente"
      }
     ],
-    "voci": 103,
+    "voci": 123,
     "trovati": 0,
-    "secondi": 42
+    "secondi": 65
    },
    {
     "nome": "Comune di Villimpenta",
@@ -2545,7 +2434,7 @@
       "url": "https://www.comune.villimpenta.mn.it/it/news?type=1"
      }
     ],
-    "voci": 78,
+    "voci": 86,
     "trovati": 0,
     "secondi": 24
    },
@@ -2561,9 +2450,9 @@
       "url": "https://www.cpiamantova.edu.it/index.php?idpag=1742"
      }
     ],
-    "voci": 371,
+    "voci": 374,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 12
    },
    {
     "nome": "FRANCESCO GONZAGA (Castiglione Delle Stiviere)",
@@ -2573,13 +2462,29 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.francescogonzaga.edu.it/"
+      "nome": "Trasparenza",
+      "url": "https://www.francescogonzaga.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 2,
+    "voci": 12,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 65
+   },
+   {
+    "nome": "G. GALILEI (Ostiglia)",
+    "tipo": "Scuola",
+    "sito": "https://www.galileiostiglia.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.galileiostiglia.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 11,
+    "trovati": 0,
+    "secondi": 75
    },
    {
     "nome": "I. C. \"MATILDE DI CANOSSA\" (San Benedetto Po)",
@@ -2599,7 +2504,7 @@
     ],
     "voci": 4,
     "trovati": 0,
-    "secondi": 13
+    "secondi": 14
    },
    {
     "nome": "I. C. CERESARA (Casaloldo)",
@@ -2625,29 +2530,25 @@
       "url": "https://icceresara.edu.it/novita/amministrazione-trasparente-2/"
      }
     ],
-    "voci": 17,
+    "voci": 15,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 34
    },
    {
-    "nome": "I. C. GONZAGA - PEGOGNAGA",
+    "nome": "I.C. ASOLA",
     "tipo": "Scuola",
-    "sito": "https://www.icgonzaga.edu.it/",
+    "sito": "https://www.icasola.edu.it/",
     "esito": "letto",
     "motivo": "",
     "pagine": [
      {
-      "nome": "Albo",
-      "url": "https://icgonzaga.edu.it/novita/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://icgonzaga.edu.it/novita/albo-pretorio/decreto-conferimento-incarico-speak-madrelingua-pegognaga"
+      "nome": "Trasparenza",
+      "url": "https://www.icasola.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 130,
-    "trovati": 2,
-    "secondi": 62
+    "voci": 11,
+    "trovati": 0,
+    "secondi": 6
    },
    {
     "nome": "I.C. BOZZOLO",
@@ -2663,7 +2564,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 39
+    "secondi": 22
    },
    {
     "nome": "I.C. CANNETO SULL'OGLIO (Casalromano)",
@@ -2689,29 +2590,9 @@
       "url": "https://trasparenza-pa.net/?codcli=SC11583"
      }
     ],
-    "voci": 21,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 22
-   },
-   {
-    "nome": "I.C. CASTELLUCCHIO",
-    "tipo": "Scuola",
-    "sito": "https://www.iccastellucchio.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.iccastellucchio.edu.it/novita/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.iccastellucchio.edu.it/albo-pretorio"
-     }
-    ],
-    "voci": 279,
-    "trovati": 2,
-    "secondi": 78
+    "secondi": 18
    },
    {
     "nome": "I.C. CASTIGLIONE STIVIERE 1 (Medole)",
@@ -2720,10 +2601,6 @@
     "esito": "letto",
     "motivo": "",
     "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.castiglioneuno.edu.it/tipologia-documento/albo-online/"
-     },
      {
       "nome": "Albo",
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MNIC80800E/1/IN_PUBBLICAZIONE/0/show"
@@ -2737,9 +2614,9 @@
       "url": "https://www.castiglioneuno.edu.it/amministrazione-trasparente/"
      }
     ],
-    "voci": 7,
+    "voci": 8,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 9
    },
    {
     "nome": "I.C. CASTIGLIONE STIVIERE II (Castiglione Delle Stiviere)",
@@ -2759,7 +2636,7 @@
     ],
     "voci": 25,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 8
    },
    {
     "nome": "I.C. CURTATONE",
@@ -2783,7 +2660,7 @@
     ],
     "voci": 56,
     "trovati": 0,
-    "secondi": 16
+    "secondi": 15
    },
    {
     "nome": "I.C. DOSOLO POMPONESCO VIADANA",
@@ -2805,9 +2682,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MNIC83000Q/3/IN_PUBBLICAZIONE/2a0b9297-a90b-4195-a6c7-c6c6e36c872d/show"
      }
     ],
-    "voci": 32,
+    "voci": 36,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 26
    },
    {
     "nome": "I.C. MANTOVA 1",
@@ -2831,7 +2708,7 @@
     ],
     "voci": 15,
     "trovati": 0,
-    "secondi": 17
+    "secondi": 20
    },
    {
     "nome": "I.C. MANTOVA 2 (Curtatone)",
@@ -2847,7 +2724,7 @@
     ],
     "voci": 3,
     "trovati": 0,
-    "secondi": 10
+    "secondi": 9
    },
    {
     "nome": "I.C. MANTOVA 3",
@@ -2871,7 +2748,7 @@
     ],
     "voci": 14,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 8
    },
    {
     "nome": "I.C. OSTIGLIA (Borgo Mantovano)",
@@ -2893,9 +2770,9 @@
       "url": "https://icdelpo.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 59,
+    "voci": 55,
     "trovati": 0,
-    "secondi": 49
+    "secondi": 23
    },
    {
     "nome": "I.C. POGGIO RUSCO (Borgo Mantovano)",
@@ -2910,16 +2787,16 @@
      },
      {
       "nome": "Albo",
-      "url": "https://www.portaleargo.it/auth/sso/login/?login_challenge=eacbf676377f40658f1be62459a15f91"
+      "url": "https://www.portaleargo.it/auth/sso/login/?login_challenge=90f8e384892242ab86514bbad5567fe3"
      },
      {
       "nome": "Trasparenza",
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MNIC819001/7/IN_PUBBLICAZIONE/0/show"
      }
     ],
-    "voci": 17,
+    "voci": 16,
     "trovati": 0,
-    "secondi": 11
+    "secondi": 10
    },
    {
     "nome": "I.C. RONCOFERRARO",
@@ -2937,7 +2814,7 @@
       "url": "https://www.icroncoferraro.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 53,
+    "voci": 52,
     "trovati": 0,
     "secondi": 6
    },
@@ -2963,7 +2840,7 @@
     ],
     "voci": 17,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 19
    },
    {
     "nome": "I.C. SAN GIORGIO DI MN (San Giorgio Bigarello)",
@@ -2977,9 +2854,9 @@
       "url": "https://www.icsangiorgio.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 26,
+    "voci": 25,
     "trovati": 0,
-    "secondi": 47
+    "secondi": 65
    },
    {
     "nome": "I.C. SERMIDE (Sermide E Felonica)",
@@ -3003,7 +2880,7 @@
     ],
     "voci": 13,
     "trovati": 0,
-    "secondi": 29
+    "secondi": 19
    },
    {
     "nome": "I.C. SUZZARA 2 \"IL MILIONE\"",
@@ -3029,29 +2906,9 @@
       "url": "https://icsilmilione-suzzara.edu.it/novita/amministrazione-trasparente-4/"
      }
     ],
-    "voci": 69,
+    "voci": 81,
     "trovati": 0,
-    "secondi": 18
-   },
-   {
-    "nome": "I.C. VIADANA \"PARAZZI\"",
-    "tipo": "Scuola",
-    "sito": "https://www.icparazziviadana.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://icparazziviadana.edu.it/bandi-di-gara-index/"
-     },
-     {
-      "nome": "Bandi/avvisi",
-      "url": "https://icparazziviadana.edu.it/bandi-di-gara-index/bandi-di-gara-2023/"
-     }
-    ],
-    "voci": 137,
-    "trovati": 0,
-    "secondi": 30
+    "secondi": 22
    },
    {
     "nome": "I.S. \"STROZZI\" PALIDANO (San Benedetto Po)",
@@ -3067,7 +2924,7 @@
     ],
     "voci": 12,
     "trovati": 0,
-    "secondi": 59
+    "secondi": 135
    },
    {
     "nome": "I.S. FERMI MN (Mantova)",
@@ -3095,7 +2952,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 21
+    "secondi": 15
    },
    {
     "nome": "I.T.E.S. \"ALBERTO PITENTINO\" (Mantova)",
@@ -3105,13 +2962,13 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.pitentino.edu.it/"
+      "nome": "Trasparenza",
+      "url": "https://www.pitentino.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 1,
+    "voci": 10,
     "trovati": 0,
-    "secondi": 6
+    "secondi": 101
    },
    {
     "nome": "IC SUZZARA 1 \"MARGHERITA HACK\"",
@@ -3133,9 +2990,9 @@
       "url": "https://is1suzzara.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 10,
+    "voci": 11,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 25
    },
    {
     "nome": "IIS C D'ARCO - I. D'ESTE (Mantova)",
@@ -3171,7 +3028,7 @@
     ],
     "voci": 7,
     "trovati": 0,
-    "secondi": 27
+    "secondi": 55
    },
    {
     "nome": "IS G.GREGGIATI (Poggio Rusco)",
@@ -3187,7 +3044,7 @@
     ],
     "voci": 1,
     "trovati": 0,
-    "secondi": 25
+    "secondi": 23
    },
    {
     "nome": "IST. COMPR. MARMIROLO",
@@ -3211,7 +3068,7 @@
     ],
     "voci": 93,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 12
    },
    {
     "nome": "IST. TECNICO ECONOMICO TECN. MANTEGNA (Mantova)",
@@ -3227,7 +3084,23 @@
     ],
     "voci": 69,
     "trovati": 0,
-    "secondi": 14
+    "secondi": 17
+   },
+   {
+    "nome": "ISTITUTO COMPR. GUIDIZZOLO (Solferino)",
+    "tipo": "Scuola",
+    "sito": "https://www.icguidizzolo.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.icguidizzolo.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 18,
+    "trovati": 0,
+    "secondi": 4
    },
    {
     "nome": "ISTITUTO COMPRENSIVO - I. C. CASTEL GOFFREDO",
@@ -3237,13 +3110,45 @@
     "motivo": "",
     "pagine": [
      {
-      "nome": "Home",
-      "url": "https://www.iccastelgoffredo.edu.it/"
+      "nome": "Trasparenza",
+      "url": "https://www.iccastelgoffredo.edu.it/amministrazione-trasparente"
      }
     ],
-    "voci": 4,
+    "voci": 14,
+    "trovati": 0,
+    "secondi": 37
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - I.C. MANTOVA 2",
+    "tipo": "Scuola",
+    "sito": "https://www.comprensivodue.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Home",
+      "url": "https://www.comprensivodue.edu.it/"
+     }
+    ],
+    "voci": 1,
     "trovati": 0,
     "secondi": 3
+   },
+   {
+    "nome": "ISTITUTO COMPRENSIVO - I.C. VOLTA MANT.NA",
+    "tipo": "Scuola",
+    "sito": "https://www.icvoltamantovana.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.icvoltamantovana.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 8,
+    "trovati": 0,
+    "secondi": 26
    },
    {
     "nome": "ISTITUTO COMPRENSIVO GOITO",
@@ -3267,7 +3172,7 @@
     ],
     "voci": 95,
     "trovati": 0,
-    "secondi": 30
+    "secondi": 22
    },
    {
     "nome": "ISTITUTO COMPRENSIVO QUISTELLO",
@@ -3289,9 +3194,9 @@
       "url": "https://icquistello.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 15,
+    "voci": 17,
     "trovati": 0,
-    "secondi": 19
+    "secondi": 18
    },
    {
     "nome": "ISTITUTO SUPERIORE BONOMI-MAZZOLARI (Mantova)",
@@ -3310,6 +3215,66 @@
     "secondi": 4
    },
    {
+    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - A. MANZONI",
+    "tipo": "Scuola",
+    "sito": "https://www.manzoni.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Albo",
+      "url": "https://lnx.manzoni.edu.it/albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://lnx.manzoni.edu.it/print/albo-pretorio"
+     },
+     {
+      "nome": "Albo",
+      "url": "https://lnx.manzoni.edu.it/in_evidenza"
+     },
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.manzoni.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 16,
+    "trovati": 0,
+    "secondi": 40
+   },
+   {
+    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - GIOVANNI FALCONE",
+    "tipo": "Scuola",
+    "sito": "http://www.giovannifalcone.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.giovannifalcone.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 8,
+    "trovati": 0,
+    "secondi": 36
+   },
+   {
+    "nome": "ISTRUZIONE SECONDARIA SUPERIORE - IS E.SANFELICE",
+    "tipo": "Scuola",
+    "sito": "https://www.istitutosanfelice.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.istitutosanfelice.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 10,
+    "trovati": 0,
+    "secondi": 23
+   },
+   {
     "nome": "Istituto Comprensivo Marcaria-Sabbioneta",
     "tipo": "Scuola",
     "sito": "https://www.icmarcariasabbioneta.edu.it/",
@@ -3325,29 +3290,9 @@
       "url": "https://nuvola.madisoft.it/bacheca-digitale/bacheca/MNIC839006/3"
      }
     ],
-    "voci": 44,
+    "voci": 43,
     "trovati": 0,
     "secondi": 9
-   },
-   {
-    "nome": "Istituto Comprensivo di Porto Mantovano",
-    "tipo": "Scuola",
-    "sito": "https://www.icportomantovano.edu.it/",
-    "esito": "letto",
-    "motivo": "",
-    "pagine": [
-     {
-      "nome": "Albo",
-      "url": "https://www.icportomantovano.edu.it/novita/albo-pretorio"
-     },
-     {
-      "nome": "Albo",
-      "url": "https://www.icportomantovano.edu.it/albo-pretorio"
-     }
-    ],
-    "voci": 262,
-    "trovati": 0,
-    "secondi": 80
    },
    {
     "nome": "Istituto comprensivo IC Borgovirgilio",
@@ -3369,9 +3314,25 @@
       "url": "https://icvirgilio.edu.it/novita/amministrazione_trasparente_portal/"
      }
     ],
-    "voci": 76,
+    "voci": 75,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 20
+   },
+   {
+    "nome": "LC LIC.CLASS. VIRGILIO MN (Mantova)",
+    "tipo": "Scuola",
+    "sito": "https://www.liceovirgiliomantova.edu.it/",
+    "esito": "letto",
+    "motivo": "",
+    "pagine": [
+     {
+      "nome": "Trasparenza",
+      "url": "https://www.liceovirgiliomantova.edu.it/amministrazione-trasparente"
+     }
+    ],
+    "voci": 15,
+    "trovati": 0,
+    "secondi": 31
    },
    {
     "nome": "LIC.SCIENT. BELFIORE MN (Mantova)",
@@ -3391,7 +3352,7 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 4
+    "secondi": 7
    },
    {
     "nome": "LICEO ARTISTICO \"G. ROMANO\" MANTOVA",
@@ -3411,7 +3372,7 @@
     ],
     "voci": 0,
     "trovati": 0,
-    "secondi": 15
+    "secondi": 24
    },
    {
     "nome": "LICEO SCIENTIFICO - LIC.SCIENT. BELFIORE MN",
@@ -3431,21 +3392,21 @@
     ],
     "voci": 9,
     "trovati": 0,
-    "secondi": 7
+    "secondi": 6
    }
   ],
   "fonti": [
    {
     "nome": "ANAC pubblicità legale",
     "ok": true,
-    "trovati": 0,
-    "letti": 1
+    "trovati": 1,
+    "letti": 2
    },
    {
     "nome": "Sintel Lombardia",
     "ok": true,
     "trovati": 0,
-    "letti": 59
+    "letti": 79
    }
   ],
   "note": [
